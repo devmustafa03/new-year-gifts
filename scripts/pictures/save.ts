@@ -108,7 +108,9 @@ const theirs = await Promise.all(
 for (const [file, { page }] of Object.entries(credits)) {
   const sites = others.filter((_, index) => theirs[index]?.includes(`"${page}"`));
   if (sites.length > 0) {
-    process.stdout.write(`${file} is already on ${sites.join(", ")}: take another picture\n`);
+    process.stdout.write(
+      `${file} is already on ${sites.join(", ")}: take another picture and --remove this one\n`,
+    );
   }
 }
 // After the credits of the others are written, so that one bad picture doesn't cost the rest.
