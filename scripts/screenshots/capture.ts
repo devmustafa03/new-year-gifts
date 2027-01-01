@@ -4,11 +4,13 @@
  *
  *   node scripts/screenshots/capture.ts <folder name>... --out <folder> [--phone]
  */
+import { existsSync } from "node:fs";
 import { mkdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
 import type { Page } from "playwright-core";
 import { mapPool } from "../shops/map-pool.ts";
+import { readStory } from "../sites/read-story.ts";
 import { openChrome, photograph, stitch, visit, type Business } from "./screens.ts";
 import { serveBuild } from "./serve.ts";
 
@@ -41,10 +43,15 @@ if (positionals.length === 0 || !out) {
 }
 await mkdir(out, { recursive: true });
 
-function pictureName({ name, city, state }: Business): string {
-  const town = [city, state].filter(Boolean).join(" ");
-  const words = [name, town].filter(Boolean).join(", ");
-  return `${words.replace(/[/\\:*?"<>|]/g, "-")}${phone ? " (phone)" : ""}.jpg`;
+/** The shop and the town as its page writes them: map listings forget capitals and name districts. */
+async function pictureName(slug: string, { name, city, state }: Business): Promise<string> {
+  const page = existsSync(join("src/sites", slug, "story.ts"))
+    ? (await readStory(slug)).story
+    : null;
+  const words = page
+    ? [page.name.join(" "), page.town]
+    : [name, [city, state].filter(Boolean).join(" ")];
+  return `${words.join(", ").replace(/[/\\:*?"<>|]/g, "-")}${phone ? " (phone)" : ""}.jpg`;
 }
 
 /** The first screen without its small print, which nobody could read at the size of a thumbnail. */
@@ -80,7 +87,7 @@ try {
     if (!phone) await visit(browser, url, business, "preview", (page) => savePreview(page, slug));
     await stitch(screens)
       .jpeg({ quality: 82, mozjpeg: true })
-      .toFile(join(out, pictureName(business)));
+      .toFile(join(out, await pictureName(slug, business)));
     return [`${slug}: ${screens.shots.length} screens`, ...problems].join("\n  ! ");
   });
   process.stdout.write(`${reports.join("\n")}\n`);
