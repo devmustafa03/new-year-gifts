@@ -103,7 +103,11 @@ async function faultsInPage(): Promise<string[]> {
     const { left, right, width } = textIn(element).getBoundingClientRect();
     // Large type is set tighter than its own line boxes, so its height comes from the element.
     const { top, bottom, height } = element.getBoundingClientRect();
-    return width > 0 && height > 0 ? [{ element, box: { left, right, top, bottom, height } }] : [];
+    // The page moves its largest lines out by the blank edge of their first letter.
+    const style = getComputedStyle(element);
+    const blank = Number(style.getPropertyValue("--lead")) * Number.parseFloat(style.fontSize);
+    const box = { left: left + blank, right, top, bottom, height };
+    return width > 0 && height > 0 ? [{ element, box }] : [];
   });
   for (const { element, box } of words) {
     if (box.left < SLACK || box.right > page.clientWidth - SLACK) {

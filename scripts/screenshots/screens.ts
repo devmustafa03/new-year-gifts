@@ -13,7 +13,7 @@ export const DEVICES = {
 } as const;
 export type Device = keyof typeof DEVICES;
 
-/** Long enough for the camera to catch up with the scroll. */
+/** Long enough for the scroll to reach the camera. */
 const SETTLE_MS = 450;
 /** Long enough for the last thing on the page to finish arriving. */
 const ARRIVE_MS = 1_400;
@@ -51,6 +51,16 @@ export function openMoment({ week, timeZone }: Pick<Business, "week" | "timeZone
   return open ?? new Date(Date.UTC(2027, 0, 4, 18));
 }
 
+/** A page behind another one never gets to the end of a fade by itself. */
+const endFades = (page: Page) =>
+  page.evaluate(() => {
+    const fades = document
+      .getAnimations()
+      .filter(({ timeline }) => timeline === document.timeline)
+      .filter(({ effect }) => effect?.getComputedTiming().iterations !== Infinity);
+    fades.forEach((fade) => fade.finish());
+  });
+
 /** Opens a page as a visitor with that device would, and hands over whatever went wrong. */
 export async function visit<Result>(
   browser: Browser,
@@ -72,14 +82,7 @@ export async function visit<Result>(
     await page.clock.setFixedTime(openMoment(business));
     await page.goto(url, { waitUntil: "load" });
     await page.evaluate(() => document.fonts.ready.then(() => undefined));
-    // A page behind another one never gets to the end of a fade, and would measure as see-through.
-    await page.evaluate(() => {
-      const fades = document
-        .getAnimations()
-        .filter(({ timeline }) => timeline === document.timeline)
-        .filter(({ effect }) => effect?.getComputedTiming().iterations !== Infinity);
-      fades.forEach((fade) => fade.finish());
-    });
+    await endFades(page);
     return { result: await look(page), problems };
   } finally {
     await context.close();
@@ -88,6 +91,25 @@ export async function visit<Result>(
 
 const scrollTo = (page: Page, top: number) =>
   page.evaluate((y) => window.scrollTo({ top: y, behavior: "instant" }), top);
+
+/** Waits for the camera to catch up with the scroll, however busy the computer is. */
+async function settle(page: Page): Promise<void> {
+  await page.waitForTimeout(SETTLE_MS);
+  await page.evaluate(async () => {
+    const frame = () => new Promise(requestAnimationFrame);
+    const camera = () =>
+      [...document.querySelectorAll<HTMLElement>("[data-layer]")]
+        .map(({ style }) => style.scale)
+        .join();
+    let before: string;
+    do {
+      before = camera();
+      await frame();
+      await frame();
+    } while (camera() !== before);
+  });
+  await endFades(page);
+}
 
 /** Photographs a page the way a visitor scrolls it: one screen after another. */
 export async function photograph(page: Page, type: "jpeg" | "png" = "jpeg"): Promise<Screens> {
@@ -103,7 +125,7 @@ export async function photograph(page: Page, type: "jpeg" | "png" = "jpeg"): Pro
   const shots: Buffer[] = [];
   for (const top of tops) {
     await scrollTo(page, top);
-    await page.waitForTimeout(SETTLE_MS);
+    await settle(page);
     const shot = await page.screenshot(type === "png" ? { type } : { type, quality: 90 });
     // The page stops before a full last screen, so keep only the part not seen yet.
     const unseen = Math.min(height, length - top);
