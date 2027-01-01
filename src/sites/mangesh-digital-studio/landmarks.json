@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Goa State Cooperative Bank",
+    "kind": "amenity=bank",
+    "metres": 10,
+    "east": -6,
+    "north": -8
+  },
+  {
+    "name": "Sri Devi Shantadurga Prasanna",
+    "kind": "historic=wayside_shrine",
+    "metres": 16,
+    "east": -10,
+    "north": -13
+  },
+  {
+    "name": "Susegado Sorbet",
+    "kind": "amenity=ice_cream",
+    "metres": 29,
+    "east": -18,
+    "north": 23
+  },
+  {
+    "name": "Hotel Vilena",
+    "kind": "tourism=hotel",
+    "metres": 46,
+    "east": 44,
+    "north": -14
+  },
+  {
+    "name": "Cremeux",
+    "kind": "amenity=cafe",
+    "metres": 51,
+    "east": 49,
+    "north": -14
+  },
+  {
+    "name": "Suresh Vada Pav Centre",
+    "kind": "amenity=fast_food",
+    "metres": 53,
+    "east": 51,
+    "north": 15
+  },
+  {
+    "name": "Ambika Cold Drinks",
+    "kind": "amenity=cafe",
+    "metres": 55,
+    "east": -33,
+    "north": -44
+  },
+  {
+    "name": "Sri Pandurang Prasanna",
+    "kind": "amenity=place_of_worship",
+    "metres": 60,
+    "east": -10,
+    "north": 59
+  },
+  {
+    "name": "Shalini Residency",
+    "kind": "tourism=hotel",
+    "metres": 61,
+    "east": -48,
+    "north": -38
+  },
+  {
+    "name": "Pink Panther",
+    "kind": "amenity=bureau_de_change",
+    "metres": 62,
+    "east": -17,
+    "north": -60
+  },
+  {
+    "name": "Union Bank of India",
+    "kind": "amenity=bank",
+    "metres": 62,
+    "east": -9,
+    "north": -61
+  },
+  {
+    "name": "Sri Brahmavatar Devasthan",
+    "kind": "amenity=place_of_worship",
+    "metres": 63,
+    "east": -3,
+    "north": -63
+  },
+  {
+    "name": "Tej Couriers",
+    "kind": "amenity=post_office",
+    "metres": 64,
+    "east": 37,
+    "north": -52
+  },
+  {
+    "name": "Peepal",
+    "kind": "natural=tree",
+    "metres": 65,
+    "east": -3,
+    "north": -65
+  },
+  {
+    "name": "K.G.N Hyderabadi Dum Biryani",
+    "kind": "amenity=fast_food",
+    "metres": 68,
+    "east": 64,
+    "north": -24
+  },
+  {
+    "name": "Badam Tree",
+    "kind": "natural=tree",
+    "metres": 73,
+    "east": 73,
+    "north": -7
+  },
+  {
+    "name": "Yes Bank Mapusa MSME Branch",
+    "kind": "amenity=bank",
+    "metres": 73,
+    "east": 69,
+    "north": 24
+  },
+  {
+    "name": "Indian Bank Mapusa",
+    "kind": "amenity=bank",
+    "metres": 75,
+    "east": -34,
+    "north": -67
+  },
+  {
+    "name": "South Tiffins",
+    "kind": "amenity=fast_food",
+    "metres": 76,
+    "east": -61,
+    "north": -45
+  },
+  {
+    "name": "Champa",
+    "kind": "natural=tree",
+    "metres": 77,
+    "east": 76,
+    "north": -15
+  },
+  {
+    "name": "Tali Wada",
+    "kind": "place=neighbourhood",
+    "metres": 78,
+    "east": -55,
+    "north": -56
+  },
+  {
+    "name": "Champa",
+    "kind": "natural=tree",
+    "metres": 81,
+    "east": 79,
+    "north": -16
+  },
+  {
+    "name": "Library Garden",
+    "kind": "leisure=garden",
+    "metres": 81,
+    "east": 80,
+    "north": -10
+  },
+  {
+    "name": "Dr. Babasaheb Ambedkar",
+    "kind": "tourism=artwork",
+    "metres": 82,
+    "east": 81,
+    "north": -12
+  },
+  {
+    "name": "Champa",
+    "kind": "natural=tree",
+    "metres": 84,
+    "east": 82,
+    "north": -18
+  },
+  {
+    "name": "Champa",
+    "kind": "natural=tree",
+    "metres": 85,
+    "east": 83,
+    "north": -18
+  },
+  {
+    "name": "Vrundavan",
+    "kind": "amenity=restaurant",
+    "metres": 86,
+    "east": -86,
+    "north": 1
+  },
+  {
+    "name": "Ronaldo's",
+    "kind": "amenity=restaurant",
+    "metres": 86,
+    "east": -86,
+    "north": -3
+  },
+  {
+    "name": "Le Jardin Family Bar And Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 86,
+    "east": -86,
+    "north": 7
+  },
+  {
+    "name": "Champa",
+    "kind": "natural=tree",
+    "metres": 86,
+    "east": 84,
+    "north": -19
+  },
+  {
+    "name": "Hibiscus",
+    "kind": "natural=tree",
+    "metres": 86,
+    "east": 85,
+    "north": -15
+  },
+  {
+    "name": "Champa",
+    "kind": "natural=tree",
+    "metres": 87,
+    "east": 85,
+    "north": -18
+  },
+  {
+    "name": "Champa",
+    "kind": "natural=tree",
+    "metres": 88,
+    "east": 86,
+    "north": -17
+  },
+  {
+    "name": "Sree Laxminarayan Sansthan",
+    "kind": "amenity=place_of_worship",
+    "metres": 92,
+    "east": -84,
+    "north": 38
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 96,
+    "east": -86,
+    "north": -42
+  },
+  {
+    "name": "Janki Shankar Lodge",
+    "kind": "tourism=guest_house",
+    "metres": 97,
+    "east": 67,
+    "north": -70
+  },
+  {
+    "name": "Dnyanprassarak Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 99,
+    "east": -26,
+    "north": -96
+  },
+  {
+    "name": "Hotel Samadhan",
+    "kind": "amenity=cafe",
+    "metres": 101,
+    "east": -26,
+    "north": 98
+  },
+  {
+    "name": "Sti Dattatteya Prasanna",
+    "kind": "amenity=place_of_worship",
+    "metres": 103,
+    "east": 70,
+    "north": -75
+  },
+  {
+    "name": "Roque Industries",
+    "kind": "man_made=works",
+    "metres": 104,
+    "east": -72,
+    "north": 75
+  },
+  {
+    "name": "Pasao Hotel Building",
+    "kind": "historic=yes",
+    "metres": 107,
+    "east": 98,
+    "north": 43
+  },
+  {
+    "name": "Prabhat Restaurant",
+    "kind": "amenity=cafe",
+    "metres": 112,
+    "east": -49,
+    "north": -101
+  },
+  {
+    "name": "Martyrs Of Freedom",
+    "kind": "historic=memorial",
+    "metres": 112,
+    "east": -112,
+    "north": -5
+  },
+  {
+    "name": "Shree Rastroli Brahman Devasthan",
+    "kind": "amenity=place_of_worship",
+    "metres": 113,
+    "east": -60,
+    "north": 96
+  },
+  {
+    "name": "Feira Baixa",
+    "kind": "place=quarter",
+    "metres": 116,
+    "east": 111,
+    "north": 34
+  },
+  {
+    "name": "Vaishya Sabhagrah",
+    "kind": "amenity=community_centre",
+    "metres": 117,
+    "east": -34,
+    "north": -112
+  },
+  {
+    "name": "Athaide Municipal Library",
+    "kind": "amenity=library",
+    "metres": 117,
+    "east": 117,
+    "north": 1
+  },
+  {
+    "name": "Mahabaleshwar Cold Drinks",
+    "kind": "amenity=fast_food",
+    "metres": 118,
+    "east": 117,
+    "north": 15
+  },
+  {
+    "name": "Maha Cafe And Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 121,
+    "east": 120,
+    "north": 13
+  },
+  {
+    "name": "Sirsat Lodge",
+    "kind": "tourism=guest_house",
+    "metres": 128,
+    "east": -82,
+    "north": -98
+  },
+  {
+    "name": "Anant Omlette Pav Centre",
+    "kind": "amenity=fast_food",
+    "metres": 131,
+    "east": -117,
+    "north": 59
+  },
+  {
+    "name": "Dr. Ram Manohar Lohia Garden",
+    "kind": "leisure=park",
+    "metres": 131,
+    "east": -130,
+    "north": -16
+  },
+  {
+    "name": "Union Chrmis And Druggist",
+    "kind": "amenity=pharmacy",
+    "metres": 132,
+    "east": -86,
+    "north": -100
+  },
+  {
+    "name": "State Bank of India Mapusa Branch",
+    "kind": "amenity=bank",
+    "metres": 134,
+    "east": -40,
+    "north": -128
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 136,
+    "east": 130,
+    "north": 40
+  },
+  {
+    "name": "Union Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 137,
+    "east": -83,
+    "north": -109
+  },
+  {
+    "name": "Hotel Shilpa",
+    "kind": "amenity=cafe",
+    "metres": 140,
+    "east": 26,
+    "north": -138
+  },
+  {
+    "name": "Tirupati Courier Service",
+    "kind": "amenity=post_office",
+    "metres": 143,
+    "east": 107,
+    "north": 95
+  },
+  {
+    "name": "Union Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 146,
+    "east": -85,
+    "north": -119
+  },
+  {
+    "name": "Kavlekar’s Annapurna Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 148,
+    "east": 148,
+    "north": 7
+  },
+  {
+    "name": "Hotel Satyaheera",
+    "kind": "tourism=hotel",
+    "metres": 149,
+    "east": -146,
+    "north": 31
+  },
+  {
+    "name": "Abreu Lobos Institute Building",
+    "kind": "historic=yes",
+    "metres": 149,
+    "east": 145,
+    "north": 36
+  },
+  {
+    "name": "Auto Stand",
+    "kind": "amenity=taxi",
+    "metres": 152,
+    "east": -29,
+    "north": -149
+  },
+  {
+    "name": "Cafe Papa",
+    "kind": "amenity=cafe",
+    "metres": 153,
+    "east": 100,
+    "north": -116
+  },
+  {
+    "name": "Ganapathi Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 154,
+    "east": -67,
+    "north": -139
+  },
+  {
+    "name": "Sandesh Chicken Centre",
+    "kind": "amenity=cafe",
+    "metres": 154,
+    "east": -141,
+    "north": -63
+  },
+  {
+    "name": "Kasi Vishwanath Chaat Bhandar",
+    "kind": "amenity=fast_food",
+    "metres": 154,
+    "east": 16,
+    "north": -153
+  },
+  {
+    "name": "Shovha Cold Drinks",
+    "kind": "amenity=fast_food",
+    "metres": 155,
+    "east": -142,
+    "north": -63
+  },
+  {
+    "name": "Tulsi Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 156,
+    "east": -153,
+    "north": 31
+  },
+  {
+    "name": "Santosh Cold Drink",
+    "kind": "amenity=fast_food",
+    "metres": 157,
+    "east": -144,
+    "north": -63
+  },
+  {
+    "name": "The Pub",
+    "kind": "amenity=pub",
+    "metres": 158,
+    "east": 35,
+    "north": -154
+  },
+  {
+    "name": "Project Lighthouse For Plastics",
+    "kind": "amenity=recycling",
+    "metres": 159,
+    "east": -88,
+    "north": -132
+  },
+  {
+    "name": "Kalika Cold Drinks",
+    "kind": "amenity=fast_food",
+    "metres": 160,
+    "east": -147,
+    "north": -63
+  },
+  {
+    "name": "Mapusa",
+    "kind": "place=town",
+    "metres": 163,
+    "east": -163,
+    "north": 11
+  },
+  {
+    "name": "Sai Santosh Juice Centre",
+    "kind": "amenity=fast_food",
+    "metres": 163,
+    "east": -150,
+    "north": -63
+  },
+  {
+    "name": "Swiss Chapel",
+    "kind": "historic=yes",
+    "metres": 165,
+    "east": 165,
+    "north": 1
+  },
+  {
+    "name": "Shivaji Maharaj Statue",
+    "kind": "tourism=artwork",
+    "metres": 166,
+    "east": -165,
+    "north": -15
+  },
+  {
+    "name": "Khalap Wada",
+    "kind": "place=neighbourhood",
+    "metres": 166,
+    "east": 114,
+    "north": -121
+  },
+  {
+    "name": "Bhajji Pav Stall",
+    "kind": "amenity=fast_food",
+    "metres": 168,
+    "east": -151,
+    "north": 74
+  },
+  {
+    "name": "Sai Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 169,
+    "east": -159,
+    "north": -58
+  },
+  {
+    "name": "Laxmi Restaurant",
+    "kind": "amenity=cafe",
+    "metres": 171,
+    "east": 162,
+    "north": 55
+  },
+  {
+    "name": "Shree Maharudhra Sansthan Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 172,
+    "east": -170,
+    "north": 27
+  },
+  {
+    "name": "Shree Ambika Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 173,
+    "east": -20,
+    "north": 172
+  },
+  {
+    "name": "Patandgali",
+    "kind": "amenity=pharmacy",
+    "metres": 174,
+    "east": 60,
+    "north": -163
+  },
+  {
+    "name": "Ward 9",
+    "kind": "place=locality",
+    "metres": 175,
+    "east": 173,
+    "north": -23
+  },
+  {
+    "name": "Farmers Market",
+    "kind": "tourism=artwork",
+    "metres": 175,
+    "east": 3,
+    "north": -175
+  },
+  {
+    "name": "Tender Coconut Cart",
+    "kind": "amenity=fast_food",
+    "metres": 176,
+    "east": 11,
+    "north": -176
+  },
+  {
+    "name": "Shree Maharudra Sansthan",
+    "kind": "amenity=place_of_worship",
+    "metres": 178,
+    "east": -172,
+    "north": 44
+  },
+  {
+    "name": "Watering The Banana Trees",
+    "kind": "tourism=artwork",
+    "metres": 180,
+    "east": -6,
+    "north": -180
+  },
+  {
+    "name": "Darvato",
+    "kind": "place=square",
+    "metres": 182,
+    "east": -1,
+    "north": -182
+  }
+]

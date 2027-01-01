@@ -1,0 +1,59 @@
+{
+  "osm": "node/11645319909",
+  "name": "Krushi Sanjeevani Agro Seva Kendra.",
+  "country": "IN",
+  "kind": "shop=agrarian",
+  "phone": "9404995773",
+  "street": "929/930 Main Street",
+  "city": "Pimpalner",
+  "state": "Maharashtra",
+  "postcode": "413210",
+  "lat": 18.0486778,
+  "lon": 75.2867922,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ]
+  ]
+}

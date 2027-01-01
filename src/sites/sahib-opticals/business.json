@@ -1,0 +1,59 @@
+{
+  "osm": "node/10976256049",
+  "name": "Sahib Opticals",
+  "country": "IN",
+  "kind": "shop=optician",
+  "phone": "+91 78188 30007",
+  "street": "212/100 J Block Road, BRS Nagar",
+  "city": "Ludhiana",
+  "state": "Punjab",
+  "postcode": "141012",
+  "lat": 30.8800848,
+  "lon": 75.7900336,
+  "social": "https://facebook.com/sahibopticalsldh",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ]
+  ]
+}

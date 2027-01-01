@@ -1,0 +1,163 @@
+[
+  {
+    "name": "Leelawati Hospital, Bilaspur",
+    "kind": "amenity=hospital",
+    "metres": 101,
+    "east": -101,
+    "north": -6
+  },
+  {
+    "name": "Ghumarwin",
+    "kind": "place=town",
+    "metres": 196,
+    "east": -152,
+    "north": 123
+  },
+  {
+    "name": "Ghumarwin Police Station, Bilaspur",
+    "kind": "amenity=police",
+    "metres": 276,
+    "east": -197,
+    "north": 194
+  },
+  {
+    "name": "Rainbow Hospital",
+    "kind": "amenity=hospital",
+    "metres": 296,
+    "east": 115,
+    "north": -273
+  },
+  {
+    "name": "Bharati Hospital",
+    "kind": "amenity=hospital",
+    "metres": 301,
+    "east": 287,
+    "north": 92
+  },
+  {
+    "name": "Rainbow Hospital",
+    "kind": "amenity=hospital",
+    "metres": 402,
+    "east": 133,
+    "north": -379
+  },
+  {
+    "name": "Civil Hospital, Ghumarwin",
+    "kind": "amenity=hospital",
+    "metres": 428,
+    "east": 227,
+    "north": -363
+  },
+  {
+    "name": "Shiva Hospital",
+    "kind": "amenity=hospital",
+    "metres": 775,
+    "east": 599,
+    "north": -491
+  },
+  {
+    "name": "Ghumarwin",
+    "kind": "place=town",
+    "metres": 196,
+    "east": -152,
+    "north": 123
+  },
+  {
+    "name": "Bilaspur",
+    "kind": "place=town",
+    "metres": 12478,
+    "east": 4944,
+    "north": -11457
+  },
+  {
+    "name": "Gobind Sagar",
+    "kind": "natural=water",
+    "metres": 13853,
+    "east": -13640,
+    "north": -2421
+  },
+  {
+    "name": "Koldam Dam",
+    "kind": "waterway=dam",
+    "metres": 16980,
+    "east": 15708,
+    "north": -6448
+  },
+  {
+    "name": "Bandli WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 18541,
+    "east": 18518,
+    "north": 917
+  },
+  {
+    "name": "All India Institute of Medical Sciences, Bilaspur",
+    "kind": "amenity=university",
+    "metres": 18726,
+    "east": 7000,
+    "north": -17368
+  },
+  {
+    "name": "Naina Devi",
+    "kind": "place=town",
+    "metres": 22096,
+    "east": -16420,
+    "north": -14786
+  },
+  {
+    "name": "Rewalsar",
+    "kind": "historic=yes",
+    "metres": 24359,
+    "east": 11795,
+    "north": 21313
+  },
+  {
+    "name": "Barsar",
+    "kind": "place=town",
+    "metres": 25159,
+    "east": -23251,
+    "north": 9611
+  },
+  {
+    "name": "Bhakra Dam",
+    "kind": "waterway=dam",
+    "metres": 26347,
+    "east": -26142,
+    "north": -3279
+  },
+  {
+    "name": "Shri Lal Bahadur Shastri Government Medical College & Hospital Mandi",
+    "kind": "amenity=hospital",
+    "metres": 27274,
+    "east": 20009,
+    "north": 18534
+  },
+  {
+    "name": "Majathal WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 28540,
+    "east": 24282,
+    "north": -14998
+  },
+  {
+    "name": "Sarkaghat",
+    "kind": "place=town",
+    "metres": 28935,
+    "east": 2725,
+    "north": 28806
+  },
+  {
+    "name": "Nangal WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 31663,
+    "east": -31281,
+    "north": -4905
+  },
+  {
+    "name": "ਸਤਲੁਜ ਦਰਿਆ / دریاۓ ستلج",
+    "kind": "waterway=river",
+    "metres": 111614,
+    "east": -60408,
+    "north": -93854
+  }
+]

@@ -1,0 +1,324 @@
+[
+  {
+    "name": "Jagana",
+    "kind": "place=village",
+    "metres": 1859,
+    "east": 1559,
+    "north": -1012
+  },
+  {
+    "name": "Umardashi",
+    "kind": "railway=station",
+    "metres": 3986,
+    "east": 1188,
+    "north": -3805
+  },
+  {
+    "name": "Kamalpur",
+    "kind": "place=village",
+    "metres": 4538,
+    "east": 3263,
+    "north": -3154
+  },
+  {
+    "name": "Palanpur",
+    "kind": "place=city",
+    "metres": 4577,
+    "east": 2409,
+    "north": 3892
+  },
+  {
+    "name": "Palanpur",
+    "kind": "place=city",
+    "metres": 4986,
+    "east": 2835,
+    "north": 4101
+  },
+  {
+    "name": "Palanpur Junction",
+    "kind": "railway=station",
+    "metres": 5021,
+    "east": 2234,
+    "north": 4497
+  },
+  {
+    "name": "Pataleshwar Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 5032,
+    "east": 2381,
+    "north": 4433
+  },
+  {
+    "name": "Kirtistambh",
+    "kind": "historic=monument",
+    "metres": 5085,
+    "east": 2448,
+    "north": 4457
+  },
+  {
+    "name": "Kanodar",
+    "kind": "place=village",
+    "metres": 5185,
+    "east": -1428,
+    "north": -4985
+  },
+  {
+    "name": "Mithivav",
+    "kind": "historic=monument",
+    "metres": 5224,
+    "east": 3515,
+    "north": 3865
+  },
+  {
+    "name": "Jasleni",
+    "kind": "place=village",
+    "metres": 5501,
+    "east": 2601,
+    "north": -4847
+  },
+  {
+    "name": "Mansarovar",
+    "kind": "natural=water",
+    "metres": 5994,
+    "east": 2615,
+    "north": 5394
+  },
+  {
+    "name": "Chadotar",
+    "kind": "railway=station",
+    "metres": 6937,
+    "east": -3930,
+    "north": 5716
+  },
+  {
+    "name": "Sadarpur",
+    "kind": "place=village",
+    "metres": 7560,
+    "east": 4575,
+    "north": 6018
+  },
+  {
+    "name": "Dhaniyana",
+    "kind": "place=village",
+    "metres": 9368,
+    "east": 8076,
+    "north": 4748
+  },
+  {
+    "name": "Majadar",
+    "kind": "place=village",
+    "metres": 9508,
+    "east": -583,
+    "north": -9490
+  },
+  {
+    "name": "Nalasar",
+    "kind": "place=village",
+    "metres": 9544,
+    "east": 481,
+    "north": -9532
+  },
+  {
+    "name": "Manibhadra Vir Tirth",
+    "kind": "amenity=place_of_worship",
+    "metres": 9662,
+    "east": 4889,
+    "north": -8334
+  },
+  {
+    "name": "Vadgam",
+    "kind": "place=village",
+    "metres": 10273,
+    "east": 8172,
+    "north": -6225
+  },
+  {
+    "name": "Karjoda",
+    "kind": "railway=station",
+    "metres": 10904,
+    "east": 4917,
+    "north": 9732
+  },
+  {
+    "name": "Chhapi",
+    "kind": "railway=station",
+    "metres": 11240,
+    "east": -890,
+    "north": -11205
+  },
+  {
+    "name": "Chandisar",
+    "kind": "railway=station",
+    "metres": 12640,
+    "east": -9808,
+    "north": 7973
+  },
+  {
+    "name": "Piraojpura",
+    "kind": "place=village",
+    "metres": 13429,
+    "east": -5446,
+    "north": -12275
+  },
+  {
+    "name": "Malan",
+    "kind": "place=village",
+    "metres": 15635,
+    "east": 12055,
+    "north": 9956
+  },
+  {
+    "name": "Banās Kāntha",
+    "kind": "place=county",
+    "metres": 15884,
+    "east": 9272,
+    "north": 12897
+  },
+  {
+    "name": "Dhandha",
+    "kind": "place=village",
+    "metres": 16144,
+    "east": 15171,
+    "north": 5520
+  },
+  {
+    "name": "Chitrasani",
+    "kind": "railway=station",
+    "metres": 16676,
+    "east": 7940,
+    "north": 14664
+  },
+  {
+    "name": "Balaram Palace",
+    "kind": "leisure=resort",
+    "metres": 18168,
+    "east": 9839,
+    "north": 15273
+  },
+  {
+    "name": "Rasana",
+    "kind": "railway=station",
+    "metres": 18771,
+    "east": -15775,
+    "north": 10173
+  },
+  {
+    "name": "Dharewada",
+    "kind": "railway=station",
+    "metres": 18823,
+    "east": -2835,
+    "north": -18608
+  },
+  {
+    "name": "Jethi",
+    "kind": "railway=station",
+    "metres": 20818,
+    "east": 10256,
+    "north": 18116
+  },
+  {
+    "name": "Hathidra",
+    "kind": "place=village",
+    "metres": 21848,
+    "east": 19256,
+    "north": 10321
+  },
+  {
+    "name": "Sardarkrushinagar Dantiwada Agricultural University",
+    "kind": "amenity=university",
+    "metres": 22983,
+    "east": -9350,
+    "north": 20995
+  },
+  {
+    "name": "Dantiwada Dam",
+    "kind": "waterway=dam",
+    "metres": 23772,
+    "east": -7091,
+    "north": 22690
+  },
+  {
+    "name": "Rudra Mahalaya",
+    "kind": "historic=monument",
+    "metres": 24088,
+    "east": -2994,
+    "north": -23901
+  },
+  {
+    "name": "Siddhpur",
+    "kind": "place=town",
+    "metres": 24187,
+    "east": -3494,
+    "north": -23933
+  },
+  {
+    "name": "Siddhpur",
+    "kind": "railway=station",
+    "metres": 24380,
+    "east": -4119,
+    "north": -24030
+  },
+  {
+    "name": "Mumanvas",
+    "kind": "place=village",
+    "metres": 25155,
+    "east": 25110,
+    "north": 1502
+  },
+  {
+    "name": "Disa",
+    "kind": "railway=station",
+    "metres": 25976,
+    "east": -23297,
+    "north": 11489
+  },
+  {
+    "name": "Guru No Bhokharo",
+    "kind": "natural=peak",
+    "metres": 26311,
+    "east": 25153,
+    "north": 7719
+  },
+  {
+    "name": "Iqbal Gadh",
+    "kind": "railway=station",
+    "metres": 26841,
+    "east": 12729,
+    "north": 23631
+  },
+  {
+    "name": "Deesa",
+    "kind": "place=city",
+    "metres": 27076,
+    "east": -23203,
+    "north": 13954
+  },
+  {
+    "name": "Balaram",
+    "kind": "waterway=river",
+    "metres": 28421,
+    "east": 21837,
+    "north": 18191
+  },
+  {
+    "name": "Balaram Ambaji WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 36397,
+    "east": 30868,
+    "north": 19284
+  },
+  {
+    "name": "West Banas",
+    "kind": "waterway=river",
+    "metres": 38436,
+    "east": -36968,
+    "north": 10521
+  },
+  {
+    "name": "Sipu",
+    "kind": "waterway=river",
+    "metres": 41385,
+    "east": 6110,
+    "north": 40931
+  }
+]

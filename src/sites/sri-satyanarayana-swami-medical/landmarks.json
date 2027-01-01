@@ -1,0 +1,240 @@
+[
+  {
+    "name": "Sri satyanarayana swami medical",
+    "kind": "amenity=pharmacy",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Sri Pragathi Hospital",
+    "kind": "amenity=hospital",
+    "metres": 42,
+    "east": -27,
+    "north": 32
+  },
+  {
+    "name": "Sravya Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 125,
+    "east": -77,
+    "north": 99
+  },
+  {
+    "name": "Manuguru",
+    "kind": "place=town",
+    "metres": 239,
+    "east": 144,
+    "north": -191
+  },
+  {
+    "name": "Satya Bhaskara",
+    "kind": "amenity=cinema",
+    "metres": 276,
+    "east": -196,
+    "north": 195
+  },
+  {
+    "name": "Seetha Rama",
+    "kind": "amenity=cinema",
+    "metres": 307,
+    "east": -96,
+    "north": 292
+  },
+  {
+    "name": "SubCentre, Pilot Colony",
+    "kind": "amenity=health_post",
+    "metres": 391,
+    "east": -389,
+    "north": -40
+  },
+  {
+    "name": "Montessories",
+    "kind": "amenity=school",
+    "metres": 533,
+    "east": -92,
+    "north": 525
+  },
+  {
+    "name": "Bhadradri Bank",
+    "kind": "amenity=bank",
+    "metres": 557,
+    "east": -302,
+    "north": 468
+  },
+  {
+    "name": "SubCentre, Samithisingaram",
+    "kind": "amenity=health_post",
+    "metres": 708,
+    "east": 332,
+    "north": -625
+  },
+  {
+    "name": "Manuguru cheruvu",
+    "kind": "natural=water",
+    "metres": 1238,
+    "east": 606,
+    "north": 1080
+  },
+  {
+    "name": "Manuguru",
+    "kind": "place=town",
+    "metres": 239,
+    "east": 144,
+    "north": -191
+  },
+  {
+    "name": "Manuguru",
+    "kind": "railway=station",
+    "metres": 4658,
+    "east": -513,
+    "north": -4630
+  },
+  {
+    "name": "Parnasala",
+    "kind": "place=village",
+    "metres": 8506,
+    "east": 8456,
+    "north": -921
+  },
+  {
+    "name": "Aswapuram",
+    "kind": "railway=station",
+    "metres": 12098,
+    "east": -1292,
+    "north": -12029
+  },
+  {
+    "name": "Dummagudem",
+    "kind": "place=village",
+    "metres": 12251,
+    "east": 7203,
+    "north": -9910
+  },
+  {
+    "name": "Cherla(Z)",
+    "kind": "place=village",
+    "metres": 14965,
+    "east": 1168,
+    "north": 14919
+  },
+  {
+    "name": "Janampeta",
+    "kind": "place=village",
+    "metres": 21595,
+    "east": -13369,
+    "north": 16959
+  },
+  {
+    "name": "Gattugudem",
+    "kind": "place=hamlet",
+    "metres": 24120,
+    "east": 11367,
+    "north": -21274
+  },
+  {
+    "name": "Gollagudem",
+    "kind": "place=village",
+    "metres": 24509,
+    "east": 9934,
+    "north": -22405
+  },
+  {
+    "name": "Kannayyagudem",
+    "kind": "place=village",
+    "metres": 24588,
+    "east": 10629,
+    "north": -22172
+  },
+  {
+    "name": "Thallagudem",
+    "kind": "place=hamlet",
+    "metres": 24679,
+    "east": 10342,
+    "north": -22408
+  },
+  {
+    "name": "Pandurangapuram",
+    "kind": "railway=station",
+    "metres": 25119,
+    "east": -5441,
+    "north": -24523
+  },
+  {
+    "name": "Kinnersani WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 25590,
+    "east": -22353,
+    "north": -12458
+  },
+  {
+    "name": "Seethampeta",
+    "kind": "place=village",
+    "metres": 25692,
+    "east": 10438,
+    "north": -23476
+  },
+  {
+    "name": "Chintalagudem",
+    "kind": "place=village",
+    "metres": 26360,
+    "east": 9892,
+    "north": -24434
+  },
+  {
+    "name": "Fergusonpeta",
+    "kind": "place=village",
+    "metres": 26761,
+    "east": 12421,
+    "north": -23704
+  },
+  {
+    "name": "Pichikalapadu",
+    "kind": "place=village",
+    "metres": 27777,
+    "east": 12576,
+    "north": -24767
+  },
+  {
+    "name": "Sarapaka",
+    "kind": "place=town",
+    "metres": 28398,
+    "east": 5554,
+    "north": -27850
+  },
+  {
+    "name": "Thunikicheruvu",
+    "kind": "place=village",
+    "metres": 29192,
+    "east": 16068,
+    "north": -24372
+  },
+  {
+    "name": "Yetapaka",
+    "kind": "place=village",
+    "metres": 29401,
+    "east": 9182,
+    "north": -27930
+  },
+  {
+    "name": "Pamed Wild Buffalo WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 42705,
+    "east": 7759,
+    "north": 41994
+  },
+  {
+    "name": "Taliperu",
+    "kind": "waterway=river",
+    "metres": 42903,
+    "east": 14583,
+    "north": 40348
+  },
+  {
+    "name": "Godavari",
+    "kind": "waterway=river",
+    "metres": 305545,
+    "east": -304350,
+    "north": 27002
+  }
+]

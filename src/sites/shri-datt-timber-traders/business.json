@@ -1,0 +1,59 @@
+{
+  "osm": "node/13821936801",
+  "name": "Shri Datt Timber Traders",
+  "country": "IN",
+  "kind": "craft=sawmill",
+  "phone": "7016815991",
+  "street": "916&917 Survey Ahmedabad Palanpur State Highway SH41",
+  "city": "Palanpur",
+  "state": "Gujarat",
+  "postcode": "385001",
+  "lat": 24.1341439,
+  "lon": 72.4087304,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "08:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "20:00"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,632 @@
+[
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 65,
+    "east": -10,
+    "north": -64
+  },
+  {
+    "name": "ஜேபி பார்மசி",
+    "kind": "amenity=pharmacy",
+    "metres": 74,
+    "east": 17,
+    "north": -72
+  },
+  {
+    "name": "Nelpettai Market",
+    "kind": "amenity=marketplace",
+    "metres": 90,
+    "east": -84,
+    "north": -32
+  },
+  {
+    "name": "Amsavalli Bhavan Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 131,
+    "east": 23,
+    "north": -129
+  },
+  {
+    "name": "அருண் மருத்துவமனை",
+    "kind": "amenity=hospital",
+    "metres": 138,
+    "east": 71,
+    "north": -118
+  },
+  {
+    "name": "Nelpettai",
+    "kind": "place=neighbourhood",
+    "metres": 153,
+    "east": 111,
+    "north": 106
+  },
+  {
+    "name": "Karuppana Sami Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 157,
+    "east": -119,
+    "north": 102
+  },
+  {
+    "name": "Orange Tots Play School",
+    "kind": "amenity=kindergarten",
+    "metres": 169,
+    "east": -152,
+    "north": 73
+  },
+  {
+    "name": "SRI RAM COFFEE CORNER",
+    "kind": "amenity=cafe",
+    "metres": 171,
+    "east": -126,
+    "north": 116
+  },
+  {
+    "name": "Selvam Hospital",
+    "kind": "amenity=hospital",
+    "metres": 212,
+    "east": -95,
+    "north": -189
+  },
+  {
+    "name": "Anna statue",
+    "kind": "tourism=artwork",
+    "metres": 221,
+    "east": -96,
+    "north": 199
+  },
+  {
+    "name": "AMMAN VEG RESTAURANT",
+    "kind": "amenity=restaurant",
+    "metres": 221,
+    "east": 20,
+    "north": -220
+  },
+  {
+    "name": "Cooperative Medicine Shop",
+    "kind": "amenity=pharmacy",
+    "metres": 235,
+    "east": -122,
+    "north": 201
+  },
+  {
+    "name": "Munichalai Salai",
+    "kind": "bridge=yes",
+    "metres": 276,
+    "east": 262,
+    "north": -86
+  },
+  {
+    "name": "Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 278,
+    "east": -254,
+    "north": 112
+  },
+  {
+    "name": "Varanasi - Kanniyakumari Road (Old NH7)",
+    "kind": "bridge=yes",
+    "metres": 282,
+    "east": -51,
+    "north": 277
+  },
+  {
+    "name": "Temple Holy Car Shelter",
+    "kind": "tourism=attraction",
+    "metres": 289,
+    "east": -206,
+    "north": -203
+  },
+  {
+    "name": "Arun Hospital Unit 2",
+    "kind": "amenity=hospital",
+    "metres": 298,
+    "east": 290,
+    "north": -69
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 310,
+    "east": -298,
+    "north": 87
+  },
+  {
+    "name": "Temple Holy Car Shelter",
+    "kind": "tourism=attraction",
+    "metres": 327,
+    "east": -199,
+    "north": -260
+  },
+  {
+    "name": "Obula Padithurai Salai",
+    "kind": "bridge=yes",
+    "metres": 330,
+    "east": 328,
+    "north": 39
+  },
+  {
+    "name": "Yaanaikal",
+    "kind": "historic=monument",
+    "metres": 340,
+    "east": -210,
+    "north": 267
+  },
+  {
+    "name": "Insuvai Unavagam",
+    "kind": "amenity=restaurant",
+    "metres": 356,
+    "east": 333,
+    "north": -125
+  },
+  {
+    "name": "Sivakasi Nadar Hospital",
+    "kind": "amenity=hospital",
+    "metres": 367,
+    "east": -67,
+    "north": -361
+  },
+  {
+    "name": "IDBI Bank",
+    "kind": "amenity=bank",
+    "metres": 390,
+    "east": -327,
+    "north": 213
+  },
+  {
+    "name": "ராய கோபுரம்",
+    "kind": "amenity=place_of_worship",
+    "metres": 392,
+    "east": -347,
+    "north": -182
+  },
+  {
+    "name": "Obula Padithurai Palam",
+    "kind": "bridge=yes",
+    "metres": 396,
+    "east": 381,
+    "north": 108
+  },
+  {
+    "name": "ராய கோபுரம்",
+    "kind": "amenity=place_of_worship",
+    "metres": 401,
+    "east": -340,
+    "north": -212
+  },
+  {
+    "name": "Obula Padithurai Palam",
+    "kind": "bridge=yes",
+    "metres": 401,
+    "east": 387,
+    "north": 105
+  },
+  {
+    "name": "Pr Hospital",
+    "kind": "amenity=hospital",
+    "metres": 420,
+    "east": 390,
+    "north": -156
+  },
+  {
+    "name": "Nandi Statue",
+    "kind": "historic=monument",
+    "metres": 420,
+    "east": -367,
+    "north": -205
+  },
+  {
+    "name": "India Post",
+    "kind": "amenity=post_office",
+    "metres": 426,
+    "east": -38,
+    "north": -424
+  },
+  {
+    "name": "S.S. Hospital",
+    "kind": "amenity=hospital",
+    "metres": 435,
+    "east": -398,
+    "north": 175
+  },
+  {
+    "name": "Albert Victor Bridge",
+    "kind": "man_made=bridge",
+    "metres": 453,
+    "east": 48,
+    "north": 450
+  },
+  {
+    "name": "Albert Victor Bridge",
+    "kind": "bridge=yes",
+    "metres": 454,
+    "east": 48,
+    "north": 451
+  },
+  {
+    "name": "Madurai Famous jigarthanda Since 1977",
+    "kind": "amenity=ice_cream",
+    "metres": 464,
+    "east": -21,
+    "north": -464
+  },
+  {
+    "name": "Obula Padithurai Palam",
+    "kind": "bridge=yes",
+    "metres": 479,
+    "east": 440,
+    "north": 189
+  },
+  {
+    "name": "Check dam",
+    "kind": "waterway=weir",
+    "metres": 479,
+    "east": 5,
+    "north": 479
+  },
+  {
+    "name": "Pudhu Mandapam",
+    "kind": "amenity=place_of_worship",
+    "metres": 482,
+    "east": -429,
+    "north": -219
+  },
+  {
+    "name": "S.M.N Thanga Maligai Kalyana Mahal",
+    "kind": "amenity=events_venue",
+    "metres": 494,
+    "east": -422,
+    "north": 256
+  },
+  {
+    "name": "Kal Palam",
+    "kind": "bridge=yes",
+    "metres": 496,
+    "east": -86,
+    "north": 488
+  },
+  {
+    "name": "Meenakshi Park",
+    "kind": "leisure=park",
+    "metres": 498,
+    "east": -475,
+    "north": -150
+  },
+  {
+    "name": "Vilakkuthoon",
+    "kind": "historic=monument",
+    "metres": 501,
+    "east": -148,
+    "north": -479
+  },
+  {
+    "name": "Adyar Ananda Bhavan A2B Veg Restaurant - Vilakuthoon Madurai",
+    "kind": "tourism=hotel",
+    "metres": 509,
+    "east": -138,
+    "north": -490
+  },
+  {
+    "name": "Exide",
+    "kind": "amenity=battery",
+    "metres": 512,
+    "east": -442,
+    "north": 259
+  },
+  {
+    "name": "நகர மண்டபம்",
+    "kind": "amenity=place_of_worship",
+    "metres": 544,
+    "east": -456,
+    "north": -296
+  },
+  {
+    "name": "Kamarajar Salai",
+    "kind": "bridge=yes",
+    "metres": 547,
+    "east": 242,
+    "north": -490
+  },
+  {
+    "name": "Kamarajar Salai",
+    "kind": "bridge=yes",
+    "metres": 552,
+    "east": 239,
+    "north": -498
+  },
+  {
+    "name": "AV Shanmugam Hospital",
+    "kind": "amenity=hospital",
+    "metres": 557,
+    "east": 50,
+    "north": -555
+  },
+  {
+    "name": "East Tower",
+    "kind": "man_made=tower",
+    "metres": 561,
+    "east": -508,
+    "north": -239
+  },
+  {
+    "name": "Obula Padithurai Palam",
+    "kind": "bridge=yes",
+    "metres": 563,
+    "east": 492,
+    "north": 273
+  },
+  {
+    "name": "Obula Padithurai Palam",
+    "kind": "bridge=yes",
+    "metres": 568,
+    "east": 500,
+    "north": 269
+  },
+  {
+    "name": "Vaigai Vadakarai Salai",
+    "kind": "bridge=yes",
+    "metres": 573,
+    "east": 187,
+    "north": 542
+  },
+  {
+    "name": "Thirumalairayar Padithurai Salai",
+    "kind": "bridge=yes",
+    "metres": 578,
+    "east": -394,
+    "north": 423
+  },
+  {
+    "name": "New Manorama Veg",
+    "kind": "amenity=restaurant",
+    "metres": 581,
+    "east": -457,
+    "north": -359
+  },
+  {
+    "name": "Paththu Thungal",
+    "kind": "historic=monument",
+    "metres": 585,
+    "east": -157,
+    "north": -564
+  },
+  {
+    "name": "ஆயிரங்கால் மண்டபம்",
+    "kind": "amenity=place_of_worship",
+    "metres": 592,
+    "east": -559,
+    "north": -195
+  },
+  {
+    "name": "Annamalai Theatre",
+    "kind": "amenity=theatre",
+    "metres": 624,
+    "east": -446,
+    "north": 436
+  },
+  {
+    "name": "Old Marriage Hall",
+    "kind": "amenity=place_of_worship",
+    "metres": 626,
+    "east": -557,
+    "north": -285
+  },
+  {
+    "name": "Chitra Tower",
+    "kind": "man_made=tower",
+    "metres": 636,
+    "east": -551,
+    "north": -318
+  },
+  {
+    "name": "சுவாமி சன்னதி கோபுரம்",
+    "kind": "man_made=tower",
+    "metres": 656,
+    "east": -602,
+    "north": -261
+  },
+  {
+    "name": "Bagavathy Hospital",
+    "kind": "amenity=hospital",
+    "metres": 680,
+    "east": 464,
+    "north": -497
+  },
+  {
+    "name": "Sandeep Memorial Hospital",
+    "kind": "amenity=hospital",
+    "metres": 684,
+    "east": 1,
+    "north": -684
+  },
+  {
+    "name": "Christian Mission Hospital Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 688,
+    "east": 74,
+    "north": -684
+  },
+  {
+    "name": "Sri Meenakshi Amman Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 692,
+    "east": -630,
+    "north": -286
+  },
+  {
+    "name": "The Christian Mission Hospital",
+    "kind": "amenity=hospital",
+    "metres": 693,
+    "east": 98,
+    "north": -686
+  },
+  {
+    "name": "Sri Meenakshi Amman Temple complex",
+    "kind": "amenity=place_of_worship",
+    "metres": 695,
+    "east": -633,
+    "north": -287
+  },
+  {
+    "name": "Madurai Palace Post Office",
+    "kind": "amenity=post_office",
+    "metres": 699,
+    "east": 30,
+    "north": -698
+  },
+  {
+    "name": "MGR Palam",
+    "kind": "bridge=yes",
+    "metres": 703,
+    "east": -284,
+    "north": 643
+  },
+  {
+    "name": "North Tower",
+    "kind": "man_made=tower",
+    "metres": 705,
+    "east": -681,
+    "north": -183
+  },
+  {
+    "name": "Porthamarai Kulam",
+    "kind": "natural=water",
+    "metres": 706,
+    "east": -610,
+    "north": -355
+  },
+  {
+    "name": "சின்ன மொட்டை கோபுரம்",
+    "kind": "man_made=tower",
+    "metres": 707,
+    "east": -672,
+    "north": -219
+  },
+  {
+    "name": "பாண்டியன் கரும்பு சாறு",
+    "kind": "amenity=fast_food",
+    "metres": 708,
+    "east": -4,
+    "north": -708
+  },
+  {
+    "name": "Saraswathi Eye Hospital and Research Centre",
+    "kind": "amenity=hospital",
+    "metres": 712,
+    "east": 56,
+    "north": -710
+  },
+  {
+    "name": "Varanasi - Kanniyakumari Road (Old NH7)",
+    "kind": "bridge=yes",
+    "metres": 721,
+    "east": 216,
+    "north": 688
+  },
+  {
+    "name": "நடுக்கட்டு கோபுரம்",
+    "kind": "man_made=tower",
+    "metres": 725,
+    "east": -652,
+    "north": -317
+  },
+  {
+    "name": "Meenakshi College Road Road",
+    "kind": "bridge=yes",
+    "metres": 729,
+    "east": 208,
+    "north": 699
+  },
+  {
+    "name": "Sri Sundareshwarar",
+    "kind": "amenity=place_of_worship",
+    "metres": 730,
+    "east": -675,
+    "north": -278
+  },
+  {
+    "name": "Madurai. Bazaar",
+    "kind": "tourism=gallery",
+    "metres": 736,
+    "east": -718,
+    "north": -161
+  },
+  {
+    "name": "அம்மன் சன்னதி கோபுரம்",
+    "kind": "man_made=tower",
+    "metres": 737,
+    "east": -653,
+    "north": -341
+  },
+  {
+    "name": "அருள்மிகு கல்யாண மீனாட்சி சுந்தரேஸ்வரர்",
+    "kind": "amenity=place_of_worship",
+    "metres": 738,
+    "east": -700,
+    "north": -234
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 740,
+    "east": -722,
+    "north": -162
+  },
+  {
+    "name": "Muthuvel Rajan Hospital",
+    "kind": "amenity=hospital",
+    "metres": 742,
+    "east": -670,
+    "north": 319
+  },
+  {
+    "name": "Meenakshi Amman Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 745,
+    "east": -689,
+    "north": -283
+  },
+  {
+    "name": "South Tower",
+    "kind": "man_made=tower",
+    "metres": 749,
+    "east": -630,
+    "north": -406
+  },
+  {
+    "name": "Kalaignar Karunanidhi Selai",
+    "kind": "tourism=artwork",
+    "metres": 751,
+    "east": -662,
+    "north": 354
+  },
+  {
+    "name": "V N Neuro Care Centre and Hospital",
+    "kind": "amenity=hospital",
+    "metres": 755,
+    "east": -688,
+    "north": 311
+  },
+  {
+    "name": "Thirumalairayar Padithurai Salai",
+    "kind": "bridge=yes",
+    "metres": 765,
+    "east": -231,
+    "north": 729
+  },
+  {
+    "name": "Madurai Gallery",
+    "kind": "tourism=gallery",
+    "metres": 771,
+    "east": -752,
+    "north": -171
+  },
+  {
+    "name": "அருள்மிகு மீனாட்சி அம்மன்",
+    "kind": "amenity=place_of_worship",
+    "metres": 773,
+    "east": -690,
+    "north": -348
+  }
+]

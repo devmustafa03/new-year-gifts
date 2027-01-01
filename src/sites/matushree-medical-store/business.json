@@ -1,0 +1,59 @@
+{
+  "osm": "node/6201821826",
+  "name": "Matushree Medical Store",
+  "country": "IN",
+  "kind": "amenity=pharmacy",
+  "phone": "9981255455",
+  "street": "A-33 chandra nagar",
+  "city": "Indore",
+  "state": "Madhya Pradesh",
+  "postcode": "452001",
+  "lat": 22.7424435,
+  "lon": 75.8948797,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "10:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "23:00"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Hala Sarovar",
+    "kind": "natural=water",
+    "metres": 334,
+    "east": -63,
+    "north": -328
+  },
+  {
+    "name": "Shifa Hospital",
+    "kind": "amenity=hospital",
+    "metres": 440,
+    "east": 358,
+    "north": -255
+  },
+  {
+    "name": "Yashvi Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 468,
+    "east": 410,
+    "north": -226
+  },
+  {
+    "name": "Aarnav Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 629,
+    "east": 168,
+    "north": -606
+  },
+  {
+    "name": "Ajani Hospital",
+    "kind": "amenity=hospital",
+    "metres": 633,
+    "east": 137,
+    "north": -618
+  },
+  {
+    "name": "Pepalla Talav",
+    "kind": "natural=water",
+    "metres": 650,
+    "east": 423,
+    "north": 494
+  },
+  {
+    "name": "Ajit Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 668,
+    "east": 375,
+    "north": -553
+  },
+  {
+    "name": "Asha Surgical Hospital",
+    "kind": "amenity=hospital",
+    "metres": 679,
+    "east": 392,
+    "north": -555
+  },
+  {
+    "name": "Rushi Talav",
+    "kind": "natural=water",
+    "metres": 683,
+    "east": 667,
+    "north": -146
+  },
+  {
+    "name": "Shivam Anocare Hospital",
+    "kind": "amenity=hospital",
+    "metres": 704,
+    "east": 321,
+    "north": -626
+  },
+  {
+    "name": "Siddhpur",
+    "kind": "railway=station",
+    "metres": 728,
+    "east": 505,
+    "north": -524
+  },
+  {
+    "name": "Maulik Hospital",
+    "kind": "amenity=hospital",
+    "metres": 821,
+    "east": -390,
+    "north": -722
+  },
+  {
+    "name": "Western Dedicated Freight Corridor",
+    "kind": "railway=rail",
+    "metres": 4703,
+    "east": 1910,
+    "north": 4298
+  },
+  {
+    "name": "Western Dedicated Freight Corridor",
+    "kind": "railway=rail",
+    "metres": 4706,
+    "east": 1915,
+    "north": 4299
+  }
+]

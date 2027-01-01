@@ -1,0 +1,59 @@
+{
+  "osm": "node/5601810821",
+  "name": "Chariot Restaurant",
+  "country": "IN",
+  "kind": "amenity=restaurant",
+  "phone": "+91 484 2368123",
+  "street": "Convent Road (Near Cafe Coffee Day, MG Road)",
+  "city": "Ernakulam",
+  "state": "Kerala",
+  "postcode": "682035",
+  "lat": 9.9764192,
+  "lon": 76.2835801,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ]
+  ]
+}

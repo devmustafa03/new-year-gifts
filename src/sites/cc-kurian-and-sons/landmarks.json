@@ -1,0 +1,415 @@
+[
+  {
+    "name": "AC Hotel",
+    "kind": "tourism=hotel",
+    "metres": 19,
+    "east": 8,
+    "north": 17
+  },
+  {
+    "name": "Perumpuzha",
+    "kind": "place=locality",
+    "metres": 42,
+    "east": 4,
+    "north": 42
+  },
+  {
+    "name": "Akshaya Centre, Ranni Thottamon",
+    "kind": "amenity=internet_cafe",
+    "metres": 44,
+    "east": -44,
+    "north": -6
+  },
+  {
+    "name": "Ranni Bus stand",
+    "kind": "amenity=bus_station",
+    "metres": 61,
+    "east": 24,
+    "north": 56
+  },
+  {
+    "name": "Homeo Dispensary",
+    "kind": "amenity=hospital",
+    "metres": 107,
+    "east": 5,
+    "north": 107
+  },
+  {
+    "name": "Panchayath Community Hall",
+    "kind": "amenity=community_centre",
+    "metres": 107,
+    "east": 3,
+    "north": -107
+  },
+  {
+    "name": "Central Bank of India",
+    "kind": "amenity=bank",
+    "metres": 118,
+    "east": 66,
+    "north": 98
+  },
+  {
+    "name": "M S School Ground",
+    "kind": "leisure=pitch",
+    "metres": 141,
+    "east": 55,
+    "north": -130
+  },
+  {
+    "name": "Ranni Service Co-operative Bank",
+    "kind": "amenity=bank",
+    "metres": 150,
+    "east": -24,
+    "north": -148
+  },
+  {
+    "name": "Taluk Headquarters Hospital M C C M, Ranni",
+    "kind": "amenity=hospital",
+    "metres": 164,
+    "east": 157,
+    "north": 48
+  },
+  {
+    "name": "Maha Vishnu Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 166,
+    "east": 135,
+    "north": 97
+  },
+  {
+    "name": "M S Higher Secondary School Ranni",
+    "kind": "amenity=school",
+    "metres": 166,
+    "east": 73,
+    "north": -149
+  },
+  {
+    "name": "Ramapuram Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 179,
+    "east": 117,
+    "north": 136
+  },
+  {
+    "name": "Government Lower Primary Girls School Ranni",
+    "kind": "amenity=school",
+    "metres": 195,
+    "east": -20,
+    "north": -194
+  },
+  {
+    "name": "Kotarathil Bhajana Madam Puthuvalkovil",
+    "kind": "amenity=place_of_worship",
+    "metres": 202,
+    "east": 167,
+    "north": 114
+  },
+  {
+    "name": "Ranni Post Office",
+    "kind": "amenity=post_office",
+    "metres": 202,
+    "east": -54,
+    "north": -195
+  },
+  {
+    "name": "NSS Union Mini Auditorium",
+    "kind": "amenity=community_centre",
+    "metres": 225,
+    "east": 83,
+    "north": 209
+  },
+  {
+    "name": "KL-KEL-KMVD-50-AICS-03-168",
+    "kind": "man_made=surveillance",
+    "metres": 226,
+    "east": 60,
+    "north": 218
+  },
+  {
+    "name": "Disused Old bridge",
+    "kind": "bridge=yes",
+    "metres": 252,
+    "east": 79,
+    "north": 239
+  },
+  {
+    "name": "Mok Clemix Public School, Perumbuzha, Ranni",
+    "kind": "amenity=school",
+    "metres": 269,
+    "east": -248,
+    "north": 105
+  },
+  {
+    "name": "Rest House, Ranni",
+    "kind": "tourism=guest_house",
+    "metres": 284,
+    "east": -41,
+    "north": -281
+  },
+  {
+    "name": "Ranni Perumbuzha Valiyapaalam",
+    "kind": "bridge=yes",
+    "metres": 299,
+    "east": 81,
+    "north": 288
+  },
+  {
+    "name": "Police Station, Ranni",
+    "kind": "amenity=police",
+    "metres": 311,
+    "east": -84,
+    "north": -299
+  },
+  {
+    "name": "Old Bridge",
+    "kind": "bridge=yes",
+    "metres": 349,
+    "east": 110,
+    "north": 331
+  },
+  {
+    "name": "IPC Peniel Town Church Hall",
+    "kind": "amenity=community_centre",
+    "metres": 362,
+    "east": -188,
+    "north": -309
+  },
+  {
+    "name": "Upasana kadavu Check Dam across Valiyathodu",
+    "kind": "waterway=weir",
+    "metres": 384,
+    "east": 28,
+    "north": 383
+  },
+  {
+    "name": "Sreeramavilasam NSS Karayoga Mandiram",
+    "kind": "amenity=community_centre",
+    "metres": 424,
+    "east": -269,
+    "north": -328
+  },
+  {
+    "name": "The village union library",
+    "kind": "amenity=library",
+    "metres": 446,
+    "east": -292,
+    "north": -337
+  },
+  {
+    "name": "Police Head Quarters",
+    "kind": "amenity=police",
+    "metres": 476,
+    "east": 22,
+    "north": -475
+  },
+  {
+    "name": "Knanaya church",
+    "kind": "amenity=place_of_worship",
+    "metres": 485,
+    "east": -411,
+    "north": 257
+  },
+  {
+    "name": "Thottamonkavu devi temple auditorium",
+    "kind": "amenity=community_centre",
+    "metres": 494,
+    "east": -75,
+    "north": -488
+  },
+  {
+    "name": "Thottamon",
+    "kind": "place=locality",
+    "metres": 499,
+    "east": -50,
+    "north": -496
+  },
+  {
+    "name": "Anganwadi No 2",
+    "kind": "amenity=kindergarten",
+    "metres": 531,
+    "east": 98,
+    "north": -522
+  },
+  {
+    "name": "Akshaya",
+    "kind": "amenity=internet_cafe",
+    "metres": 581,
+    "east": -328,
+    "north": 480
+  },
+  {
+    "name": "KL-KEL-KMVD-50-AICS-03-171",
+    "kind": "man_made=surveillance",
+    "metres": 584,
+    "east": 24,
+    "north": 584
+  },
+  {
+    "name": "Angadimukk, Ranni. Kozhancheri road",
+    "kind": "man_made=surveillance",
+    "metres": 584,
+    "east": 24,
+    "north": 584
+  },
+  {
+    "name": "Menamthottam",
+    "kind": "place=neighbourhood",
+    "metres": 597,
+    "east": -536,
+    "north": 264
+  },
+  {
+    "name": "The Pentecostal Mission",
+    "kind": "amenity=place_of_worship",
+    "metres": 608,
+    "east": -159,
+    "north": 587
+  },
+  {
+    "name": "HHPVNSSLP School, Mundapuzha",
+    "kind": "amenity=school",
+    "metres": 655,
+    "east": 622,
+    "north": -205
+  },
+  {
+    "name": "Mundapuzha Devi Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 657,
+    "east": 635,
+    "north": -168
+  },
+  {
+    "name": "Mamukku",
+    "kind": "place=suburb",
+    "metres": 671,
+    "east": 358,
+    "north": 567
+  },
+  {
+    "name": "Peniyel Hall",
+    "kind": "amenity=community_centre",
+    "metres": 690,
+    "east": -271,
+    "north": -635
+  },
+  {
+    "name": "Akshaya Centre, PJT Junction",
+    "kind": "amenity=internet_cafe",
+    "metres": 695,
+    "east": 274,
+    "north": 639
+  },
+  {
+    "name": "Fern Hill Hospital",
+    "kind": "amenity=hospital",
+    "metres": 695,
+    "east": 18,
+    "north": -695
+  },
+  {
+    "name": "Tiruvalla-Vennikulam-Ranni Rd",
+    "kind": "bridge=yes",
+    "metres": 703,
+    "east": 266,
+    "north": 651
+  },
+  {
+    "name": "Menathottam Hospital",
+    "kind": "amenity=hospital",
+    "metres": 746,
+    "east": -559,
+    "north": 494
+  },
+  {
+    "name": "Pamba River",
+    "kind": "natural=water",
+    "metres": 756,
+    "east": -692,
+    "north": -304
+  },
+  {
+    "name": "Church of God",
+    "kind": "amenity=place_of_worship",
+    "metres": 761,
+    "east": -134,
+    "north": -749
+  },
+  {
+    "name": "Ranny Mar Thoma Medical Mission Hospital",
+    "kind": "amenity=hospital",
+    "metres": 767,
+    "east": 124,
+    "north": 757
+  },
+  {
+    "name": "Madatharuvi",
+    "kind": "waterway=stream",
+    "metres": 773,
+    "east": 284,
+    "north": 719
+  },
+  {
+    "name": "Valayanattu Auditorium",
+    "kind": "amenity=conference_centre",
+    "metres": 823,
+    "east": 406,
+    "north": 716
+  },
+  {
+    "name": "St.Thomas orthodox cathedral",
+    "kind": "amenity=place_of_worship",
+    "metres": 858,
+    "east": 44,
+    "north": -857
+  },
+  {
+    "name": "Ritty's",
+    "kind": "tourism=hotel",
+    "metres": 875,
+    "east": 593,
+    "north": -644
+  },
+  {
+    "name": "Government Lower Primary School Pulloopram",
+    "kind": "amenity=school",
+    "metres": 875,
+    "east": -874,
+    "north": -51
+  },
+  {
+    "name": "Judicial Court",
+    "kind": "amenity=courthouse",
+    "metres": 876,
+    "east": -64,
+    "north": -874
+  },
+  {
+    "name": "Government Lower Primary School Pulloopram",
+    "kind": "amenity=school",
+    "metres": 877,
+    "east": -875,
+    "north": -53
+  },
+  {
+    "name": "moozhippara thod",
+    "kind": "waterway=stream",
+    "metres": 1167,
+    "east": 1134,
+    "north": -276
+  },
+  {
+    "name": "Pamba River",
+    "kind": "waterway=river",
+    "metres": 3785,
+    "east": 1982,
+    "north": 3224
+  },
+  {
+    "name": "Pamba",
+    "kind": "waterway=river",
+    "metres": 9817,
+    "east": 9788,
+    "north": 757
+  }
+]

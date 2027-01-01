@@ -1,0 +1,296 @@
+[
+  {
+    "name": "Town mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 69,
+    "east": -43,
+    "north": 54
+  },
+  {
+    "name": "Akshaya Centre, Vengara",
+    "kind": "amenity=internet_cafe",
+    "metres": 81,
+    "east": -75,
+    "north": -30
+  },
+  {
+    "name": "APH Auditorium",
+    "kind": "amenity=conference_centre",
+    "metres": 104,
+    "east": 29,
+    "north": -100
+  },
+  {
+    "name": "T P Lodge",
+    "kind": "tourism=chalet",
+    "metres": 110,
+    "east": 108,
+    "north": 23
+  },
+  {
+    "name": "Federal Bank",
+    "kind": "amenity=bank",
+    "metres": 110,
+    "east": -110,
+    "north": -3
+  },
+  {
+    "name": "Freddo Cakes & Cafe",
+    "kind": "amenity=cafe",
+    "metres": 158,
+    "east": 156,
+    "north": -22
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 208,
+    "east": 206,
+    "north": 32
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 215,
+    "east": 215,
+    "north": 0
+  },
+  {
+    "name": "Cooperative service bank vengara",
+    "kind": "amenity=bank",
+    "metres": 238,
+    "east": -228,
+    "north": 68
+  },
+  {
+    "name": "Government Girls Vocational High School Vengara",
+    "kind": "amenity=school",
+    "metres": 253,
+    "east": -194,
+    "north": -162
+  },
+  {
+    "name": "Vengara public library",
+    "kind": "amenity=library",
+    "metres": 256,
+    "east": -234,
+    "north": -105
+  },
+  {
+    "name": "State Bank of India VENGARA",
+    "kind": "amenity=bank",
+    "metres": 278,
+    "east": 276,
+    "north": 35
+  },
+  {
+    "name": "Vengara city pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 281,
+    "east": -276,
+    "north": -55
+  },
+  {
+    "name": "Arabian shawarma centre",
+    "kind": "amenity=restaurant",
+    "metres": 282,
+    "east": -274,
+    "north": -66
+  },
+  {
+    "name": "Chick Express",
+    "kind": "amenity=restaurant",
+    "metres": 284,
+    "east": -274,
+    "north": -73
+  },
+  {
+    "name": "bus stand vengara",
+    "kind": "amenity=bus_station",
+    "metres": 293,
+    "east": -282,
+    "north": -78
+  },
+  {
+    "name": "kerala gramin bank",
+    "kind": "amenity=bank",
+    "metres": 373,
+    "east": -373,
+    "north": -5
+  },
+  {
+    "name": "Government girls higher secondary school",
+    "kind": "amenity=school",
+    "metres": 394,
+    "east": 152,
+    "north": -363
+  },
+  {
+    "name": "Vengara post office",
+    "kind": "amenity=post_office",
+    "metres": 425,
+    "east": -420,
+    "north": -67
+  },
+  {
+    "name": "IDEAL Montissory Pre School Vengara",
+    "kind": "amenity=school",
+    "metres": 478,
+    "east": 466,
+    "north": 108
+  },
+  {
+    "name": "National Driving School",
+    "kind": "amenity=driving_school",
+    "metres": 492,
+    "east": 492,
+    "north": 11
+  },
+  {
+    "name": "Ideal school Mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 493,
+    "east": 484,
+    "north": 92
+  },
+  {
+    "name": "Community Health Centre, Vengara",
+    "kind": "amenity=hospital",
+    "metres": 519,
+    "east": 484,
+    "north": -188
+  },
+  {
+    "name": "BOOFIYA HOT& COOL",
+    "kind": "amenity=cafe",
+    "metres": 535,
+    "east": 534,
+    "north": 28
+  },
+  {
+    "name": "Fresche Dubai",
+    "kind": "amenity=cafe",
+    "metres": 546,
+    "east": 545,
+    "north": 31
+  },
+  {
+    "name": "Hotel Airvoice",
+    "kind": "tourism=hotel",
+    "metres": 583,
+    "east": 582,
+    "north": 33
+  },
+  {
+    "name": "Hotel Airlance",
+    "kind": "tourism=hotel",
+    "metres": 599,
+    "east": 599,
+    "north": 8
+  },
+  {
+    "name": "Air lance",
+    "kind": "tourism=hotel",
+    "metres": 602,
+    "east": 602,
+    "north": -2
+  },
+  {
+    "name": "Vengara",
+    "kind": "place=town",
+    "metres": 660,
+    "east": 659,
+    "north": 41
+  },
+  {
+    "name": "KM Cool And Coffee",
+    "kind": "amenity=cafe",
+    "metres": 671,
+    "east": 671,
+    "north": 5
+  },
+  {
+    "name": "Vinod Theater",
+    "kind": "amenity=theatre",
+    "metres": 675,
+    "east": 670,
+    "north": 82
+  },
+  {
+    "name": "Akshaya",
+    "kind": "amenity=internet_cafe",
+    "metres": 677,
+    "east": 677,
+    "north": -1
+  },
+  {
+    "name": "Thandoori Corner",
+    "kind": "amenity=restaurant",
+    "metres": 690,
+    "east": 690,
+    "north": 1
+  },
+  {
+    "name": "Areekullam palli kullam",
+    "kind": "natural=water",
+    "metres": 727,
+    "east": 261,
+    "north": -678
+  },
+  {
+    "name": "Areekullam juma masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 729,
+    "east": 219,
+    "north": -695
+  },
+  {
+    "name": "AKSHAYA CENTRE CINIMAHALL JN",
+    "kind": "amenity=cafe",
+    "metres": 742,
+    "east": 740,
+    "north": 55
+  },
+  {
+    "name": "Police Station, Vengara",
+    "kind": "amenity=police",
+    "metres": 756,
+    "east": 753,
+    "north": 65
+  },
+  {
+    "name": "P P Hall, Cinimahall",
+    "kind": "amenity=conference_centre",
+    "metres": 825,
+    "east": 786,
+    "north": 252
+  },
+  {
+    "name": "Federal Bank",
+    "kind": "amenity=bank",
+    "metres": 826,
+    "east": 826,
+    "north": -17
+  },
+  {
+    "name": "Hotel Safera",
+    "kind": "tourism=hotel",
+    "metres": 848,
+    "east": 848,
+    "north": -9
+  },
+  {
+    "name": "Manarul Huda Upper Primary School Oorakam",
+    "kind": "amenity=school",
+    "metres": 872,
+    "east": 857,
+    "north": 162
+  },
+  {
+    "name": "Government Vocational Higher Secondary School Vengara",
+    "kind": "amenity=school",
+    "metres": 878,
+    "east": 875,
+    "north": 71
+  }
+]

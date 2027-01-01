@@ -1,0 +1,38 @@
+{
+  "shenoys": {
+    "title": "Shenoy's cinema theatre - ernakulam",
+    "creator": "നിരക്ഷരൻ",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shenoy%27s_cinema_theatre_-_ernakulam.JPG",
+    "width": 1600,
+    "height": 1067
+  },
+  "lumiere": {
+    "title": "Cinématographe Lumière affiche, Marcellin Auzolle",
+    "creator": "Auzolle, Marcellin (1842-1942). Illustrateur",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Cin%C3%A9matographe_Lumi%C3%A8re_affiche,_Marcellin_Auzolle.jpg",
+    "width": 1536,
+    "height": 833
+  },
+  "projector": {
+    "title": "Proyector cinematográfico",
+    "creator": "Rjcastillo",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Proyector_cinematogr%C3%A1fico.jpg",
+    "width": 1600,
+    "height": 2408
+  },
+  "bronze-chariot": {
+    "title": "0 Bige archaïque - Museo Gregoriano Etrusco (Vatican)",
+    "creator": "Jean-Pol GRANDMONT",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:0_Bige_archa%C3%AFque_-_Museo_Gregoriano_Etrusco_(Vatican).JPG",
+    "width": 1600,
+    "height": 2423
+  }
+}

@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Ramakrishna Medicine Shop",
+    "kind": "amenity=pharmacy",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Frank Ross Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 2,
+    "east": 1,
+    "north": 2
+  },
+  {
+    "name": "Modern Enterprise",
+    "kind": "amenity=bar",
+    "metres": 2,
+    "east": -1,
+    "north": -2
+  },
+  {
+    "name": "Dasabhuja",
+    "kind": "amenity=restaurant",
+    "metres": 13,
+    "east": -12,
+    "north": -6
+  },
+  {
+    "name": "Dasabhuja",
+    "kind": "amenity=restaurant",
+    "metres": 22,
+    "east": -21,
+    "north": -5
+  },
+  {
+    "name": "Apollo Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 25,
+    "east": -25,
+    "north": -4
+  },
+  {
+    "name": "Chand Biriyani House",
+    "kind": "amenity=fast_food",
+    "metres": 28,
+    "east": 3,
+    "north": -28
+  },
+  {
+    "name": "Chand Biriyani House",
+    "kind": "amenity=fast_food",
+    "metres": 29,
+    "east": 0,
+    "north": -29
+  },
+  {
+    "name": "Hotel Dolly",
+    "kind": "tourism=hotel",
+    "metres": 30,
+    "east": 30,
+    "north": -2
+  },
+  {
+    "name": "Aaheli Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 30,
+    "east": 29,
+    "north": 9
+  },
+  {
+    "name": "RBL Bank",
+    "kind": "amenity=bank",
+    "metres": 32,
+    "east": 30,
+    "north": -11
+  },
+  {
+    "name": "IndusInd Bank",
+    "kind": "amenity=bank",
+    "metres": 33,
+    "east": 30,
+    "north": -13
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 41,
+    "east": 29,
+    "north": 29
+  },
+  {
+    "name": "Indus Tiara",
+    "kind": "tourism=hotel",
+    "metres": 43,
+    "east": -43,
+    "north": 5
+  },
+  {
+    "name": "Tarai Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 44,
+    "east": 28,
+    "north": 34
+  },
+  {
+    "name": "Hotel Raj",
+    "kind": "tourism=hotel",
+    "metres": 45,
+    "east": -20,
+    "north": -40
+  },
+  {
+    "name": "Hot Momos",
+    "kind": "amenity=fast_food",
+    "metres": 45,
+    "east": 24,
+    "north": -38
+  },
+  {
+    "name": "Pritibhoj",
+    "kind": "tourism=hotel",
+    "metres": 47,
+    "east": 23,
+    "north": -41
+  },
+  {
+    "name": "Hotel Rose Garden Inn",
+    "kind": "tourism=hotel",
+    "metres": 51,
+    "east": 45,
+    "north": 24
+  },
+  {
+    "name": "Rithsh Kumar Gupta F.L. Shop",
+    "kind": "amenity=bar",
+    "metres": 52,
+    "east": -1,
+    "north": -52
+  },
+  {
+    "name": "Tera Restaurant & Bar",
+    "kind": "amenity=restaurant",
+    "metres": 61,
+    "east": -59,
+    "north": 15
+  },
+  {
+    "name": "Shree Ram Lodge",
+    "kind": "tourism=hotel",
+    "metres": 67,
+    "east": 26,
+    "north": -62
+  },
+  {
+    "name": "Hotel Goutam",
+    "kind": "tourism=hotel",
+    "metres": 74,
+    "east": 24,
+    "north": -70
+  },
+  {
+    "name": "Hotel Swagatam",
+    "kind": "tourism=hotel",
+    "metres": 74,
+    "east": 25,
+    "north": -70
+  },
+  {
+    "name": "Shree Krishna Residency",
+    "kind": "tourism=hotel",
+    "metres": 83,
+    "east": 24,
+    "north": -79
+  },
+  {
+    "name": "New Kanchan Jungha hotel",
+    "kind": "tourism=hotel",
+    "metres": 86,
+    "east": -2,
+    "north": -86
+  },
+  {
+    "name": "Absolute Shawarma",
+    "kind": "amenity=fast_food",
+    "metres": 90,
+    "east": 23,
+    "north": -87
+  },
+  {
+    "name": "Bejing Bites",
+    "kind": "amenity=fast_food",
+    "metres": 91,
+    "east": 23,
+    "north": -88
+  },
+  {
+    "name": "Swastika Enterprises",
+    "kind": "amenity=car_rental",
+    "metres": 96,
+    "east": -10,
+    "north": 95
+  },
+  {
+    "name": "Himalayan Liquor Distridutor",
+    "kind": "amenity=bar",
+    "metres": 98,
+    "east": 10,
+    "north": 97
+  },
+  {
+    "name": "Mane To Be Mixed",
+    "kind": "amenity=bar",
+    "metres": 99,
+    "east": -94,
+    "north": 31
+  },
+  {
+    "name": "Koshe Kosha",
+    "kind": "amenity=restaurant",
+    "metres": 100,
+    "east": 23,
+    "north": -97
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 103,
+    "east": 11,
+    "north": 102
+  },
+  {
+    "name": "Sonali Bank",
+    "kind": "amenity=bank",
+    "metres": 105,
+    "east": 12,
+    "north": 104
+  },
+  {
+    "name": "Paro Residency",
+    "kind": "tourism=hotel",
+    "metres": 107,
+    "east": 23,
+    "north": -105
+  },
+  {
+    "name": "Ujjal Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 122,
+    "east": 18,
+    "north": 121
+  },
+  {
+    "name": "Gurudwara Sri Guru Singh Sabha",
+    "kind": "amenity=place_of_worship",
+    "metres": 133,
+    "east": -104,
+    "north": 83
+  },
+  {
+    "name": "Sunhill Portico",
+    "kind": "tourism=hotel",
+    "metres": 135,
+    "east": 134,
+    "north": 14
+  },
+  {
+    "name": "Mukul Enterprise",
+    "kind": "amenity=car_rental",
+    "metres": 139,
+    "east": -13,
+    "north": 138
+  },
+  {
+    "name": "Hotel Kanishka",
+    "kind": "tourism=hotel",
+    "metres": 149,
+    "east": 20,
+    "north": -148
+  },
+  {
+    "name": "Mita Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 156,
+    "east": 20,
+    "north": -155
+  },
+  {
+    "name": "Anjali Lodge",
+    "kind": "tourism=hotel",
+    "metres": 158,
+    "east": -141,
+    "north": 72
+  },
+  {
+    "name": "Lions Clock Tower",
+    "kind": "tourism=attraction",
+    "metres": 161,
+    "east": 29,
+    "north": 158
+  },
+  {
+    "name": "Jeevan Sobhaa",
+    "kind": "amenity=pharmacy",
+    "metres": 162,
+    "east": 20,
+    "north": -161
+  },
+  {
+    "name": "Pradeep Enterprise",
+    "kind": "amenity=car_rental",
+    "metres": 165,
+    "east": -156,
+    "north": -54
+  },
+  {
+    "name": "Kalpataru Price Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 167,
+    "east": 57,
+    "north": 157
+  },
+  {
+    "name": "Maa Annapurna Rasol",
+    "kind": "amenity=restaurant",
+    "metres": 169,
+    "east": 11,
+    "north": 169
+  },
+  {
+    "name": "Janata Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 171,
+    "east": 13,
+    "north": 171
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 172,
+    "east": 58,
+    "north": 162
+  },
+  {
+    "name": "Durga Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 175,
+    "east": 60,
+    "north": 164
+  },
+  {
+    "name": "New Kalpataru Pice Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 177,
+    "east": 61,
+    "north": 166
+  },
+  {
+    "name": "Maya Sanyal Clinic and Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 189,
+    "east": 189,
+    "north": -11
+  },
+  {
+    "name": "Gili Gili Fish",
+    "kind": "amenity=restaurant",
+    "metres": 191,
+    "east": 75,
+    "north": -176
+  },
+  {
+    "name": "IDBI Bank",
+    "kind": "amenity=bank",
+    "metres": 211,
+    "east": -189,
+    "north": -94
+  },
+  {
+    "name": "Sarbamangala Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 212,
+    "east": -8,
+    "north": -212
+  },
+  {
+    "name": "Mount Embassy Siligurii",
+    "kind": "tourism=hotel",
+    "metres": 238,
+    "east": -154,
+    "north": -182
+  },
+  {
+    "name": "Marwari Panchyat Bhawan",
+    "kind": "amenity=community_centre",
+    "metres": 242,
+    "east": -242,
+    "north": 4
+  },
+  {
+    "name": "Pabrai's Fresh & Naturelle",
+    "kind": "amenity=ice_cream",
+    "metres": 247,
+    "east": 53,
+    "north": 241
+  },
+  {
+    "name": "Nepali Food Hotel Hamro",
+    "kind": "amenity=restaurant",
+    "metres": 249,
+    "east": -178,
+    "north": -174
+  },
+  {
+    "name": "Tea and Butter Toast",
+    "kind": "amenity=restaurant",
+    "metres": 252,
+    "east": -105,
+    "north": -229
+  },
+  {
+    "name": "Church of North India",
+    "kind": "amenity=place_of_worship",
+    "metres": 257,
+    "east": -228,
+    "north": -119
+  },
+  {
+    "name": "Genesis Fitness Studio",
+    "kind": "leisure=fitness_centre",
+    "metres": 260,
+    "east": 107,
+    "north": -237
+  },
+  {
+    "name": "Juice Corner",
+    "kind": "amenity=fast_food",
+    "metres": 261,
+    "east": -10,
+    "north": -261
+  },
+  {
+    "name": "Porimal's Hotel and Moglai Centre",
+    "kind": "amenity=ret",
+    "metres": 270,
+    "east": -10,
+    "north": -270
+  },
+  {
+    "name": "Anna ka Dukaan",
+    "kind": "amenity=restaurant",
+    "metres": 280,
+    "east": 96,
+    "north": 263
+  },
+  {
+    "name": "COFFEE HOUSE",
+    "kind": "amenity=cafe",
+    "metres": 283,
+    "east": 97,
+    "north": 266
+  },
+  {
+    "name": "ICCI Bank",
+    "kind": "amenity=bank",
+    "metres": 290,
+    "east": 70,
+    "north": 281
+  },
+  {
+    "name": "The Maple",
+    "kind": "tourism=hotel",
+    "metres": 291,
+    "east": -3,
+    "north": 291
+  },
+  {
+    "name": "Shanthi Nursing Hone",
+    "kind": "amenity=hospital",
+    "metres": 293,
+    "east": -12,
+    "north": 293
+  },
+  {
+    "name": "New Ramkrishna Seva Sadan",
+    "kind": "amenity=hospital",
+    "metres": 296,
+    "east": 286,
+    "north": -76
+  },
+  {
+    "name": "Pakghar Hotel and Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 303,
+    "east": -12,
+    "north": -303
+  },
+  {
+    "name": "Wow! Momo",
+    "kind": "amenity=fast_food",
+    "metres": 315,
+    "east": -12,
+    "north": -315
+  },
+  {
+    "name": "Maa Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 319,
+    "east": 107,
+    "north": 301
+  },
+  {
+    "name": "Maya Hotel Cum Resturent",
+    "kind": "amenity=restaurant",
+    "metres": 328,
+    "east": 109,
+    "north": 309
+  },
+  {
+    "name": "Biswanath Guest House",
+    "kind": "tourism=hotel",
+    "metres": 333,
+    "east": -265,
+    "north": -201
+  },
+  {
+    "name": "Moushumi Tea Stall",
+    "kind": "amenity=cafe",
+    "metres": 334,
+    "east": 111,
+    "north": 315
+  },
+  {
+    "name": "Only Veg Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 339,
+    "east": -195,
+    "north": -277
+  },
+  {
+    "name": "Disco Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 343,
+    "east": -158,
+    "north": -304
+  },
+  {
+    "name": "Delicious Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 346,
+    "east": -200,
+    "north": -282
+  },
+  {
+    "name": "Taraknath Guest House",
+    "kind": "tourism=hotel",
+    "metres": 347,
+    "east": -275,
+    "north": -212
+  },
+  {
+    "name": "Desi Galli Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 355,
+    "east": -205,
+    "north": -290
+  },
+  {
+    "name": "Pradoshwar Mahadev Shiv Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 358,
+    "east": -210,
+    "north": -290
+  },
+  {
+    "name": "Sarkar Babur Naan Tadka",
+    "kind": "amenity=fast_food",
+    "metres": 377,
+    "east": 131,
+    "north": 354
+  },
+  {
+    "name": "R.S. Calcutta Biryani",
+    "kind": "amenity=fast_food",
+    "metres": 380,
+    "east": 131,
+    "north": 357
+  },
+  {
+    "name": "Hong Kong Market",
+    "kind": "amenity=marketplace",
+    "metres": 384,
+    "east": -72,
+    "north": -377
+  },
+  {
+    "name": "Pollution Testing Center",
+    "kind": "amenity=vehicle_inspection",
+    "metres": 388,
+    "east": 138,
+    "north": 363
+  },
+  {
+    "name": "Arati Hotel & Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 398,
+    "east": 138,
+    "north": 373
+  },
+  {
+    "name": "Hotel Sevoke",
+    "kind": "tourism=hotel",
+    "metres": 442,
+    "east": -334,
+    "north": -290
+  },
+  {
+    "name": "Valvoline",
+    "kind": "amenity=fixme",
+    "metres": 445,
+    "east": 161,
+    "north": 415
+  },
+  {
+    "name": "South Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 446,
+    "east": 156,
+    "north": 418
+  }
+]

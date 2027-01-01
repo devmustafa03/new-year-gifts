@@ -1,0 +1,38 @@
+{
+  "gold-peak": {
+    "title": "Nanda Devi",
+    "creator": "Michael Scalet from India",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nanda_Devi.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "blue-peak": {
+    "title": "Nanda devi",
+    "creator": "Anirban c8",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nanda_devi.jpg",
+    "width": 1024,
+    "height": 682
+  },
+  "snow-crystals": {
+    "title": "No Two Are Alike (5387343690)",
+    "creator": "LASZLO ILYES from Cleveland, Ohio, USA",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:No_Two_Are_Alike_(5387343690).jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "snow-morning": {
+    "title": "Schnee Dimanten Snow Diamonds (194431787)",
+    "creator": "Markus Maiwald",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schnee_Dimanten_Snow_Diamonds_(194431787).jpeg",
+    "width": 1600,
+    "height": 1067
+  }
+}

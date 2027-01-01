@@ -1,0 +1,499 @@
+[
+  {
+    "name": "Happy Bakes",
+    "kind": "amenity=cafe",
+    "metres": 67,
+    "east": -31,
+    "north": 59
+  },
+  {
+    "name": "Zybba Life Care Surgicals And Implants",
+    "kind": "amenity=pharmacy",
+    "metres": 83,
+    "east": 74,
+    "north": -37
+  },
+  {
+    "name": "shamiyana hotel",
+    "kind": "amenity=restaurant",
+    "metres": 83,
+    "east": -83,
+    "north": 3
+  },
+  {
+    "name": "basheer coolbar",
+    "kind": "amenity=food_court",
+    "metres": 92,
+    "east": 60,
+    "north": 70
+  },
+  {
+    "name": "Kodancheri VCB",
+    "kind": "waterway=weir",
+    "metres": 94,
+    "east": 60,
+    "north": -72
+  },
+  {
+    "name": "sweety park",
+    "kind": "amenity=food_court",
+    "metres": 100,
+    "east": 85,
+    "north": 52
+  },
+  {
+    "name": "Chundakadan medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 119,
+    "east": 91,
+    "north": 76
+  },
+  {
+    "name": "shalimar hotel",
+    "kind": "amenity=restaurant",
+    "metres": 122,
+    "east": 84,
+    "north": 89
+  },
+  {
+    "name": "post office",
+    "kind": "amenity=post_office",
+    "metres": 149,
+    "east": 60,
+    "north": 136
+  },
+  {
+    "name": "maliyakkal",
+    "kind": "amenity=pharmacy",
+    "metres": 161,
+    "east": 32,
+    "north": 158
+  },
+  {
+    "name": "kondotty police station",
+    "kind": "amenity=police",
+    "metres": 167,
+    "east": 141,
+    "north": 89
+  },
+  {
+    "name": "kyrali dance",
+    "kind": "leisure=dance",
+    "metres": 176,
+    "east": 29,
+    "north": 174
+  },
+  {
+    "name": "masjidul ihsan",
+    "kind": "amenity=place_of_worship",
+    "metres": 178,
+    "east": 87,
+    "north": 155
+  },
+  {
+    "name": "Relief hospital",
+    "kind": "amenity=hospital",
+    "metres": 181,
+    "east": -21,
+    "north": -180
+  },
+  {
+    "name": "Relief hospital and traumacare",
+    "kind": "amenity=hospital",
+    "metres": 187,
+    "east": -30,
+    "north": -185
+  },
+  {
+    "name": "Relief Hospital and Trauma Centre",
+    "kind": "amenity=hospital",
+    "metres": 188,
+    "east": -30,
+    "north": -186
+  },
+  {
+    "name": "Kondotty",
+    "kind": "place=town",
+    "metres": 191,
+    "east": -175,
+    "north": 77
+  },
+  {
+    "name": "Access Bank",
+    "kind": "amenity=bank",
+    "metres": 195,
+    "east": 143,
+    "north": -132
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 195,
+    "east": 105,
+    "north": -164
+  },
+  {
+    "name": "Al Bake",
+    "kind": "amenity=restaurant",
+    "metres": 203,
+    "east": 145,
+    "north": -142
+  },
+  {
+    "name": "Relief Hospital And Trauma Centre (Joint Replacement Centre) Bypass Road Kondotty",
+    "kind": "amenity=hospital",
+    "metres": 205,
+    "east": 4,
+    "north": -205
+  },
+  {
+    "name": "Akshaya",
+    "kind": "amenity=internet_cafe",
+    "metres": 207,
+    "east": -185,
+    "north": 92
+  },
+  {
+    "name": "Al Rayhan Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 213,
+    "east": 117,
+    "north": -178
+  },
+  {
+    "name": "kodotty quba",
+    "kind": "historic=tomb",
+    "metres": 246,
+    "east": -220,
+    "north": -109
+  },
+  {
+    "name": "kalpaka theatre",
+    "kind": "amenity=theatre",
+    "metres": 256,
+    "east": -10,
+    "north": 256
+  },
+  {
+    "name": "Parappanangadi - Areacode Road",
+    "kind": "bridge=yes",
+    "metres": 265,
+    "east": -263,
+    "north": -32
+  },
+  {
+    "name": "GM Lower Primary School Kondotty",
+    "kind": "amenity=school",
+    "metres": 293,
+    "east": -94,
+    "north": 277
+  },
+  {
+    "name": "bismi hotel",
+    "kind": "amenity=restaurant",
+    "metres": 300,
+    "east": -129,
+    "north": 271
+  },
+  {
+    "name": "G M L P School kondotty",
+    "kind": "amenity=school",
+    "metres": 306,
+    "east": -101,
+    "north": 289
+  },
+  {
+    "name": "Kondotty Bus Stand",
+    "kind": "amenity=bus_station",
+    "metres": 312,
+    "east": -295,
+    "north": 102
+  },
+  {
+    "name": "GM Upper Primary School Kondotty",
+    "kind": "amenity=school",
+    "metres": 317,
+    "east": 140,
+    "north": 284
+  },
+  {
+    "name": "Gmlp School kondotty",
+    "kind": "amenity=school",
+    "metres": 319,
+    "east": 305,
+    "north": -93
+  },
+  {
+    "name": "GMUP School kondotty",
+    "kind": "amenity=school",
+    "metres": 325,
+    "east": 125,
+    "north": 300
+  },
+  {
+    "name": "Pookodans",
+    "kind": "amenity=restaurant",
+    "metres": 336,
+    "east": 189,
+    "north": -278
+  },
+  {
+    "name": "Al Rayhan College of Health Science",
+    "kind": "amenity=college",
+    "metres": 346,
+    "east": 95,
+    "north": -333
+  },
+  {
+    "name": "Allahabad Bank",
+    "kind": "amenity=bank",
+    "metres": 368,
+    "east": -283,
+    "north": 236
+  },
+  {
+    "name": "Kavita theatre",
+    "kind": "amenity=theatre",
+    "metres": 386,
+    "east": 369,
+    "north": -112
+  },
+  {
+    "name": "Mehandi auditorium",
+    "kind": "amenity=events_venue",
+    "metres": 402,
+    "east": 230,
+    "north": -330
+  },
+  {
+    "name": "Qaziyarakam Juma Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 407,
+    "east": -261,
+    "north": 312
+  },
+  {
+    "name": "Alraydan Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 408,
+    "east": 379,
+    "north": -150
+  },
+  {
+    "name": "kerala gramin bank",
+    "kind": "amenity=bank",
+    "metres": 417,
+    "east": -380,
+    "north": 172
+  },
+  {
+    "name": "Aksaa Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 428,
+    "east": -261,
+    "north": 339
+  },
+  {
+    "name": "Melengadi",
+    "kind": "place=hamlet",
+    "metres": 442,
+    "east": -213,
+    "north": -387
+  },
+  {
+    "name": "Beuchcamp",
+    "kind": "leisure=pitch",
+    "metres": 470,
+    "east": 451,
+    "north": -134
+  },
+  {
+    "name": "Malabar medical center",
+    "kind": "amenity=hospital",
+    "metres": 484,
+    "east": 324,
+    "north": -360
+  },
+  {
+    "name": "Hotel Sulthan palace",
+    "kind": "amenity=restaurant",
+    "metres": 522,
+    "east": -492,
+    "north": 175
+  },
+  {
+    "name": "youth stadium",
+    "kind": "leisure=stadium",
+    "metres": 543,
+    "east": -519,
+    "north": 158
+  },
+  {
+    "name": "Vijaya Bank",
+    "kind": "amenity=bank",
+    "metres": 571,
+    "east": 520,
+    "north": -235
+  },
+  {
+    "name": "Post Office",
+    "kind": "amenity=post_office",
+    "metres": 575,
+    "east": -470,
+    "north": -332
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 589,
+    "east": -478,
+    "north": 344
+  },
+  {
+    "name": "Akshaya",
+    "kind": "amenity=internet_cafe",
+    "metres": 596,
+    "east": 515,
+    "north": -300
+  },
+  {
+    "name": "B6 fitness",
+    "kind": "leisure=fitness_centre",
+    "metres": 598,
+    "east": 543,
+    "north": -251
+  },
+  {
+    "name": "mercy hospital",
+    "kind": "amenity=hospital",
+    "metres": 619,
+    "east": -488,
+    "north": 381
+  },
+  {
+    "name": "youth stadium",
+    "kind": "leisure=stadium",
+    "metres": 632,
+    "east": -599,
+    "north": 203
+  },
+  {
+    "name": "Pallikulam",
+    "kind": "natural=water",
+    "metres": 657,
+    "east": -506,
+    "north": 419
+  },
+  {
+    "name": "Government MLP School Melangadi",
+    "kind": "amenity=school",
+    "metres": 676,
+    "east": -623,
+    "north": -262
+  },
+  {
+    "name": "Akshaya",
+    "kind": "amenity=internet_cafe",
+    "metres": 678,
+    "east": -560,
+    "north": 383
+  },
+  {
+    "name": "diasman",
+    "kind": "amenity=hospital",
+    "metres": 684,
+    "east": 601,
+    "north": -327
+  },
+  {
+    "name": "AKSHAYA Centre, KURUPPATH NEDIYIRUPPU",
+    "kind": "amenity=internet_cafe",
+    "metres": 702,
+    "east": 640,
+    "north": -288
+  },
+  {
+    "name": "Ricks Arena",
+    "kind": "leisure=pitch",
+    "metres": 702,
+    "east": -574,
+    "north": -404
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 705,
+    "east": -543,
+    "north": 450
+  },
+  {
+    "name": "Mercyhospital",
+    "kind": "amenity=hospital",
+    "metres": 715,
+    "east": -567,
+    "north": 435
+  },
+  {
+    "name": "Ricks Arena",
+    "kind": "leisure=sports_centre",
+    "metres": 725,
+    "east": -587,
+    "north": -426
+  },
+  {
+    "name": "GMLP School",
+    "kind": "amenity=school",
+    "metres": 729,
+    "east": -668,
+    "north": -292
+  },
+  {
+    "name": "Akshaya Center",
+    "kind": "amenity=internet_cafe",
+    "metres": 817,
+    "east": 121,
+    "north": 808
+  },
+  {
+    "name": "Taluk Head quarters Hospital, Kondotty",
+    "kind": "amenity=hospital",
+    "metres": 820,
+    "east": -351,
+    "north": 741
+  },
+  {
+    "name": "government medical hospital",
+    "kind": "amenity=hospital",
+    "metres": 837,
+    "east": -364,
+    "north": 754
+  },
+  {
+    "name": "chundakkadan hall",
+    "kind": "amenity=community_centre",
+    "metres": 861,
+    "east": -260,
+    "north": 821
+  },
+  {
+    "name": "17Th Mile VCB",
+    "kind": "waterway=weir",
+    "metres": 876,
+    "east": -791,
+    "north": 377
+  },
+  {
+    "name": "Government Vocational higher Secondary School Kondotty",
+    "kind": "amenity=school",
+    "metres": 889,
+    "east": -264,
+    "north": -849
+  },
+  {
+    "name": "womens hostel",
+    "kind": "tourism=hostel",
+    "metres": 896,
+    "east": -821,
+    "north": 358
+  }
+]

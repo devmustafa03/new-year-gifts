@@ -1,0 +1,54 @@
+{
+  "osm": "node/11273243122",
+  "name": "Chauhan Garments",
+  "country": "IN",
+  "kind": "shop=clothes",
+  "phone": "9857538458",
+  "street": "near bus stand road",
+  "city": "Ghumarwin",
+  "state": "Himachal Pradesh",
+  "postcode": "174021",
+  "lat": 31.4410198,
+  "lon": 76.7091102,
+  "social": "https://www.facebook.com/profile.php?id=100091746948057&mibextid=ZbWKwL",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "08:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "20:00"
+      ]
+    ]
+  ]
+}

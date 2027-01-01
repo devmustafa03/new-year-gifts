@@ -1,0 +1,163 @@
+[
+  {
+    "name": "Joshi Fax, Photostat & Email",
+    "kind": "amenity=internet_cafe",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "S.R.K Multispeciality Hospital & Eye Care",
+    "kind": "amenity=hospital",
+    "metres": 121,
+    "east": 118,
+    "north": -27
+  },
+  {
+    "name": "Hajipur",
+    "kind": "place=village",
+    "metres": 312,
+    "east": 58,
+    "north": 307
+  },
+  {
+    "name": "Civil Hospital",
+    "kind": "amenity=hospital",
+    "metres": 408,
+    "east": -180,
+    "north": 366
+  },
+  {
+    "name": "Kanwar Hospital",
+    "kind": "amenity=hospital",
+    "metres": 648,
+    "east": -205,
+    "north": -615
+  },
+  {
+    "name": "Talwara",
+    "kind": "place=town",
+    "metres": 12510,
+    "east": 12036,
+    "north": -3411
+  },
+  {
+    "name": "Mukerian",
+    "kind": "place=town",
+    "metres": 13364,
+    "east": -13138,
+    "north": -2448
+  },
+  {
+    "name": "Musahibpur",
+    "kind": "railway=station",
+    "metres": 13555,
+    "east": -13502,
+    "north": 1194
+  },
+  {
+    "name": "Mukerian",
+    "kind": "railway=station",
+    "metres": 13774,
+    "east": -13308,
+    "north": -3551
+  },
+  {
+    "name": "Bhangala",
+    "kind": "railway=station",
+    "metres": 14472,
+    "east": -13306,
+    "north": 5690
+  },
+  {
+    "name": "Chak Kalan",
+    "kind": "railway=station",
+    "metres": 16182,
+    "east": -12584,
+    "north": 10173
+  },
+  {
+    "name": "Unchi Bassi",
+    "kind": "railway=station",
+    "metres": 16204,
+    "east": -10407,
+    "north": -12420
+  },
+  {
+    "name": "Pong Dam",
+    "kind": "waterway=dam",
+    "metres": 18229,
+    "east": 18226,
+    "north": -335
+  },
+  {
+    "name": "Dasuya",
+    "kind": "place=town",
+    "metres": 19941,
+    "east": -9048,
+    "north": -17770
+  },
+  {
+    "name": "Dasuya",
+    "kind": "railway=station",
+    "metres": 20495,
+    "east": -8982,
+    "north": -18422
+  },
+  {
+    "name": "Mirthal",
+    "kind": "railway=station",
+    "metres": 20615,
+    "east": -13672,
+    "north": 15429
+  },
+  {
+    "name": "Garna Sahib",
+    "kind": "railway=station",
+    "metres": 23557,
+    "east": -9411,
+    "north": -21595
+  },
+  {
+    "name": "Kandrori",
+    "kind": "railway=station",
+    "metres": 24749,
+    "east": -7902,
+    "north": 23454
+  },
+  {
+    "name": "Bathu ki Ladi",
+    "kind": "historic=ruins",
+    "metres": 25035,
+    "east": 23668,
+    "north": 8160
+  },
+  {
+    "name": "Khuda Kurala",
+    "kind": "railway=station",
+    "metres": 27441,
+    "east": -9847,
+    "north": -25613
+  },
+  {
+    "name": "Bharmar",
+    "kind": "railway=station",
+    "metres": 28793,
+    "east": 19036,
+    "north": 21602
+  },
+  {
+    "name": "Maharana Pratap Reservoir",
+    "kind": "natural=water",
+    "metres": 30946,
+    "east": 30768,
+    "north": 3318
+  },
+  {
+    "name": "Maharana Pratap Sagar",
+    "kind": "leisure=nature_reserve",
+    "metres": 31524,
+    "east": 31288,
+    "north": 3854
+  }
+]

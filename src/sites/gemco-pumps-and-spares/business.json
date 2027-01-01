@@ -1,0 +1,54 @@
+{
+  "osm": "node/12908914861",
+  "name": "Gemco Pumps & Spares",
+  "country": "IN",
+  "kind": "shop=water_pumps_dealer",
+  "phone": "+917561868788",
+  "street": "malappuram,vengara road",
+  "city": "VENGARA",
+  "state": "Kerala",
+  "postcode": "676304",
+  "lat": 11.0511958,
+  "lon": 75.9796764,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "08:30",
+        "19:30"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "19:30"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "19:30"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "19:30"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "19:30"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "19:30"
+      ]
+    ]
+  ]
+}

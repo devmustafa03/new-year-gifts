@@ -1,0 +1,156 @@
+[
+  {
+    "name": "Victoria Paradise Inn Boutique (Ex. Hotel Royal Anthurium)",
+    "kind": "tourism=hotel",
+    "metres": 19,
+    "east": -19,
+    "north": 2
+  },
+  {
+    "name": "Geeta Hotel",
+    "kind": "amenity=cafe",
+    "metres": 30,
+    "east": -25,
+    "north": 16
+  },
+  {
+    "name": "Ramola Cafeteria",
+    "kind": "amenity=cafe",
+    "metres": 36,
+    "east": -29,
+    "north": 22
+  },
+  {
+    "name": "shri damodar medical stores",
+    "kind": "amenity=pharmacy",
+    "metres": 78,
+    "east": -47,
+    "north": 62
+  },
+  {
+    "name": "S P Bar",
+    "kind": "amenity=bar",
+    "metres": 129,
+    "east": -126,
+    "north": -26
+  },
+  {
+    "name": "The Lobo Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 166,
+    "east": 54,
+    "north": -157
+  },
+  {
+    "name": "St Sebastian's Chapel",
+    "kind": "amenity=place_of_worship",
+    "metres": 354,
+    "east": 66,
+    "north": -348
+  },
+  {
+    "name": "Appetite Garden",
+    "kind": "amenity=restaurant",
+    "metres": 392,
+    "east": -214,
+    "north": 328
+  },
+  {
+    "name": "Annapoorna",
+    "kind": "amenity=restaurant",
+    "metres": 414,
+    "east": 136,
+    "north": -391
+  },
+  {
+    "name": "Vincent Restaurant and Bar",
+    "kind": "amenity=restaurant",
+    "metres": 447,
+    "east": 129,
+    "north": -428
+  },
+  {
+    "name": "Valerio's Chicken/Meat Shawarma",
+    "kind": "amenity=fast_food",
+    "metres": 452,
+    "east": 166,
+    "north": -420
+  },
+  {
+    "name": "LV Educational Centre",
+    "kind": "amenity=school",
+    "metres": 489,
+    "east": 151,
+    "north": -465
+  },
+  {
+    "name": "vijaya bank",
+    "kind": "amenity=bank",
+    "metres": 511,
+    "east": -295,
+    "north": 417
+  },
+  {
+    "name": "Madgaum Urban Bank",
+    "kind": "amenity=bank",
+    "metres": 512,
+    "east": -347,
+    "north": 377
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 514,
+    "east": 174,
+    "north": -484
+  },
+  {
+    "name": "Holy trinity church",
+    "kind": "amenity=place_of_worship",
+    "metres": 538,
+    "east": -328,
+    "north": 426
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 572,
+    "east": -372,
+    "north": 434
+  },
+  {
+    "name": "Saint Aloysius High School",
+    "kind": "amenity=school",
+    "metres": 598,
+    "east": -429,
+    "north": 416
+  },
+  {
+    "name": "Calburn Fitness Solutions Personal Training Studio",
+    "kind": "leisure=fitness_centre",
+    "metres": 798,
+    "east": -788,
+    "north": -123
+  },
+  {
+    "name": "Leda",
+    "kind": "amenity=restaurant",
+    "metres": 836,
+    "east": -766,
+    "north": -335
+  },
+  {
+    "name": "Joecons Beach Resort",
+    "kind": "tourism=hotel",
+    "metres": 896,
+    "east": -847,
+    "north": -292
+  },
+  {
+    "name": "Sal",
+    "kind": "waterway=river",
+    "metres": 1774,
+    "east": 1690,
+    "north": -539
+  }
+]

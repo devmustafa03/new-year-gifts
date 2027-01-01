@@ -1,0 +1,29 @@
+{
+  "doctor": {
+    "title": "Dr. Bidhan Chandra Roy as Mayor of Calcutta",
+    "creator": "Unknown author",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Dr._Bidhan_Chandra_Roy_as_Mayor_of_Calcutta.jpg",
+    "width": 1003,
+    "height": 1440
+  },
+  "barts": {
+    "title": "St Bartholomew's Hospital, London; the courtyard, with sever Wellcome M0015609",
+    "creator": "",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Bartholomew%27s_Hospital,_London;_the_courtyard,_with_sever_Wellcome_M0015609.jpg",
+    "width": 1600,
+    "height": 1048
+  },
+  "clock-tower": {
+    "title": "Lion's clock tower at junction of Sevoke and Bidhan roads, Siliguri",
+    "creator": "Christopher J. Fynn",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lion%27s_clock_tower_at_junction_of_Sevoke_and_Bidhan_roads,_Siliguri.jpg",
+    "width": 1600,
+    "height": 968
+  }
+}

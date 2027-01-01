@@ -1,0 +1,38 @@
+{
+  "map-1906": {
+    "title": "Madura1906map",
+    "creator": "W Francis",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Madura1906map.jpg",
+    "width": 1600,
+    "height": 1094
+  },
+  "paddy-plate": {
+    "title": "Oryza sativa Blanco1.102-cropped",
+    "creator": "Francisco Manuel Blanco (O.S.A.)",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Oryza_sativa_Blanco1.102-cropped.jpg",
+    "width": 1030,
+    "height": 1640
+  },
+  "paddy-ears": {
+    "title": "நெற் பயிர் 10",
+    "creator": "AMALAN619",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%E0%AE%A8%E0%AF%86%E0%AE%B1%E0%AF%8D_%E0%AE%AA%E0%AE%AF%E0%AE%BF%E0%AE%B0%E0%AF%8D_10.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "field-road": {
+    "title": "Vayal Naduvae Solai.",
+    "creator": "Sabari Girisan M",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vayal_Naduvae_Solai..JPG",
+    "width": 1600,
+    "height": 1200
+  }
+}

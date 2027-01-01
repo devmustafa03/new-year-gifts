@@ -1,0 +1,54 @@
+{
+  "osm": "node/13928787396",
+  "name": "God Sons Fashioners",
+  "country": "IN",
+  "kind": "shop=tailor",
+  "phone": "+91-7017495249",
+  "street": "#5 New Market",
+  "city": "Rajpura",
+  "state": "Punjab",
+  "postcode": "140401",
+  "lat": 30.4719041,
+  "lon": 76.5870265,
+  "social": "https://www.instagram.com/gs.mens.fashion",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ]
+  ]
+}

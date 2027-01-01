@@ -1,0 +1,156 @@
+[
+  {
+    "name": "Nagpur Hospital",
+    "kind": "amenity=hospital",
+    "metres": 129,
+    "east": -127,
+    "north": 22
+  },
+  {
+    "name": "Lamba Children & Dental Clinic",
+    "kind": "amenity=hospital",
+    "metres": 201,
+    "east": 199,
+    "north": -26
+  },
+  {
+    "name": "Chhindwara Junction",
+    "kind": "railway=station",
+    "metres": 262,
+    "east": 228,
+    "north": -130
+  },
+  {
+    "name": "Alka Talkies",
+    "kind": "amenity=cinema",
+    "metres": 347,
+    "east": -346,
+    "north": 26
+  },
+  {
+    "name": "Vasan Eye Care Hospital",
+    "kind": "amenity=hospital",
+    "metres": 550,
+    "east": -543,
+    "north": 86
+  },
+  {
+    "name": "Hotel KM",
+    "kind": "tourism=hotel",
+    "metres": 765,
+    "east": 762,
+    "north": -62
+  },
+  {
+    "name": "Chhindwara Junction",
+    "kind": "railway=station",
+    "metres": 262,
+    "east": 228,
+    "north": -130
+  },
+  {
+    "name": "Chhindwara",
+    "kind": "place=city",
+    "metres": 1341,
+    "east": -1335,
+    "north": -130
+  },
+  {
+    "name": "Kulbehera",
+    "kind": "waterway=river",
+    "metres": 7789,
+    "east": 5109,
+    "north": -5880
+  },
+  {
+    "name": "Sikarpur Halt",
+    "kind": "railway=station",
+    "metres": 8265,
+    "east": -570,
+    "north": -8245
+  },
+  {
+    "name": "Ghatparsia Halt",
+    "kind": "railway=halt",
+    "metres": 10502,
+    "east": 10501,
+    "north": 109
+  },
+  {
+    "name": "Linga",
+    "kind": "railway=station",
+    "metres": 10589,
+    "east": -1479,
+    "north": -10485
+  },
+  {
+    "name": "Gangiwara Town",
+    "kind": "railway=station",
+    "metres": 11475,
+    "east": -10718,
+    "north": 4100
+  },
+  {
+    "name": "Bisapur Kalan Halt",
+    "kind": "railway=station",
+    "metres": 16467,
+    "east": -3001,
+    "north": -16191
+  },
+  {
+    "name": "Umra Nala",
+    "kind": "railway=station",
+    "metres": 21687,
+    "east": -7322,
+    "north": -20414
+  },
+  {
+    "name": "Khirsadoh",
+    "kind": "railway=station",
+    "metres": 22556,
+    "east": -18378,
+    "north": 13078
+  },
+  {
+    "name": "Parasia",
+    "kind": "railway=station",
+    "metres": 24454,
+    "east": -19349,
+    "north": 14953
+  },
+  {
+    "name": "Parasia",
+    "kind": "place=town",
+    "metres": 24684,
+    "east": -19769,
+    "north": 14782
+  },
+  {
+    "name": "Bhandarkund",
+    "kind": "railway=station",
+    "metres": 25028,
+    "east": -3417,
+    "north": -24794
+  },
+  {
+    "name": "Deogarh",
+    "kind": "place=village",
+    "metres": 29944,
+    "east": -21887,
+    "north": -20435
+  },
+  {
+    "name": "Iklehra",
+    "kind": "railway=station",
+    "metres": 30031,
+    "east": -25037,
+    "north": 16583
+  },
+  {
+    "name": "Pench",
+    "kind": "waterway=river",
+    "metres": 35873,
+    "east": 12133,
+    "north": -33759
+  }
+]

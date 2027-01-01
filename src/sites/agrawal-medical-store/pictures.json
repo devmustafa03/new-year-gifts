@@ -1,0 +1,38 @@
+{
+  "mango": {
+    "title": "Mango (Mangifera indica L.); fruiting branch with numbered s Wellcome V0042696",
+    "creator": "",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mango_(Mangifera_indica_L.);_fruiting_branch_with_numbered_s_Wellcome_V0042696.jpg",
+    "width": 1600,
+    "height": 2148
+  },
+  "pomegranate": {
+    "title": "Johannes Simon Holtzbecher - Punica granatum simp et pl - Google Art Project",
+    "creator": "Hans Simon Holtzbecker",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Johannes_Simon_Holtzbecher_-_Punica_granatum_simp_et_pl_-_Google_Art_Project.jpg",
+    "width": 1600,
+    "height": 2193
+  },
+  "guava": {
+    "title": "Psidium guajava Blanco1.48",
+    "creator": "Francisco Manuel Blanco (O.S.A.)",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Psidium_guajava_Blanco1.48.jpg",
+    "width": 1417,
+    "height": 2093
+  },
+  "jamun": {
+    "title": "Syzygium cumini Blanco1.174",
+    "creator": "Francisco Manuel Blanco (O.S.A.)",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Syzygium_cumini_Blanco1.174.png",
+    "width": 1368,
+    "height": 2047
+  }
+}

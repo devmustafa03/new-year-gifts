@@ -1,0 +1,632 @@
+[
+  {
+    "name": "The Tattoo Cafe",
+    "kind": "amenity=cafe",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Wind view cafe",
+    "kind": "amenity=cafe",
+    "metres": 7,
+    "east": -3,
+    "north": -6
+  },
+  {
+    "name": "Hawa Mahal",
+    "kind": "historic=monument",
+    "metres": 47,
+    "east": -45,
+    "north": 14
+  },
+  {
+    "name": "Metro Station Gate No.4 (Entry & Exit)",
+    "kind": "railway=subway_entrance",
+    "metres": 71,
+    "east": -1,
+    "north": -71
+  },
+  {
+    "name": "Police Thana Manak Chowk",
+    "kind": "amenity=police",
+    "metres": 74,
+    "east": 24,
+    "north": -70
+  },
+  {
+    "name": "Mandir Shri Goverdhan Nathji",
+    "kind": "amenity=place_of_worship",
+    "metres": 80,
+    "east": -52,
+    "north": 61
+  },
+  {
+    "name": "Badi Chaupar",
+    "kind": "railway=station",
+    "metres": 106,
+    "east": -49,
+    "north": -94
+  },
+  {
+    "name": "Badi Chaupar",
+    "kind": "railway=stop",
+    "metres": 107,
+    "east": -53,
+    "north": -93
+  },
+  {
+    "name": "Enterprise",
+    "kind": "amenity=car_rental",
+    "metres": 122,
+    "east": 17,
+    "north": -121
+  },
+  {
+    "name": "shree chandra bihari ji",
+    "kind": "amenity=place_of_worship",
+    "metres": 127,
+    "east": -12,
+    "north": -126
+  },
+  {
+    "name": "jewels gallery",
+    "kind": "tourism=gallery",
+    "metres": 137,
+    "east": 47,
+    "north": -129
+  },
+  {
+    "name": "vind view cafe",
+    "kind": "amenity=cafe",
+    "metres": 139,
+    "east": 50,
+    "north": -130
+  },
+  {
+    "name": "tattoo cafe",
+    "kind": "amenity=cafe",
+    "metres": 141,
+    "east": 52,
+    "north": -131
+  },
+  {
+    "name": "Metro Station Gate (Entry & Exit)",
+    "kind": "railway=subway_entrance",
+    "metres": 145,
+    "east": -27,
+    "north": -142
+  },
+  {
+    "name": "Metro Station Gate (Entry & Exit)",
+    "kind": "railway=subway_entrance",
+    "metres": 147,
+    "east": -84,
+    "north": -121
+  },
+  {
+    "name": "Badi Chaupar",
+    "kind": "place=locality",
+    "metres": 150,
+    "east": -60,
+    "north": -137
+  },
+  {
+    "name": "policr thana manak chowk",
+    "kind": "amenity=police",
+    "metres": 155,
+    "east": -21,
+    "north": -154
+  },
+  {
+    "name": "Nagar Nigam Jaipur",
+    "kind": "place=city_block",
+    "metres": 166,
+    "east": -146,
+    "north": 79
+  },
+  {
+    "name": "Tripolia Bazar Sub Post Office",
+    "kind": "amenity=post_office",
+    "metres": 188,
+    "east": -181,
+    "north": -50
+  },
+  {
+    "name": "Sawai Mansingh Townhall",
+    "kind": "tourism=attraction",
+    "metres": 192,
+    "east": -4,
+    "north": 192
+  },
+  {
+    "name": "Sari market",
+    "kind": "amenity=marketplace",
+    "metres": 196,
+    "east": -108,
+    "north": -163
+  },
+  {
+    "name": "purohit ji ka katla",
+    "kind": "amenity=place_of_worship",
+    "metres": 215,
+    "east": -215,
+    "north": -8
+  },
+  {
+    "name": "Interpretation Center",
+    "kind": "tourism=information",
+    "metres": 220,
+    "east": -191,
+    "north": 110
+  },
+  {
+    "name": "purohit ji ka katla",
+    "kind": "amenity=place_of_worship",
+    "metres": 220,
+    "east": -220,
+    "north": -12
+  },
+  {
+    "name": "Vrihat Samrat Yantra",
+    "kind": "amenity=clock",
+    "metres": 251,
+    "east": -240,
+    "north": 75
+  },
+  {
+    "name": "Jama Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 261,
+    "east": -115,
+    "north": -234
+  },
+  {
+    "name": "Dakshinottara Bhitti",
+    "kind": "man_made=observatory",
+    "metres": 286,
+    "east": -243,
+    "north": 151
+  },
+  {
+    "name": "Gemini",
+    "kind": "man_made=observatory",
+    "metres": 286,
+    "east": -280,
+    "north": 60
+  },
+  {
+    "name": "Aquarius",
+    "kind": "man_made=observatory",
+    "metres": 289,
+    "east": -280,
+    "north": 70
+  },
+  {
+    "name": "Taurus",
+    "kind": "man_made=observatory",
+    "metres": 294,
+    "east": -287,
+    "north": 64
+  },
+  {
+    "name": "Jantar Mantar",
+    "kind": "historic=archaeological_site",
+    "metres": 296,
+    "east": -278,
+    "north": 103
+  },
+  {
+    "name": "Aries",
+    "kind": "man_made=observatory",
+    "metres": 297,
+    "east": -288,
+    "north": 73
+  },
+  {
+    "name": "गुलाबी नगरी (पिंक सिटी)",
+    "kind": "tourism=attraction",
+    "metres": 298,
+    "east": -290,
+    "north": -67
+  },
+  {
+    "name": "Pisces",
+    "kind": "man_made=observatory",
+    "metres": 300,
+    "east": -288,
+    "north": 83
+  },
+  {
+    "name": "Crazy mood Coffee",
+    "kind": "amenity=cafe",
+    "metres": 302,
+    "east": 40,
+    "north": 299
+  },
+  {
+    "name": "Cancer",
+    "kind": "man_made=observatory",
+    "metres": 302,
+    "east": -296,
+    "north": 62
+  },
+  {
+    "name": "Rashi Valaya Yantra",
+    "kind": "man_made=observatory",
+    "metres": 303,
+    "east": -295,
+    "north": 70
+  },
+  {
+    "name": "Capricorn",
+    "kind": "man_made=observatory",
+    "metres": 307,
+    "east": -296,
+    "north": 81
+  },
+  {
+    "name": "Jai Prakash Yantra",
+    "kind": "man_made=observatory",
+    "metres": 312,
+    "east": -296,
+    "north": 98
+  },
+  {
+    "name": "Virgo",
+    "kind": "man_made=observatory",
+    "metres": 312,
+    "east": -305,
+    "north": 64
+  },
+  {
+    "name": "Libra",
+    "kind": "man_made=observatory",
+    "metres": 312,
+    "east": -303,
+    "north": 74
+  },
+  {
+    "name": "Jai Prakash Yantra",
+    "kind": "man_made=observatory",
+    "metres": 314,
+    "east": -295,
+    "north": 107
+  },
+  {
+    "name": "Astronomical Observatory, Jaipur (Jantar Mantar)",
+    "kind": "tourism=information",
+    "metres": 314,
+    "east": -274,
+    "north": 154
+  },
+  {
+    "name": "Scorpio",
+    "kind": "man_made=observatory",
+    "metres": 314,
+    "east": -303,
+    "north": 82
+  },
+  {
+    "name": "Blue door Cafe  , Jaipur",
+    "kind": "amenity=restaurant",
+    "metres": 315,
+    "east": -38,
+    "north": 313
+  },
+  {
+    "name": "Leo",
+    "kind": "man_made=observatory",
+    "metres": 320,
+    "east": -312,
+    "north": 69
+  },
+  {
+    "name": "Nadivalaya",
+    "kind": "man_made=observatory",
+    "metres": 320,
+    "east": -295,
+    "north": 124
+  },
+  {
+    "name": "Unnatamsa",
+    "kind": "man_made=observatory",
+    "metres": 321,
+    "east": -277,
+    "north": 162
+  },
+  {
+    "name": "Sagittarius",
+    "kind": "man_made=observatory",
+    "metres": 321,
+    "east": -311,
+    "north": 80
+  },
+  {
+    "name": "Karodiya Kachori Bhandar",
+    "kind": "amenity=fast_food",
+    "metres": 327,
+    "east": -21,
+    "north": -326
+  },
+  {
+    "name": "Kabul Chicken Sajji",
+    "kind": "amenity=restaurant",
+    "metres": 328,
+    "east": 272,
+    "north": -183
+  },
+  {
+    "name": "NOTHING BEFORE COFFEE",
+    "kind": "amenity=cafe",
+    "metres": 328,
+    "east": -328,
+    "north": 5
+  },
+  {
+    "name": "Pandit Kulfi",
+    "kind": "amenity=ice_cream",
+    "metres": 329,
+    "east": 44,
+    "north": 326
+  },
+  {
+    "name": "Kapali Yantra",
+    "kind": "man_made=observatory",
+    "metres": 336,
+    "east": -319,
+    "north": 104
+  },
+  {
+    "name": "Dhruvdarshak Pattika",
+    "kind": "man_made=observatory",
+    "metres": 336,
+    "east": -312,
+    "north": 126
+  },
+  {
+    "name": "Chakra Yantra",
+    "kind": "man_made=observatory",
+    "metres": 338,
+    "east": -322,
+    "north": 104
+  },
+  {
+    "name": "praer why durlabhaji",
+    "kind": "amenity=place_of_worship",
+    "metres": 342,
+    "east": -342,
+    "north": -10
+  },
+  {
+    "name": "Kapali Yantra",
+    "kind": "man_made=observatory",
+    "metres": 343,
+    "east": -327,
+    "north": 104
+  },
+  {
+    "name": "Ram Yantra",
+    "kind": "man_made=observatory",
+    "metres": 348,
+    "east": -335,
+    "north": 95
+  },
+  {
+    "name": "Karnti Writta",
+    "kind": "man_made=observatory",
+    "metres": 366,
+    "east": -345,
+    "north": 121
+  },
+  {
+    "name": "Kailash Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 369,
+    "east": 82,
+    "north": 360
+  },
+  {
+    "name": "Ram Yantra",
+    "kind": "man_made=observatory",
+    "metres": 371,
+    "east": -359,
+    "north": 95
+  },
+  {
+    "name": "jal mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 394,
+    "east": -392,
+    "north": -35
+  },
+  {
+    "name": "Mubarak Mahal",
+    "kind": "tourism=museum",
+    "metres": 423,
+    "east": -365,
+    "north": 214
+  },
+  {
+    "name": "The Palace School",
+    "kind": "amenity=school",
+    "metres": 437,
+    "east": -248,
+    "north": 360
+  },
+  {
+    "name": "City Palace",
+    "kind": "historic=castle",
+    "metres": 441,
+    "east": -348,
+    "north": 271
+  },
+  {
+    "name": "Samosa",
+    "kind": "amenity=fast_food",
+    "metres": 445,
+    "east": 70,
+    "north": 439
+  },
+  {
+    "name": "Diwan-i-Khas",
+    "kind": "historic=monument",
+    "metres": 452,
+    "east": -342,
+    "north": 295
+  },
+  {
+    "name": "Tarkeshwar Mahadev",
+    "kind": "amenity=place_of_worship",
+    "metres": 475,
+    "east": -459,
+    "north": -122
+  },
+  {
+    "name": "Kebabs and Curries Company Family Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 480,
+    "east": 107,
+    "north": 468
+  },
+  {
+    "name": "K.K Diagnostic Centre , Jaipur",
+    "kind": "amenity=hospital",
+    "metres": 485,
+    "east": 414,
+    "north": 252
+  },
+  {
+    "name": "Pritam Chowk",
+    "kind": "place=square",
+    "metres": 495,
+    "east": -389,
+    "north": 306
+  },
+  {
+    "name": "LMB Hotel",
+    "kind": "tourism=hotel",
+    "metres": 496,
+    "east": -168,
+    "north": -467
+  },
+  {
+    "name": "Laxmi Mishthan Bhandar",
+    "kind": "amenity=restaurant",
+    "metres": 498,
+    "east": -180,
+    "north": -464
+  },
+  {
+    "name": "Madpackers hostel",
+    "kind": "tourism=hostel",
+    "metres": 502,
+    "east": 29,
+    "north": 501
+  },
+  {
+    "name": "sanjay guest house",
+    "kind": "tourism=guest_house",
+    "metres": 523,
+    "east": -523,
+    "north": -15
+  },
+  {
+    "name": "Gurudwara",
+    "kind": "amenity=place_of_worship",
+    "metres": 560,
+    "east": -96,
+    "north": 552
+  },
+  {
+    "name": "The Johri",
+    "kind": "amenity=restaurant",
+    "metres": 588,
+    "east": -89,
+    "north": -581
+  },
+  {
+    "name": "Samrat street food",
+    "kind": "amenity=restaurant",
+    "metres": 596,
+    "east": -513,
+    "north": -304
+  },
+  {
+    "name": "map Acres",
+    "kind": "amenity=restaurant",
+    "metres": 613,
+    "east": -204,
+    "north": 578
+  },
+  {
+    "name": "Falor Eye and Phaco Surgery Centre",
+    "kind": "amenity=hospital",
+    "metres": 613,
+    "east": 357,
+    "north": -498
+  },
+  {
+    "name": "Zostel",
+    "kind": "tourism=hostel",
+    "metres": 617,
+    "east": 106,
+    "north": 608
+  },
+  {
+    "name": "Govind Dev Ji Ka Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 648,
+    "east": -339,
+    "north": 552
+  },
+  {
+    "name": "Iswari Minar Swarga Sali",
+    "kind": "tourism=viewpoint",
+    "metres": 649,
+    "east": -645,
+    "north": 71
+  },
+  {
+    "name": "Kanwar Nagar Public Park",
+    "kind": "leisure=park",
+    "metres": 649,
+    "east": -4,
+    "north": 649
+  },
+  {
+    "name": "rooftop view",
+    "kind": "tourism=viewpoint",
+    "metres": 651,
+    "east": -650,
+    "north": 32
+  },
+  {
+    "name": "rooftop view metal staircase",
+    "kind": "tourism=attraction",
+    "metres": 660,
+    "east": -660,
+    "north": 1
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 661,
+    "east": -661,
+    "north": 11
+  },
+  {
+    "name": "Heart of the City",
+    "kind": "tourism=guest_house",
+    "metres": 663,
+    "east": -630,
+    "north": -205
+  },
+  {
+    "name": "Midtown Multicuisine Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 669,
+    "east": -669,
+    "north": -3
+  }
+]

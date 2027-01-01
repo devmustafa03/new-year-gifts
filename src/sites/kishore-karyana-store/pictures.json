@@ -1,0 +1,47 @@
+{
+  "wheat": {
+    "title": "1-09 Blé blanc de Flandre Vilmorin",
+    "creator": "Vilmorin-Andrieux",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:1-09_Bl%C3%A9_blanc_de_Flandre_Vilmorin.jpg",
+    "width": 1600,
+    "height": 2407
+  },
+  "sugarcane": {
+    "title": "Saccharum officinarum Blanco1.18",
+    "creator": "Francisco Manuel Blanco (O.S.A.)",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Saccharum_officinarum_Blanco1.18.jpg",
+    "width": 1368,
+    "height": 2075
+  },
+  "turmeric": {
+    "title": "Köhler's Medizinal-Pflanzen in naturgetreuen Abbildungen mit kurz erläuterndem Texte (Plate 178) (8231755239)",
+    "creator": "Brandt, Wilhelm; Gürke, M.; Köhler, F",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_178)_(8231755239).jpg",
+    "width": 1438,
+    "height": 1969
+  },
+  "pepper": {
+    "title": "Piper nigrum Blanco1.11",
+    "creator": "Francisco Manuel Blanco (O.S.A.)",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Piper_nigrum_Blanco1.11.png",
+    "width": 1417,
+    "height": 2107
+  },
+  "mustard": {
+    "title": "Aloona Tola (mustard in wheat field )",
+    "creator": "D.aspis9394",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aloona_Tola_(mustard_in_wheat_field_).JPG",
+    "width": 1600,
+    "height": 1200
+  }
+}

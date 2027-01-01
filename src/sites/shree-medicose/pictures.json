@@ -1,0 +1,83 @@
+{
+  "ruby": {
+    "title": "Rubis, pyrrhotite, calcite",
+    "creator": "Parent Géry",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rubis,_pyrrhotite,_calcite.JPG",
+    "width": 1600,
+    "height": 1063
+  },
+  "pearl": {
+    "title": "Pearl-variety hg",
+    "creator": "Hannes Grobe/AWI",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pearl-variety_hg.jpg",
+    "width": 1600,
+    "height": 1762
+  },
+  "coral": {
+    "title": "Corallium rubrum 01",
+    "creator": "H. Zell",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Corallium_rubrum_01.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "emerald": {
+    "title": "Émeraude 11(Chine)",
+    "creator": "Parent Géry",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89meraude_11(Chine).jpg",
+    "width": 1600,
+    "height": 1063
+  },
+  "yellow-sapphire": {
+    "title": "Yellow sapphire strong red fluorescence Art Deco era",
+    "creator": "Laiyinann",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Yellow_sapphire_strong_red_fluorescence_Art_Deco_era.jpg",
+    "width": 1496,
+    "height": 1496
+  },
+  "diamond": {
+    "title": "Diamant sur kimberlite (République d'Afrique du Sud) 1",
+    "creator": "Parent Géry",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Diamant_sur_kimberlite_(R%C3%A9publique_d%27Afrique_du_Sud)_1.JPG",
+    "width": 1600,
+    "height": 1268
+  },
+  "blue-sapphire": {
+    "title": "Saphir bleu 3(Chine)",
+    "creator": "Parent Géry",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Saphir_bleu_3(Chine).jpg",
+    "width": 1600,
+    "height": 1063
+  },
+  "hessonite": {
+    "title": "Hessonit 3303 2",
+    "creator": "Strubbl",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hessonit_3303_2.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "chrysoberyl": {
+    "title": "Chrysobéryl 6(Brésil)",
+    "creator": "Parent Géry",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Chrysob%C3%A9ryl_6(Br%C3%A9sil).jpg",
+    "width": 1600,
+    "height": 1063
+  }
+}

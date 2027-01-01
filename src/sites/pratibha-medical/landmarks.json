@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Pratibha Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Shri Barfani Academy",
+    "kind": "amenity=school",
+    "metres": 39,
+    "east": 2,
+    "north": 39
+  },
+  {
+    "name": "Aditya Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 54,
+    "east": 7,
+    "north": -54
+  },
+  {
+    "name": "Lucky Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 64,
+    "east": -1,
+    "north": -64
+  },
+  {
+    "name": "Yashvi Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 145,
+    "east": 85,
+    "north": 118
+  },
+  {
+    "name": "Nimish Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 164,
+    "east": 113,
+    "north": 119
+  },
+  {
+    "name": "Life Care Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 186,
+    "east": -156,
+    "north": 102
+  },
+  {
+    "name": "Ambika Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 267,
+    "east": 131,
+    "north": 233
+  },
+  {
+    "name": "Vivek Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 271,
+    "east": -141,
+    "north": 232
+  },
+  {
+    "name": "Agrawal Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 282,
+    "east": -153,
+    "north": 237
+  },
+  {
+    "name": "Matushree Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 287,
+    "east": -249,
+    "north": 142
+  },
+  {
+    "name": "Kuldeep Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 287,
+    "east": 284,
+    "north": 41
+  },
+  {
+    "name": "Kuldeep Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 290,
+    "east": 287,
+    "north": 41
+  },
+  {
+    "name": "Sankalp Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 297,
+    "east": 100,
+    "north": 280
+  },
+  {
+    "name": "Shivam Garden",
+    "kind": "leisure=park",
+    "metres": 302,
+    "east": -286,
+    "north": 97
+  },
+  {
+    "name": "N.M.S Malviya Nagar",
+    "kind": "amenity=school",
+    "metres": 347,
+    "east": -343,
+    "north": -50
+  },
+  {
+    "name": "Agrawal Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 364,
+    "east": -117,
+    "north": -345
+  },
+  {
+    "name": "Shri Rajchandra Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 370,
+    "east": -338,
+    "north": 150
+  },
+  {
+    "name": "Samir Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 371,
+    "east": 82,
+    "north": -362
+  },
+  {
+    "name": "Vidhya Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 394,
+    "east": -351,
+    "north": 180
+  },
+  {
+    "name": "Amar Vilas",
+    "kind": "tourism=hotel",
+    "metres": 431,
+    "east": -418,
+    "north": 107
+  },
+  {
+    "name": "INOX - C21 Mall",
+    "kind": "amenity=cinema",
+    "metres": 437,
+    "east": -293,
+    "north": 324
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 457,
+    "east": -325,
+    "north": 321
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 468,
+    "east": -464,
+    "north": -59
+  },
+  {
+    "name": "Pizza Hut",
+    "kind": "amenity=restaurant",
+    "metres": 476,
+    "east": -260,
+    "north": 399
+  },
+  {
+    "name": "Hotel Shreemaya Residency",
+    "kind": "tourism=hotel",
+    "metres": 497,
+    "east": -468,
+    "north": -166
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 502,
+    "east": -277,
+    "north": 419
+  },
+  {
+    "name": "Children's Park",
+    "kind": "leisure=park",
+    "metres": 505,
+    "east": -278,
+    "north": -422
+  },
+  {
+    "name": "Carnival - Malhar Mega Mall",
+    "kind": "amenity=cinema",
+    "metres": 508,
+    "east": -270,
+    "north": 430
+  },
+  {
+    "name": "Hotel Shreemaya Residency",
+    "kind": "tourism=hotel",
+    "metres": 511,
+    "east": -484,
+    "north": -163
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 514,
+    "east": -311,
+    "north": 409
+  },
+  {
+    "name": "Shreemaya Celebrity",
+    "kind": "amenity=cafe",
+    "metres": 517,
+    "east": -495,
+    "north": -148
+  },
+  {
+    "name": "Mumtaj Bag Colony Station - 1",
+    "kind": "railway=construction",
+    "metres": 523,
+    "east": 511,
+    "north": -110
+  },
+  {
+    "name": "Robot Signal",
+    "kind": "place=locality",
+    "metres": 528,
+    "east": 528,
+    "north": 5
+  },
+  {
+    "name": "AU Small Finance Bank",
+    "kind": "amenity=bank",
+    "metres": 540,
+    "east": -447,
+    "north": 303
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 557,
+    "east": -307,
+    "north": 465
+  },
+  {
+    "name": "ChaiKetly",
+    "kind": "amenity=cafe",
+    "metres": 558,
+    "east": -58,
+    "north": 555
+  },
+  {
+    "name": "Ashi Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 573,
+    "east": 365,
+    "north": -442
+  },
+  {
+    "name": "Dyavati Hospital",
+    "kind": "amenity=hospital",
+    "metres": 576,
+    "east": 363,
+    "north": -447
+  },
+  {
+    "name": "Wayfare",
+    "kind": "amenity=restaurant",
+    "metres": 578,
+    "east": -174,
+    "north": 551
+  },
+  {
+    "name": "Dayavati Hospital",
+    "kind": "amenity=hospital",
+    "metres": 582,
+    "east": 366,
+    "north": -453
+  },
+  {
+    "name": "Sumeru Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 583,
+    "east": 374,
+    "north": -447
+  },
+  {
+    "name": "M.R.S Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 598,
+    "east": -195,
+    "north": -565
+  },
+  {
+    "name": "Union Bank",
+    "kind": "amenity=bank",
+    "metres": 639,
+    "east": -513,
+    "north": 381
+  },
+  {
+    "name": "Govind malo",
+    "kind": "tourism=apartment",
+    "metres": 645,
+    "east": 588,
+    "north": -264
+  },
+  {
+    "name": "Pitchers Cafebar",
+    "kind": "amenity=restaurant",
+    "metres": 647,
+    "east": -541,
+    "north": 354
+  },
+  {
+    "name": "IIFL Security Limited",
+    "kind": "amenity=bank",
+    "metres": 648,
+    "east": -510,
+    "north": 399
+  },
+  {
+    "name": "Kabir Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 650,
+    "east": 648,
+    "north": -48
+  },
+  {
+    "name": "Jamboree Kitchen And Cafebar",
+    "kind": "amenity=cafe",
+    "metres": 650,
+    "east": -552,
+    "north": 343
+  },
+  {
+    "name": "Saawariya Sandwich",
+    "kind": "amenity=fast_food",
+    "metres": 651,
+    "east": -453,
+    "north": 467
+  },
+  {
+    "name": "Pitchers kitchen and cafe bar",
+    "kind": "amenity=bar",
+    "metres": 660,
+    "east": -554,
+    "north": 359
+  },
+  {
+    "name": "Atrangi Cafe",
+    "kind": "amenity=cafe",
+    "metres": 661,
+    "east": -434,
+    "north": 499
+  },
+  {
+    "name": "Cafe Terezza",
+    "kind": "amenity=cafe",
+    "metres": 663,
+    "east": -515,
+    "north": 418
+  },
+  {
+    "name": "Shree Vardhman Vidyasagar Vatika",
+    "kind": "leisure=park",
+    "metres": 664,
+    "east": 19,
+    "north": -664
+  },
+  {
+    "name": "cafe terezza",
+    "kind": "amenity=cafe",
+    "metres": 668,
+    "east": -506,
+    "north": 436
+  },
+  {
+    "name": "Chota Hospital Pvt. Ltd.",
+    "kind": "amenity=hospital",
+    "metres": 668,
+    "east": -434,
+    "north": 508
+  },
+  {
+    "name": "Yellow Line",
+    "kind": "bridge=viaduct",
+    "metres": 673,
+    "east": 566,
+    "north": 364
+  },
+  {
+    "name": "Cafe Tereza",
+    "kind": "amenity=cafe",
+    "metres": 674,
+    "east": -518,
+    "north": 431
+  },
+  {
+    "name": "Yellow Line",
+    "kind": "bridge=viaduct",
+    "metres": 677,
+    "east": 572,
+    "north": 363
+  },
+  {
+    "name": "Make My Sandwich And Kulfi",
+    "kind": "amenity=cafe",
+    "metres": 680,
+    "east": -462,
+    "north": 499
+  },
+  {
+    "name": "Motherhood Hospitals",
+    "kind": "amenity=hospital",
+    "metres": 691,
+    "east": -656,
+    "north": 216
+  },
+  {
+    "name": "Sunset Bistro",
+    "kind": "amenity=cafe",
+    "metres": 698,
+    "east": -158,
+    "north": 680
+  },
+  {
+    "name": "Children's Park",
+    "kind": "leisure=park",
+    "metres": 704,
+    "east": 70,
+    "north": 701
+  },
+  {
+    "name": "Shree Mahavir Garden",
+    "kind": "leisure=park",
+    "metres": 707,
+    "east": -109,
+    "north": -699
+  },
+  {
+    "name": "Old A. B. Road",
+    "kind": "bridge=yes",
+    "metres": 729,
+    "east": -302,
+    "north": 664
+  },
+  {
+    "name": "Old A. B. Road",
+    "kind": "bridge=yes",
+    "metres": 740,
+    "east": -318,
+    "north": 668
+  },
+  {
+    "name": "Starbucks",
+    "kind": "amenity=cafe",
+    "metres": 752,
+    "east": -246,
+    "north": 711
+  },
+  {
+    "name": "Retina Speciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 753,
+    "east": -75,
+    "north": 749
+  },
+  {
+    "name": "Dr. Agrawal's Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 760,
+    "east": -376,
+    "north": 661
+  },
+  {
+    "name": "Tarun Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 767,
+    "east": 307,
+    "north": 703
+  },
+  {
+    "name": "Patanjali Home Care",
+    "kind": "amenity=hospital",
+    "metres": 781,
+    "east": 216,
+    "north": 751
+  },
+  {
+    "name": "Jai Minesh Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 788,
+    "east": 264,
+    "north": 742
+  },
+  {
+    "name": "Ratnagiri Boy's Hostel",
+    "kind": "tourism=hostel",
+    "metres": 789,
+    "east": 279,
+    "north": 738
+  },
+  {
+    "name": "Pragati Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 804,
+    "east": 360,
+    "north": 719
+  },
+  {
+    "name": "Miraj Velocity",
+    "kind": "amenity=cinema",
+    "metres": 813,
+    "east": 681,
+    "north": 444
+  },
+  {
+    "name": "Colonel Bist Park",
+    "kind": "leisure=park",
+    "metres": 815,
+    "east": -746,
+    "north": -327
+  },
+  {
+    "name": "Shoppers Stop",
+    "kind": "amenity=marketplace",
+    "metres": 821,
+    "east": -599,
+    "north": -562
+  },
+  {
+    "name": "Samar Maternity Home",
+    "kind": "amenity=hospital",
+    "metres": 822,
+    "east": 520,
+    "north": -636
+  },
+  {
+    "name": "Medanta",
+    "kind": "amenity=hospital",
+    "metres": 856,
+    "east": -140,
+    "north": 844
+  },
+  {
+    "name": "Lifecraft Healthcare Pvt Ltd",
+    "kind": "amenity=pharmacy",
+    "metres": 859,
+    "east": -137,
+    "north": 848
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 886,
+    "east": -166,
+    "north": 870
+  },
+  {
+    "name": "Yellow Line",
+    "kind": "bridge=viaduct",
+    "metres": 890,
+    "east": 600,
+    "north": 657
+  },
+  {
+    "name": "Yellow Line",
+    "kind": "bridge=viaduct",
+    "metres": 894,
+    "east": 607,
+    "north": 656
+  },
+  {
+    "name": "Sheetal Nagar",
+    "kind": "place=locality",
+    "metres": 901,
+    "east": 408,
+    "north": 803
+  },
+  {
+    "name": "Old A. B. Road",
+    "kind": "bridge=yes",
+    "metres": 907,
+    "east": -660,
+    "north": -622
+  },
+  {
+    "name": "Old A. B. Road",
+    "kind": "bridge=yes",
+    "metres": 918,
+    "east": -682,
+    "north": -614
+  },
+  {
+    "name": "Radisson Square",
+    "kind": "railway=station",
+    "metres": 921,
+    "east": 609,
+    "north": 691
+  },
+  {
+    "name": "LIG Colony",
+    "kind": "place=neighbourhood",
+    "metres": 1081,
+    "east": -1011,
+    "north": -382
+  },
+  {
+    "name": "Ring Road",
+    "kind": "bridge=yes",
+    "metres": 1183,
+    "east": 531,
+    "north": -1057
+  },
+  {
+    "name": "Line-3: Ring Line (31.53 km)",
+    "kind": "bridge=viaduct",
+    "metres": 1706,
+    "east": -1276,
+    "north": -1133
+  }
+]

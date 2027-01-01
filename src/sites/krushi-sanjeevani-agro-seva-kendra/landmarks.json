@@ -1,0 +1,205 @@
+[
+  {
+    "name": "Zilha Parishad Shala Pimpalner.",
+    "kind": "amenity=school",
+    "metres": 101,
+    "east": -44,
+    "north": -91
+  },
+  {
+    "name": "Shree Ganesh Vidyalay",
+    "kind": "amenity=school",
+    "metres": 128,
+    "east": -128,
+    "north": 9
+  },
+  {
+    "name": "Primary Health Center",
+    "kind": "amenity=hospital",
+    "metres": 129,
+    "east": -80,
+    "north": 101
+  },
+  {
+    "name": "हॉटेल माऊली वडापाव आणि स्नॅक्स सेंटर",
+    "kind": "tourism=hotel",
+    "metres": 186,
+    "east": -117,
+    "north": 144
+  },
+  {
+    "name": "श्री खंडोबा मंदिर",
+    "kind": "amenity=place_of_worship",
+    "metres": 241,
+    "east": 134,
+    "north": -200
+  },
+  {
+    "name": "श्री खंडोबा मंदिर",
+    "kind": "amenity=place_of_worship",
+    "metres": 246,
+    "east": 140,
+    "north": -202
+  },
+  {
+    "name": "Pimpalner",
+    "kind": "place=village",
+    "metres": 603,
+    "east": -102,
+    "north": -594
+  },
+  {
+    "name": "श्री महादेव मंदिर",
+    "kind": "amenity=place_of_worship",
+    "metres": 696,
+    "east": 60,
+    "north": -693
+  },
+  {
+    "name": "श्री महादेव मंदिर",
+    "kind": "amenity=place_of_worship",
+    "metres": 697,
+    "east": 51,
+    "north": -695
+  },
+  {
+    "name": "Dhavlas",
+    "kind": "railway=station",
+    "metres": 10316,
+    "east": 5036,
+    "north": 9003
+  },
+  {
+    "name": "Laul",
+    "kind": "railway=station",
+    "metres": 11607,
+    "east": 11490,
+    "north": -1643
+  },
+  {
+    "name": "Padsali",
+    "kind": "railway=station",
+    "metres": 12059,
+    "east": 10881,
+    "north": -5199
+  },
+  {
+    "name": "Kurduvadi",
+    "kind": "place=town",
+    "metres": 14249,
+    "east": 13457,
+    "north": 4685
+  },
+  {
+    "name": "Kem",
+    "kind": "railway=station",
+    "metres": 14324,
+    "east": -1315,
+    "north": 14264
+  },
+  {
+    "name": "Kurduvadi Junction",
+    "kind": "railway=station",
+    "metres": 14600,
+    "east": 13786,
+    "north": 4806
+  },
+  {
+    "name": "Chinkhill",
+    "kind": "railway=station",
+    "metres": 18979,
+    "east": 18102,
+    "north": 5701
+  },
+  {
+    "name": "Modlimb",
+    "kind": "railway=station",
+    "metres": 19304,
+    "east": 12543,
+    "north": -14674
+  },
+  {
+    "name": "Sina",
+    "kind": "waterway=river",
+    "metres": 19840,
+    "east": 4929,
+    "north": 19218
+  },
+  {
+    "name": "Bhalwani",
+    "kind": "railway=station",
+    "metres": 19902,
+    "east": -8421,
+    "north": 18033
+  },
+  {
+    "name": "Wadsinge",
+    "kind": "railway=station",
+    "metres": 21489,
+    "east": 21397,
+    "north": 1991
+  },
+  {
+    "name": "Mahisgaon",
+    "kind": "railway=station",
+    "metres": 23106,
+    "east": 22089,
+    "north": 6779
+  },
+  {
+    "name": "Ashti",
+    "kind": "railway=station",
+    "metres": 25774,
+    "east": 12328,
+    "north": -22635
+  },
+  {
+    "name": "Jeur",
+    "kind": "railway=station",
+    "metres": 27079,
+    "east": -13178,
+    "north": 23656
+  },
+  {
+    "name": "Madha",
+    "kind": "railway=station",
+    "metres": 27557,
+    "east": 27480,
+    "north": -2060
+  },
+  {
+    "name": "Indapur",
+    "kind": "place=town",
+    "metres": 28607,
+    "east": -27573,
+    "north": 7621
+  },
+  {
+    "name": "Shreepur",
+    "kind": "place=village",
+    "metres": 29473,
+    "east": -19699,
+    "north": -21923
+  },
+  {
+    "name": "Paranda",
+    "kind": "place=town",
+    "metres": 29986,
+    "east": 17354,
+    "north": 24454
+  },
+  {
+    "name": "Bhima",
+    "kind": "waterway=river",
+    "metres": 41618,
+    "east": 18993,
+    "north": -37031
+  },
+  {
+    "name": "Nira",
+    "kind": "waterway=river",
+    "metres": 71202,
+    "east": -71098,
+    "north": -3846
+  }
+]

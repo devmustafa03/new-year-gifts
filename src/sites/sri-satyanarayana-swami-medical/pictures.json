@@ -1,0 +1,38 @@
+{
+  "mine-bank": {
+    "title": "Singareni opencast coal mines at Manuguru 01",
+    "creator": "Adityamadhav83",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Singareni_opencast_coal_mines_at_Manuguru_01.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  "mine-terraces": {
+    "title": "Singareni opencast coal mines at Manuguru 02",
+    "creator": "Adityamadhav83",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Singareni_opencast_coal_mines_at_Manuguru_02.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "river": {
+    "title": "Godavari river at Parnashala Bhadrachalam",
+    "creator": "Adityamadhav83",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Godavari_river_at_Parnashala_Bhadrachalam.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "station": {
+    "title": "Manuguru SF Express",
+    "creator": "Reddylohithp22",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Manuguru_SF_Express.jpg",
+    "width": 1036,
+    "height": 568
+  }
+}

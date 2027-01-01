@@ -1,0 +1,345 @@
+[
+  {
+    "name": "City Police Control Room",
+    "kind": "amenity=police",
+    "metres": 72,
+    "east": 52,
+    "north": -50
+  },
+  {
+    "name": "Bhilwara",
+    "kind": "railway=station",
+    "metres": 86,
+    "east": -73,
+    "north": 46
+  },
+  {
+    "name": "Hanuman Mandir, Railway Station",
+    "kind": "amenity=place_of_worship",
+    "metres": 91,
+    "east": -67,
+    "north": 62
+  },
+  {
+    "name": "Platform No. 1, Bhilwara Railway Station",
+    "kind": "railway=platform",
+    "metres": 124,
+    "east": -87,
+    "north": 89
+  },
+  {
+    "name": "Arihant Hospital",
+    "kind": "amenity=hospital",
+    "metres": 219,
+    "east": 105,
+    "north": 192
+  },
+  {
+    "name": "Cloth Market",
+    "kind": "amenity=marketplace",
+    "metres": 337,
+    "east": -275,
+    "north": -194
+  },
+  {
+    "name": "Govt. Library, Rajendra Marg",
+    "kind": "amenity=library",
+    "metres": 356,
+    "east": 251,
+    "north": -252
+  },
+  {
+    "name": "Basket Ball Court, Rajendra Marg",
+    "kind": "leisure=pitch",
+    "metres": 389,
+    "east": 296,
+    "north": -252
+  },
+  {
+    "name": "Basket Ball Court 2, Rajendra Marg",
+    "kind": "leisure=pitch",
+    "metres": 394,
+    "east": 251,
+    "north": -304
+  },
+  {
+    "name": "Majar",
+    "kind": "amenity=place_of_worship",
+    "metres": 450,
+    "east": 428,
+    "north": -138
+  },
+  {
+    "name": "Sankat Mochan Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 451,
+    "east": 426,
+    "north": -148
+  },
+  {
+    "name": "Head Post Office, Bhilwara",
+    "kind": "amenity=post_box",
+    "metres": 469,
+    "east": 444,
+    "north": -151
+  },
+  {
+    "name": "Govt. Senior Secondary School, Rajendra Marg",
+    "kind": "amenity=school",
+    "metres": 483,
+    "east": 329,
+    "north": -353
+  },
+  {
+    "name": "Football Field, Rajendra Marg",
+    "kind": "leisure=pitch",
+    "metres": 484,
+    "east": 290,
+    "north": -388
+  },
+  {
+    "name": "Azad Chowk",
+    "kind": "leisure=park",
+    "metres": 494,
+    "east": 489,
+    "north": 72
+  },
+  {
+    "name": "Head Post Office, Bhilwara",
+    "kind": "amenity=post_office",
+    "metres": 495,
+    "east": 477,
+    "north": -134
+  },
+  {
+    "name": "Neem",
+    "kind": "natural=tree",
+    "metres": 503,
+    "east": 338,
+    "north": -372
+  },
+  {
+    "name": "Bhilwara",
+    "kind": "place=city",
+    "metres": 523,
+    "east": 380,
+    "north": 360
+  },
+  {
+    "name": "Shaam Ki Sabji Mandi",
+    "kind": "amenity=marketplace",
+    "metres": 589,
+    "east": 113,
+    "north": 578
+  },
+  {
+    "name": "Taxi Stand, Rajendra Marg",
+    "kind": "amenity=taxi",
+    "metres": 592,
+    "east": 544,
+    "north": -233
+  },
+  {
+    "name": "Indoor Badminton, Table Tennis Stadium",
+    "kind": "leisure=stadium",
+    "metres": 596,
+    "east": 477,
+    "north": -357
+  },
+  {
+    "name": "Maharana Pratap Sabhagar",
+    "kind": "amenity=townhall",
+    "metres": 600,
+    "east": 508,
+    "north": -320
+  },
+  {
+    "name": "Mahaveer Park",
+    "kind": "leisure=park",
+    "metres": 607,
+    "east": 603,
+    "north": -72
+  },
+  {
+    "name": "Basket Ball Court, Bhilwara",
+    "kind": "leisure=pitch",
+    "metres": 624,
+    "east": 457,
+    "north": -425
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 640,
+    "east": 606,
+    "north": -205
+  },
+  {
+    "name": "SP - Superintendent of Police Office",
+    "kind": "amenity=police",
+    "metres": 691,
+    "east": -58,
+    "north": 689
+  },
+  {
+    "name": "Boys College, Race Track",
+    "kind": "leisure=track",
+    "metres": 691,
+    "east": 363,
+    "north": -588
+  },
+  {
+    "name": "Mukharjee Udhyaan",
+    "kind": "leisure=park",
+    "metres": 692,
+    "east": 32,
+    "north": 691
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 724,
+    "east": 720,
+    "north": -75
+  },
+  {
+    "name": "City Police Station",
+    "kind": "amenity=police",
+    "metres": 733,
+    "east": 700,
+    "north": -216
+  },
+  {
+    "name": "Mahesh Hospital, Bhilwara",
+    "kind": "amenity=hospital",
+    "metres": 733,
+    "east": 708,
+    "north": 188
+  },
+  {
+    "name": "Seva Sadan Senior Secondary School",
+    "kind": "amenity=school",
+    "metres": 734,
+    "east": 694,
+    "north": 238
+  },
+  {
+    "name": "Teen Puliya Flyover",
+    "kind": "bridge=yes",
+    "metres": 761,
+    "east": -161,
+    "north": 744
+  },
+  {
+    "name": "Gupta Hospital and Fertility Centre",
+    "kind": "amenity=hospital",
+    "metres": 776,
+    "east": -745,
+    "north": 217
+  },
+  {
+    "name": "Manikya Lal Verma Government College, Bhilwara",
+    "kind": "amenity=school",
+    "metres": 800,
+    "east": 314,
+    "north": -736
+  },
+  {
+    "name": "Nagori Garden Taxi Stand",
+    "kind": "amenity=taxi",
+    "metres": 804,
+    "east": 773,
+    "north": -220
+  },
+  {
+    "name": "Manikya Lal Verma Government College, Bhilwara",
+    "kind": "amenity=college",
+    "metres": 819,
+    "east": 339,
+    "north": -746
+  },
+  {
+    "name": "Seth Murli Dhar Mansingha Senior Secondary Girls School",
+    "kind": "amenity=school",
+    "metres": 843,
+    "east": 528,
+    "north": -657
+  },
+  {
+    "name": "Sahkari Medicine Store",
+    "kind": "amenity=pharmacy",
+    "metres": 871,
+    "east": 859,
+    "north": 146
+  },
+  {
+    "name": "21",
+    "kind": "natural=tree",
+    "metres": 885,
+    "east": 882,
+    "north": -74
+  },
+  {
+    "name": "Teen Puliya Flyover",
+    "kind": "bridge=yes",
+    "metres": 890,
+    "east": -62,
+    "north": 888
+  },
+  {
+    "name": "Government Ayurvedic Hospital",
+    "kind": "amenity=hospital",
+    "metres": 892,
+    "east": 890,
+    "north": -62
+  },
+  {
+    "name": "Homeopathy Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 897,
+    "east": 886,
+    "north": -138
+  },
+  {
+    "name": "Gandhi Udhyaan",
+    "kind": "leisure=park",
+    "metres": 903,
+    "east": 901,
+    "north": 64
+  },
+  {
+    "name": "Collectorate Road Flyover, Bhilwara",
+    "kind": "bridge=yes",
+    "metres": 915,
+    "east": 0,
+    "north": 915
+  },
+  {
+    "name": "Mahatma Gandhi Government Hospital",
+    "kind": "amenity=hospital",
+    "metres": 942,
+    "east": 902,
+    "north": 273
+  },
+  {
+    "name": "Central Jail",
+    "kind": "amenity=prison",
+    "metres": 994,
+    "east": -79,
+    "north": 991
+  },
+  {
+    "name": "Teen Puliya Flyover",
+    "kind": "bridge=yes",
+    "metres": 1006,
+    "east": -144,
+    "north": 996
+  },
+  {
+    "name": "Seth Murli Dhar Mansingha Government Girls College",
+    "kind": "amenity=college",
+    "metres": 1023,
+    "east": 734,
+    "north": -713
+  }
+]

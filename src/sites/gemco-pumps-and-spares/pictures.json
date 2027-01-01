@@ -1,0 +1,47 @@
+{
+  "rope-well": {
+    "title": "Traditional Well-Kerala",
+    "creator": "MANOJTV at English Wikipedia",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Traditional_Well-Kerala.JPG",
+    "width": 1280,
+    "height": 960
+  },
+  "thudi": {
+    "title": "Thudi",
+    "creator": "LIC Habeeb at Malayalam Wikipedia",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thudi.JPG",
+    "width": 1600,
+    "height": 1020
+  },
+  "digging": {
+    "title": "Women digging the well",
+    "creator": "Vaikoovery",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Women_digging_the_well.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "pipe-water": {
+    "title": "Mk home DSCN1371",
+    "creator": "Manojk",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mk_home_DSCN1371.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "river": {
+    "title": "Kadalundi River",
+    "creator": "Talk2cyril",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kadalundi_River.JPG",
+    "width": 1600,
+    "height": 1200
+  }
+}

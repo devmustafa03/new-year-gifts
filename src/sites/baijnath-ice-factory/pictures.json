@@ -1,0 +1,29 @@
+{
+  "ice-house": {
+    "title": "The Ice House Calcutta by Frederick Fiebig 1851",
+    "creator": "Frederick Fiebig",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Ice_House_Calcutta_by_Frederick_Fiebig_1851.jpg",
+    "width": 1600,
+    "height": 1145
+  },
+  "bombay-landing": {
+    "title": "Landing Ice at Bombay large",
+    "creator": "Anonymous Unknown author",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Landing_Ice_at_Bombay_large.jpg",
+    "width": 1600,
+    "height": 1027
+  },
+  "kulfi": {
+    "title": "Punjabi Kulfi",
+    "creator": "Miansari66",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Punjabi_Kulfi.JPG",
+    "width": 1600,
+    "height": 1200
+  }
+}

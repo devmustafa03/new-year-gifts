@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Modern Aaji",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Apollo Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 6,
+    "east": 2,
+    "north": 6
+  },
+  {
+    "name": "Swades",
+    "kind": "amenity=restaurant",
+    "metres": 38,
+    "east": 28,
+    "north": -25
+  },
+  {
+    "name": "Rohan Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 39,
+    "east": 34,
+    "north": 20
+  },
+  {
+    "name": "The House of Swad",
+    "kind": "amenity=fast_food",
+    "metres": 63,
+    "east": 56,
+    "north": 29
+  },
+  {
+    "name": "Mahima Hospital and Polyclinic",
+    "kind": "amenity=hospital",
+    "metres": 85,
+    "east": 61,
+    "north": 59
+  },
+  {
+    "name": "Bank of Maharashtra",
+    "kind": "amenity=bank",
+    "metres": 100,
+    "east": 100,
+    "north": 2
+  },
+  {
+    "name": "Shiv Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 104,
+    "east": -62,
+    "north": -83
+  },
+  {
+    "name": "Blue Park",
+    "kind": "amenity=restaurant",
+    "metres": 106,
+    "east": 94,
+    "north": 49
+  },
+  {
+    "name": "Third Wave Coffee Roasters",
+    "kind": "amenity=cafe",
+    "metres": 107,
+    "east": -10,
+    "north": -107
+  },
+  {
+    "name": "Someshwar Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 128,
+    "east": -127,
+    "north": -15
+  },
+  {
+    "name": "Whatta Waffle",
+    "kind": "amenity=fast_food",
+    "metres": 131,
+    "east": 117,
+    "north": -59
+  },
+  {
+    "name": "Versova",
+    "kind": "place=suburb",
+    "metres": 138,
+    "east": 92,
+    "north": 103
+  },
+  {
+    "name": "Dadabhai Naoroji Udyan",
+    "kind": "leisure=park",
+    "metres": 140,
+    "east": -90,
+    "north": -107
+  },
+  {
+    "name": "Doof",
+    "kind": "amenity=fast_food",
+    "metres": 156,
+    "east": 131,
+    "north": -85
+  },
+  {
+    "name": "Independence Brewing Company",
+    "kind": "amenity=pub",
+    "metres": 178,
+    "east": 127,
+    "north": -125
+  },
+  {
+    "name": "Cat Café Studio",
+    "kind": "amenity=cafe",
+    "metres": 181,
+    "east": -174,
+    "north": 49
+  },
+  {
+    "name": "WTF",
+    "kind": "amenity=pub",
+    "metres": 185,
+    "east": -60,
+    "north": -175
+  },
+  {
+    "name": "The Treesome Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 190,
+    "east": -69,
+    "north": -177
+  },
+  {
+    "name": "Oppa",
+    "kind": "amenity=fast_food",
+    "metres": 198,
+    "east": -125,
+    "north": -154
+  },
+  {
+    "name": "Malwani Kalwan",
+    "kind": "amenity=restaurant",
+    "metres": 202,
+    "east": -138,
+    "north": -147
+  },
+  {
+    "name": "Baskin-Robbins",
+    "kind": "amenity=ice_cream",
+    "metres": 207,
+    "east": -174,
+    "north": -113
+  },
+  {
+    "name": "North East Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 212,
+    "east": -157,
+    "north": -143
+  },
+  {
+    "name": "Madrassa-e-Nabaviya Sunni Masjid",
+    "kind": "amenity=school",
+    "metres": 213,
+    "east": -170,
+    "north": -129
+  },
+  {
+    "name": "8848 Ramen",
+    "kind": "amenity=restaurant",
+    "metres": 214,
+    "east": -166,
+    "north": -135
+  },
+  {
+    "name": "Mumbai Metro Line 1",
+    "kind": "bridge=viaduct",
+    "metres": 214,
+    "east": 212,
+    "north": 28
+  },
+  {
+    "name": "Mumbai Metro Line 1",
+    "kind": "bridge=viaduct",
+    "metres": 215,
+    "east": 212,
+    "north": 33
+  },
+  {
+    "name": "Suraj Lama Momos",
+    "kind": "amenity=restaurant",
+    "metres": 217,
+    "east": -183,
+    "north": -117
+  },
+  {
+    "name": "Darjeeling Lepcha Momos",
+    "kind": "amenity=fast_food",
+    "metres": 217,
+    "east": -166,
+    "north": -139
+  },
+  {
+    "name": "Bhaap Re Bhaap",
+    "kind": "amenity=restaurant",
+    "metres": 219,
+    "east": -188,
+    "north": -112
+  },
+  {
+    "name": "Pandora's Box",
+    "kind": "amenity=restaurant",
+    "metres": 220,
+    "east": -174,
+    "north": -134
+  },
+  {
+    "name": "Mamta Maternity and Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 224,
+    "east": -211,
+    "north": -76
+  },
+  {
+    "name": "Central Fisheries Institute",
+    "kind": "amenity=university",
+    "metres": 241,
+    "east": -155,
+    "north": 184
+  },
+  {
+    "name": "7 Bungalows Bus Depot",
+    "kind": "amenity=bus_station",
+    "metres": 242,
+    "east": 217,
+    "north": 108
+  },
+  {
+    "name": "Ramen Kitchen",
+    "kind": "amenity=fast_food",
+    "metres": 248,
+    "east": -236,
+    "north": -76
+  },
+  {
+    "name": "Mumbai Metro Line 1",
+    "kind": "bridge=viaduct",
+    "metres": 248,
+    "east": 243,
+    "north": 51
+  },
+  {
+    "name": "Barako",
+    "kind": "amenity=cafe",
+    "metres": 249,
+    "east": -237,
+    "north": -75
+  },
+  {
+    "name": "Nana Nani Park",
+    "kind": "leisure=park",
+    "metres": 271,
+    "east": 56,
+    "north": -265
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 297,
+    "east": -296,
+    "north": -22
+  },
+  {
+    "name": "Versova",
+    "kind": "railway=subway_entrance",
+    "metres": 299,
+    "east": 295,
+    "north": 49
+  },
+  {
+    "name": "Central Bank of India",
+    "kind": "amenity=bank",
+    "metres": 319,
+    "east": -316,
+    "north": -47
+  },
+  {
+    "name": "Pizza Box",
+    "kind": "amenity=restaurant",
+    "metres": 332,
+    "east": 292,
+    "north": -159
+  },
+  {
+    "name": "Joseph Patel Wadi",
+    "kind": "place=neighbourhood",
+    "metres": 336,
+    "east": -311,
+    "north": 127
+  },
+  {
+    "name": "Sathe's All Day Diner",
+    "kind": "amenity=restaurant",
+    "metres": 337,
+    "east": -282,
+    "north": 184
+  },
+  {
+    "name": "Rangshila Theatre and Acting School",
+    "kind": "amenity=theatre",
+    "metres": 343,
+    "east": -291,
+    "north": 182
+  },
+  {
+    "name": "Emma's Studio",
+    "kind": "amenity=studio",
+    "metres": 351,
+    "east": -302,
+    "north": 179
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 356,
+    "east": 303,
+    "north": -187
+  },
+  {
+    "name": "Sheila Raheja Park",
+    "kind": "leisure=park",
+    "metres": 363,
+    "east": 200,
+    "north": -303
+  },
+  {
+    "name": "Versova",
+    "kind": "railway=platform",
+    "metres": 368,
+    "east": 368,
+    "north": 12
+  },
+  {
+    "name": "Versova",
+    "kind": "railway=stop",
+    "metres": 370,
+    "east": 370,
+    "north": 19
+  },
+  {
+    "name": "Veda Talents LLP",
+    "kind": "tourism=artwork",
+    "metres": 370,
+    "east": -297,
+    "north": 220
+  },
+  {
+    "name": "Seven Bungalows",
+    "kind": "place=neighbourhood",
+    "metres": 371,
+    "east": 370,
+    "north": -33
+  },
+  {
+    "name": "Versova",
+    "kind": "railway=station",
+    "metres": 371,
+    "east": 370,
+    "north": 21
+  },
+  {
+    "name": "Versova",
+    "kind": "railway=stop",
+    "metres": 372,
+    "east": 371,
+    "north": 24
+  },
+  {
+    "name": "Versova",
+    "kind": "railway=platform",
+    "metres": 373,
+    "east": 372,
+    "north": 31
+  },
+  {
+    "name": "Rice Bowl",
+    "kind": "amenity=cafe",
+    "metres": 374,
+    "east": 374,
+    "north": 2
+  },
+  {
+    "name": "7 Hills Resto + Bar",
+    "kind": "amenity=restaurant",
+    "metres": 378,
+    "east": 378,
+    "north": 1
+  },
+  {
+    "name": "Pop Tate's",
+    "kind": "amenity=pub",
+    "metres": 382,
+    "east": 382,
+    "north": 3
+  },
+  {
+    "name": "Sriram Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 390,
+    "east": 347,
+    "north": -179
+  },
+  {
+    "name": "Aramnagar Part 1",
+    "kind": "place=neighbourhood",
+    "metres": 390,
+    "east": -329,
+    "north": 210
+  },
+  {
+    "name": "The Artists Village",
+    "kind": "amenity=cafe",
+    "metres": 392,
+    "east": -304,
+    "north": 247
+  },
+  {
+    "name": "Versova",
+    "kind": "railway=subway_entrance",
+    "metres": 394,
+    "east": 393,
+    "north": 32
+  },
+  {
+    "name": "Kinoo's Cottage",
+    "kind": "amenity=restaurant",
+    "metres": 400,
+    "east": -392,
+    "north": -78
+  },
+  {
+    "name": "Therapy",
+    "kind": "amenity=bar",
+    "metres": 402,
+    "east": 402,
+    "north": 0
+  },
+  {
+    "name": "Mohan Mediico",
+    "kind": "amenity=pharmacy",
+    "metres": 403,
+    "east": 377,
+    "north": -142
+  },
+  {
+    "name": "Appointment",
+    "kind": "amenity=restaurant",
+    "metres": 409,
+    "east": 409,
+    "north": -4
+  },
+  {
+    "name": "Kit Cat Cafe",
+    "kind": "amenity=cafe",
+    "metres": 412,
+    "east": -402,
+    "north": 90
+  },
+  {
+    "name": "Ink N Brew",
+    "kind": "amenity=cafe",
+    "metres": 415,
+    "east": -405,
+    "north": 92
+  },
+  {
+    "name": "Abhyaas Manch",
+    "kind": "amenity=studio",
+    "metres": 420,
+    "east": -321,
+    "north": 271
+  },
+  {
+    "name": "Rodeo",
+    "kind": "amenity=restaurant",
+    "metres": 420,
+    "east": -409,
+    "north": 96
+  },
+  {
+    "name": "Sufi Blackbox",
+    "kind": "amenity=theatre",
+    "metres": 428,
+    "east": -326,
+    "north": 278
+  },
+  {
+    "name": "Sorozai",
+    "kind": "amenity=restaurant",
+    "metres": 431,
+    "east": -416,
+    "north": 113
+  },
+  {
+    "name": "Nagori Tea Point",
+    "kind": "amenity=fast_food",
+    "metres": 434,
+    "east": -426,
+    "north": 82
+  },
+  {
+    "name": "Holy Cross Convent",
+    "kind": "amenity=school",
+    "metres": 435,
+    "east": -385,
+    "north": 203
+  },
+  {
+    "name": "Versova",
+    "kind": "railway=subway_entrance",
+    "metres": 436,
+    "east": 436,
+    "north": -14
+  },
+  {
+    "name": "Barista",
+    "kind": "amenity=cafe",
+    "metres": 436,
+    "east": -420,
+    "north": 117
+  },
+  {
+    "name": "Versova",
+    "kind": "railway=subway_entrance",
+    "metres": 437,
+    "east": 437,
+    "north": -10
+  },
+  {
+    "name": "Jumbo King",
+    "kind": "amenity=fast_food",
+    "metres": 445,
+    "east": 432,
+    "north": -107
+  },
+  {
+    "name": "Starbucks",
+    "kind": "amenity=cafe",
+    "metres": 448,
+    "east": 447,
+    "north": 30
+  },
+  {
+    "name": "Amritsari Tadka",
+    "kind": "amenity=restaurant",
+    "metres": 449,
+    "east": 435,
+    "north": -111
+  },
+  {
+    "name": "Versova",
+    "kind": "railway=subway_entrance",
+    "metres": 450,
+    "east": 450,
+    "north": 9
+  },
+  {
+    "name": "Lil Gamby Pizza Shop",
+    "kind": "amenity=fast_food",
+    "metres": 452,
+    "east": 451,
+    "north": 28
+  },
+  {
+    "name": "Peppr Pinch",
+    "kind": "amenity=fast_food",
+    "metres": 454,
+    "east": 451,
+    "north": -55
+  },
+  {
+    "name": "Purandare Hospital, Mumbai",
+    "kind": "amenity=hospital",
+    "metres": 455,
+    "east": 448,
+    "north": -79
+  },
+  {
+    "name": "Bombay Brioche",
+    "kind": "amenity=fast_food",
+    "metres": 456,
+    "east": 455,
+    "north": 28
+  },
+  {
+    "name": "Mukti Manch",
+    "kind": "amenity=theatre",
+    "metres": 456,
+    "east": -426,
+    "north": 163
+  },
+  {
+    "name": "Jumbo King",
+    "kind": "amenity=fast_food",
+    "metres": 458,
+    "east": 456,
+    "north": -38
+  },
+  {
+    "name": "Greater Bank",
+    "kind": "amenity=bank",
+    "metres": 478,
+    "east": 381,
+    "north": -288
+  },
+  {
+    "name": "Versova Beach",
+    "kind": "natural=beach",
+    "metres": 479,
+    "east": -479,
+    "north": -9
+  },
+  {
+    "name": "The Berliner Bar",
+    "kind": "amenity=restaurant",
+    "metres": 486,
+    "east": 486,
+    "north": 22
+  }
+]

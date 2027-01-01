@@ -1,0 +1,54 @@
+{
+  "osm": "node/6202244407",
+  "name": "Agrawal Medical Store",
+  "country": "IN",
+  "kind": "amenity=pharmacy",
+  "phone": "+917000886100",
+  "street": "644 Krishna bagh colony",
+  "city": "Indore",
+  "state": "Madhya Pradesh",
+  "postcode": "452001",
+  "lat": 22.7380649,
+  "lon": 75.8961713,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "09:30",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "23:00"
+      ]
+    ]
+  ]
+}

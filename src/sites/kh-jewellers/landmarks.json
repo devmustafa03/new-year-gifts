@@ -1,0 +1,331 @@
+[
+  {
+    "name": "Morbi",
+    "kind": "place=city",
+    "metres": 65,
+    "east": 54,
+    "north": 36
+  },
+  {
+    "name": "RAJKOT NAGRIK SAHKARI BANK",
+    "kind": "amenity=bank",
+    "metres": 176,
+    "east": -160,
+    "north": -74
+  },
+  {
+    "name": "Sadbhavna Hospital",
+    "kind": "amenity=hospital",
+    "metres": 259,
+    "east": -32,
+    "north": -257
+  },
+  {
+    "name": "Dr. Ketan Hindocha",
+    "kind": "amenity=hospital",
+    "metres": 281,
+    "east": -279,
+    "north": 36
+  },
+  {
+    "name": "Civil Hospital, Rajkot",
+    "kind": "amenity=hospital",
+    "metres": 297,
+    "east": -253,
+    "north": -156
+  },
+  {
+    "name": "General Hospital Blood Bank, Morbi",
+    "kind": "amenity=blood_bank",
+    "metres": 361,
+    "east": -300,
+    "north": -201
+  },
+  {
+    "name": "Mayaan Maternity Hospital",
+    "kind": "amenity=hospital",
+    "metres": 401,
+    "east": -398,
+    "north": -46
+  },
+  {
+    "name": "Shubham Hospital",
+    "kind": "amenity=hospital",
+    "metres": 446,
+    "east": -438,
+    "north": -84
+  },
+  {
+    "name": "Dr. Bheela Hospital",
+    "kind": "amenity=hospital",
+    "metres": 471,
+    "east": -437,
+    "north": -175
+  },
+  {
+    "name": "Dr. Pethapara Hospital",
+    "kind": "amenity=hospital",
+    "metres": 471,
+    "east": -468,
+    "north": -52
+  },
+  {
+    "name": "Manglam Hospital, Morbi",
+    "kind": "amenity=hospital",
+    "metres": 479,
+    "east": -442,
+    "north": -185
+  },
+  {
+    "name": "City police line &  A divison police station",
+    "kind": "amenity=police",
+    "metres": 490,
+    "east": 182,
+    "north": -455
+  },
+  {
+    "name": "Om Hospital",
+    "kind": "amenity=hospital",
+    "metres": 501,
+    "east": -459,
+    "north": -201
+  },
+  {
+    "name": "Radhe Krishna Hospital",
+    "kind": "amenity=hospital",
+    "metres": 504,
+    "east": -459,
+    "north": -207
+  },
+  {
+    "name": "Shyam Hospital",
+    "kind": "amenity=hospital",
+    "metres": 511,
+    "east": -397,
+    "north": -321
+  },
+  {
+    "name": "Maheshwari Child Care Hospital",
+    "kind": "amenity=hospital",
+    "metres": 517,
+    "east": -268,
+    "north": -442
+  },
+  {
+    "name": "Kagathara Surgical Hospital",
+    "kind": "amenity=hospital",
+    "metres": 518,
+    "east": -438,
+    "north": -276
+  },
+  {
+    "name": "Shivam Hospital",
+    "kind": "amenity=hospital",
+    "metres": 526,
+    "east": -431,
+    "north": -302
+  },
+  {
+    "name": "Aayush Multispeciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 530,
+    "east": -515,
+    "north": -124
+  },
+  {
+    "name": "Jivandeep Hospital, Rajkot",
+    "kind": "amenity=hospital",
+    "metres": 542,
+    "east": -541,
+    "north": 37
+  },
+  {
+    "name": "Nutan Studio",
+    "kind": "amenity=studio",
+    "metres": 542,
+    "east": -283,
+    "north": 462
+  },
+  {
+    "name": "Dr. Hemal Patel Orthopaedic Hospital",
+    "kind": "amenity=hospital",
+    "metres": 543,
+    "east": -539,
+    "north": 62
+  },
+  {
+    "name": "Madhav Hospital - Cardiac & Critical Care",
+    "kind": "amenity=hospital",
+    "metres": 544,
+    "east": -505,
+    "north": -203
+  },
+  {
+    "name": "Shubh Hospital & Heart Care",
+    "kind": "amenity=hospital",
+    "metres": 545,
+    "east": -541,
+    "north": 67
+  },
+  {
+    "name": "Om Orthopaedic Hospital",
+    "kind": "amenity=hospital",
+    "metres": 554,
+    "east": -461,
+    "north": -308
+  },
+  {
+    "name": "Drashti Hospital, Rajkot",
+    "kind": "amenity=hospital",
+    "metres": 561,
+    "east": -418,
+    "north": -374
+  },
+  {
+    "name": "Gokul Hospital",
+    "kind": "amenity=hospital",
+    "metres": 567,
+    "east": -465,
+    "north": -324
+  },
+  {
+    "name": "Parth Hospital, Morbi",
+    "kind": "amenity=hospital",
+    "metres": 575,
+    "east": -519,
+    "north": -247
+  },
+  {
+    "name": "Amrutam Hospital",
+    "kind": "amenity=hospital",
+    "metres": 575,
+    "east": -504,
+    "north": -277
+  },
+  {
+    "name": "Aashirvad Children's Hospital",
+    "kind": "amenity=hospital",
+    "metres": 591,
+    "east": -490,
+    "north": -330
+  },
+  {
+    "name": "Janani Gynec Hospital",
+    "kind": "amenity=hospital",
+    "metres": 660,
+    "east": -512,
+    "north": -417
+  },
+  {
+    "name": "Dr. R. G. Rupala Ortho Hospital - Morbi",
+    "kind": "amenity=hospital",
+    "metres": 661,
+    "east": -516,
+    "north": -413
+  },
+  {
+    "name": "Darbargadh No Tamrapatro",
+    "kind": "historic=castle",
+    "metres": 736,
+    "east": 734,
+    "north": 51
+  },
+  {
+    "name": "Sparsh Children's Hospital",
+    "kind": "amenity=hospital",
+    "metres": 797,
+    "east": -587,
+    "north": -539
+  },
+  {
+    "name": "Devshree Hospital",
+    "kind": "amenity=hospital",
+    "metres": 825,
+    "east": -572,
+    "north": -595
+  },
+  {
+    "name": "Morbi",
+    "kind": "railway=station",
+    "metres": 835,
+    "east": -287,
+    "north": 784
+  },
+  {
+    "name": "Naklank Hospital",
+    "kind": "amenity=hospital",
+    "metres": 844,
+    "east": -621,
+    "north": -571
+  },
+  {
+    "name": "Sagar Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 850,
+    "east": -581,
+    "north": -620
+  },
+  {
+    "name": "Killol Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 862,
+    "east": -656,
+    "north": -559
+  },
+  {
+    "name": "Anuj Hospital",
+    "kind": "amenity=hospital",
+    "metres": 873,
+    "east": -667,
+    "north": -563
+  },
+  {
+    "name": "Shiv Voluntary Blood Bank, Morbi",
+    "kind": "amenity=blood_bank",
+    "metres": 897,
+    "east": -675,
+    "north": -591
+  },
+  {
+    "name": "મહેશ હોટેલ",
+    "kind": "tourism=hotel",
+    "metres": 900,
+    "east": -645,
+    "north": -628
+  },
+  {
+    "name": "Sanjeevani Hospital",
+    "kind": "amenity=hospital",
+    "metres": 900,
+    "east": -663,
+    "north": -608
+  },
+  {
+    "name": "Zulta pul (Hanging Bridge)",
+    "kind": "bridge=yes",
+    "metres": 908,
+    "east": 902,
+    "north": 107
+  },
+  {
+    "name": "Mayur Bridge",
+    "kind": "bridge=yes",
+    "metres": 942,
+    "east": 680,
+    "north": 652
+  },
+  {
+    "name": "Machchhu",
+    "kind": "waterway=river",
+    "metres": 17595,
+    "east": 12080,
+    "north": -12793
+  },
+  {
+    "name": "Machchhu",
+    "kind": "waterway=river",
+    "metres": 18520,
+    "east": 13318,
+    "north": -12870
+  }
+]

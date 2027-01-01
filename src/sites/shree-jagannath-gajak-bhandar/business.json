@@ -1,0 +1,59 @@
+{
+  "osm": "node/4716648089",
+  "name": "Shree Jagannath gajak bhandar",
+  "country": "IN",
+  "kind": "shop=bakery",
+  "phone": "9636648699",
+  "street": "Ghee Walon Ka Rasta",
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "postcode": "302003",
+  "lat": 26.919787,
+  "lon": 75.826617,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ]
+  ]
+}

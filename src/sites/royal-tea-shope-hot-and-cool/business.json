@@ -1,0 +1,59 @@
+{
+  "osm": "node/13699083202",
+  "name": "Royal tea shope hot & cool",
+  "country": "IN",
+  "kind": "shop=tea",
+  "phone": "7560981895",
+  "street": "1444 Calicut-Malappuram-Palakkad Highway",
+  "city": "Kondotty",
+  "state": "Kerala",
+  "postcode": "673638",
+  "lat": 11.1450269,
+  "lon": 75.9659785,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ]
+  ]
+}

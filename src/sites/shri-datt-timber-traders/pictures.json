@@ -1,0 +1,29 @@
+{
+  "teak": {
+    "title": "Tectona grandis Blanco1.114",
+    "creator": "Francisco Manuel Blanco (O.S.A.)",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Tectona_grandis_Blanco1.114.jpg",
+    "width": 1417,
+    "height": 2107
+  },
+  "neem": {
+    "title": "Melia azadirachta Govindoo",
+    "creator": "Govindoo",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Melia_azadirachta_Govindoo.jpg",
+    "width": 1600,
+    "height": 2084
+  },
+  "babul": {
+    "title": "Babhul tree 01",
+    "creator": "ABHIJEET",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Babhul_tree_01.jpg",
+    "width": 1536,
+    "height": 2048
+  }
+}

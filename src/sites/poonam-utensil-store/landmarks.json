@@ -1,0 +1,303 @@
+[
+  {
+    "name": "S.S.T. Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 10,
+    "east": -1,
+    "north": 10
+  },
+  {
+    "name": "The Panjtara Restaurant & Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 33,
+    "east": -29,
+    "north": -15
+  },
+  {
+    "name": "Panjtara Palace",
+    "kind": "amenity=events_venue",
+    "metres": 43,
+    "east": -42,
+    "north": -10
+  },
+  {
+    "name": "Maa Narmada Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 44,
+    "east": -26,
+    "north": 35
+  },
+  {
+    "name": "Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 123,
+    "east": 1,
+    "north": -123
+  },
+  {
+    "name": "Shiv Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 201,
+    "east": -19,
+    "north": -200
+  },
+  {
+    "name": "Bank Colony",
+    "kind": "place=locality",
+    "metres": 207,
+    "east": -198,
+    "north": -60
+  },
+  {
+    "name": "Chandra Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 224,
+    "east": -3,
+    "north": -224
+  },
+  {
+    "name": "Purohit Shri Hari Suman Marriage Garden",
+    "kind": "amenity=events_venue",
+    "metres": 238,
+    "east": -181,
+    "north": 155
+  },
+  {
+    "name": "Hotel Subham",
+    "kind": "tourism=hotel",
+    "metres": 297,
+    "east": -3,
+    "north": -297
+  },
+  {
+    "name": "Police Station, Pipariya",
+    "kind": "amenity=police",
+    "metres": 308,
+    "east": -63,
+    "north": -301
+  },
+  {
+    "name": "Bharti Chat Bhandar",
+    "kind": "amenity=fast_food",
+    "metres": 311,
+    "east": -15,
+    "north": 311
+  },
+  {
+    "name": "Agarwal Nashta Bhandar",
+    "kind": "amenity=fast_food",
+    "metres": 312,
+    "east": -35,
+    "north": 310
+  },
+  {
+    "name": "Shobhapur Road",
+    "kind": "amenity=fast_food",
+    "metres": 315,
+    "east": -41,
+    "north": -312
+  },
+  {
+    "name": "Shivaji Maharaj",
+    "kind": "tourism=artwork",
+    "metres": 330,
+    "east": -27,
+    "north": 329
+  },
+  {
+    "name": "Asaram Bapu Ashram",
+    "kind": "amenity=Ashram",
+    "metres": 338,
+    "east": 13,
+    "north": -338
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 349,
+    "east": -32,
+    "north": 348
+  },
+  {
+    "name": "Cafe Namaste",
+    "kind": "amenity=cafe",
+    "metres": 350,
+    "east": -10,
+    "north": 350
+  },
+  {
+    "name": "Rajasthan Stone Shop",
+    "kind": "amenity=stone_shop",
+    "metres": 388,
+    "east": -15,
+    "north": -388
+  },
+  {
+    "name": "Anamika Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 432,
+    "east": -9,
+    "north": 432
+  },
+  {
+    "name": "Civil Court",
+    "kind": "amenity=courthouse",
+    "metres": 435,
+    "east": -196,
+    "north": 388
+  },
+  {
+    "name": "Mamta Coffee House",
+    "kind": "amenity=cafe",
+    "metres": 437,
+    "east": -10,
+    "north": 437
+  },
+  {
+    "name": "Guru Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 485,
+    "east": -34,
+    "north": 484
+  },
+  {
+    "name": "Lokesh Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 499,
+    "east": -33,
+    "north": 498
+  },
+  {
+    "name": "Siddhi Vinayak Marriage Garden.",
+    "kind": "amenity=events_venue",
+    "metres": 572,
+    "east": 43,
+    "north": -570
+  },
+  {
+    "name": "Machhwasa Nadi",
+    "kind": "waterway=river",
+    "metres": 598,
+    "east": 545,
+    "north": 245
+  },
+  {
+    "name": "Bright Career H.S. School",
+    "kind": "amenity=school",
+    "metres": 682,
+    "east": -389,
+    "north": 560
+  },
+  {
+    "name": "Madhya Pradesh Gramin Bank",
+    "kind": "amenity=bank",
+    "metres": 701,
+    "east": -40,
+    "north": 700
+  },
+  {
+    "name": "Raghuvanshi Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 705,
+    "east": -40,
+    "north": 704
+  },
+  {
+    "name": "The Shaan Fitness Club",
+    "kind": "leisure=fitness_centre",
+    "metres": 707,
+    "east": -40,
+    "north": 706
+  },
+  {
+    "name": "Raghav Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 730,
+    "east": -17,
+    "north": 730
+  },
+  {
+    "name": "Shree Hanuman Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 766,
+    "east": 414,
+    "north": -645
+  },
+  {
+    "name": "Adarsh Colony",
+    "kind": "place=locality",
+    "metres": 802,
+    "east": -243,
+    "north": 764
+  },
+  {
+    "name": "Shiv Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 836,
+    "east": -278,
+    "north": 788
+  },
+  {
+    "name": "Bees Kholi Railway Colony",
+    "kind": "place=locality",
+    "metres": 838,
+    "east": -321,
+    "north": 774
+  },
+  {
+    "name": "Government Primary School, Bijanwada",
+    "kind": "amenity=school",
+    "metres": 850,
+    "east": 451,
+    "north": -721
+  },
+  {
+    "name": "Ganesh Ji Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 862,
+    "east": -528,
+    "north": -681
+  },
+  {
+    "name": "Irani Shia Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 867,
+    "east": 140,
+    "north": 856
+  },
+  {
+    "name": "Shiv Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 879,
+    "east": -116,
+    "north": 871
+  },
+  {
+    "name": "PHC/CHC Government Hospital, Pipariya",
+    "kind": "amenity=hospital",
+    "metres": 894,
+    "east": -171,
+    "north": 877
+  },
+  {
+    "name": "Government Middle School, Bijanwada",
+    "kind": "amenity=school",
+    "metres": 896,
+    "east": 448,
+    "north": -776
+  },
+  {
+    "name": "Machhwasa Nadi",
+    "kind": "waterway=river",
+    "metres": 2150,
+    "east": 1518,
+    "north": -1523
+  },
+  {
+    "name": "Machhwasa Nadi",
+    "kind": "waterway=river",
+    "metres": 4719,
+    "east": -1483,
+    "north": 4480
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "osm": "node/9949603899",
+  "name": "Riddhi Siddhi Costumes",
+  "country": "IN",
+  "kind": "shop=rental",
+  "phone": "+91 95610 95527; +91 88068 25278",
+  "street": "shop no. 8 Sonigara Kesar road",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "postcode": "411057",
+  "lat": 18.5990936,
+  "lon": 73.7731099,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ]
+  ]
+}

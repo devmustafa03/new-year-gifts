@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Garden of dreams",
+    "kind": "amenity=cafe",
+    "metres": 36,
+    "east": 23,
+    "north": 28
+  },
+  {
+    "name": "Arambol",
+    "kind": "place=suburb",
+    "metres": 50,
+    "east": -49,
+    "north": 8
+  },
+  {
+    "name": "The best change",
+    "kind": "amenity=bureau_de_change",
+    "metres": 56,
+    "east": 54,
+    "north": -13
+  },
+  {
+    "name": "My Shack",
+    "kind": "amenity=cafe",
+    "metres": 67,
+    "east": 67,
+    "north": -3
+  },
+  {
+    "name": "Falafel Corner",
+    "kind": "amenity=fast_food",
+    "metres": 68,
+    "east": 57,
+    "north": -37
+  },
+  {
+    "name": "Mohan chai",
+    "kind": "amenity=cafe",
+    "metres": 69,
+    "east": -68,
+    "north": -13
+  },
+  {
+    "name": "ARGO Art Cafe",
+    "kind": "amenity=cafe",
+    "metres": 71,
+    "east": 71,
+    "north": 7
+  },
+  {
+    "name": "Manjunajh",
+    "kind": "amenity=cafe",
+    "metres": 74,
+    "east": -73,
+    "north": 9
+  },
+  {
+    "name": "El Paso",
+    "kind": "tourism=hotel",
+    "metres": 80,
+    "east": -61,
+    "north": -52
+  },
+  {
+    "name": "Kinara",
+    "kind": "amenity=cafe",
+    "metres": 84,
+    "east": -80,
+    "north": -27
+  },
+  {
+    "name": "Rustic Charm Restro Bar & Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 84,
+    "east": -81,
+    "north": 24
+  },
+  {
+    "name": "The Black Sheep",
+    "kind": "amenity=bar",
+    "metres": 85,
+    "east": -85,
+    "north": 5
+  },
+  {
+    "name": "ARGO ART CAFE",
+    "kind": "amenity=cafe",
+    "metres": 88,
+    "east": 87,
+    "north": 13
+  },
+  {
+    "name": "Corner Taxi Stand",
+    "kind": "amenity=taxi",
+    "metres": 90,
+    "east": -87,
+    "north": -22
+  },
+  {
+    "name": "Rendez-Vous",
+    "kind": "amenity=restaurant",
+    "metres": 100,
+    "east": -87,
+    "north": 49
+  },
+  {
+    "name": "Rooms and Huts",
+    "kind": "tourism=guest_house",
+    "metres": 106,
+    "east": 52,
+    "north": -92
+  },
+  {
+    "name": "Love you Arambol",
+    "kind": "amenity=cafe",
+    "metres": 107,
+    "east": 31,
+    "north": -102
+  },
+  {
+    "name": "Tender coconut",
+    "kind": "amenity=biergarten",
+    "metres": 119,
+    "east": -118,
+    "north": -14
+  },
+  {
+    "name": "Arambol plaza beach resort hotel",
+    "kind": "tourism=hotel",
+    "metres": 121,
+    "east": 120,
+    "north": -12
+  },
+  {
+    "name": "Jewish House",
+    "kind": "amenity=community_centre",
+    "metres": 124,
+    "east": -110,
+    "north": -57
+  },
+  {
+    "name": "Мечта",
+    "kind": "amenity=cafe",
+    "metres": 124,
+    "east": 30,
+    "north": -120
+  },
+  {
+    "name": "Bee's knees",
+    "kind": "amenity=restaurant",
+    "metres": 126,
+    "east": -88,
+    "north": 90
+  },
+  {
+    "name": "Taste and Coffee",
+    "kind": "amenity=cafe",
+    "metres": 126,
+    "east": -113,
+    "north": 55
+  },
+  {
+    "name": "Bahama Mama",
+    "kind": "amenity=restaurant",
+    "metres": 130,
+    "east": -85,
+    "north": -98
+  },
+  {
+    "name": "Taste & Coffee",
+    "kind": "amenity=cafe",
+    "metres": 132,
+    "east": -114,
+    "north": 67
+  },
+  {
+    "name": "Ave maria",
+    "kind": "tourism=hostel",
+    "metres": 162,
+    "east": -14,
+    "north": -161
+  },
+  {
+    "name": "Arcan Bar",
+    "kind": "amenity=restaurant",
+    "metres": 164,
+    "east": 14,
+    "north": -163
+  },
+  {
+    "name": "Organic vibes",
+    "kind": "amenity=restaurant",
+    "metres": 168,
+    "east": -129,
+    "north": 108
+  },
+  {
+    "name": "Maya Huts",
+    "kind": "tourism=guest_house",
+    "metres": 171,
+    "east": -6,
+    "north": -171
+  },
+  {
+    "name": "Maia's Garden Cafe",
+    "kind": "tourism=hostel",
+    "metres": 172,
+    "east": 13,
+    "north": -172
+  },
+  {
+    "name": "Kalchawada",
+    "kind": "place=neighbourhood",
+    "metres": 178,
+    "east": -105,
+    "north": 144
+  },
+  {
+    "name": "Samarth",
+    "kind": "amenity=cafe",
+    "metres": 180,
+    "east": -87,
+    "north": 158
+  },
+  {
+    "name": "Arambol 3br Beach Villa Ara with private pool",
+    "kind": "tourism=guest_house",
+    "metres": 186,
+    "east": -99,
+    "north": -157
+  },
+  {
+    "name": "Fellini",
+    "kind": "amenity=restaurant",
+    "metres": 193,
+    "east": -85,
+    "north": 173
+  },
+  {
+    "name": "Police Outpost Arambol",
+    "kind": "amenity=police",
+    "metres": 199,
+    "east": -184,
+    "north": 76
+  },
+  {
+    "name": "Dream’n’land",
+    "kind": "amenity=cafe",
+    "metres": 200,
+    "east": -119,
+    "north": 161
+  },
+  {
+    "name": "Vailankanni",
+    "kind": "tourism=guest_house",
+    "metres": 219,
+    "east": -94,
+    "north": -198
+  },
+  {
+    "name": "Madrid Home",
+    "kind": "tourism=apartment",
+    "metres": 221,
+    "east": -93,
+    "north": 200
+  },
+  {
+    "name": "Balu ashtanga yoga",
+    "kind": "leisure=fitness_centre",
+    "metres": 223,
+    "east": -135,
+    "north": 178
+  },
+  {
+    "name": "Sunny Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 229,
+    "east": -133,
+    "north": 187
+  },
+  {
+    "name": "Holiday Village",
+    "kind": "tourism=motel",
+    "metres": 230,
+    "east": -227,
+    "north": -36
+  },
+  {
+    "name": "Cocoloco Residency",
+    "kind": "tourism=guest_house",
+    "metres": 233,
+    "east": -205,
+    "north": 111
+  },
+  {
+    "name": "Awani Plant Based",
+    "kind": "amenity=cafe",
+    "metres": 234,
+    "east": 212,
+    "north": 100
+  },
+  {
+    "name": "Western Union",
+    "kind": "amenity=bank",
+    "metres": 235,
+    "east": -130,
+    "north": 196
+  },
+  {
+    "name": "Banyan",
+    "kind": "natural=tree",
+    "metres": 236,
+    "east": 236,
+    "north": 13
+  },
+  {
+    "name": "Namyo Hostel",
+    "kind": "tourism=hostel",
+    "metres": 244,
+    "east": -195,
+    "north": 147
+  },
+  {
+    "name": "La Gardin",
+    "kind": "amenity=restaurant",
+    "metres": 244,
+    "east": 43,
+    "north": -240
+  },
+  {
+    "name": "Zodiak resraurant",
+    "kind": "amenity=cafe",
+    "metres": 247,
+    "east": -172,
+    "north": 177
+  },
+  {
+    "name": "China Garden",
+    "kind": "amenity=restaurant",
+    "metres": 247,
+    "east": -138,
+    "north": 205
+  },
+  {
+    "name": "Omkar Wellness",
+    "kind": "amenity=cafe",
+    "metres": 264,
+    "east": -173,
+    "north": 200
+  },
+  {
+    "name": "Omkar Wellness Inn",
+    "kind": "tourism=guest_house",
+    "metres": 266,
+    "east": -169,
+    "north": 205
+  },
+  {
+    "name": "Lotus Sutra",
+    "kind": "tourism=hotel",
+    "metres": 272,
+    "east": -223,
+    "north": 156
+  },
+  {
+    "name": "Blue Diamond",
+    "kind": "amenity=cafe",
+    "metres": 277,
+    "east": -241,
+    "north": 136
+  },
+  {
+    "name": "Cookie walla",
+    "kind": "amenity=cafe",
+    "metres": 279,
+    "east": -132,
+    "north": 246
+  },
+  {
+    "name": "House Of Brothers",
+    "kind": "tourism=hotel",
+    "metres": 281,
+    "east": -147,
+    "north": 239
+  },
+  {
+    "name": "Jolly Park",
+    "kind": "amenity=restaurant",
+    "metres": 283,
+    "east": -283,
+    "north": 13
+  },
+  {
+    "name": "Paji's",
+    "kind": "amenity=restaurant",
+    "metres": 283,
+    "east": -277,
+    "north": -57
+  },
+  {
+    "name": "Zeitgeist",
+    "kind": "amenity=cafe",
+    "metres": 288,
+    "east": 43,
+    "north": -285
+  },
+  {
+    "name": "Coco Loco Beach Shack",
+    "kind": "amenity=restaurant",
+    "metres": 291,
+    "east": -289,
+    "north": -32
+  },
+  {
+    "name": "Sea Lounge Beach Shack",
+    "kind": "amenity=restaurant",
+    "metres": 293,
+    "east": -254,
+    "north": -146
+  },
+  {
+    "name": "Shanti",
+    "kind": "tourism=guest_house",
+    "metres": 300,
+    "east": -147,
+    "north": 262
+  },
+  {
+    "name": "Hanry coffee",
+    "kind": "amenity=restaurant",
+    "metres": 300,
+    "east": -171,
+    "north": 247
+  },
+  {
+    "name": "Soulmates hostel",
+    "kind": "tourism=hostel",
+    "metres": 300,
+    "east": -244,
+    "north": 175
+  },
+  {
+    "name": "Yo yo's Place",
+    "kind": "tourism=guest_house",
+    "metres": 302,
+    "east": -147,
+    "north": 264
+  },
+  {
+    "name": "The Sea Star Beach Shack",
+    "kind": "amenity=restaurant",
+    "metres": 304,
+    "east": -251,
+    "north": -171
+  },
+  {
+    "name": "Café Milega",
+    "kind": "amenity=cafe",
+    "metres": 316,
+    "east": -183,
+    "north": 258
+  },
+  {
+    "name": "Bodhi Greens Organic Vegan",
+    "kind": "amenity=restaurant",
+    "metres": 317,
+    "east": -198,
+    "north": 247
+  },
+  {
+    "name": "Fav",
+    "kind": "tourism=hotel",
+    "metres": 317,
+    "east": -83,
+    "north": 306
+  },
+  {
+    "name": "बोधि ग्रीनज़  - The Organic Vegan Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 318,
+    "east": -201,
+    "north": 247
+  },
+  {
+    "name": "Other-Wise",
+    "kind": "amenity=restaurant",
+    "metres": 326,
+    "east": -232,
+    "north": 229
+  },
+  {
+    "name": "Laughing Buddha",
+    "kind": "amenity=restaurant",
+    "metres": 330,
+    "east": -323,
+    "north": 70
+  },
+  {
+    "name": "7am Cafe",
+    "kind": "amenity=cafe",
+    "metres": 334,
+    "east": -214,
+    "north": 256
+  },
+  {
+    "name": "Carpe Diem",
+    "kind": "amenity=restaurant",
+    "metres": 335,
+    "east": -249,
+    "north": -224
+  },
+  {
+    "name": "Shanti Cafe",
+    "kind": "amenity=cafe",
+    "metres": 335,
+    "east": 47,
+    "north": -332
+  },
+  {
+    "name": "Patrems Pizzeria & Bakery",
+    "kind": "amenity=cafe",
+    "metres": 336,
+    "east": -205,
+    "north": 266
+  },
+  {
+    "name": "Off the Beaten Path",
+    "kind": "tourism=guest_house",
+    "metres": 340,
+    "east": -26,
+    "north": 339
+  },
+  {
+    "name": "Wa-blue",
+    "kind": "amenity=cafe",
+    "metres": 343,
+    "east": -206,
+    "north": 274
+  },
+  {
+    "name": "Buddha Village",
+    "kind": "amenity=restaurant",
+    "metres": 347,
+    "east": -333,
+    "north": 97
+  },
+  {
+    "name": "Sai Upasana Juice Center",
+    "kind": "amenity=cafe",
+    "metres": 349,
+    "east": -217,
+    "north": 273
+  },
+  {
+    "name": "Open heart cafe",
+    "kind": "amenity=cafe",
+    "metres": 350,
+    "east": -211,
+    "north": 279
+  },
+  {
+    "name": "Lucky Cafe",
+    "kind": "amenity=cafe",
+    "metres": 352,
+    "east": -219,
+    "north": 276
+  },
+  {
+    "name": "Lost Paradise Goa",
+    "kind": "tourism=hotel",
+    "metres": 354,
+    "east": -327,
+    "north": 136
+  },
+  {
+    "name": "GoodWin's Coffeeshop",
+    "kind": "amenity=cafe",
+    "metres": 357,
+    "east": 352,
+    "north": -59
+  },
+  {
+    "name": "Sree Narayan Dev Prasanna",
+    "kind": "amenity=place_of_worship",
+    "metres": 362,
+    "east": -247,
+    "north": 264
+  },
+  {
+    "name": "Om Sita Soulspace",
+    "kind": "amenity=restaurant",
+    "metres": 368,
+    "east": -356,
+    "north": 94
+  },
+  {
+    "name": "Seventh Sky Rooftop restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 373,
+    "east": -233,
+    "north": 291
+  },
+  {
+    "name": "Karma Corner",
+    "kind": "amenity=cafe",
+    "metres": 374,
+    "east": -351,
+    "north": 128
+  },
+  {
+    "name": "Pacha",
+    "kind": "amenity=cafe",
+    "metres": 376,
+    "east": -238,
+    "north": -291
+  },
+  {
+    "name": "Full Moon",
+    "kind": "amenity=restaurant",
+    "metres": 381,
+    "east": -215,
+    "north": -315
+  },
+  {
+    "name": "Shanti restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 381,
+    "east": -244,
+    "north": 293
+  }
+]

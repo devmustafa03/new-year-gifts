@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Jobanputra Hospital",
+    "kind": "amenity=hospital",
+    "metres": 59,
+    "east": -38,
+    "north": -45
+  },
+  {
+    "name": "Thacker Hospital",
+    "kind": "amenity=hospital",
+    "metres": 87,
+    "east": 87,
+    "north": 6
+  },
+  {
+    "name": "Ashirvad Hospital",
+    "kind": "amenity=hospital",
+    "metres": 115,
+    "east": 87,
+    "north": 75
+  },
+  {
+    "name": "Jeevandhara Hospital",
+    "kind": "amenity=hospital",
+    "metres": 134,
+    "east": -16,
+    "north": -133
+  },
+  {
+    "name": "Vyom Hospital",
+    "kind": "amenity=hospital",
+    "metres": 142,
+    "east": 140,
+    "north": -22
+  },
+  {
+    "name": "Navkar Eye Hospital and Laser Phaco Centre",
+    "kind": "amenity=hospital",
+    "metres": 147,
+    "east": 115,
+    "north": 91
+  },
+  {
+    "name": "Vijay Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 148,
+    "east": 147,
+    "north": -19
+  },
+  {
+    "name": "Mehta Hospital, Kachchh",
+    "kind": "amenity=hospital",
+    "metres": 163,
+    "east": 152,
+    "north": 58
+  },
+  {
+    "name": "Kutch District Police Headquarters",
+    "kind": "amenity=police",
+    "metres": 201,
+    "east": -201,
+    "north": -2
+  },
+  {
+    "name": "HDFC",
+    "kind": "amenity=bank",
+    "metres": 237,
+    "east": -191,
+    "north": -141
+  },
+  {
+    "name": "Jubili Ground",
+    "kind": "leisure=pitch",
+    "metres": 258,
+    "east": -122,
+    "north": -227
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 260,
+    "east": -222,
+    "north": -135
+  },
+  {
+    "name": "Ghanshyam Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 311,
+    "east": -111,
+    "north": 291
+  },
+  {
+    "name": "Poojan Children and Women Hospital",
+    "kind": "amenity=hospital",
+    "metres": 342,
+    "east": 317,
+    "north": -129
+  },
+  {
+    "name": "Mota Varnora",
+    "kind": "place=neighbourhood",
+    "metres": 346,
+    "east": 5,
+    "north": -346
+  },
+  {
+    "name": "Town Hall",
+    "kind": "amenity=townhall",
+    "metres": 354,
+    "east": -354,
+    "north": -18
+  },
+  {
+    "name": "Patel E.N.T. Hospital, Bhuj",
+    "kind": "amenity=hospital",
+    "metres": 373,
+    "east": 349,
+    "north": -131
+  },
+  {
+    "name": "Jivan Jyot Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 374,
+    "east": 345,
+    "north": -145
+  },
+  {
+    "name": "Bankers Colony",
+    "kind": "place=neighbourhood",
+    "metres": 376,
+    "east": -299,
+    "north": -228
+  },
+  {
+    "name": "Navachetan Eye Hospital and Laser Centre",
+    "kind": "amenity=hospital",
+    "metres": 387,
+    "east": 386,
+    "north": 20
+  },
+  {
+    "name": "Anjali Palace",
+    "kind": "tourism=hotel",
+    "metres": 389,
+    "east": 341,
+    "north": -188
+  },
+  {
+    "name": "Sudarshan Ayurveda and Panchakarma Chikitsalaya",
+    "kind": "amenity=hospital",
+    "metres": 399,
+    "east": 360,
+    "north": -172
+  },
+  {
+    "name": "Mandvi Road",
+    "kind": "bridge=yes",
+    "metres": 433,
+    "east": -427,
+    "north": -74
+  },
+  {
+    "name": "Mandvi Road",
+    "kind": "bridge=yes",
+    "metres": 434,
+    "east": -429,
+    "north": -67
+  },
+  {
+    "name": "V D High School Ground",
+    "kind": "amenity=school",
+    "metres": 435,
+    "east": 290,
+    "north": 324
+  },
+  {
+    "name": "Madhudrashti Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 439,
+    "east": 439,
+    "north": 15
+  },
+  {
+    "name": "Viable Hospital",
+    "kind": "amenity=hospital",
+    "metres": 439,
+    "east": 439,
+    "north": -8
+  },
+  {
+    "name": "Gantra Hospital",
+    "kind": "amenity=hospital",
+    "metres": 441,
+    "east": 399,
+    "north": -188
+  },
+  {
+    "name": "Bhadraka Hospital",
+    "kind": "amenity=hospital",
+    "metres": 450,
+    "east": 448,
+    "north": 45
+  },
+  {
+    "name": "Jiya Hospital",
+    "kind": "amenity=hospital",
+    "metres": 457,
+    "east": 394,
+    "north": -232
+  },
+  {
+    "name": "Gupta Hospital",
+    "kind": "amenity=hospital",
+    "metres": 466,
+    "east": 450,
+    "north": 121
+  },
+  {
+    "name": "Bhuj",
+    "kind": "place=city",
+    "metres": 469,
+    "east": -9,
+    "north": 469
+  },
+  {
+    "name": "Kutch Health Care",
+    "kind": "amenity=hospital",
+    "metres": 477,
+    "east": 477,
+    "north": 3
+  },
+  {
+    "name": "Nanavaty Hospital",
+    "kind": "amenity=hospital",
+    "metres": 501,
+    "east": 432,
+    "north": -253
+  },
+  {
+    "name": "Vatsalya Children's Hospital",
+    "kind": "amenity=hospital",
+    "metres": 502,
+    "east": 486,
+    "north": 125
+  },
+  {
+    "name": "Bhuj Bus Stand (private buses)",
+    "kind": "amenity=bus_station",
+    "metres": 509,
+    "east": 275,
+    "north": 428
+  },
+  {
+    "name": "New Life Children's Hospital",
+    "kind": "amenity=hospital",
+    "metres": 511,
+    "east": 375,
+    "north": -347
+  },
+  {
+    "name": "Indrabai Park",
+    "kind": "leisure=park",
+    "metres": 521,
+    "east": 413,
+    "north": 318
+  },
+  {
+    "name": "Shraddha(Ent) Hospital",
+    "kind": "amenity=hospital",
+    "metres": 524,
+    "east": 409,
+    "north": -328
+  },
+  {
+    "name": "Swaminarayan Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 529,
+    "east": -393,
+    "north": 354
+  },
+  {
+    "name": "Sedata-Madhapar(Mundra Road)",
+    "kind": "bridge=yes",
+    "metres": 529,
+    "east": -284,
+    "north": -446
+  },
+  {
+    "name": "Sedata-Madhapar(Mundra Road)",
+    "kind": "bridge=yes",
+    "metres": 531,
+    "east": -292,
+    "north": -443
+  },
+  {
+    "name": "Patel Eyecare and Laser Centre",
+    "kind": "amenity=hospital",
+    "metres": 536,
+    "east": 383,
+    "north": -375
+  },
+  {
+    "name": "Hari Om Residency",
+    "kind": "tourism=hotel",
+    "metres": 537,
+    "east": 12,
+    "north": 537
+  },
+  {
+    "name": "Yash Hospital",
+    "kind": "amenity=hospital",
+    "metres": 541,
+    "east": 496,
+    "north": 216
+  },
+  {
+    "name": "Gymkhana",
+    "kind": "leisure=pitch",
+    "metres": 555,
+    "east": 33,
+    "north": 554
+  },
+  {
+    "name": "Dr. Devendra Parmar's Hospital",
+    "kind": "amenity=hospital",
+    "metres": 573,
+    "east": 517,
+    "north": 246
+  },
+  {
+    "name": "Chiranjeev Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 586,
+    "east": 533,
+    "north": 243
+  },
+  {
+    "name": "Rathod Maternity Home",
+    "kind": "amenity=hospital",
+    "metres": 587,
+    "east": 423,
+    "north": -407
+  },
+  {
+    "name": "Rudani Hospital",
+    "kind": "amenity=hospital",
+    "metres": 592,
+    "east": 449,
+    "north": -386
+  },
+  {
+    "name": "Gymkhana",
+    "kind": "leisure=pitch",
+    "metres": 599,
+    "east": 58,
+    "north": 596
+  },
+  {
+    "name": "Gymkhana",
+    "kind": "leisure=pitch",
+    "metres": 600,
+    "east": 81,
+    "north": 595
+  },
+  {
+    "name": "Sakaria Hospital and Maternity Home",
+    "kind": "amenity=hospital",
+    "metres": 613,
+    "east": 470,
+    "north": -393
+  },
+  {
+    "name": "Yash Hospital & ICU",
+    "kind": "amenity=hospital",
+    "metres": 633,
+    "east": 490,
+    "north": -401
+  },
+  {
+    "name": "Alfred High School",
+    "kind": "amenity=school",
+    "metres": 634,
+    "east": -131,
+    "north": 620
+  },
+  {
+    "name": "Om Hospital, Kachchh",
+    "kind": "amenity=hospital",
+    "metres": 638,
+    "east": 512,
+    "north": -381
+  },
+  {
+    "name": "Lotus Colony",
+    "kind": "place=neighbourhood",
+    "metres": 645,
+    "east": 472,
+    "north": -440
+  },
+  {
+    "name": "Public Library",
+    "kind": "amenity=library",
+    "metres": 648,
+    "east": 246,
+    "north": 600
+  },
+  {
+    "name": "Girls Hostel",
+    "kind": "tourism=hostel",
+    "metres": 656,
+    "east": 172,
+    "north": 633
+  },
+  {
+    "name": "G.K. General Hospital Blood Bank, Bhuj",
+    "kind": "amenity=blood_bank",
+    "metres": 658,
+    "east": 604,
+    "north": -262
+  },
+  {
+    "name": "Kutch Museum",
+    "kind": "tourism=museum",
+    "metres": 669,
+    "east": -199,
+    "north": 639
+  },
+  {
+    "name": "Indirabai Girls School",
+    "kind": "amenity=school",
+    "metres": 671,
+    "east": 176,
+    "north": 648
+  },
+  {
+    "name": "Sanghi Dada-Dadi Park",
+    "kind": "leisure=park",
+    "metres": 685,
+    "east": -251,
+    "north": 637
+  },
+  {
+    "name": "V.R.P. Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 686,
+    "east": 121,
+    "north": 675
+  },
+  {
+    "name": "Divdhameshwar Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 689,
+    "east": -682,
+    "north": -98
+  },
+  {
+    "name": "Parmarth Anorectal Hospital",
+    "kind": "amenity=hospital",
+    "metres": 697,
+    "east": 617,
+    "north": 325
+  },
+  {
+    "name": "Velani Hospital",
+    "kind": "amenity=hospital",
+    "metres": 699,
+    "east": 456,
+    "north": 530
+  },
+  {
+    "name": "V.H. Patel Hospital",
+    "kind": "amenity=hospital",
+    "metres": 712,
+    "east": 608,
+    "north": 370
+  },
+  {
+    "name": "Dr. Akhani Hospital",
+    "kind": "amenity=hospital",
+    "metres": 712,
+    "east": 594,
+    "north": 392
+  },
+  {
+    "name": "Sagar Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 713,
+    "east": 68,
+    "north": 710
+  },
+  {
+    "name": "Green Rock",
+    "kind": "amenity=restaurant",
+    "metres": 715,
+    "east": 121,
+    "north": 705
+  },
+  {
+    "name": "Park View",
+    "kind": "tourism=hotel",
+    "metres": 716,
+    "east": 110,
+    "north": 708
+  },
+  {
+    "name": "Akshar Hospital",
+    "kind": "amenity=hospital",
+    "metres": 720,
+    "east": 266,
+    "north": -669
+  },
+  {
+    "name": "Park View Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 723,
+    "east": -70,
+    "north": 720
+  },
+  {
+    "name": "Pizza and Sandwich",
+    "kind": "amenity=fast_food",
+    "metres": 738,
+    "east": 97,
+    "north": 732
+  },
+  {
+    "name": "Umed Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 744,
+    "east": -742,
+    "north": 57
+  },
+  {
+    "name": "Shreeji Nursing Home and Orthopaedic Hospital",
+    "kind": "amenity=hospital",
+    "metres": 745,
+    "east": 565,
+    "north": -485
+  },
+  {
+    "name": "Colours Café",
+    "kind": "amenity=restaurant",
+    "metres": 750,
+    "east": 288,
+    "north": 693
+  },
+  {
+    "name": "Jalaram Society",
+    "kind": "place=neighbourhood",
+    "metres": 750,
+    "east": 714,
+    "north": 228
+  },
+  {
+    "name": "Towards Bus Station",
+    "kind": "bridge=yes",
+    "metres": 751,
+    "east": -405,
+    "north": 633
+  },
+  {
+    "name": "City Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 754,
+    "east": 642,
+    "north": -395
+  },
+  {
+    "name": "માધાપર (સિટી)",
+    "kind": "place=village",
+    "metres": 756,
+    "east": -186,
+    "north": -733
+  },
+  {
+    "name": "Towards Bus Station",
+    "kind": "bridge=yes",
+    "metres": 758,
+    "east": -399,
+    "north": 644
+  },
+  {
+    "name": "Deep Hospital and Medical Store",
+    "kind": "amenity=hospital",
+    "metres": 760,
+    "east": 615,
+    "north": -446
+  },
+  {
+    "name": "Gujarat Adani Institute of Medical Sciences",
+    "kind": "amenity=hospital",
+    "metres": 761,
+    "east": 697,
+    "north": -306
+  },
+  {
+    "name": "Morabia Hospital",
+    "kind": "amenity=hospital",
+    "metres": 766,
+    "east": 567,
+    "north": 515
+  },
+  {
+    "name": "Mohammed Pannah Mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 770,
+    "east": -90,
+    "north": 765
+  },
+  {
+    "name": "Divdameshwer Colony",
+    "kind": "place=neighbourhood",
+    "metres": 772,
+    "east": -651,
+    "north": -415
+  },
+  {
+    "name": "Hamisar Lake",
+    "kind": "natural=water",
+    "metres": 785,
+    "east": -710,
+    "north": 334
+  },
+  {
+    "name": "Dr.Ganatra Hospital",
+    "kind": "amenity=hospital",
+    "metres": 794,
+    "east": 128,
+    "north": 784
+  }
+]

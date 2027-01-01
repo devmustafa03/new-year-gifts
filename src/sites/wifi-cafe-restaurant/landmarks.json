@@ -1,0 +1,436 @@
+[
+  {
+    "name": "Wifi Cafe & Restaurant",
+    "kind": "amenity=cafe",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Alisha",
+    "kind": "place=suburb",
+    "metres": 252,
+    "east": 250,
+    "north": -35
+  },
+  {
+    "name": "Alisha Bus Stand",
+    "kind": "amenity=bus_station",
+    "metres": 339,
+    "east": 317,
+    "north": -121
+  },
+  {
+    "name": "Nabadom Park",
+    "kind": "leisure=park",
+    "metres": 447,
+    "east": -373,
+    "north": -247
+  },
+  {
+    "name": "National Highway 19",
+    "kind": "bridge=yes",
+    "metres": 491,
+    "east": 15,
+    "north": -491
+  },
+  {
+    "name": "National Highway 19",
+    "kind": "bridge=yes",
+    "metres": 731,
+    "east": -396,
+    "north": -614
+  },
+  {
+    "name": "Bardhaman",
+    "kind": "place=city",
+    "metres": 3586,
+    "east": -1312,
+    "north": 3337
+  },
+  {
+    "name": "St. Xavier's School,Burdwan",
+    "kind": "amenity=school",
+    "metres": 1042,
+    "east": -1033,
+    "north": -135
+  },
+  {
+    "name": "Bardhaman Clock Tower",
+    "kind": "amenity=clock",
+    "metres": 2573,
+    "east": -2023,
+    "north": 1590
+  },
+  {
+    "name": "Curzon Gate",
+    "kind": "historic=city_gate",
+    "metres": 2909,
+    "east": -1779,
+    "north": 2301
+  },
+  {
+    "name": "Christ Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 2958,
+    "east": -1784,
+    "north": 2359
+  },
+  {
+    "name": "Christ Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 2960,
+    "east": -1792,
+    "north": 2356
+  },
+  {
+    "name": "Sarbamangala Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 3528,
+    "east": -2855,
+    "north": 2073
+  },
+  {
+    "name": "Barddhaman Junction",
+    "kind": "railway=station",
+    "metres": 3695,
+    "east": -1545,
+    "north": 3357
+  },
+  {
+    "name": "Bardhaman",
+    "kind": "place=city",
+    "metres": 3736,
+    "east": -1715,
+    "north": 3319
+  },
+  {
+    "name": "Gangpur",
+    "kind": "place=town",
+    "metres": 3877,
+    "east": 3876,
+    "north": 90
+  },
+  {
+    "name": "Gangpur",
+    "kind": "railway=station",
+    "metres": 4276,
+    "east": 4254,
+    "north": 430
+  },
+  {
+    "name": "Ramnabagan WLS",
+    "kind": "natural=wood",
+    "metres": 5070,
+    "east": -3477,
+    "north": 3690
+  },
+  {
+    "name": "Goda",
+    "kind": "place=suburb",
+    "metres": 6203,
+    "east": -4670,
+    "north": 4082
+  },
+  {
+    "name": "Kamnara",
+    "kind": "railway=station",
+    "metres": 8134,
+    "east": -697,
+    "north": 8104
+  },
+  {
+    "name": "Saktigarh",
+    "kind": "railway=station",
+    "metres": 8703,
+    "east": 8587,
+    "north": -1416
+  },
+  {
+    "name": "Khetia",
+    "kind": "railway=station",
+    "metres": 10456,
+    "east": 13,
+    "north": 10456
+  },
+  {
+    "name": "Talit",
+    "kind": "railway=station",
+    "metres": 10618,
+    "east": -6754,
+    "north": 8193
+  },
+  {
+    "name": "Karjana",
+    "kind": "railway=station",
+    "metres": 12309,
+    "east": 437,
+    "north": 12301
+  },
+  {
+    "name": "Palsit",
+    "kind": "railway=station",
+    "metres": 12369,
+    "east": 12092,
+    "north": -2603
+  },
+  {
+    "name": "Palla Road Station",
+    "kind": "railway=station",
+    "metres": 13511,
+    "east": 12729,
+    "north": -4529
+  },
+  {
+    "name": "Karjanagram",
+    "kind": "railway=station",
+    "metres": 13921,
+    "east": 750,
+    "north": 13901
+  },
+  {
+    "name": "Seharabazar",
+    "kind": "railway=station",
+    "metres": 14744,
+    "east": -8235,
+    "north": -12230
+  },
+  {
+    "name": "Gopinathpur",
+    "kind": "railway=station",
+    "metres": 15156,
+    "east": -3815,
+    "north": -14668
+  },
+  {
+    "name": "Mathnashipur",
+    "kind": "railway=station",
+    "metres": 15467,
+    "east": 8179,
+    "north": -13127
+  },
+  {
+    "name": "Shyamsundar",
+    "kind": "railway=station",
+    "metres": 15600,
+    "east": -2485,
+    "north": -15401
+  },
+  {
+    "name": "Chanchai",
+    "kind": "railway=station",
+    "metres": 15979,
+    "east": 14437,
+    "north": -6849
+  },
+  {
+    "name": "Khana Junction",
+    "kind": "railway=station",
+    "metres": 16348,
+    "east": -11803,
+    "north": 11311
+  },
+  {
+    "name": "Rasulpur",
+    "kind": "railway=station",
+    "metres": 16351,
+    "east": 15950,
+    "north": -3597
+  },
+  {
+    "name": "Rainagar",
+    "kind": "railway=station",
+    "metres": 16839,
+    "east": 130,
+    "north": -16838
+  },
+  {
+    "name": "Guir Saranga",
+    "kind": "railway=station",
+    "metres": 17014,
+    "east": -13461,
+    "north": -10405
+  },
+  {
+    "name": "Masagram Junction",
+    "kind": "railway=station",
+    "metres": 18687,
+    "east": 16136,
+    "north": -9426
+  },
+  {
+    "name": "Bovaichandi",
+    "kind": "railway=station",
+    "metres": 18937,
+    "east": -16198,
+    "north": -9810
+  },
+  {
+    "name": "Nimo",
+    "kind": "railway=station",
+    "metres": 19279,
+    "east": 18783,
+    "north": -4344
+  },
+  {
+    "name": "Ishan Chandi Halt",
+    "kind": "railway=station",
+    "metres": 19632,
+    "east": -14933,
+    "north": 12745
+  },
+  {
+    "name": "Jhapater Dhal",
+    "kind": "railway=station",
+    "metres": 20229,
+    "east": -13749,
+    "north": 14838
+  },
+  {
+    "name": "Bhatar",
+    "kind": "railway=station",
+    "metres": 21222,
+    "east": 4105,
+    "north": 20821
+  },
+  {
+    "name": "Nabagram",
+    "kind": "railway=station",
+    "metres": 21372,
+    "east": 17658,
+    "north": -12040
+  },
+  {
+    "name": "Memari",
+    "kind": "place=town",
+    "metres": 22155,
+    "east": 21656,
+    "north": -4678
+  },
+  {
+    "name": "Memari",
+    "kind": "railway=station",
+    "metres": 22217,
+    "east": 21590,
+    "north": -5240
+  },
+  {
+    "name": "Sahaspur Road",
+    "kind": "railway=station",
+    "metres": 23476,
+    "east": -21374,
+    "north": -9710
+  },
+  {
+    "name": "Banpas",
+    "kind": "railway=station",
+    "metres": 24783,
+    "east": -14054,
+    "north": 20413
+  },
+  {
+    "name": "Shankrul",
+    "kind": "railway=station",
+    "metres": 25091,
+    "east": -23551,
+    "north": -8654
+  },
+  {
+    "name": "Jaugram",
+    "kind": "railway=station",
+    "metres": 25344,
+    "east": 19962,
+    "north": -15616
+  },
+  {
+    "name": "Bagila",
+    "kind": "railway=station",
+    "metres": 25592,
+    "east": 24662,
+    "north": -6838
+  },
+  {
+    "name": "Galsi",
+    "kind": "railway=station",
+    "metres": 25931,
+    "east": -20826,
+    "north": 15450
+  },
+  {
+    "name": "Indas",
+    "kind": "railway=station",
+    "metres": 26526,
+    "east": -25602,
+    "north": -6942
+  },
+  {
+    "name": "Jhapandanga",
+    "kind": "railway=station",
+    "metres": 27314,
+    "east": 21092,
+    "north": -17354
+  },
+  {
+    "name": "Balgona",
+    "kind": "railway=station",
+    "metres": 27361,
+    "east": 6697,
+    "north": 26529
+  },
+  {
+    "name": "Indas",
+    "kind": "place=village",
+    "metres": 27679,
+    "east": -26436,
+    "north": -8200
+  },
+  {
+    "name": "Noadar Dhal",
+    "kind": "railway=station",
+    "metres": 29069,
+    "east": -14509,
+    "north": 25189
+  },
+  {
+    "name": "Kumrul",
+    "kind": "railway=station",
+    "metres": 29080,
+    "east": -28749,
+    "north": -4375
+  },
+  {
+    "name": "Debipur",
+    "kind": "railway=station",
+    "metres": 29134,
+    "east": 27871,
+    "north": -8484
+  },
+  {
+    "name": "Sali River",
+    "kind": "waterway=river",
+    "metres": 31286,
+    "east": -31186,
+    "north": 2504
+  },
+  {
+    "name": "Mundeswari",
+    "kind": "waterway=river",
+    "metres": 46516,
+    "east": 2121,
+    "north": -46468
+  },
+  {
+    "name": "Dwarakeshwar",
+    "kind": "waterway=river",
+    "metres": 72323,
+    "east": -67147,
+    "north": -26867
+  },
+  {
+    "name": "Damodar",
+    "kind": "waterway=river",
+    "metres": 153250,
+    "east": -152214,
+    "north": -17791
+  }
+]

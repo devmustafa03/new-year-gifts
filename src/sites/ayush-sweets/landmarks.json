@@ -1,0 +1,163 @@
+[
+  {
+    "name": "Ayush Sweets",
+    "kind": "amenity=fast_food",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Central Park",
+    "kind": "leisure=park",
+    "metres": 32,
+    "east": -28,
+    "north": -16
+  },
+  {
+    "name": "The box 1449",
+    "kind": "amenity=restaurant",
+    "metres": 53,
+    "east": -33,
+    "north": -42
+  },
+  {
+    "name": "Prepaid taxi (1st floor)",
+    "kind": "amenity=bus_station",
+    "metres": 77,
+    "east": 77,
+    "north": 3
+  },
+  {
+    "name": "Legion Of Love Dance Studio",
+    "kind": "leisure=dance",
+    "metres": 88,
+    "east": 85,
+    "north": 21
+  },
+  {
+    "name": "SNT Bus Station (ground floor)",
+    "kind": "amenity=bus_station",
+    "metres": 100,
+    "east": 100,
+    "north": 5
+  },
+  {
+    "name": "Crumbs N Whips Café/Bistro",
+    "kind": "amenity=cafe",
+    "metres": 110,
+    "east": -79,
+    "north": 77
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 122,
+    "east": -94,
+    "north": -77
+  },
+  {
+    "name": "Organic Vegetable market",
+    "kind": "amenity=marketplace",
+    "metres": 130,
+    "east": 130,
+    "north": 8
+  },
+  {
+    "name": "Namchi Post Office",
+    "kind": "amenity=post_office",
+    "metres": 133,
+    "east": -105,
+    "north": -82
+  },
+  {
+    "name": "Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 136,
+    "east": -110,
+    "north": -80
+  },
+  {
+    "name": "Samriddhi Driving School Namchi",
+    "kind": "amenity=driving_school",
+    "metres": 143,
+    "east": -48,
+    "north": -135
+  },
+  {
+    "name": "Lodge",
+    "kind": "tourism=guest_house",
+    "metres": 148,
+    "east": -18,
+    "north": -147
+  },
+  {
+    "name": "Government General Hospital Blood Bank - Namchi",
+    "kind": "amenity=hospital",
+    "metres": 175,
+    "east": -165,
+    "north": -58
+  },
+  {
+    "name": "NAMCHI SMART CITY LIMITED",
+    "kind": "amenity=townhall",
+    "metres": 214,
+    "east": 201,
+    "north": 73
+  },
+  {
+    "name": "Tourist information center",
+    "kind": "tourism=information",
+    "metres": 227,
+    "east": -226,
+    "north": -20
+  },
+  {
+    "name": "Namchi",
+    "kind": "place=town",
+    "metres": 292,
+    "east": 292,
+    "north": 11
+  },
+  {
+    "name": "Kisan Market",
+    "kind": "amenity=marketplace",
+    "metres": 314,
+    "east": -256,
+    "north": -182
+  },
+  {
+    "name": "Small shrine",
+    "kind": "amenity=place_of_worship",
+    "metres": 395,
+    "east": -387,
+    "north": 81
+  },
+  {
+    "name": "Viewpoint Kachenjangua",
+    "kind": "tourism=viewpoint",
+    "metres": 438,
+    "east": -434,
+    "north": 62
+  },
+  {
+    "name": "Walking trail down steps to the road",
+    "kind": "tourism=information",
+    "metres": 466,
+    "east": 443,
+    "north": -144
+  },
+  {
+    "name": "Serdup Choling Monastery",
+    "kind": "amenity=monastery",
+    "metres": 910,
+    "east": -756,
+    "north": -507
+  },
+  {
+    "name": "Namchi Public School",
+    "kind": "amenity=school",
+    "metres": 937,
+    "east": 777,
+    "north": 523
+  }
+]

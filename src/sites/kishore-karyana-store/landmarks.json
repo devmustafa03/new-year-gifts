@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Chahal General Hospital",
+    "kind": "amenity=hospital",
+    "metres": 477,
+    "east": -477,
+    "north": 10
+  },
+  {
+    "name": "Bahadarke",
+    "kind": "place=village",
+    "metres": 621,
+    "east": 613,
+    "north": 99
+  },
+  {
+    "name": "Bahadarke",
+    "kind": "place=village",
+    "metres": 621,
+    "east": 613,
+    "north": 99
+  },
+  {
+    "name": "Kadian",
+    "kind": "place=village",
+    "metres": 2271,
+    "east": -1795,
+    "north": 1391
+  },
+  {
+    "name": "Ladian Kalan",
+    "kind": "place=village",
+    "metres": 4114,
+    "east": -4055,
+    "north": -695
+  },
+  {
+    "name": "Ladhowal",
+    "kind": "railway=station",
+    "metres": 4483,
+    "east": -3957,
+    "north": 2107
+  },
+  {
+    "name": "Dheri",
+    "kind": "place=village",
+    "metres": 5103,
+    "east": 4735,
+    "north": 1902
+  },
+  {
+    "name": "Ludhiana Junction",
+    "kind": "railway=station",
+    "metres": 5295,
+    "east": 1079,
+    "north": -5184
+  },
+  {
+    "name": "Balloke",
+    "kind": "place=village",
+    "metres": 5355,
+    "east": -4495,
+    "north": -2911
+  },
+  {
+    "name": "Ludhiana",
+    "kind": "place=city",
+    "metres": 5692,
+    "east": 1291,
+    "north": -5544
+  },
+  {
+    "name": "Christian Medical College and Hospital",
+    "kind": "amenity=hospital",
+    "metres": 5879,
+    "east": 2370,
+    "north": -5380
+  },
+  {
+    "name": "Gujranwala Guru Nanak Khalsa College",
+    "kind": "amenity=college",
+    "metres": 5897,
+    "east": -297,
+    "north": -5890
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 5949,
+    "east": 2153,
+    "north": -5546
+  },
+  {
+    "name": "Chuharwal",
+    "kind": "place=village",
+    "metres": 7150,
+    "east": 5382,
+    "north": 4707
+  },
+  {
+    "name": "Punjab Agricultural University",
+    "kind": "amenity=university",
+    "metres": 7186,
+    "east": -3807,
+    "north": -6095
+  },
+  {
+    "name": "Model Gram",
+    "kind": "railway=station",
+    "metres": 7458,
+    "east": -158,
+    "north": -7456
+  },
+  {
+    "name": "Phillaur Junction",
+    "kind": "railway=station",
+    "metres": 8147,
+    "east": -4962,
+    "north": 6462
+  },
+  {
+    "name": "Garha",
+    "kind": "place=village",
+    "metres": 8189,
+    "east": -3904,
+    "north": 7198
+  },
+  {
+    "name": "Phillaur",
+    "kind": "place=town",
+    "metres": 8401,
+    "east": -5171,
+    "north": 6621
+  },
+  {
+    "name": "Dhoula",
+    "kind": "place=village",
+    "metres": 8764,
+    "east": 8573,
+    "north": -1820
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 9096,
+    "east": 1997,
+    "north": -8874
+  },
+  {
+    "name": "Bhamian Khurd",
+    "kind": "place=village",
+    "metres": 9736,
+    "east": 8237,
+    "north": -5191
+  },
+  {
+    "name": "Phullanwal",
+    "kind": "place=village",
+    "metres": 10426,
+    "east": -1717,
+    "north": -10284
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 10760,
+    "east": 2650,
+    "north": -10429
+  },
+  {
+    "name": "Guru Nanak Dev Engineering College",
+    "kind": "amenity=college",
+    "metres": 11250,
+    "east": 2291,
+    "north": -11014
+  },
+  {
+    "name": "Dhandarikalan",
+    "kind": "railway=station",
+    "metres": 11611,
+    "east": 6814,
+    "north": -9401
+  },
+  {
+    "name": "Dad",
+    "kind": "place=village",
+    "metres": 11705,
+    "east": -3698,
+    "north": -11105
+  },
+  {
+    "name": "Birmi",
+    "kind": "place=village",
+    "metres": 11878,
+    "east": -10903,
+    "north": -4714
+  },
+  {
+    "name": "Gill",
+    "kind": "place=town",
+    "metres": 12739,
+    "east": 2363,
+    "north": -12518
+  },
+  {
+    "name": "Basaimi",
+    "kind": "place=village",
+    "metres": 12739,
+    "east": -11955,
+    "north": -4400
+  },
+  {
+    "name": "Manakwal",
+    "kind": "place=village",
+    "metres": 12894,
+    "east": 764,
+    "north": -12871
+  },
+  {
+    "name": "Badowal",
+    "kind": "railway=station",
+    "metres": 13143,
+    "east": -8054,
+    "north": -10386
+  },
+  {
+    "name": "Gill",
+    "kind": "railway=station",
+    "metres": 13159,
+    "east": 1040,
+    "north": -13118
+  },
+  {
+    "name": "Thakarwal",
+    "kind": "place=village",
+    "metres": 13191,
+    "east": -3226,
+    "north": -12790
+  },
+  {
+    "name": "Bulara",
+    "kind": "place=village",
+    "metres": 13208,
+    "east": 2923,
+    "north": -12881
+  },
+  {
+    "name": "Bhukhri Kalan",
+    "kind": "place=village",
+    "metres": 13621,
+    "east": 13083,
+    "north": -3791
+  },
+  {
+    "name": "Bholapur",
+    "kind": "place=village",
+    "metres": 13699,
+    "east": 11522,
+    "north": -7409
+  },
+  {
+    "name": "Bhukhri Khurd",
+    "kind": "place=village",
+    "metres": 14042,
+    "east": 13614,
+    "north": -3442
+  },
+  {
+    "name": "Dhandra",
+    "kind": "place=village",
+    "metres": 14146,
+    "east": -850,
+    "north": -14120
+  },
+  {
+    "name": "Lalton Kalan",
+    "kind": "place=village",
+    "metres": 14174,
+    "east": -5780,
+    "north": -12942
+  },
+  {
+    "name": "Bhattian",
+    "kind": "railway=station",
+    "metres": 14449,
+    "east": -5619,
+    "north": 13312
+  },
+  {
+    "name": "Jaspal Bangar",
+    "kind": "place=village",
+    "metres": 14761,
+    "east": 6374,
+    "north": -13314
+  },
+  {
+    "name": "Sangowal",
+    "kind": "place=village",
+    "metres": 15350,
+    "east": 4987,
+    "north": -14517
+  },
+  {
+    "name": "Kheri",
+    "kind": "place=village",
+    "metres": 15392,
+    "east": -2478,
+    "north": -15191
+  },
+  {
+    "name": "Partabpura",
+    "kind": "railway=station",
+    "metres": 15605,
+    "east": -11653,
+    "north": 10379
+  },
+  {
+    "name": "Dhanansu",
+    "kind": "place=village",
+    "metres": 15624,
+    "east": 15283,
+    "north": -3246
+  },
+  {
+    "name": "Jhameri",
+    "kind": "place=village",
+    "metres": 15650,
+    "east": -2720,
+    "north": -15412
+  },
+  {
+    "name": "ਮੋਰੋਂ",
+    "kind": "place=village",
+    "metres": 15901,
+    "east": 7505,
+    "north": 14019
+  },
+  {
+    "name": "Bankar",
+    "kind": "place=village",
+    "metres": 16388,
+    "east": 16341,
+    "north": -1235
+  },
+  {
+    "name": "Pamal",
+    "kind": "place=village",
+    "metres": 16463,
+    "east": -9455,
+    "north": -13477
+  },
+  {
+    "name": "Bakhlaur",
+    "kind": "place=village",
+    "metres": 16830,
+    "east": 10712,
+    "north": 12981
+  },
+  {
+    "name": "Turan",
+    "kind": "place=village",
+    "metres": 17204,
+    "east": 5391,
+    "north": 16337
+  },
+  {
+    "name": "Pamali",
+    "kind": "place=village",
+    "metres": 17234,
+    "east": -8745,
+    "north": -14850
+  },
+  {
+    "name": "Bhanohad Punjab",
+    "kind": "railway=station",
+    "metres": 17382,
+    "east": -12548,
+    "north": -12028
+  },
+  {
+    "name": "Harnampura",
+    "kind": "place=village",
+    "metres": 17415,
+    "east": 7957,
+    "north": -15491
+  },
+  {
+    "name": "Jassowal",
+    "kind": "railway=station",
+    "metres": 17674,
+    "east": -570,
+    "north": -17665
+  },
+  {
+    "name": "Alamgir",
+    "kind": "place=village",
+    "metres": 17678,
+    "east": 1928,
+    "north": -17573
+  },
+  {
+    "name": "Changan",
+    "kind": "place=village",
+    "metres": 17841,
+    "east": -16459,
+    "north": -6885
+  },
+  {
+    "name": "Dakha",
+    "kind": "place=village",
+    "metres": 17985,
+    "east": -14116,
+    "north": -11145
+  },
+  {
+    "name": "Dangora",
+    "kind": "place=village",
+    "metres": 18014,
+    "east": 4928,
+    "north": -17327
+  },
+  {
+    "name": "Mansuran",
+    "kind": "place=village",
+    "metres": 18582,
+    "east": -7631,
+    "north": -16943
+  },
+  {
+    "name": "Khanpur",
+    "kind": "place=village",
+    "metres": 18803,
+    "east": 6241,
+    "north": -17737
+  },
+  {
+    "name": "Goraya",
+    "kind": "place=town",
+    "metres": 18905,
+    "east": -5668,
+    "north": 18035
+  },
+  {
+    "name": "Chak Kalan",
+    "kind": "place=village",
+    "metres": 18966,
+    "east": -17742,
+    "north": -6702
+  },
+  {
+    "name": "Sanehwal",
+    "kind": "railway=station",
+    "metres": 19028,
+    "east": 13458,
+    "north": -13451
+  },
+  {
+    "name": "Sahnewal",
+    "kind": "place=town",
+    "metres": 19166,
+    "east": 13892,
+    "north": -13204
+  },
+  {
+    "name": "Kailpur",
+    "kind": "place=village",
+    "metres": 19386,
+    "east": -16460,
+    "north": -10241
+  },
+  {
+    "name": "Kaind",
+    "kind": "place=village",
+    "metres": 19457,
+    "east": 2068,
+    "north": -19347
+  },
+  {
+    "name": "Rurka",
+    "kind": "place=village",
+    "metres": 19619,
+    "east": -12621,
+    "north": -15020
+  },
+  {
+    "name": "Baraich",
+    "kind": "place=village",
+    "metres": 19710,
+    "east": -16911,
+    "north": -10125
+  },
+  {
+    "name": "Goraya",
+    "kind": "railway=station",
+    "metres": 19996,
+    "east": -6100,
+    "north": 19043
+  },
+  {
+    "name": "Bilga",
+    "kind": "railway=station",
+    "metres": 20235,
+    "east": -16934,
+    "north": 11077
+  },
+  {
+    "name": "Mullanpur Dakha",
+    "kind": "place=town",
+    "metres": 20377,
+    "east": -15827,
+    "north": -12835
+  },
+  {
+    "name": "Jangpur",
+    "kind": "place=village",
+    "metres": 20573,
+    "east": -14929,
+    "north": -14155
+  },
+  {
+    "name": "Mullanpur",
+    "kind": "place=village",
+    "metres": 20699,
+    "east": -17078,
+    "north": -11695
+  },
+  {
+    "name": "Assi Kalan",
+    "kind": "place=village",
+    "metres": 21113,
+    "east": -3624,
+    "north": -20800
+  },
+  {
+    "name": "Mullanpur",
+    "kind": "railway=station",
+    "metres": 21335,
+    "east": -16530,
+    "north": -13488
+  },
+  {
+    "name": "Khanjarwal",
+    "kind": "place=village",
+    "metres": 21671,
+    "east": -19801,
+    "north": -8806
+  },
+  {
+    "name": "Narangwal Khurd",
+    "kind": "place=village",
+    "metres": 21901,
+    "east": -4915,
+    "north": -21342
+  },
+  {
+    "name": "Kila Raipur",
+    "kind": "place=village",
+    "metres": 21923,
+    "east": -1452,
+    "north": -21875
+  },
+  {
+    "name": "Ajnod",
+    "kind": "place=village",
+    "metres": 22094,
+    "east": 12952,
+    "north": -17900
+  },
+  {
+    "name": "Shankar",
+    "kind": "place=village",
+    "metres": 22139,
+    "east": 4339,
+    "north": -21710
+  },
+  {
+    "name": "Kila Raipur",
+    "kind": "railway=station",
+    "metres": 22287,
+    "east": -1084,
+    "north": -22261
+  },
+  {
+    "name": "Mohi",
+    "kind": "place=village",
+    "metres": 22370,
+    "east": -14158,
+    "north": -17319
+  },
+  {
+    "name": "Ballowal",
+    "kind": "place=village",
+    "metres": 22746,
+    "east": -8617,
+    "north": -21051
+  },
+  {
+    "name": "Bhutta",
+    "kind": "place=village",
+    "metres": 22830,
+    "east": 7357,
+    "north": -21612
+  },
+  {
+    "name": "Dhaipai",
+    "kind": "place=village",
+    "metres": 22837,
+    "east": -10838,
+    "north": -20101
+  },
+  {
+    "name": "Chaminda",
+    "kind": "place=village",
+    "metres": 23413,
+    "east": -9330,
+    "north": -21474
+  },
+  {
+    "name": "Mandiani",
+    "kind": "place=village",
+    "metres": 23439,
+    "east": -19537,
+    "north": -12950
+  },
+  {
+    "name": "Pandori",
+    "kind": "place=village",
+    "metres": 23778,
+    "east": -18884,
+    "north": -14450
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "osm": "node/11115767425",
+  "name": "New Cycle Zone",
+  "country": "IN",
+  "kind": "shop=bicycle",
+  "phone": "9687949942",
+  "street": "Milkat No. 8/7/B/12 Patel Estate, Opp. K. V. Patel Karkhana, Bus-Station Road",
+  "city": "Sidhpur",
+  "state": "Gujarat",
+  "postcode": "384151",
+  "lat": 23.9229867,
+  "lon": 72.3632197,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ]
+  ]
+}

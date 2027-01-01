@@ -1,0 +1,38 @@
+{
+  "chart": {
+    "title": "Admiralty Chart No 780 Vassava, with Views, Published 1780",
+    "creator": "United Kingdom Hydrographic Office",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_780_Vassava,_with_Views,_Published_1780.jpg",
+    "width": 1600,
+    "height": 2075
+  },
+  "kokum": {
+    "title": "Garcinia indica - fruits and leaves",
+    "creator": "Subray Hegde",
+    "licence": "CC BY 1.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Garcinia_indica_-_fruits_and_leaves.jpg",
+    "width": 1600,
+    "height": 1198
+  },
+  "mackerel": {
+    "title": "Rastrelliger kanagurta Landaagiraavaru",
+    "creator": "Ahmed Abdul Rahman",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rastrelliger_kanagurta_Landaagiraavaru.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "beach": {
+    "title": "Versova beach in Mumbai 3",
+    "creator": "Shishirdasika",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Versova_beach_in_Mumbai_3.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

@@ -1,0 +1,345 @@
+[
+  {
+    "name": "Shri Laxmi Narayan Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 93,
+    "east": 22,
+    "north": -90
+  },
+  {
+    "name": "Gurudwara Shri Dashmesh Singh Sabha",
+    "kind": "amenity=place_of_worship",
+    "metres": 99,
+    "east": 72,
+    "north": 68
+  },
+  {
+    "name": "Shri Guru Harkrishan Ji Park",
+    "kind": "leisure=park",
+    "metres": 133,
+    "east": -9,
+    "north": 133
+  },
+  {
+    "name": "J Block",
+    "kind": "place=quarter",
+    "metres": 145,
+    "east": 88,
+    "north": -115
+  },
+  {
+    "name": "Dasmesh Park",
+    "kind": "leisure=park",
+    "metres": 156,
+    "east": -26,
+    "north": -154
+  },
+  {
+    "name": "Shri Guru Nanak Dev Ji Park",
+    "kind": "leisure=park",
+    "metres": 163,
+    "east": -137,
+    "north": 88
+  },
+  {
+    "name": "Dhan Guru Amardas Ji Park",
+    "kind": "leisure=park",
+    "metres": 187,
+    "east": 147,
+    "north": 115
+  },
+  {
+    "name": "Shri Shiv Shakti Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 225,
+    "east": 213,
+    "north": 72
+  },
+  {
+    "name": "HJ Block",
+    "kind": "place=quarter",
+    "metres": 229,
+    "east": -42,
+    "north": 225
+  },
+  {
+    "name": "D Block",
+    "kind": "place=quarter",
+    "metres": 249,
+    "east": -130,
+    "north": -212
+  },
+  {
+    "name": "Mata Vaishno Devi Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 296,
+    "east": -225,
+    "north": 192
+  },
+  {
+    "name": "Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 303,
+    "east": -242,
+    "north": -183
+  },
+  {
+    "name": "Shri Kumaran Dosa",
+    "kind": "amenity=restaurant",
+    "metres": 339,
+    "east": -315,
+    "north": -125
+  },
+  {
+    "name": "A Block",
+    "kind": "place=quarter",
+    "metres": 344,
+    "east": -332,
+    "north": 89
+  },
+  {
+    "name": "Chirayu Hospital",
+    "kind": "amenity=hospital",
+    "metres": 347,
+    "east": -165,
+    "north": 305
+  },
+  {
+    "name": "Rajguru Nagar",
+    "kind": "place=suburb",
+    "metres": 377,
+    "east": -377,
+    "north": 11
+  },
+  {
+    "name": "Gurudwara Shri Guru Teg Bahadur Satsang Sabha",
+    "kind": "amenity=place_of_worship",
+    "metres": 379,
+    "east": -134,
+    "north": 355
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 387,
+    "east": -321,
+    "north": -216
+  },
+  {
+    "name": "Modern Musèe",
+    "kind": "amenity=restaurant",
+    "metres": 395,
+    "east": -385,
+    "north": -87
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 397,
+    "east": -331,
+    "north": -220
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 415,
+    "east": -348,
+    "north": -226
+  },
+  {
+    "name": "BRS Nagar Community Centre",
+    "kind": "amenity=townhall",
+    "metres": 418,
+    "east": 177,
+    "north": 379
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 435,
+    "east": -367,
+    "north": -233
+  },
+  {
+    "name": "Everest Yoga & Pilates Institute",
+    "kind": "leisure=fitness_centre",
+    "metres": 441,
+    "east": -373,
+    "north": -235
+  },
+  {
+    "name": "Bhagat Puran Singh Park",
+    "kind": "leisure=park",
+    "metres": 447,
+    "east": -272,
+    "north": -355
+  },
+  {
+    "name": "Bhagat Puran Singh Welfare Society",
+    "kind": "place=neighbourhood",
+    "metres": 478,
+    "east": -312,
+    "north": -362
+  },
+  {
+    "name": "NG Hospital",
+    "kind": "amenity=hospital",
+    "metres": 482,
+    "east": 296,
+    "north": 380
+  },
+  {
+    "name": "B Block",
+    "kind": "place=quarter",
+    "metres": 539,
+    "east": -539,
+    "north": -9
+  },
+  {
+    "name": "C Block",
+    "kind": "place=quarter",
+    "metres": 577,
+    "east": -456,
+    "north": -354
+  },
+  {
+    "name": "Guru Nanak International Sr Sec Public School",
+    "kind": "amenity=school",
+    "metres": 581,
+    "east": 525,
+    "north": 249
+  },
+  {
+    "name": "Park Mittran Da",
+    "kind": "leisure=park",
+    "metres": 613,
+    "east": -557,
+    "north": 255
+  },
+  {
+    "name": "Shri Radhe Krishan Clinic Of Skin Hair Laser And Cosmetics",
+    "kind": "amenity=hospital",
+    "metres": 620,
+    "east": 425,
+    "north": 452
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 640,
+    "east": -277,
+    "north": 577
+  },
+  {
+    "name": "Wave Cinemas",
+    "kind": "amenity=cinema",
+    "metres": 647,
+    "east": -203,
+    "north": 614
+  },
+  {
+    "name": "Dashmesh Dental Clinic",
+    "kind": "amenity=hospital",
+    "metres": 662,
+    "east": 468,
+    "north": 468
+  },
+  {
+    "name": "The BrewMaster",
+    "kind": "amenity=restaurant",
+    "metres": 680,
+    "east": -193,
+    "north": 652
+  },
+  {
+    "name": "Ishmeet Singh Music Institute",
+    "kind": "amenity=music_school",
+    "metres": 692,
+    "east": -687,
+    "north": -83
+  },
+  {
+    "name": "Sacred Heart Convent School",
+    "kind": "amenity=school",
+    "metres": 698,
+    "east": 156,
+    "north": 680
+  },
+  {
+    "name": "DCM Young Entrepreneurs School",
+    "kind": "amenity=school",
+    "metres": 707,
+    "east": -673,
+    "north": -218
+  },
+  {
+    "name": "Satvik Yoga Institute",
+    "kind": "leisure=fitness_centre",
+    "metres": 711,
+    "east": 527,
+    "north": 478
+  },
+  {
+    "name": "Ferozepur Road Flyover",
+    "kind": "bridge=yes",
+    "metres": 744,
+    "east": -86,
+    "north": 739
+  },
+  {
+    "name": "Gurdwara Guru Arjan Dev Sahub",
+    "kind": "amenity=place_of_worship",
+    "metres": 750,
+    "east": 548,
+    "north": 512
+  },
+  {
+    "name": "Ferozepur Road Flyover",
+    "kind": "bridge=yes",
+    "metres": 751,
+    "east": -99,
+    "north": 744
+  },
+  {
+    "name": "Shri Guru Harikishan Charitable Hospital",
+    "kind": "amenity=hospital",
+    "metres": 752,
+    "east": 541,
+    "north": 522
+  },
+  {
+    "name": "Gurudwara Shri Guru Singh Sabha",
+    "kind": "amenity=place_of_worship",
+    "metres": 846,
+    "east": -736,
+    "north": -417
+  },
+  {
+    "name": "Agar Nagar",
+    "kind": "place=suburb",
+    "metres": 891,
+    "east": 431,
+    "north": 780
+  },
+  {
+    "name": "Shri Gyan Panthi Shiv Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 891,
+    "east": -794,
+    "north": -405
+  },
+  {
+    "name": "Agar Nagar",
+    "kind": "place=suburb",
+    "metres": 1310,
+    "east": 248,
+    "north": 1286
+  },
+  {
+    "name": "Bhai Randhir Singh Nagar",
+    "kind": "place=suburb",
+    "metres": 1387,
+    "east": 1278,
+    "north": 538
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "central-park": {
+    "title": "Namchi",
+    "creator": "PP Yoonus",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Namchi.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "samdruptse": {
+    "title": "Panoramic view of large statue of Guru Padmasambhava (Guru Rinpoche)m Namchi",
+    "creator": "Subhrajyoti07",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_large_statue_of_Guru_Padmasambhava_(Guru_Rinpoche)m_Namchi.jpg",
+    "width": 1600,
+    "height": 943
+  },
+  "temi": {
+    "title": "Temi tea garden",
+    "creator": "Vikramjit Kakati",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Temi_tea_garden.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "solophok": {
+    "title": "Siddhesvara Dham ( Namchi)",
+    "creator": "Appra Singh",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Siddhesvara_Dham_(_Namchi).jpg",
+    "width": 1600,
+    "height": 900
+  }
+}

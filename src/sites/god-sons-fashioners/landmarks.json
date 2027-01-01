@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Banwari",
+    "kind": "place=village",
+    "metres": 251,
+    "east": 222,
+    "north": 117
+  },
+  {
+    "name": "Shiv Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 359,
+    "east": 181,
+    "north": 310
+  },
+  {
+    "name": "Kaushal Hospital",
+    "kind": "amenity=hospital",
+    "metres": 361,
+    "east": -282,
+    "north": 225
+  },
+  {
+    "name": "Garg Maternity and Nursing Home, Patiala",
+    "kind": "amenity=hospital",
+    "metres": 416,
+    "east": -126,
+    "north": 396
+  },
+  {
+    "name": "Dinesh Children and Neonatal Hospital",
+    "kind": "amenity=hospital",
+    "metres": 464,
+    "east": -170,
+    "north": 432
+  },
+  {
+    "name": "Chopra Hospital",
+    "kind": "amenity=hospital",
+    "metres": 507,
+    "east": 419,
+    "north": -285
+  },
+  {
+    "name": "Neelam Hospital",
+    "kind": "amenity=hospital",
+    "metres": 608,
+    "east": -11,
+    "north": 608
+  },
+  {
+    "name": "Dashmesh Hospital,Rajpura",
+    "kind": "amenity=hospital",
+    "metres": 627,
+    "east": 612,
+    "north": 137
+  },
+  {
+    "name": "Gulati Hospital",
+    "kind": "amenity=hospital",
+    "metres": 648,
+    "east": 639,
+    "north": 105
+  },
+  {
+    "name": "Dhawan Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 688,
+    "east": 89,
+    "north": 682
+  },
+  {
+    "name": "Rajpura Civil Hospital Blood Bank",
+    "kind": "amenity=hospital",
+    "metres": 721,
+    "east": -283,
+    "north": 663
+  },
+  {
+    "name": "Dr. Chhatwal ENT Hospital",
+    "kind": "amenity=hospital",
+    "metres": 722,
+    "east": 451,
+    "north": 564
+  },
+  {
+    "name": "Rajpura Civil Hospital Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 725,
+    "east": -299,
+    "north": 661
+  },
+  {
+    "name": "Shyam Singh Hospital",
+    "kind": "amenity=hospital",
+    "metres": 764,
+    "east": -477,
+    "north": 597
+  },
+  {
+    "name": "Soni Hospital, Patiala",
+    "kind": "amenity=hospital",
+    "metres": 790,
+    "east": 291,
+    "north": 734
+  },
+  {
+    "name": "Longia Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 802,
+    "east": 179,
+    "north": 782
+  },
+  {
+    "name": "Singla Hospital and Maternity Home",
+    "kind": "amenity=hospital",
+    "metres": 851,
+    "east": 220,
+    "north": 822
+  },
+  {
+    "name": "AP Jain Hospital",
+    "kind": "amenity=hospital",
+    "metres": 859,
+    "east": -280,
+    "north": 812
+  },
+  {
+    "name": "Nilpur",
+    "kind": "place=village",
+    "metres": 867,
+    "east": -801,
+    "north": -333
+  },
+  {
+    "name": "Civil Hospital",
+    "kind": "amenity=hospital",
+    "metres": 871,
+    "east": -156,
+    "north": 857
+  }
+]

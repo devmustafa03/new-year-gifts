@@ -1,0 +1,59 @@
+{
+  "osm": "node/13706305301",
+  "name": "Kishore Karyana Store",
+  "country": "IN",
+  "kind": "shop=grocery",
+  "phone": "7837084540",
+  "street": "447 Bahadarke Link Road",
+  "city": "Bahadarke",
+  "state": "Punjab",
+  "postcode": "141008",
+  "lat": 30.9588209,
+  "lon": 75.8380771,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "06:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "06:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "06:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "06:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "06:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "06:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "06:00",
+        "22:00"
+      ]
+    ]
+  ]
+}

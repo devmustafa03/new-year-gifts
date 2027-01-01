@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Shree Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Shreyance Clinic",
+    "kind": "amenity=hospital",
+    "metres": 13,
+    "east": 13,
+    "north": 1
+  },
+  {
+    "name": "Holy Spirit Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 84,
+    "east": 72,
+    "north": 43
+  },
+  {
+    "name": "Govt.  Area",
+    "kind": "leisure=common",
+    "metres": 97,
+    "east": 60,
+    "north": 76
+  },
+  {
+    "name": "Suyash Hospital",
+    "kind": "amenity=hospital",
+    "metres": 102,
+    "east": -37,
+    "north": 95
+  },
+  {
+    "name": "Suyash Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 103,
+    "east": -32,
+    "north": 98
+  },
+  {
+    "name": "MGM Medical College",
+    "kind": "amenity=college",
+    "metres": 202,
+    "east": -135,
+    "north": 150
+  },
+  {
+    "name": "MY Hospital & MGM Medical College - State of ART Model Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 217,
+    "east": -139,
+    "north": 166
+  },
+  {
+    "name": "MYH Square",
+    "kind": "place=square",
+    "metres": 217,
+    "east": -130,
+    "north": -174
+  },
+  {
+    "name": "M.G. Smriti Chikitsalaya Mahavidhyalaya",
+    "kind": "amenity=hospital",
+    "metres": 241,
+    "east": -207,
+    "north": 123
+  },
+  {
+    "name": "Shivaji Vatika",
+    "kind": "tourism=artwork",
+    "metres": 274,
+    "east": -143,
+    "north": -234
+  },
+  {
+    "name": "Government Autonomous College Of Dentistry And Hospital",
+    "kind": "amenity=hospital",
+    "metres": 324,
+    "east": -290,
+    "north": -144
+  },
+  {
+    "name": "M Y Hospital Respiratory and Bone Section",
+    "kind": "amenity=hospital",
+    "metres": 333,
+    "east": -328,
+    "north": 57
+  },
+  {
+    "name": "Googly Cafe",
+    "kind": "amenity=cafe",
+    "metres": 352,
+    "east": -39,
+    "north": -350
+  },
+  {
+    "name": "Chacha Nehru Bal Chikitsalay",
+    "kind": "amenity=hospital",
+    "metres": 396,
+    "east": -352,
+    "north": 182
+  },
+  {
+    "name": "MY Cricket Club",
+    "kind": "leisure=pitch",
+    "metres": 403,
+    "east": -114,
+    "north": -387
+  },
+  {
+    "name": "Vishesh Hospital",
+    "kind": "amenity=hospital",
+    "metres": 424,
+    "east": 14,
+    "north": 424
+  },
+  {
+    "name": "Shri Nath Ayurvedic",
+    "kind": "amenity=pharmacy",
+    "metres": 425,
+    "east": -413,
+    "north": -102
+  },
+  {
+    "name": "Vishesh Hospital Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 429,
+    "east": 15,
+    "north": 429
+  },
+  {
+    "name": "Soni Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 461,
+    "east": 378,
+    "north": -264
+  },
+  {
+    "name": "Anjani Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 472,
+    "east": -450,
+    "north": -143
+  },
+  {
+    "name": "CG Pool",
+    "kind": "leisure=swimming_pool",
+    "metres": 480,
+    "east": -163,
+    "north": -452
+  },
+  {
+    "name": "Roberts Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 488,
+    "east": 420,
+    "north": -249
+  },
+  {
+    "name": "M Y HOSPITAL",
+    "kind": "amenity=hospital",
+    "metres": 490,
+    "east": -486,
+    "north": 66
+  },
+  {
+    "name": "Ratlam Kothi udhyan 2",
+    "kind": "leisure=park",
+    "metres": 501,
+    "east": -136,
+    "north": 482
+  },
+  {
+    "name": "Ratlam Kothi Udhyan",
+    "kind": "leisure=park",
+    "metres": 510,
+    "east": -287,
+    "north": 421
+  },
+  {
+    "name": "St. Paul Institute Of Professional Studies",
+    "kind": "amenity=school",
+    "metres": 524,
+    "east": 502,
+    "north": 151
+  },
+  {
+    "name": "Lalaram Garden",
+    "kind": "leisure=park",
+    "metres": 532,
+    "east": 495,
+    "north": 195
+  },
+  {
+    "name": "Jawaharlal Nehru Stadium",
+    "kind": "leisure=stadium",
+    "metres": 537,
+    "east": -308,
+    "north": -440
+  },
+  {
+    "name": "M Y Accident and Emergency Centre",
+    "kind": "amenity=hospital",
+    "metres": 547,
+    "east": -540,
+    "north": 86
+  },
+  {
+    "name": "Karuna Maternity and Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 547,
+    "east": -546,
+    "north": -36
+  },
+  {
+    "name": "Generic Biokal Pvt Ltd",
+    "kind": "amenity=pharmacy",
+    "metres": 564,
+    "east": 258,
+    "north": 501
+  },
+  {
+    "name": "M Y Cancer Hospital",
+    "kind": "amenity=hospital",
+    "metres": 581,
+    "east": -572,
+    "north": 99
+  },
+  {
+    "name": "Balaji Medical Agency",
+    "kind": "amenity=pharmacy",
+    "metres": 585,
+    "east": 45,
+    "north": 583
+  },
+  {
+    "name": "SN Homeo Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 588,
+    "east": 69,
+    "north": 584
+  },
+  {
+    "name": "Mishra Vihar Garden",
+    "kind": "leisure=park",
+    "metres": 590,
+    "east": 450,
+    "north": 381
+  },
+  {
+    "name": "Late Shri Rajendra Darkar OPD",
+    "kind": "amenity=hospital",
+    "metres": 596,
+    "east": -593,
+    "north": 57
+  },
+  {
+    "name": "Babasaheb Dr. Bhim Rao Ambedkar Statue",
+    "kind": "tourism=artwork",
+    "metres": 599,
+    "east": -24,
+    "north": 599
+  },
+  {
+    "name": "St Pauls Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 600,
+    "east": 589,
+    "north": 114
+  },
+  {
+    "name": "Dr.  Ambedkar Square",
+    "kind": "place=square",
+    "metres": 603,
+    "east": 2,
+    "north": 603
+  },
+  {
+    "name": "geeta bhavan",
+    "kind": "place=square",
+    "metres": 605,
+    "east": 3,
+    "north": 605
+  },
+  {
+    "name": "Harish Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 617,
+    "east": -617,
+    "north": -11
+  },
+  {
+    "name": "Gagan Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 620,
+    "east": -620,
+    "north": -10
+  },
+  {
+    "name": "Paarth Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 625,
+    "east": -625,
+    "north": -1
+  },
+  {
+    "name": "Bhagya Shri Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 637,
+    "east": -637,
+    "north": -4
+  },
+  {
+    "name": "Vinay Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 642,
+    "east": 46,
+    "north": 640
+  },
+  {
+    "name": "Sharddha Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 646,
+    "east": -646,
+    "north": 7
+  },
+  {
+    "name": "Seva Sardar Nagar Park 2",
+    "kind": "leisure=park",
+    "metres": 648,
+    "east": 507,
+    "north": 403
+  },
+  {
+    "name": "Agrawal Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 656,
+    "east": -656,
+    "north": 12
+  },
+  {
+    "name": "R.K.Eye And Retina Centre",
+    "kind": "amenity=hospital",
+    "metres": 659,
+    "east": -643,
+    "north": -144
+  },
+  {
+    "name": "Geeta Bhawan Hospital",
+    "kind": "amenity=hospital",
+    "metres": 662,
+    "east": 325,
+    "north": 577
+  },
+  {
+    "name": "Rajas Eye And Retina Research Centre",
+    "kind": "amenity=hospital",
+    "metres": 667,
+    "east": -344,
+    "north": 572
+  },
+  {
+    "name": "DAWA BAZAR",
+    "kind": "amenity=pharmacy",
+    "metres": 668,
+    "east": -667,
+    "north": -31
+  },
+  {
+    "name": "Gupta Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 674,
+    "east": 338,
+    "north": 583
+  },
+  {
+    "name": "Shree Chandra Yoga Kendra",
+    "kind": "amenity=hospital",
+    "metres": 675,
+    "east": 411,
+    "north": 536
+  },
+  {
+    "name": "Ananta Medical Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 675,
+    "east": -630,
+    "north": -241
+  },
+  {
+    "name": "Gita bhawan",
+    "kind": "amenity=place_of_worship",
+    "metres": 685,
+    "east": 354,
+    "north": 587
+  },
+  {
+    "name": "Mehta Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 691,
+    "east": -691,
+    "north": 21
+  },
+  {
+    "name": "Kanchan Bagh 2",
+    "kind": "leisure=park",
+    "metres": 693,
+    "east": -262,
+    "north": 642
+  },
+  {
+    "name": "Arogya Dawaiyaan",
+    "kind": "amenity=pharmacy",
+    "metres": 695,
+    "east": 247,
+    "north": 650
+  },
+  {
+    "name": "B M Mittal Hospital and Research Centre",
+    "kind": "amenity=hospital",
+    "metres": 696,
+    "east": 329,
+    "north": 613
+  },
+  {
+    "name": "Nishi Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 696,
+    "east": 350,
+    "north": 602
+  },
+  {
+    "name": "Bhagwan Mahaveer Pet Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 696,
+    "east": -696,
+    "north": 15
+  },
+  {
+    "name": "Glacis Health Care Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 697,
+    "east": -697,
+    "north": 21
+  },
+  {
+    "name": "Siddharth Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 700,
+    "east": -700,
+    "north": 21
+  },
+  {
+    "name": "Sangita Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 701,
+    "east": 359,
+    "north": 602
+  },
+  {
+    "name": "Agrawal Medical Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 701,
+    "east": -697,
+    "north": 71
+  },
+  {
+    "name": "Rajesh Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 702,
+    "east": -702,
+    "north": 19
+  },
+  {
+    "name": "Physiocare",
+    "kind": "amenity=hospital",
+    "metres": 711,
+    "east": -642,
+    "north": -305
+  },
+  {
+    "name": "Akanksha Medical Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 711,
+    "east": -642,
+    "north": -305
+  },
+  {
+    "name": "Dr. Salil Bhargava",
+    "kind": "amenity=hospital",
+    "metres": 718,
+    "east": 507,
+    "north": -509
+  },
+  {
+    "name": "Kartik Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 718,
+    "east": -717,
+    "north": 28
+  },
+  {
+    "name": "Saroj Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 724,
+    "east": 324,
+    "north": 648
+  },
+  {
+    "name": "Kanchan Bagh Park 1",
+    "kind": "leisure=park",
+    "metres": 724,
+    "east": -159,
+    "north": 706
+  },
+  {
+    "name": "Manohar Brothers Chemist And Druggist",
+    "kind": "amenity=pharmacy",
+    "metres": 726,
+    "east": -725,
+    "north": 34
+  },
+  {
+    "name": "Government Girls Middle School Number 22",
+    "kind": "amenity=school",
+    "metres": 728,
+    "east": -508,
+    "north": 521
+  },
+  {
+    "name": "Seva Sardar Nagar Udhyan",
+    "kind": "leisure=park",
+    "metres": 745,
+    "east": 536,
+    "north": 518
+  },
+  {
+    "name": "Residency Sanchi Point",
+    "kind": "amenity=fast_food",
+    "metres": 748,
+    "east": -403,
+    "north": -630
+  },
+  {
+    "name": "P. C. Sethi hospital",
+    "kind": "amenity=hospital",
+    "metres": 755,
+    "east": -580,
+    "north": -483
+  },
+  {
+    "name": "Gourav Medical Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 755,
+    "east": -753,
+    "north": 48
+  },
+  {
+    "name": "St. Arnolds School",
+    "kind": "amenity=school",
+    "metres": 758,
+    "east": 756,
+    "north": 58
+  },
+  {
+    "name": "Shri Nath Ji Ayurvedic Oushadhi",
+    "kind": "amenity=pharmacy",
+    "metres": 760,
+    "east": -758,
+    "north": 50
+  },
+  {
+    "name": "Ayurvedic Bhandaar",
+    "kind": "amenity=pharmacy",
+    "metres": 761,
+    "east": -760,
+    "north": 46
+  },
+  {
+    "name": "Sanyogitaganj School",
+    "kind": "amenity=school",
+    "metres": 767,
+    "east": -651,
+    "north": -405
+  },
+  {
+    "name": "Kunal Medical Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 769,
+    "east": -768,
+    "north": 43
+  },
+  {
+    "name": "Pareek Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 770,
+    "east": -702,
+    "north": -317
+  },
+  {
+    "name": "kanchan bagh 3",
+    "kind": "leisure=park",
+    "metres": 772,
+    "east": -285,
+    "north": 717
+  },
+  {
+    "name": "Residency Garden",
+    "kind": "leisure=park",
+    "metres": 776,
+    "east": -360,
+    "north": -688
+  },
+  {
+    "name": "Lala Ram Nagar Park",
+    "kind": "leisure=park",
+    "metres": 777,
+    "east": 736,
+    "north": 250
+  },
+  {
+    "name": "G.P.O. Indore",
+    "kind": "amenity=post_office",
+    "metres": 793,
+    "east": -516,
+    "north": -602
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "osm": "node/9972521272",
+  "name": "K. H. Jewellers",
+  "country": "IN",
+  "kind": "shop=jewelry",
+  "phone": "+919426481252",
+  "street": "31, Morbi Plaza Nr Nehru Gate Soni Bajar Morbi",
+  "city": "Morbi",
+  "state": "Gujarat",
+  "postcode": "363641",
+  "lat": 22.8173438,
+  "lon": 70.8340622,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ]
+  ]
+}

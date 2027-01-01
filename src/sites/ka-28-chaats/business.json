@@ -1,0 +1,54 @@
+{
+  "osm": "node/11813472499",
+  "name": "KA 28 Chaats",
+  "country": "IN",
+  "kind": "amenity=fast_food",
+  "phone": "8217037527",
+  "street": "Gachhinakatti Complex Gururaj Colony, Ashram Road",
+  "city": "Vijayapur",
+  "state": "Karnataka",
+  "postcode": "586101",
+  "lat": 16.8509084,
+  "lon": 75.7187586,
+  "social": "https://www.facebook.com/KA28Chaats",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "17:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "17:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "17:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "17:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "17:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "17:00",
+        "22:00"
+      ]
+    ]
+  ]
+}

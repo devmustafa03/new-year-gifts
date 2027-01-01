@@ -1,0 +1,59 @@
+{
+  "osm": "node/4375135489",
+  "name": "Guru Hair Decoration",
+  "country": "IN",
+  "kind": "shop=hairdresser",
+  "phone": "9986647898",
+  "street": "Hallikhed-MannaEkhelli Road",
+  "city": "Manna E Khelli",
+  "state": "Karnataka",
+  "postcode": "585227",
+  "lat": 17.7289584,
+  "lon": 77.3673261,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "07:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "07:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "07:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "07:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "07:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "07:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "07:00",
+        "20:00"
+      ]
+    ]
+  ]
+}

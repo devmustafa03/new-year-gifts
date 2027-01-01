@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Tea Stall",
+    "kind": "amenity=cafe",
+    "metres": 841,
+    "east": -628,
+    "north": -559
+  },
+  {
+    "name": "Agar",
+    "kind": "place=town",
+    "metres": 2083,
+    "east": -1806,
+    "north": -1037
+  },
+  {
+    "name": "Ahu",
+    "kind": "waterway=river",
+    "metres": 6573,
+    "east": -978,
+    "north": 6500
+  }
+]

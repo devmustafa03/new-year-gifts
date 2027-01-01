@@ -1,0 +1,59 @@
+{
+  "osm": "node/10610332528",
+  "name": "Wifi Cafe & Restaurant",
+  "country": "IN",
+  "kind": "amenity=cafe",
+  "phone": "+9179087 97701",
+  "street": "Ghordour Chatti , Gopalnagar, opposite LIC Divisional Office, Burdwan, West Bengal, India",
+  "city": "Burdwan",
+  "state": "West Bengal",
+  "postcode": "713103",
+  "lat": 23.2197556,
+  "lon": 87.8849402,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ]
+  ]
+}

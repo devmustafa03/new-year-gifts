@@ -1,0 +1,59 @@
+{
+  "osm": "node/11228445105",
+  "name": "Joshi Fax, Photostat & Email",
+  "country": "IN",
+  "kind": "amenity=internet_cafe",
+  "phone": "9464317200",
+  "street": "Joshi Fax Near Punjab National Bank",
+  "city": "Hajipur",
+  "state": "Punjab",
+  "postcode": "144221",
+  "lat": 31.9739464,
+  "lon": 75.7531206,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "07:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "07:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "07:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "07:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "07:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "07:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "07:00",
+        "22:00"
+      ]
+    ]
+  ]
+}

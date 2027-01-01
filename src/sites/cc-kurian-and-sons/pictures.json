@@ -1,0 +1,38 @@
+{
+  "market": {
+    "title": "Rannimarket",
+    "creator": "Anandtr2006",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rannimarket.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "river": {
+    "title": "Pambar river from Ranni new bridge",
+    "creator": "Ramjchandran",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pambar_river_from_Ranni_new_bridge.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "bridge": {
+    "title": "Rain in Kerala",
+    "creator": "Dhruvaraj S from India",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rain_in_Kerala.jpg",
+    "width": 1024,
+    "height": 685
+  },
+  "rain": {
+    "title": "Monsoonrain kerala",
+    "creator": "Devanshy at Malayalam Wikipedia",
+    "licence": "CC BY-SA 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Monsoonrain_kerala.jpg",
+    "width": 1600,
+    "height": 1067
+  }
+}

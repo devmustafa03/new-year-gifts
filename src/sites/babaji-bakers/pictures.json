@@ -1,0 +1,56 @@
+{
+  "baskets": {
+    "title": "Goa, traditional style bread (pao)",
+    "creator": "Fredericknoronha",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Goa,_traditional_style_bread_(pao).jpg",
+    "width": 1600,
+    "height": 900
+  },
+  "aldona": {
+    "title": "Breadmaking122",
+    "creator": "Forestowlet",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Breadmaking122.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "mapusa-pao": {
+    "title": "Mapusa market bread 2022 11 The traditional Goan pao",
+    "creator": "Fredericknoronha",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mapusa_market_bread_2022_11_The_traditional_Goan_pao.jpg",
+    "width": 1600,
+    "height": 1048
+  },
+  "cyclist": {
+    "title": "Arambol Beach - panoramio",
+    "creator": "Alexey Komarov",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arambol_Beach_-_panoramio.jpg",
+    "width": 1600,
+    "height": 1068
+  },
+  "night": {
+    "title": "Arambol, December, 2017-1",
+    "creator": "Alexey Komarov",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arambol,_December,_2017-1.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "lane": {
+    "title": "Goa, Arambol, 2015-03-26",
+    "creator": "Alexey Komarov",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Goa,_Arambol,_2015-03-26.jpg",
+    "width": 1600,
+    "height": 1067
+  }
+}

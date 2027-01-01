@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Manna E Khelli",
+    "kind": "place=village",
+    "metres": 177,
+    "east": 152,
+    "north": -90
+  },
+  {
+    "name": "Masjid-e- Yousuf Aziz",
+    "kind": "amenity=place_of_worship",
+    "metres": 258,
+    "east": 152,
+    "north": -208
+  },
+  {
+    "name": "Jamia Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 535,
+    "east": 140,
+    "north": -516
+  },
+  {
+    "name": "Pune - Machilipatnam Highway",
+    "kind": "bridge=yes",
+    "metres": 878,
+    "east": -133,
+    "north": -868
+  },
+  {
+    "name": "Pune - Machilipatnam Highway",
+    "kind": "bridge=yes",
+    "metres": 890,
+    "east": -135,
+    "north": -880
+  },
+  {
+    "name": "Hallikheda",
+    "kind": "place=town",
+    "metres": 17423,
+    "east": -10927,
+    "north": 13571
+  },
+  {
+    "name": "Karnataka Veterinary, Animal and Fisheries Sciences University",
+    "kind": "amenity=university",
+    "metres": 19201,
+    "east": 11433,
+    "north": 15426
+  },
+  {
+    "name": "Matalkunta",
+    "kind": "railway=station",
+    "metres": 21041,
+    "east": 20485,
+    "north": 4806
+  },
+  {
+    "name": "Khanapur Junction",
+    "kind": "railway=station",
+    "metres": 23838,
+    "east": 1791,
+    "north": 23771
+  },
+  {
+    "name": "Guru Nanak Dev Engineering College",
+    "kind": "amenity=college",
+    "metres": 24108,
+    "east": 15236,
+    "north": 18683
+  },
+  {
+    "name": "Hanakuni",
+    "kind": "place=village",
+    "metres": 24187,
+    "east": -24121,
+    "north": -1780
+  },
+  {
+    "name": "Humanabad",
+    "kind": "railway=station",
+    "metres": 24631,
+    "east": -24171,
+    "north": 4737
+  },
+  {
+    "name": "Bidar",
+    "kind": "railway=station",
+    "metres": 25716,
+    "east": 15704,
+    "north": 20364
+  },
+  {
+    "name": "Humanabad",
+    "kind": "place=town",
+    "metres": 25769,
+    "east": -25324,
+    "north": 4768
+  },
+  {
+    "name": "Bidar",
+    "kind": "place=city",
+    "metres": 25874,
+    "east": 15268,
+    "north": 20889
+  },
+  {
+    "name": "Bidar Institute of Medical Sciences",
+    "kind": "amenity=hospital",
+    "metres": 26418,
+    "east": 15799,
+    "north": 21173
+  },
+  {
+    "name": "Zahirabad",
+    "kind": "railway=station",
+    "metres": 26474,
+    "east": 25805,
+    "north": -5915
+  },
+  {
+    "name": "Syndicate Bank",
+    "kind": "amenity=bank",
+    "metres": 26682,
+    "east": -26258,
+    "north": 4737
+  },
+  {
+    "name": "Gurdwara Sri Nanak Jhira Sahib",
+    "kind": "amenity=place_of_worship",
+    "metres": 26750,
+    "east": 14898,
+    "north": 22217
+  },
+  {
+    "name": "Zaheerabad",
+    "kind": "place=town",
+    "metres": 26867,
+    "east": 26294,
+    "north": -5517
+  },
+  {
+    "name": "Madrasa Mahmud Gawan",
+    "kind": "historic=ruins",
+    "metres": 26949,
+    "east": 17265,
+    "north": 20692
+  },
+  {
+    "name": "Halbarga",
+    "kind": "railway=station",
+    "metres": 27523,
+    "east": -2842,
+    "north": 27376
+  },
+  {
+    "name": "Bahmani Tombs",
+    "kind": "historic=monument",
+    "metres": 29122,
+    "east": 20442,
+    "north": 20742
+  },
+  {
+    "name": "Chincholi",
+    "kind": "place=town",
+    "metres": 29868,
+    "east": 5476,
+    "north": -29362
+  },
+  {
+    "name": "Chincholi WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 31220,
+    "east": 16478,
+    "north": -26517
+  }
+]

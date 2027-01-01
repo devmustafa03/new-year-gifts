@@ -1,0 +1,107 @@
+[
+  {
+    "name": "KA 28 Chaats",
+    "kind": "amenity=fast_food",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Adarsh Hospital",
+    "kind": "amenity=hospital",
+    "metres": 72,
+    "east": -8,
+    "north": -72
+  },
+  {
+    "name": "Bhagavati Hospital",
+    "kind": "amenity=hospital",
+    "metres": 352,
+    "east": 26,
+    "north": -351
+  },
+  {
+    "name": "Shiva Smruti Hospital",
+    "kind": "amenity=hospital",
+    "metres": 369,
+    "east": -367,
+    "north": 34
+  },
+  {
+    "name": "Sushruta Multi Speciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 395,
+    "east": -83,
+    "north": -386
+  },
+  {
+    "name": "Dr. Nitin Tikare Hospital",
+    "kind": "amenity=hospital",
+    "metres": 499,
+    "east": -249,
+    "north": -432
+  },
+  {
+    "name": "Dr. Ukkali's Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 667,
+    "east": -666,
+    "north": 37
+  },
+  {
+    "name": "Aradhya Multispeciality Dental & General Clinic",
+    "kind": "amenity=hospital",
+    "metres": 694,
+    "east": -681,
+    "north": 132
+  },
+  {
+    "name": "Karhaai-authentic Non Veg",
+    "kind": "amenity=restaurant",
+    "metres": 701,
+    "east": -647,
+    "north": 271
+  },
+  {
+    "name": "Chaitanya Children's Hospital",
+    "kind": "amenity=hospital",
+    "metres": 747,
+    "east": -673,
+    "north": 324
+  },
+  {
+    "name": "B.M.Patil P U College",
+    "kind": "amenity=college",
+    "metres": 748,
+    "east": -748,
+    "north": 18
+  },
+  {
+    "name": "Shri Daneshwari Hospital",
+    "kind": "amenity=hospital",
+    "metres": 795,
+    "east": -763,
+    "north": 223
+  },
+  {
+    "name": "Solapur Road",
+    "kind": "bridge=yes",
+    "metres": 843,
+    "east": -514,
+    "north": 668
+  },
+  {
+    "name": "Solapur Road",
+    "kind": "bridge=yes",
+    "metres": 852,
+    "east": -523,
+    "north": 672
+  },
+  {
+    "name": "BLDE University - Bangaramma Sajjan campus",
+    "kind": "amenity=college",
+    "metres": 869,
+    "east": -626,
+    "north": -603
+  }
+]

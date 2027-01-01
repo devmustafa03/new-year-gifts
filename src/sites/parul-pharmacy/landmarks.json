@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Parul Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Eureka Hospital",
+    "kind": "amenity=hospital",
+    "metres": 5,
+    "east": 1,
+    "north": -5
+  },
+  {
+    "name": "Chai kappi",
+    "kind": "amenity=cafe",
+    "metres": 41,
+    "east": -37,
+    "north": 18
+  },
+  {
+    "name": "Daksh Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 57,
+    "east": 48,
+    "north": 31
+  },
+  {
+    "name": "Mr. Beans",
+    "kind": "amenity=restaurant",
+    "metres": 75,
+    "east": 66,
+    "north": 36
+  },
+  {
+    "name": "Patrakar Colony Garden",
+    "kind": "leisure=park",
+    "metres": 95,
+    "east": -77,
+    "north": -56
+  },
+  {
+    "name": "Arpit Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 122,
+    "east": -121,
+    "north": 19
+  },
+  {
+    "name": "Saket Swimming Pool",
+    "kind": "leisure=swimming_pool",
+    "metres": 131,
+    "east": 62,
+    "north": 115
+  },
+  {
+    "name": "Patrakar Chouraha",
+    "kind": "place=square",
+    "metres": 148,
+    "east": -147,
+    "north": 19
+  },
+  {
+    "name": "KidzShala Pre School And Day Care",
+    "kind": "amenity=school",
+    "metres": 152,
+    "east": 87,
+    "north": -125
+  },
+  {
+    "name": "Apple Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 158,
+    "east": -140,
+    "north": -73
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 168,
+    "east": -165,
+    "north": 34
+  },
+  {
+    "name": "New Raj Medical Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 175,
+    "east": -38,
+    "north": -171
+  },
+  {
+    "name": "Hotel Centrum",
+    "kind": "tourism=hotel",
+    "metres": 176,
+    "east": -174,
+    "north": 26
+  },
+  {
+    "name": "Saket Garden",
+    "kind": "leisure=park",
+    "metres": 191,
+    "east": 122,
+    "north": 147
+  },
+  {
+    "name": "Saif Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 211,
+    "east": 55,
+    "north": -204
+  },
+  {
+    "name": "Saket Nagar Bagicha",
+    "kind": "leisure=park",
+    "metres": 218,
+    "east": 208,
+    "north": -66
+  },
+  {
+    "name": "Eureka Hospital Pvt. Ltd.",
+    "kind": "amenity=hospital",
+    "metres": 223,
+    "east": 223,
+    "north": 9
+  },
+  {
+    "name": "Manish Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 228,
+    "east": -131,
+    "north": -187
+  },
+  {
+    "name": "Jain Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 243,
+    "east": 162,
+    "north": -181
+  },
+  {
+    "name": "Five Star Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 245,
+    "east": -115,
+    "north": -216
+  },
+  {
+    "name": "Yash Ayurvedic Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 264,
+    "east": 187,
+    "north": -186
+  },
+  {
+    "name": "Sameer Chitnis Ekaant Park",
+    "kind": "leisure=park",
+    "metres": 293,
+    "east": 225,
+    "north": 187
+  },
+  {
+    "name": "Disha Fertility and Surgical Centre",
+    "kind": "amenity=hospital",
+    "metres": 295,
+    "east": -94,
+    "north": 280
+  },
+  {
+    "name": "Sunrise Nursery Play School",
+    "kind": "amenity=school",
+    "metres": 297,
+    "east": -273,
+    "north": -116
+  },
+  {
+    "name": "Sharma Sweets",
+    "kind": "amenity=restaurant",
+    "metres": 299,
+    "east": 233,
+    "north": -188
+  },
+  {
+    "name": "NADL Healthcare",
+    "kind": "amenity=hospital",
+    "metres": 300,
+    "east": -188,
+    "north": 234
+  },
+  {
+    "name": "Bhargavi Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 313,
+    "east": -246,
+    "north": 193
+  },
+  {
+    "name": "M S Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 317,
+    "east": -143,
+    "north": 283
+  },
+  {
+    "name": "Saket Pan Square",
+    "kind": "place=square",
+    "metres": 320,
+    "east": -166,
+    "north": 273
+  },
+  {
+    "name": "Pizza Hut",
+    "kind": "amenity=restaurant",
+    "metres": 329,
+    "east": -201,
+    "north": 261
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 344,
+    "east": -192,
+    "north": 285
+  },
+  {
+    "name": "Generic Medicine Store",
+    "kind": "amenity=pharmacy",
+    "metres": 348,
+    "east": -346,
+    "north": -33
+  },
+  {
+    "name": "Ravi Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 355,
+    "east": 271,
+    "north": -230
+  },
+  {
+    "name": "Bhagwati Maternity And Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 379,
+    "east": -4,
+    "north": -379
+  },
+  {
+    "name": "Saket Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 379,
+    "east": -170,
+    "north": 339
+  },
+  {
+    "name": "The Meera Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 387,
+    "east": -254,
+    "north": 292
+  },
+  {
+    "name": "New Jain Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 396,
+    "east": -225,
+    "north": 326
+  },
+  {
+    "name": "Public Park",
+    "kind": "leisure=park",
+    "metres": 402,
+    "east": -400,
+    "north": -39
+  },
+  {
+    "name": "Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 404,
+    "east": 356,
+    "north": -191
+  },
+  {
+    "name": "Gulmohar Garden",
+    "kind": "leisure=park",
+    "metres": 412,
+    "east": 370,
+    "north": -182
+  },
+  {
+    "name": "Shivaay Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 422,
+    "east": -32,
+    "north": -421
+  },
+  {
+    "name": "New Lakshmi Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 430,
+    "east": -46,
+    "north": -428
+  },
+  {
+    "name": "Bhaskar Ayurveda",
+    "kind": "amenity=pharmacy",
+    "metres": 432,
+    "east": 23,
+    "north": -431
+  },
+  {
+    "name": "New Shri Ji Homeo Link",
+    "kind": "amenity=hospital",
+    "metres": 433,
+    "east": 24,
+    "north": -432
+  },
+  {
+    "name": "Ravi Alpahar",
+    "kind": "amenity=fast_food",
+    "metres": 438,
+    "east": -176,
+    "north": 401
+  },
+  {
+    "name": "Gulmohar Bagicha",
+    "kind": "leisure=park",
+    "metres": 440,
+    "east": 434,
+    "north": 71
+  },
+  {
+    "name": "Bakliwal Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 441,
+    "east": -200,
+    "north": 393
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 447,
+    "east": -327,
+    "north": 305
+  },
+  {
+    "name": "Health Care Medical Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 448,
+    "east": 45,
+    "north": -446
+  },
+  {
+    "name": "Mittal Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 449,
+    "east": 27,
+    "north": -448
+  },
+  {
+    "name": "Goyal Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 449,
+    "east": 19,
+    "north": -449
+  },
+  {
+    "name": "Agrawal Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 455,
+    "east": 78,
+    "north": -448
+  },
+  {
+    "name": "Vinayak Shree Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 458,
+    "east": -199,
+    "north": 412
+  },
+  {
+    "name": "Tanvi Medical Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 476,
+    "east": -50,
+    "north": -473
+  },
+  {
+    "name": "Shri Vaishnav Hospital",
+    "kind": "amenity=hospital",
+    "metres": 478,
+    "east": 119,
+    "north": -463
+  },
+  {
+    "name": "Government School Vinoba Nagar",
+    "kind": "amenity=school",
+    "metres": 487,
+    "east": -431,
+    "north": -226
+  },
+  {
+    "name": "Mini Heights",
+    "kind": "amenity=school",
+    "metres": 488,
+    "east": 23,
+    "north": 487
+  },
+  {
+    "name": "Jai Shree Krishna Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 489,
+    "east": -203,
+    "north": 445
+  },
+  {
+    "name": "Government Girls School",
+    "kind": "amenity=school",
+    "metres": 491,
+    "east": -404,
+    "north": -279
+  },
+  {
+    "name": "Chandra Lok Colony Garden Number 2",
+    "kind": "leisure=park",
+    "metres": 491,
+    "east": 162,
+    "north": 464
+  },
+  {
+    "name": "Jain Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 495,
+    "east": 191,
+    "north": -457
+  },
+  {
+    "name": "Jainam food",
+    "kind": "amenity=restaurant",
+    "metres": 495,
+    "east": 429,
+    "north": -246
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 497,
+    "east": -210,
+    "north": 451
+  },
+  {
+    "name": "Shri Tilak Nagar Higher Secondary School And Bal Mandir",
+    "kind": "amenity=school",
+    "metres": 506,
+    "east": 223,
+    "north": -454
+  },
+  {
+    "name": "Baikunth Dham Garden Number 1",
+    "kind": "leisure=park",
+    "metres": 507,
+    "east": -130,
+    "north": 490
+  },
+  {
+    "name": "Shreeji Mandir Garden",
+    "kind": "leisure=park",
+    "metres": 510,
+    "east": 40,
+    "north": 508
+  },
+  {
+    "name": "Siddhi Vinayak Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 514,
+    "east": -206,
+    "north": 471
+  },
+  {
+    "name": "Jain Mithai Bhandar(JMB)",
+    "kind": "amenity=restaurant",
+    "metres": 515,
+    "east": -176,
+    "north": 484
+  },
+  {
+    "name": "Patrakar Colony Station",
+    "kind": "railway=construction",
+    "metres": 517,
+    "east": -512,
+    "north": 70
+  },
+  {
+    "name": "Gaurav Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 523,
+    "east": -191,
+    "north": 487
+  },
+  {
+    "name": "Head Sahab Ke Pohe",
+    "kind": "amenity=fast_food",
+    "metres": 529,
+    "east": -432,
+    "north": 306
+  },
+  {
+    "name": "Anil Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 531,
+    "east": 461,
+    "north": -263
+  },
+  {
+    "name": "Apna Sweets",
+    "kind": "amenity=restaurant",
+    "metres": 536,
+    "east": -433,
+    "north": 316
+  },
+  {
+    "name": "Homeopathic Davaiya",
+    "kind": "amenity=pharmacy",
+    "metres": 541,
+    "east": -447,
+    "north": 304
+  },
+  {
+    "name": "Arogya Retail Shop",
+    "kind": "amenity=pharmacy",
+    "metres": 549,
+    "east": -207,
+    "north": 508
+  },
+  {
+    "name": "Shreeji Homeopathic",
+    "kind": "amenity=pharmacy",
+    "metres": 551,
+    "east": -461,
+    "north": 302
+  },
+  {
+    "name": "Gulmarg Colony Udyaan",
+    "kind": "leisure=park",
+    "metres": 551,
+    "east": 548,
+    "north": -56
+  },
+  {
+    "name": "Medicare Hospital",
+    "kind": "amenity=hospital",
+    "metres": 564,
+    "east": -561,
+    "north": -59
+  },
+  {
+    "name": "Medneed Pharma Private Limited",
+    "kind": "amenity=pharmacy",
+    "metres": 579,
+    "east": 514,
+    "north": -266
+  },
+  {
+    "name": "Prashant Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 583,
+    "east": 528,
+    "north": -247
+  },
+  {
+    "name": "Shree Krishna Public School",
+    "kind": "amenity=school",
+    "metres": 594,
+    "east": 393,
+    "north": -446
+  },
+  {
+    "name": "Vaikunth Dham Udyaan Number 2",
+    "kind": "leisure=park",
+    "metres": 594,
+    "east": -30,
+    "north": 593
+  },
+  {
+    "name": "Ayurvedic Medicines",
+    "kind": "amenity=hospital",
+    "metres": 595,
+    "east": -213,
+    "north": 556
+  },
+  {
+    "name": "Shree Giriraj Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 601,
+    "east": -144,
+    "north": 583
+  },
+  {
+    "name": "Hamidiya Shifakhana",
+    "kind": "amenity=hospital",
+    "metres": 603,
+    "east": -132,
+    "north": 588
+  },
+  {
+    "name": "Kalpana Lok Garden",
+    "kind": "leisure=park",
+    "metres": 604,
+    "east": 95,
+    "north": 596
+  },
+  {
+    "name": "Manishpuri Udyaan",
+    "kind": "leisure=park",
+    "metres": 607,
+    "east": 461,
+    "north": 395
+  },
+  {
+    "name": "Samarpit Hospital",
+    "kind": "amenity=hospital",
+    "metres": 614,
+    "east": -219,
+    "north": 574
+  },
+  {
+    "name": "Rx Aushdi",
+    "kind": "amenity=pharmacy",
+    "metres": 614,
+    "east": -200,
+    "north": 580
+  }
+]
