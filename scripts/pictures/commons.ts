@@ -1,4 +1,5 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { setTimeout as sleep } from "node:timers/promises";
 import type { Coordinates } from "../place/geometry.ts";
@@ -10,6 +11,13 @@ const USER_AGENT = "new-year-gifts-picture-finder/0.1 (node)";
 const FREE_LICENCE = /^(cc0|public domain|pd\b|cc by(-sa)? \d)/i;
 const MIN_WIDTH = 1000;
 const THUMB_WIDTH = 500;
+/** The sizes that Wikimedia keeps ready. It turns programs away that ask for the original. */
+const COPY_WIDTHS = [3840, 1920, 1280, 960];
+/** All programs on this computer together start this many milliseconds apart with a download. */
+const DOWNLOAD_PACE_MS = 300;
+const DOWNLOAD_TURNS = join(tmpdir(), "new-year-gifts-downloads");
+/** Told to stay away for longer than this, a program stops, so that other work can be done first. */
+const LONGEST_PAUSE_MS = 60_000;
 const KNOWN = "data/private/pictures";
 /** Space station photos and iNaturalist species records: near every town, and about none of them. */
 const NOT_THE_PLACE = /^ISS\d+-E-\d+|\s\d{7,}$/;
@@ -22,8 +30,6 @@ export interface Picture {
   licenceUrl: string;
   /** Page that describes the picture, for the credit line. */
   page: string;
-  /** The picture itself, as it was uploaded. */
-  original: string;
   thumb: string;
   width: number;
   height: number;
@@ -73,7 +79,6 @@ export function toPictures(response: CommonsResponse): Picture[] {
         licence,
         licenceUrl: detail("LicenseUrl"),
         page: info.descriptionurl,
-        original: info.url,
         thumb: info.thumburl,
         width: info.width,
         height: info.height,
@@ -122,6 +127,18 @@ export const creditFor = ({ title, creator, licence, licenceUrl, page }: Credit)
   page,
 });
 
+/** Wikimedia's "retry after" so many seconds. */
+export class ToldToWait extends Error {
+  readonly milliseconds: number;
+
+  constructor(seconds: number) {
+    super(
+      `Wikimedia asks for a pause of ${Math.ceil(seconds / 60)} minutes: do other work first, and run this again then`,
+    );
+    this.milliseconds = seconds * 1000;
+  }
+}
+
 /** Tries again after each wait, because Commons turns visitors away when it is busy. */
 export async function patiently<Result>(
   attempt: () => Promise<Result>,
@@ -131,38 +148,44 @@ export async function patiently<Result>(
     return await attempt();
   } catch (error) {
     const [wait, ...later] = waits;
-    if (wait === undefined) throw error;
-    await sleep(wait);
+    const pause = error instanceof ToldToWait ? error.milliseconds : 0;
+    if (wait === undefined || pause > LONGEST_PAUSE_MS) throw error;
+    await sleep(Math.max(wait, pause));
     return patiently(attempt, later);
   }
+}
+
+async function visit(url: URL | string, timeout: number): Promise<Response> {
+  const reply = await fetch(url, {
+    headers: { "user-agent": USER_AGENT },
+    signal: AbortSignal.timeout(timeout),
+  });
+  if (reply.ok) return reply;
+  const seconds = Number(reply.headers.get("retry-after"));
+  throw seconds > 0 ? new ToldToWait(seconds) : new Error(`${url} answered ${reply.status}`);
 }
 
 const ask = (url: URL) =>
   patiently(async () => {
     await takeTurn();
-    const reply = await fetch(url, {
-      headers: { "user-agent": USER_AGENT },
-      signal: AbortSignal.timeout(25_000),
-    });
-    const body = reply.ok ? ((await reply.json()) as CommonsResponse) : null;
-    if (body && !body.error) return body;
-    throw new Error(`Wikimedia Commons: ${body?.error?.info ?? `status ${reply.status}`}`);
+    const body = (await (await visit(url, 25_000)).json()) as CommonsResponse;
+    if (body.error) throw new Error(`Wikimedia Commons: ${body.error.info}`);
+    return body;
   });
 
-/** The address of a larger copy, or of the picture itself when it is no wider than `width`. */
+/** The address of the largest ready copy that is at most `width` wide. */
 export const atWidth = (
-  { original, thumb, width: own }: Pick<Picture, "original" | "thumb" | "width">,
+  { thumb, width: own }: Pick<Picture, "thumb" | "width">,
   width: number,
-) => (own > width ? thumb.replace(/\d+px-(?=[^/]+$)/, `${width}px-`) : original);
+): string => {
+  const copy = COPY_WIDTHS.find((wide) => wide <= width && wide < own) ?? THUMB_WIDTH;
+  return thumb.replace(/\d+px-(?=[^/]+$)/, `${copy}px-`);
+};
 
 export const download = (url: string) =>
   patiently(async () => {
-    const reply = await fetch(url, {
-      headers: { "user-agent": USER_AGENT },
-      signal: AbortSignal.timeout(40_000),
-    });
-    if (!reply.ok) throw new Error(`${url} answered ${reply.status}`);
-    return Buffer.from(await reply.arrayBuffer());
+    await takeTurn(DOWNLOAD_TURNS, DOWNLOAD_PACE_MS);
+    return Buffer.from(await (await visit(url, 40_000)).arrayBuffer());
   });
 
 const fileOf = (id: number) => join(KNOWN, `${id}.json`);

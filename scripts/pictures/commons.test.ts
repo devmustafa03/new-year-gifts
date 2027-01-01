@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import { atWidth, creditFor, fairShare, patiently, toPictures } from "./commons.ts";
+import { atWidth, creditFor, fairShare, patiently, ToldToWait, toPictures } from "./commons.ts";
 
 const page = (overrides: Record<string, string>, info: object = {}) => ({
   pageid: 7,
@@ -132,6 +132,12 @@ describe("patiently", () => {
     expect(attempt).toHaveBeenCalledTimes(3);
   });
 
+  it("doesn't ask again when it was told to stay away for longer than it can wait", async () => {
+    const attempt = vi.fn<() => Promise<string>>().mockRejectedValue(new ToldToWait(600));
+    await expect(patiently(attempt, [0, 0])).rejects.toThrow(/10 minutes/);
+    expect(attempt).toHaveBeenCalledTimes(1);
+  });
+
   it("gives up with the last error once the waits are used up", async () => {
     const attempt = vi.fn<() => Promise<string>>().mockRejectedValue(new Error("status 429"));
     await expect(patiently(attempt, [0])).rejects.toThrow("status 429");
@@ -140,17 +146,17 @@ describe("patiently", () => {
 });
 
 describe("atWidth", () => {
-  const original = "https://upload.example/commons/3/3f/Elk.jpg";
   const thumb = "https://thumb.example/commons/thumb/3/3f/Elk.jpg/500px-Elk.jpg?utm_source=x";
 
   it("asks for a larger copy of a wide picture", () => {
-    expect(atWidth({ original, thumb, width: 4000 }, 1920)).toBe(
+    expect(atWidth({ thumb, width: 4000 }, 1920)).toBe(
       "https://thumb.example/commons/thumb/3/3f/Elk.jpg/1920px-Elk.jpg?utm_source=x",
     );
   });
 
-  it("asks for the picture itself when it is no wider than that", () => {
-    expect(atWidth({ original, thumb, width: 1200 }, 1920)).toBe(original);
+  it("takes the next standard size of a narrower one, because originals are refused", () => {
+    expect(atWidth({ thumb, width: 1856 }, 1920)).toMatch(/\/1280px-Elk\.jpg/);
+    expect(atWidth({ thumb, width: 1280 }, 1920)).toMatch(/\/960px-Elk\.jpg/);
   });
 });
 

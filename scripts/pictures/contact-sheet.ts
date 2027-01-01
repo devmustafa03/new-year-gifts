@@ -1,18 +1,26 @@
 import { chromium } from "playwright-core";
-import type { Picture } from "./commons.ts";
+import { mapPool } from "../shops/map-pool.ts";
+import { download, type Picture } from "./commons.ts";
 
 const escape = (text: string) =>
   text.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll('"', "&quot;");
 
 /** One image with every candidate picture numbered, so they can be judged by eye in one look. */
 export async function saveContactSheet(pictures: readonly Picture[], file: string): Promise<void> {
+  // Two at a time, which is what Wikimedia allows a program. A browser would ask for all at once.
+  const previews = await mapPool(pictures, 2, ({ thumb }) =>
+    download(thumb).then(
+      (image) => `data:image/jpeg;base64,${image.toString("base64")}`,
+      () => "",
+    ),
+  );
   const browser = await chromium.launch({ channel: "chrome" });
   try {
     const page = await browser.newPage({ viewport: { width: 1500, height: 900 } });
     const cells = pictures
       .map(
-        ({ thumb, title }, index) =>
-          `<figure><img src="${escape(thumb)}"><figcaption><b>${index + 1}</b> ${escape(title.slice(0, 56))}</figcaption></figure>`,
+        ({ title }, index) =>
+          `<figure><img src="${previews[index] ?? ""}"><figcaption><b>${index + 1}</b> ${escape(title.slice(0, 56))}</figcaption></figure>`,
       )
       .join("");
     await page.setContent(
