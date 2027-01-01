@@ -1,6 +1,7 @@
 ---
 /** Chapters in a row, like a walk down the street: on a wide screen, scrolling walks past them. */
 import Photo from "../picture.astro";
+import { printedOn } from "../printed-on";
 import type { Shop, Strip } from "../story";
 import Heading from "./heading.astro";
 
@@ -15,7 +16,7 @@ const { shop, section } = Astro.props;
 <section
   class="strip"
   id={section.id}
-  data-on={section.on ?? "paper"}
+  data-on={printedOn(section)}
   style={`--frames:${section.chapters.length}`}
 >
   <div class="window">
@@ -57,7 +58,7 @@ const { shop, section } = Astro.props;
   .words {
     display: grid;
     gap: 0.75rem var(--spacing-gutter);
-    max-width: 62ch;
+    max-width: 54ch;
     margin-top: 1.5rem;
   }
 

@@ -4,20 +4,49 @@ import type { NameShape } from "../fit";
 interface Props {
   lines: readonly string[];
   shape: NameShape;
+  /** How many letters at the end of the first line fall into place after the rest. */
+  late?: number | undefined;
   /** Painted again at the foot of the page, where a screen reader needn't hear it twice. */
   again?: boolean;
   class?: string;
 }
 
-const { lines, shape, again = false, class: className } = Astro.props;
+const { lines, shape, late = 0, again = false, class: className } = Astro.props;
 const Tag = again ? "p" : "h1";
+const inTime = (line: string, index: number) =>
+  index === 0 && late > 0 ? line.slice(0, -late) : line;
 ---
 
 <Tag
   class:list={["name display", { "is-one-line": shape.oneLine }, className]}
   aria-hidden={again ? "true" : undefined}
+  aria-label={late > 0 ? lines.join(" ") : undefined}
 >
   {lines.map((line, index) => <Fragment
-    >{index > 0 && " "}<span style={`--lead:${shape.leads[index]}`}>{line}</span></Fragment
+    >{index > 0 && " "}<span style={`--lead:${shape.leads[index]}`}
+      >{inTime(line, index)}{index === 0 && late > 0 && <span class="late"
+        >{line.slice(-late)}</span
+      >}</span
+    ></Fragment
   >)}
 </Tag>
+
+<style>
+  .late {
+    display: inline-block;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .late {
+      animation: late 0.7s var(--ease-settle) 0.5s backwards;
+    }
+  }
+
+  @keyframes late {
+    from {
+      opacity: 0;
+      translate: 0 -0.9em;
+      rotate: -14deg;
+    }
+  }
+</style>

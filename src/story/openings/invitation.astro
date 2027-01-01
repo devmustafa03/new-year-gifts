@@ -13,7 +13,7 @@ const { story, week, timeZone } = Astro.props.shop;
 <p class="max-w-[25ch] text-lead">{story.intro}</p>
 {story.light && week && (
   <OpenLight
-    class="open-line mt-5 max-w-[34ch]"
+    class="open-line mt-5 max-w-[34ch] text-balance"
     week={week}
     timeZone={timeZone}
     words={story.light}

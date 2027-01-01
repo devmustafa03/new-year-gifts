@@ -1,6 +1,7 @@
 ---
 /** One picture over half the page, edge to edge, with everything the shop does listed across from it. */
 import Photo from "../picture.astro";
+import { printedOn } from "../printed-on";
 import type { Shop, Spread } from "../story";
 
 interface Props {
@@ -11,7 +12,7 @@ interface Props {
 const { shop, section } = Astro.props;
 ---
 
-<section class="spread" id={section.id} data-on={section.on ?? "field"}>
+<section class="spread" id={section.id} data-on={printedOn(section)}>
   <figure class="view">
     <Photo
       class="picture-fill"

@@ -20,7 +20,7 @@ const shape = nameShape(shop.story.name, themes[shop.story.theme].faces, 0);
 <div class="opening panel" style={shape.style}>
   <div class="side" data-on="field">
     <TopMenu shop={shop} />
-    <Name class="px-margin" lines={shop.story.name} shape={shape} />
+    <Name class="px-margin" lines={shop.story.name} late={shop.story.late} shape={shape} />
     <div class="invitation px-margin"><Invitation shop={shop} /></div>
   </div>
   <Fall shop={shop} />

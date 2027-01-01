@@ -1,6 +1,7 @@
 ---
 /** Places near the shop standing on one line, the last one larger than the rest. */
 import Photo from "../picture.astro";
+import { printedOn } from "../printed-on";
 import type { Row, Shop } from "../story";
 import Heading from "./heading.astro";
 
@@ -12,7 +13,7 @@ interface Props {
 const { shop, section } = Astro.props;
 ---
 
-<section class="part" id={section.id} data-on={section.on ?? "deep"}>
+<section class="part" id={section.id} data-on={printedOn(section)}>
   <Heading title={section.title} lead={section.lead} />
   <ul class="stops" style={`--others:${section.stops.length - 1}`}>
     {section.stops.map(({ picture, name, away }, index) => <li

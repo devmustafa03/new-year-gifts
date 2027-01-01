@@ -10,7 +10,8 @@ const arriving = new IntersectionObserver(
       arriving.unobserve(target);
     }
   },
-  { rootMargin: "0px 0px -10% 0px" },
+  // Everything above the screen counts too: a jump down the page can pass things without showing them.
+  { rootMargin: "1000000px 0px -10% 0px" },
 );
 
 const nearing = new IntersectionObserver(

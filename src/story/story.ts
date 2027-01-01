@@ -97,6 +97,8 @@ export interface Story {
   opening: "banner" | "sill" | "panel" | "window";
   /** The name on the first screen, broken where it should break on a phone. */
   name: readonly [string] | readonly [string, string];
+  /** How many letters at the end of the first line turn up after the rest, when that is the story. */
+  late?: number;
   /** The town, as people there would say it. */
   town: string;
   title: string;

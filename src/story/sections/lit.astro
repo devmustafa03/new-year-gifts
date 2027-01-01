@@ -1,6 +1,7 @@
 ---
 /** A few sentences that light up word by word as they are read, beside one tall picture. */
 import Photo from "../picture.astro";
+import { printedOn } from "../printed-on";
 import type { Lit, Shop } from "../story";
 
 interface Props {
@@ -12,7 +13,7 @@ const { shop, section } = Astro.props;
 const words = section.text.split(" ");
 ---
 
-<section class="part lit" id={section.id} data-on={section.on ?? "ground"}>
+<section class="part lit" id={section.id} data-on={printedOn(section)}>
   <figure class="view">
     <Photo shop={shop} picture={section.picture} sizes="(width >= 64rem) 42vw, 100vw" />
   </figure>

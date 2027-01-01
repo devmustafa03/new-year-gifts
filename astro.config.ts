@@ -19,7 +19,11 @@ function businessRoutes(): AstroIntegration {
   };
 }
 
+/** Set by scripts/sites/review.ts to build one shop alone, without copying everyone's pictures. */
+const only = process.env["SHOP"];
+
 export default defineConfig({
+  ...(only && { outDir: `./.builds/${only}`, publicDir: "./.builds/no-pictures" }),
   site: "https://devmustafa03.github.io",
   base: "/new-year-gifts",
   trailingSlash: "always",

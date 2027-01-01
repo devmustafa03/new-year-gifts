@@ -17,7 +17,7 @@ const shape = nameShape(shop.story.name, themes[shop.story.theme].faces);
 ---
 
 <div class="opening banner" style={shape.style}>
-  <div class="hang"><Name lines={shop.story.name} shape={shape} /></div>
+  <div class="hang"><Name lines={shop.story.name} late={shop.story.late} shape={shape} /></div>
   <Fall shop={shop}>
     <TopMenu shop={shop} />
     <div class="words px-margin"><Invitation shop={shop} /></div>

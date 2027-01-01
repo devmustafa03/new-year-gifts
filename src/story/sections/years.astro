@@ -2,6 +2,7 @@
 /** Each year stands still, as tall as the page allows, while what happened in it goes by. */
 import { inkOf } from "../fit";
 import Photo from "../picture.astro";
+import { printedOn } from "../printed-on";
 import type { Shop, Years } from "../story";
 import { themes } from "../themes";
 import Heading from "./heading.astro";
@@ -19,7 +20,7 @@ const widest = Math.max(...inks.map(({ width }) => width));
 <section
   class="part"
   id={section.id}
-  data-on={section.on ?? "ground"}
+  data-on={printedOn(section)}
   style={`--em:${widest.toFixed(3)}`}
 >
   <Heading title={section.title} lead={section.lead} />
@@ -31,7 +32,7 @@ const widest = Math.max(...inks.map(({ width }) => width));
       </figure>}
       <p class="title" data-reveal>{title}</p>
       {text.map((paragraph, line) => <p
-        class="mt-5 max-w-[60ch]"
+        class="mt-5 max-w-[52ch]"
         data-reveal
         style={`--order:${line + 1}`}
       >

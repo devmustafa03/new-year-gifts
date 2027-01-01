@@ -1,6 +1,7 @@
 ---
 /** What the shop does, set like a wood-type show poster: every line as wide as the page. */
 import { inkOf } from "../fit";
+import { printedOn } from "../printed-on";
 import type { Poster, Shop } from "../story";
 import { themes } from "../themes";
 
@@ -16,7 +17,7 @@ const measured = (line: string) => {
 };
 ---
 
-<section class="part" id={section.id} data-on={section.on ?? "field"}>
+<section class="part" id={section.id} data-on={printedOn(section)}>
   <div class="heading grid gap-x-gutter gap-y-6 md:grid-cols-12">
     <h2 class="title md:col-span-6" data-reveal>{section.title}</h2>
     {section.lead && <p
@@ -60,7 +61,7 @@ const measured = (line: string) => {
   }
 
   .detail {
-    max-width: 60ch;
+    max-width: 54ch;
     margin-top: 0.6rem;
   }
 

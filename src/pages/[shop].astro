@@ -1,5 +1,6 @@
 ---
 /** One page for every shop with a story.ts. What makes each one different is in its story. */
+import { readFile } from "node:fs/promises";
 import { Font } from "astro:assets";
 import PictureCredits from "@/components/picture-credits.astro";
 import ConceptSite from "@/layouts/concept-site.astro";
@@ -34,10 +35,13 @@ import "@/story/story.css";
 
 export function getStaticPaths() {
   const stories = import.meta.glob<{ default: Story }>("../sites/*/story.ts", { eager: true });
-  return Object.entries(stories).map(([path, { default: story }]) => ({
-    params: { shop: path.split("/").at(-2) },
-    props: { story },
-  }));
+  const only = process.env["SHOP"];
+  return Object.entries(stories)
+    .map(([path, { default: story }]) => ({
+      params: { shop: path.split("/").at(-2) },
+      props: { story },
+    }))
+    .filter(({ params }) => !only || params.shop === only);
 }
 
 const openings = { banner: Banner, sill: Sill, panel: Panel, window: Window };
@@ -59,14 +63,10 @@ const sections = {
 };
 const endings = { picture: EndPicture, roof: EndRoof, wall: EndWall };
 
-const files = import.meta.glob("../sites/*/*.json", { import: "default" });
 const slug = Astro.params.shop;
-async function gathered<Facts>(name: string, otherwise?: Facts): Promise<Facts> {
-  const read = files[`../sites/${slug}/${name}.json`];
-  if (read) return (await read()) as Facts;
-  if (otherwise === undefined) throw new Error(`${slug} has no ${name}.json`);
-  return otherwise;
-}
+// Read from the disk: bundling five files for each of a thousand shops would slow every build.
+const gathered = async <Facts,>(name: string): Promise<Facts> =>
+  JSON.parse(await readFile(`src/sites/${slug}/${name}.json`, "utf8")) as Facts;
 
 interface Business {
   name: string;
@@ -87,8 +87,8 @@ const shop: Shop = {
   folder: `${import.meta.env.BASE_URL.replace(/\/$/, "")}/${slug}`,
   map: await gathered("street-map"),
   landmarks: await gathered("landmarks"),
-  oldMap: await gathered("old-map", null),
-  pictures: await gathered("pictures", {}),
+  oldMap: await gathered("old-map"),
+  pictures: await gathered("pictures"),
   directions: `https://www.google.com/maps/dir/?api=1&destination=${destination}`,
 };
 const theme = themes[story.theme];

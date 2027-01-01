@@ -1,6 +1,7 @@
 ---
-/** One chapter to a sheet. Each sheet slides over the one before and covers it. */
+/** One chapter to a screen: a picture from edge to edge on one side, its words on the other. */
 import Photo from "../picture.astro";
+import { printedOn } from "../printed-on";
 import type { On, Sheets, Shop } from "../story";
 
 interface Props {
@@ -9,7 +10,7 @@ interface Props {
 }
 
 const { shop, section } = Astro.props;
-const first = section.on ?? "field";
+const first = printedOn(section);
 const colours: On[] = [first, ...(["paper", "ground", "deep", "field"] as const)].filter(
   (colour, index, all) => all.indexOf(colour) === index,
 );
@@ -42,7 +43,7 @@ const colours: On[] = [first, ...(["paper", "ground", "deep", "field"] as const)
       <div>
         <h3 class="title" data-reveal>{title}</h3>
         {text.map((paragraph, line) => <p
-          class="mt-5 max-w-[58ch]"
+          class="mt-5 max-w-[52ch]"
           data-reveal
           style={`--order:${line + 1}`}
         >
@@ -97,14 +98,6 @@ const colours: On[] = [first, ...(["paper", "ground", "deep", "field"] as const)
 
     .words {
       padding-block: var(--spacing-margin) calc(var(--spacing-margin) + 1rem);
-    }
-  }
-
-  /* Only where a whole sheet fits, or its last lines would never be seen. */
-  @media (width >= 64rem) and (height >= 44rem) {
-    .sheet {
-      position: sticky;
-      top: 0;
     }
   }
 </style>

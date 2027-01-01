@@ -1,6 +1,7 @@
 ---
 /** Chapters with a picture beside each, never placed the same way twice in a row. */
 import Photo from "../picture.astro";
+import { printedOn } from "../printed-on";
 import type { Beside, Shop } from "../story";
 import Heading from "./heading.astro";
 
@@ -13,7 +14,7 @@ const { shop, section } = Astro.props;
 const shapes = ["left", "right", "tall"];
 ---
 
-<section class="part" id={section.id} data-on={section.on ?? "ground"}>
+<section class="part" id={section.id} data-on={printedOn(section)}>
   <Heading title={section.title} lead={section.lead} />
   {section.chapters.map(({ title, text, picture }, index) => <div
     class:list={["chapter", picture ? shapes[index % shapes.length] : "alone"]}
@@ -39,7 +40,7 @@ const shapes = ["left", "right", "tall"];
   }
 
   .words {
-    max-width: 62ch;
+    max-width: 54ch;
   }
 
   @media (width >= 48rem) {

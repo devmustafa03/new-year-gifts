@@ -1,6 +1,7 @@
 ---
 /** A fingerpost at the shop's door: every arrow points the way that place really lies. */
 import { bearingOf, distanceOf } from "../bearing";
+import { printedOn } from "../printed-on";
 import type { Shop, Signpost } from "../story";
 import Heading from "./heading.astro";
 
@@ -18,7 +19,7 @@ const stops = section.stops.map((stop) => {
 });
 ---
 
-<section class="part" id={section.id} data-on={section.on ?? "ground"}>
+<section class="part" id={section.id} data-on={printedOn(section)}>
   <Heading title={section.title} lead={section.lead} />
   <ul class="stops">
     {stops.map(({ shown, degrees, way, away }, index) => <li data-reveal style={`--order:${index}`}>

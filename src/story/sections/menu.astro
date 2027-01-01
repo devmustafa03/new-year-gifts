@@ -1,5 +1,6 @@
 ---
 /** A menu as a menu: groups in columns, each dish with what is in it. */
+import { printedOn } from "../printed-on";
 import type { Menu, Shop } from "../story";
 import Heading from "./heading.astro";
 
@@ -11,7 +12,7 @@ interface Props {
 const { section } = Astro.props;
 ---
 
-<section class="part" id={section.id} data-on={section.on ?? "paper"}>
+<section class="part" id={section.id} data-on={printedOn(section)}>
   <Heading title={section.title} lead={section.lead} />
   <div class="groups" style={`--columns:${Math.min(3, section.groups.length)}`}>
     {section.groups.map(({ title, items }) => <div>
