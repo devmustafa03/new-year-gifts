@@ -89,7 +89,7 @@ const story: Story = {
       menu: "Other screens",
       on: "deep",
       title: "Other names in lights",
-      lead: "Other single screen cinemas in Delhi, each wearing its name out front like a film title.",
+      lead: "Delhi's other single screen cinemas, open or shut, wear their names out front like a film title.",
       stops: [
         {
           picture: {

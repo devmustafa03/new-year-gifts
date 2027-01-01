@@ -53,7 +53,7 @@ const story: Story = {
       as: "lit",
       id: "lake",
       on: "deep",
-      title: "A park named for a lake",
+      title: "A park with a lake's name",
       text: "Mansarovar joins the words for mind and lake. The lake itself is in Tibet, 4,586 metres up. The park is at Lal Kuan, which means red well, and is far easier to reach.",
       picture: {
         name: "manasarovar",

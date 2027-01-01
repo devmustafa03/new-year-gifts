@@ -55,7 +55,7 @@ const story: Story = {
       id: "stencil",
       menu: "The stencil",
       title: "Before the screen, the knife",
-      lead: "Japan's dyers cut their patterns into paper. The paper is called on to do a great deal.",
+      lead: "In Japan, patterns for cloth were cut into paper. The paper is called on to do a great deal.",
       chapters: [
         {
           title: "Paper that takes a soaking",

@@ -35,7 +35,7 @@ const story: Story = {
         {
           title: "Poems, fully dressed",
           text: [
-            "This cover belongs to a Mughal copy of a book of poems, made in 1602. Nobody left much of it plain.",
+            "This cover holds a Mughal copy of a book of poems, made in 1602. The cover itself is younger, from the nineteenth century. Nobody left much of it plain.",
           ],
           picture: {
             name: "mughal-cover",

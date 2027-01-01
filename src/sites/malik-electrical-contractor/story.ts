@@ -39,7 +39,7 @@ const story: Story = {
         {
           title: "1903: night into day",
           text: [
-            "A writer in The Wire recalls that home supply arrived in 1903, and that the company's agents promised to “turn night into day”.",
+            "A writer in The Wire recalls that home supply arrived in 1903, and that agents went from door to door to explain the light that could “turn night into day”.",
             "Many were not sold. Nights, they said, were for sleeping.",
           ],
           picture: {
@@ -49,7 +49,7 @@ const story: Story = {
           },
         },
         {
-          title: "1905: then the meter",
+          title: "1905: a power station",
           text: [
             "Records put Delhi's first diesel power station in 1905, at Lahori Gate. Someone has been reading meters and blaming them ever since.",
           ],
