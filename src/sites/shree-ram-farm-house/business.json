@@ -1,0 +1,59 @@
+{
+  "osm": "node/13425559107",
+  "name": "Shree Ram Farm House",
+  "country": "IN",
+  "kind": "amenity=events_venue",
+  "phone": "",
+  "street": "00 MANSAROVAR PARK,LAL KUAN,GT ROAD",
+  "city": "GHAZIABAD",
+  "state": "Uttar Pradesh",
+  "postcode": "201002",
+  "lat": 28.6337428,
+  "lon": 77.4760788,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "bombay": {
+    "title": "Greetings From Bombay",
+    "creator": "F.B. Marzban & Co., Mumbai",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Greetings_From_Bombay.jpg",
+    "width": 1200,
+    "height": 792
+  },
+  "paris": {
+    "title": "LL 66 - PARIS - Boulevard des Italiens",
+    "creator": "Scanné par Claude_villetaneuse",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:LL_66_-_PARIS_-_Boulevard_des_Italiens.JPG",
+    "width": 1600,
+    "height": 1024
+  },
+  "stuttgart": {
+    "title": "Stuttgart, Hotel Marquardt (AK 65 P Uebele 1907 Zeno)",
+    "creator": "photograph medium QS:P186,Q125191 : Unknown author Unknown author Verlag/publisher: Paul Uebele, Stuttgart",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Stuttgart,_Hotel_Marquardt_(AK_65_P_Uebele_1907_Zeno).jpg",
+    "width": 1600,
+    "height": 1019
+  },
+  "portrait": {
+    "title": "Madam Bhikaiji Cama",
+    "creator": "Unknown author",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Madam_Bhikaiji_Cama.jpg",
+    "width": 1000,
+    "height": 911
+  }
+}

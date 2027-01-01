@@ -1,0 +1,632 @@
+[
+  {
+    "name": "South Indian Food",
+    "kind": "amenity=fast_food",
+    "metres": 34,
+    "east": -27,
+    "north": 21
+  },
+  {
+    "name": "Evolve Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 36,
+    "east": 32,
+    "north": 16
+  },
+  {
+    "name": "Nagori Tea Point",
+    "kind": "amenity=cafe",
+    "metres": 37,
+    "east": 10,
+    "north": 36
+  },
+  {
+    "name": "ChaiGaram",
+    "kind": "amenity=cafe",
+    "metres": 40,
+    "east": -36,
+    "north": -18
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 40,
+    "east": -30,
+    "north": -26
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 40,
+    "east": 32,
+    "north": 24
+  },
+  {
+    "name": "Vijaya Bank",
+    "kind": "amenity=bank",
+    "metres": 41,
+    "east": -27,
+    "north": -31
+  },
+  {
+    "name": "Punjabi Tadka",
+    "kind": "amenity=fast_food",
+    "metres": 42,
+    "east": -30,
+    "north": 30
+  },
+  {
+    "name": "Thali Wala",
+    "kind": "amenity=restaurant",
+    "metres": 45,
+    "east": 41,
+    "north": 18
+  },
+  {
+    "name": "Bite-N-Sip",
+    "kind": "amenity=fast_food",
+    "metres": 53,
+    "east": -31,
+    "north": 43
+  },
+  {
+    "name": "Nirula's",
+    "kind": "amenity=restaurant",
+    "metres": 57,
+    "east": 38,
+    "north": -42
+  },
+  {
+    "name": "Radha Ki Rasoi",
+    "kind": "amenity=fast_food",
+    "metres": 57,
+    "east": -34,
+    "north": 46
+  },
+  {
+    "name": "Atarangi",
+    "kind": "amenity=fast_food",
+    "metres": 60,
+    "east": -38,
+    "north": 47
+  },
+  {
+    "name": "P. Tadka",
+    "kind": "amenity=fast_food",
+    "metres": 64,
+    "east": -42,
+    "north": 48
+  },
+  {
+    "name": "GEaR",
+    "kind": "amenity=fast_food",
+    "metres": 74,
+    "east": -26,
+    "north": 69
+  },
+  {
+    "name": "nirulas",
+    "kind": "amenity=fast_food",
+    "metres": 81,
+    "east": 38,
+    "north": 72
+  },
+  {
+    "name": "Chhoti Si Bhookh",
+    "kind": "amenity=fast_food",
+    "metres": 81,
+    "east": -40,
+    "north": 70
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 93,
+    "east": -32,
+    "north": 87
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 98,
+    "east": -73,
+    "north": 66
+  },
+  {
+    "name": "DHL",
+    "kind": "amenity=post_office",
+    "metres": 102,
+    "east": 46,
+    "north": 91
+  },
+  {
+    "name": "AKJ Rent A Cab Private Limited",
+    "kind": "amenity=car_rental",
+    "metres": 104,
+    "east": 44,
+    "north": 94
+  },
+  {
+    "name": "Hotel Corporate Point",
+    "kind": "tourism=hotel",
+    "metres": 111,
+    "east": 110,
+    "north": -14
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 114,
+    "east": 7,
+    "north": 114
+  },
+  {
+    "name": "IDBI Bank",
+    "kind": "amenity=bank",
+    "metres": 116,
+    "east": 104,
+    "north": -51
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 118,
+    "east": 9,
+    "north": 118
+  },
+  {
+    "name": "Vorporate Guest house",
+    "kind": "tourism=guest_house",
+    "metres": 121,
+    "east": 118,
+    "north": 26
+  },
+  {
+    "name": "Bandhan Bank",
+    "kind": "amenity=bank",
+    "metres": 127,
+    "east": 118,
+    "north": 47
+  },
+  {
+    "name": "Bhikaji Cama Place",
+    "kind": "place=neighbourhood",
+    "metres": 129,
+    "east": -84,
+    "north": 98
+  },
+  {
+    "name": "IndusInd Bank",
+    "kind": "amenity=bank",
+    "metres": 131,
+    "east": 119,
+    "north": 55
+  },
+  {
+    "name": "Tekolina Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 142,
+    "east": 24,
+    "north": 140
+  },
+  {
+    "name": "Madhavpuram Village",
+    "kind": "place=neighbourhood",
+    "metres": 149,
+    "east": -35,
+    "north": -145
+  },
+  {
+    "name": "Baljeet Lodge",
+    "kind": "tourism=hotel",
+    "metres": 152,
+    "east": 101,
+    "north": -113
+  },
+  {
+    "name": "Hotel Elvilla",
+    "kind": "tourism=hotel",
+    "metres": 167,
+    "east": 105,
+    "north": -130
+  },
+  {
+    "name": "Bhikaji Cama Place Gate No. 3",
+    "kind": "railway=subway_entrance",
+    "metres": 179,
+    "east": 26,
+    "north": 177
+  },
+  {
+    "name": "MCD Park",
+    "kind": "leisure=park",
+    "metres": 186,
+    "east": 15,
+    "north": -185
+  },
+  {
+    "name": "RBL Bank",
+    "kind": "amenity=bank",
+    "metres": 215,
+    "east": 86,
+    "north": -197
+  },
+  {
+    "name": "Ram Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 221,
+    "east": 31,
+    "north": -219
+  },
+  {
+    "name": "Bikaji Cama Place Flyover",
+    "kind": "bridge=yes",
+    "metres": 235,
+    "east": 123,
+    "north": 200
+  },
+  {
+    "name": "Block A-2",
+    "kind": "place=city_block",
+    "metres": 235,
+    "east": 232,
+    "north": -37
+  },
+  {
+    "name": "Bhikaji Cama Place Gate No. 2",
+    "kind": "railway=subway_entrance",
+    "metres": 257,
+    "east": 35,
+    "north": 255
+  },
+  {
+    "name": "Rapido",
+    "kind": "amenity=taxi",
+    "metres": 268,
+    "east": 41,
+    "north": 265
+  },
+  {
+    "name": "Block B-1",
+    "kind": "place=city_block",
+    "metres": 294,
+    "east": 149,
+    "north": -254
+  },
+  {
+    "name": "Mohammadpur",
+    "kind": "place=neighbourhood",
+    "metres": 305,
+    "east": -155,
+    "north": -263
+  },
+  {
+    "name": "Bhikaji Kama Place Gate No. 1",
+    "kind": "railway=subway_entrance",
+    "metres": 327,
+    "east": -162,
+    "north": 284
+  },
+  {
+    "name": "Green Fields Nursery School",
+    "kind": "amenity=kindergarten",
+    "metres": 334,
+    "east": 71,
+    "north": -326
+  },
+  {
+    "name": "Goyal MRI & Diagnostic Centre",
+    "kind": "amenity=hospital",
+    "metres": 340,
+    "east": 77,
+    "north": -331
+  },
+  {
+    "name": "Hyatt Regency",
+    "kind": "tourism=hotel",
+    "metres": 365,
+    "east": -335,
+    "north": 145
+  },
+  {
+    "name": "Baikunth Kutter",
+    "kind": "tourism=guest_house",
+    "metres": 368,
+    "east": 223,
+    "north": -293
+  },
+  {
+    "name": "Ambedkar Park",
+    "kind": "leisure=park",
+    "metres": 372,
+    "east": -28,
+    "north": -371
+  },
+  {
+    "name": "Mohammadpur Community Center",
+    "kind": "amenity=community_centre",
+    "metres": 375,
+    "east": -187,
+    "north": -325
+  },
+  {
+    "name": "Jugaad Hostel",
+    "kind": "tourism=hostel",
+    "metres": 378,
+    "east": -278,
+    "north": -256
+  },
+  {
+    "name": "La Piazza",
+    "kind": "amenity=restaurant",
+    "metres": 387,
+    "east": -360,
+    "north": 143
+  },
+  {
+    "name": "Leo Sweets",
+    "kind": "amenity=fast_food",
+    "metres": 409,
+    "east": -272,
+    "north": -306
+  },
+  {
+    "name": "CHICA",
+    "kind": "amenity=restaurant",
+    "metres": 412,
+    "east": -255,
+    "north": 324
+  },
+  {
+    "name": "Block B-3",
+    "kind": "place=city_block",
+    "metres": 418,
+    "east": 323,
+    "north": -265
+  },
+  {
+    "name": "Fire Station",
+    "kind": "amenity=fire_station",
+    "metres": 424,
+    "east": -413,
+    "north": 97
+  },
+  {
+    "name": "Shorout villa",
+    "kind": "tourism=hotel",
+    "metres": 431,
+    "east": 282,
+    "north": -326
+  },
+  {
+    "name": "Block B-2",
+    "kind": "place=city_block",
+    "metres": 431,
+    "east": 117,
+    "north": -415
+  },
+  {
+    "name": "Saint Mary's School",
+    "kind": "amenity=school",
+    "metres": 468,
+    "east": 226,
+    "north": -410
+  },
+  {
+    "name": "Institute of Social Service",
+    "kind": "amenity=college",
+    "metres": 481,
+    "east": -287,
+    "north": -386
+  },
+  {
+    "name": "Prabhatara Hostel for Women",
+    "kind": "tourism=hostel",
+    "metres": 485,
+    "east": -275,
+    "north": -399
+  },
+  {
+    "name": "Safdarjung Enclave",
+    "kind": "place=suburb",
+    "metres": 493,
+    "east": 393,
+    "north": -297
+  },
+  {
+    "name": "Ebenezer Brethren Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 498,
+    "east": -315,
+    "north": -386
+  },
+  {
+    "name": "The Dreamhouse",
+    "kind": "tourism=guest_house",
+    "metres": 519,
+    "east": 152,
+    "north": -496
+  },
+  {
+    "name": "Anna Ka Dosa",
+    "kind": "amenity=fast_food",
+    "metres": 525,
+    "east": 482,
+    "north": 208
+  },
+  {
+    "name": "Gauri Shankar Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 527,
+    "east": -220,
+    "north": -479
+  },
+  {
+    "name": "Sant Nirankari Satsang Bhavan",
+    "kind": "amenity=community_centre",
+    "metres": 535,
+    "east": 414,
+    "north": -339
+  },
+  {
+    "name": "Saksham Pre School",
+    "kind": "amenity=kindergarten",
+    "metres": 542,
+    "east": -31,
+    "north": -541
+  },
+  {
+    "name": "Maademy Studio",
+    "kind": "amenity=music_school",
+    "metres": 552,
+    "east": 436,
+    "north": -339
+  },
+  {
+    "name": "East Block",
+    "kind": "place=neighbourhood",
+    "metres": 561,
+    "east": -541,
+    "north": -147
+  },
+  {
+    "name": "Sri Kanchi Kamakoti Peetam Cultural Centre",
+    "kind": "amenity=community_centre",
+    "metres": 562,
+    "east": -291,
+    "north": -481
+  },
+  {
+    "name": "Green Fields School",
+    "kind": "amenity=school",
+    "metres": 568,
+    "east": 555,
+    "north": -120
+  },
+  {
+    "name": "FITSO Swimming Pool",
+    "kind": "leisure=swimming_pool",
+    "metres": 577,
+    "east": -247,
+    "north": -521
+  },
+  {
+    "name": "St. Thomas Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 598,
+    "east": -80,
+    "north": -593
+  },
+  {
+    "name": "Diyos",
+    "kind": "amenity=hospital",
+    "metres": 625,
+    "east": 597,
+    "north": -186
+  },
+  {
+    "name": "Kendriya Vidyalaya Sector 2, RK Puram",
+    "kind": "amenity=school",
+    "metres": 627,
+    "east": -241,
+    "north": -579
+  },
+  {
+    "name": "Badminton park",
+    "kind": "leisure=park",
+    "metres": 680,
+    "east": 88,
+    "north": -674
+  },
+  {
+    "name": "khandani pakode wala",
+    "kind": "amenity=fast_food",
+    "metres": 681,
+    "east": 552,
+    "north": 399
+  },
+  {
+    "name": "Ram park",
+    "kind": "leisure=park",
+    "metres": 684,
+    "east": 178,
+    "north": -660
+  },
+  {
+    "name": "DDA Park",
+    "kind": "leisure=park",
+    "metres": 693,
+    "east": -658,
+    "north": 218
+  },
+  {
+    "name": "D.M.G. play school",
+    "kind": "amenity=school",
+    "metres": 704,
+    "east": 450,
+    "north": -542
+  },
+  {
+    "name": "Sector 1",
+    "kind": "place=neighbourhood",
+    "metres": 709,
+    "east": -453,
+    "north": -545
+  },
+  {
+    "name": "Laphing's Corner",
+    "kind": "amenity=restaurant",
+    "metres": 743,
+    "east": 497,
+    "north": -552
+  },
+  {
+    "name": "Hentak",
+    "kind": "amenity=restaurant",
+    "metres": 744,
+    "east": 499,
+    "north": -552
+  },
+  {
+    "name": "Dr. Sudha`s Ayurveda Kendra",
+    "kind": "amenity=hospital",
+    "metres": 746,
+    "east": 33,
+    "north": -745
+  },
+  {
+    "name": "Shri Shyam Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 747,
+    "east": 504,
+    "north": -552
+  },
+  {
+    "name": "Yong's Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 747,
+    "east": 344,
+    "north": -663
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 751,
+    "east": 102,
+    "north": 744
+  },
+  {
+    "name": "Momos Stand",
+    "kind": "amenity=fast_food",
+    "metres": 760,
+    "east": 521,
+    "north": -553
+  },
+  {
+    "name": "Wa-ri",
+    "kind": "amenity=restaurant",
+    "metres": 766,
+    "east": 524,
+    "north": -559
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "name": "Government Boys Middle School",
+    "kind": "amenity=school",
+    "metres": 55,
+    "east": 30,
+    "north": -46
+  },
+  {
+    "name": "Filmistan",
+    "kind": "amenity=cinema",
+    "metres": 63,
+    "east": 9,
+    "north": 62
+  },
+  {
+    "name": "Indraprastha Sehkari Bank",
+    "kind": "amenity=bank",
+    "metres": 88,
+    "east": -10,
+    "north": -87
+  },
+  {
+    "name": "Shri Laxmi Narayan Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 114,
+    "east": 0,
+    "north": -114
+  },
+  {
+    "name": "Shri Anandpur Satsang Ashram",
+    "kind": "amenity=place_of_worship",
+    "metres": 198,
+    "east": 101,
+    "north": -170
+  },
+  {
+    "name": "Bara Hindu Rao",
+    "kind": "place=neighbourhood",
+    "metres": 206,
+    "east": 156,
+    "north": 135
+  },
+  {
+    "name": "Shafiq Memorial Sr Sec School",
+    "kind": "amenity=school",
+    "metres": 215,
+    "east": 211,
+    "north": 39
+  },
+  {
+    "name": "Pune Bag Factory",
+    "kind": "man_made=works",
+    "metres": 224,
+    "east": -115,
+    "north": -192
+  },
+  {
+    "name": "Lady Reading Nursing School",
+    "kind": "amenity=college",
+    "metres": 265,
+    "east": 107,
+    "north": 242
+  },
+  {
+    "name": "Raghubir Saran Public School",
+    "kind": "amenity=school",
+    "metres": 301,
+    "east": 295,
+    "north": 60
+  },
+  {
+    "name": "Dispensary Lady Reading Nursing School",
+    "kind": "amenity=college",
+    "metres": 346,
+    "east": 139,
+    "north": 317
+  },
+  {
+    "name": "Delhi Jal Board",
+    "kind": "amenity=public_building",
+    "metres": 410,
+    "east": 163,
+    "north": -376
+  },
+  {
+    "name": "Takiya Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 486,
+    "east": 337,
+    "north": -350
+  },
+  {
+    "name": "Chowdhury Ramji Lal Chawri Vatika",
+    "kind": "leisure=garden",
+    "metres": 504,
+    "east": 179,
+    "north": 471
+  },
+  {
+    "name": "desinger cake shop",
+    "kind": "amenity=restaurant",
+    "metres": 506,
+    "east": 503,
+    "north": 51
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 542,
+    "east": 332,
+    "north": 429
+  },
+  {
+    "name": "Idgah",
+    "kind": "amenity=place_of_worship",
+    "metres": 551,
+    "east": 218,
+    "north": -506
+  },
+  {
+    "name": "MCD Primary Co-Ed School",
+    "kind": "amenity=school",
+    "metres": 576,
+    "east": 317,
+    "north": 481
+  },
+  {
+    "name": "Pahari Dhiraj",
+    "kind": "place=neighbourhood",
+    "metres": 607,
+    "east": 606,
+    "north": 34
+  },
+  {
+    "name": "Masjid Jungle Wali",
+    "kind": "amenity=place_of_worship",
+    "metres": 636,
+    "east": 311,
+    "north": 555
+  },
+  {
+    "name": "Rani Jhansi Flyover",
+    "kind": "bridge=yes",
+    "metres": 639,
+    "east": 326,
+    "north": 550
+  },
+  {
+    "name": "Shahi Eidgah",
+    "kind": "amenity=place_of_worship",
+    "metres": 647,
+    "east": 248,
+    "north": -598
+  },
+  {
+    "name": "Beri Wala Bagh",
+    "kind": "place=neighbourhood",
+    "metres": 677,
+    "east": 264,
+    "north": 623
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 685,
+    "east": 428,
+    "north": 535
+  },
+  {
+    "name": "빨래",
+    "kind": "tourism=attraction",
+    "metres": 706,
+    "east": 498,
+    "north": -501
+  },
+  {
+    "name": "Dr. N. C. Joshi Memorial Hospital",
+    "kind": "amenity=hospital",
+    "metres": 707,
+    "east": -383,
+    "north": -594
+  },
+  {
+    "name": "Delhi Ring Railway",
+    "kind": "railway=rail",
+    "metres": 721,
+    "east": -434,
+    "north": 576
+  },
+  {
+    "name": "Delhi Kishanganj",
+    "kind": "railway=station",
+    "metres": 730,
+    "east": -537,
+    "north": 494
+  },
+  {
+    "name": "Delhi Ring Railway (yes)",
+    "kind": "bridge=yes",
+    "metres": 787,
+    "east": 64,
+    "north": 784
+  },
+  {
+    "name": "Rani Laxmi Bai",
+    "kind": "tourism=artwork",
+    "metres": 810,
+    "east": 187,
+    "north": -788
+  },
+  {
+    "name": "Sadar Bazar",
+    "kind": "place=suburb",
+    "metres": 820,
+    "east": 803,
+    "north": 164
+  },
+  {
+    "name": "Ajmal Khan Park",
+    "kind": "leisure=park",
+    "metres": 824,
+    "east": -623,
+    "north": -540
+  },
+  {
+    "name": "Masjid Sheikh Gama Wali",
+    "kind": "amenity=place_of_worship",
+    "metres": 837,
+    "east": 772,
+    "north": 323
+  },
+  {
+    "name": "Aggarwal Milk Bar",
+    "kind": "amenity=fast_food",
+    "metres": 853,
+    "east": 792,
+    "north": 318
+  },
+  {
+    "name": "Shree Jeewan Hospital",
+    "kind": "amenity=hospital",
+    "metres": 882,
+    "east": -881,
+    "north": -34
+  },
+  {
+    "name": "gol chakkar",
+    "kind": "amenity=marketplace",
+    "metres": 882,
+    "east": 866,
+    "north": 169
+  },
+  {
+    "name": "Ayurvedic and Unani Tibbia College",
+    "kind": "amenity=college",
+    "metres": 977,
+    "east": -916,
+    "north": -339
+  },
+  {
+    "name": "Delhi - Kalka Line",
+    "kind": "railway=rail",
+    "metres": 987,
+    "east": 8,
+    "north": 987
+  },
+  {
+    "name": "Magenta Line extension, Indraprastha to Inderlok (Phase-4)",
+    "kind": "railway=proposed",
+    "metres": 1369,
+    "east": 582,
+    "north": -1239
+  },
+  {
+    "name": "Delhi Metro Red Line",
+    "kind": "bridge=yes",
+    "metres": 4036,
+    "east": -2835,
+    "north": 2872
+  }
+]

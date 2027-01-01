@@ -1,0 +1,38 @@
+{
+  "assam": {
+    "title": "A tea estate in Dibrugarh district, Assam",
+    "creator": "Joli",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_tea_estate_in_Dibrugarh_district,_Assam.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "darjeeling": {
+    "title": "Tea Garden Darjeeling West Bengal India",
+    "creator": "Shahnoor Habib Munmun",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tea_Garden_Darjeeling_West_Bengal_India.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "nilgiri": {
+    "title": "29 Théiers, Bedu Kalmund, Inde du Sud 2013",
+    "creator": "Vincent Granouillac",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:29_Th%C3%A9iers,_Bedu_Kalmund,_Inde_du_Sud_2013.jpg",
+    "width": 1600,
+    "height": 1063
+  },
+  "tea-branch": {
+    "title": "Thea bohea - The bou (NYPL b14485031-1108797)",
+    "creator": "Scan by NYPL",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Thea_bohea_-_The_bou_(NYPL_b14485031-1108797).tiff",
+    "width": 1600,
+    "height": 2517
+  }
+}

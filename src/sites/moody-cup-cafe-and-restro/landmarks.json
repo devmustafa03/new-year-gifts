@@ -1,0 +1,212 @@
+[
+  {
+    "name": "Moody Cup Cafe and Restro",
+    "kind": "amenity=fast_food",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Saine Hospital",
+    "kind": "amenity=hospital",
+    "metres": 128,
+    "east": -56,
+    "north": 115
+  },
+  {
+    "name": "Escorts World School",
+    "kind": "amenity=school",
+    "metres": 222,
+    "east": 219,
+    "north": -34
+  },
+  {
+    "name": "Keshav Park",
+    "kind": "leisure=park",
+    "metres": 452,
+    "east": 352,
+    "north": -284
+  },
+  {
+    "name": "Regency Hospital Limited's Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 543,
+    "east": -222,
+    "north": -495
+  },
+  {
+    "name": "Gold Galaxy",
+    "kind": "amenity=events_venue",
+    "metres": 545,
+    "east": 243,
+    "north": -488
+  },
+  {
+    "name": "Collection O Hotel",
+    "kind": "tourism=hotel",
+    "metres": 547,
+    "east": 241,
+    "north": -491
+  },
+  {
+    "name": "Hotel Anukampa",
+    "kind": "tourism=hotel",
+    "metres": 560,
+    "east": 255,
+    "north": -499
+  },
+  {
+    "name": "Indian Institute of Pulses Research",
+    "kind": "amenity=college",
+    "metres": 565,
+    "east": 39,
+    "north": 564
+  },
+  {
+    "name": "Under The Sky",
+    "kind": "amenity=restaurant",
+    "metres": 640,
+    "east": 579,
+    "north": -273
+  },
+  {
+    "name": "Bharti Gyansthali Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 658,
+    "east": 462,
+    "north": -469
+  },
+  {
+    "name": "Cricket ground",
+    "kind": "leisure=sports_centre",
+    "metres": 662,
+    "east": 598,
+    "north": -285
+  },
+  {
+    "name": "Sunshine Public School",
+    "kind": "amenity=school",
+    "metres": 669,
+    "east": 444,
+    "north": -500
+  },
+  {
+    "name": "Durga Lawn",
+    "kind": "amenity=events_venue",
+    "metres": 680,
+    "east": 398,
+    "north": -551
+  },
+  {
+    "name": "Durga Lawn",
+    "kind": "tourism=hotel",
+    "metres": 694,
+    "east": 405,
+    "north": -563
+  },
+  {
+    "name": "Shivam Palace",
+    "kind": "tourism=hotel",
+    "metres": 701,
+    "east": 425,
+    "north": -558
+  },
+  {
+    "name": "Shivam Palace",
+    "kind": "amenity=events_venue",
+    "metres": 710,
+    "east": 431,
+    "north": -564
+  },
+  {
+    "name": "Townhouse Hotel",
+    "kind": "tourism=hotel",
+    "metres": 773,
+    "east": 482,
+    "north": -604
+  },
+  {
+    "name": "Shri Pushpraj",
+    "kind": "amenity=events_venue",
+    "metres": 779,
+    "east": 487,
+    "north": -608
+  },
+  {
+    "name": "Madhav Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 788,
+    "east": 309,
+    "north": 725
+  },
+  {
+    "name": "Vishwavidyalaya",
+    "kind": "railway=stop",
+    "metres": 865,
+    "east": 118,
+    "north": 857
+  },
+  {
+    "name": "Vishwavidyalaya",
+    "kind": "railway=stop",
+    "metres": 869,
+    "east": 119,
+    "north": 861
+  },
+  {
+    "name": "Vishwavidyalaya",
+    "kind": "railway=station",
+    "metres": 870,
+    "east": 102,
+    "north": 864
+  },
+  {
+    "name": "Sahu Chokha Baati",
+    "kind": "amenity=fast_food",
+    "metres": 873,
+    "east": 206,
+    "north": 848
+  },
+  {
+    "name": "Ashok Jalpaan Griha and Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 874,
+    "east": 197,
+    "north": 852
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 883,
+    "east": 92,
+    "north": 878
+  },
+  {
+    "name": "Dr. Virendra Swarup Public School",
+    "kind": "amenity=school",
+    "metres": 909,
+    "east": 300,
+    "north": 858
+  },
+  {
+    "name": "Chhatrapati Shahu Ji Maharaj University",
+    "kind": "amenity=university",
+    "metres": 1596,
+    "east": 124,
+    "north": 1591
+  },
+  {
+    "name": "Orange Line",
+    "kind": "bridge=viaduct",
+    "metres": 1856,
+    "east": 1756,
+    "north": 600
+  },
+  {
+    "name": "Orange Line",
+    "kind": "bridge=viaduct",
+    "metres": 1858,
+    "east": 1757,
+    "north": 603
+  }
+]

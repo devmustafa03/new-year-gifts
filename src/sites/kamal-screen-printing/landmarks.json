@@ -1,0 +1,632 @@
+[
+  {
+    "name": "New Chandrawal",
+    "kind": "place=neighbourhood",
+    "metres": 101,
+    "east": -81,
+    "north": 61
+  },
+  {
+    "name": "Community Hall Jawahar Centre",
+    "kind": "amenity=community_centre",
+    "metres": 103,
+    "east": 64,
+    "north": -81
+  },
+  {
+    "name": "Wafflicks",
+    "kind": "amenity=fast_food",
+    "metres": 126,
+    "east": 57,
+    "north": 112
+  },
+  {
+    "name": "Momos Point",
+    "kind": "amenity=fast_food",
+    "metres": 128,
+    "east": 71,
+    "north": 106
+  },
+  {
+    "name": "Laphing Wala",
+    "kind": "amenity=fast_food",
+    "metres": 128,
+    "east": 59,
+    "north": 114
+  },
+  {
+    "name": "Parwati Niwas Girls' PG",
+    "kind": "tourism=hostel",
+    "metres": 137,
+    "east": 107,
+    "north": -85
+  },
+  {
+    "name": "19th Avenue Girls' PG",
+    "kind": "tourism=hostel",
+    "metres": 139,
+    "east": 135,
+    "north": -34
+  },
+  {
+    "name": "Nivedita Kunj",
+    "kind": "tourism=hostel",
+    "metres": 139,
+    "east": 87,
+    "north": 108
+  },
+  {
+    "name": "The Grand Hostel Girls' PG",
+    "kind": "tourism=hostel",
+    "metres": 140,
+    "east": 133,
+    "north": -44
+  },
+  {
+    "name": "kamla market",
+    "kind": "amenity=marketplace",
+    "metres": 143,
+    "east": 82,
+    "north": -117
+  },
+  {
+    "name": "Everest Eats",
+    "kind": "amenity=fast_food",
+    "metres": 144,
+    "east": 101,
+    "north": 102
+  },
+  {
+    "name": "Pillar",
+    "kind": "amenity=fast_food",
+    "metres": 145,
+    "east": 76,
+    "north": 124
+  },
+  {
+    "name": "Lama Boba Tea",
+    "kind": "amenity=cafe",
+    "metres": 146,
+    "east": 103,
+    "north": 104
+  },
+  {
+    "name": "Mummy Ke Bhature",
+    "kind": "amenity=fast_food",
+    "metres": 147,
+    "east": 74,
+    "north": 127
+  },
+  {
+    "name": "Sardar Ji Veg Seekh Kabab Wale",
+    "kind": "amenity=fast_food",
+    "metres": 148,
+    "east": 105,
+    "north": 105
+  },
+  {
+    "name": "Bistro 87",
+    "kind": "amenity=cafe",
+    "metres": 151,
+    "east": 107,
+    "north": 107
+  },
+  {
+    "name": "Broma",
+    "kind": "amenity=cafe",
+    "metres": 153,
+    "east": 99,
+    "north": -116
+  },
+  {
+    "name": "Nobo",
+    "kind": "amenity=fast_food",
+    "metres": 154,
+    "east": 63,
+    "north": 141
+  },
+  {
+    "name": "This Side Up",
+    "kind": "amenity=fast_food",
+    "metres": 155,
+    "east": 76,
+    "north": 135
+  },
+  {
+    "name": "Prime Home Stays",
+    "kind": "tourism=hostel",
+    "metres": 156,
+    "east": 105,
+    "north": 115
+  },
+  {
+    "name": "DU Diaries",
+    "kind": "amenity=cafe",
+    "metres": 157,
+    "east": 72,
+    "north": 139
+  },
+  {
+    "name": "Let's Coffee",
+    "kind": "amenity=cafe",
+    "metres": 158,
+    "east": 108,
+    "north": 116
+  },
+  {
+    "name": "Bread & Sippp",
+    "kind": "amenity=cafe",
+    "metres": 161,
+    "east": 115,
+    "north": 112
+  },
+  {
+    "name": "Devbhoomi Delights",
+    "kind": "amenity=fast_food",
+    "metres": 161,
+    "east": 54,
+    "north": 152
+  },
+  {
+    "name": "Mohan Niwas",
+    "kind": "tourism=hostel",
+    "metres": 162,
+    "east": 50,
+    "north": 154
+  },
+  {
+    "name": "Cheese Corner",
+    "kind": "amenity=fast_food",
+    "metres": 163,
+    "east": 64,
+    "north": 150
+  },
+  {
+    "name": "The 5th Palate",
+    "kind": "amenity=fast_food",
+    "metres": 163,
+    "east": 111,
+    "north": 119
+  },
+  {
+    "name": "Baap of Rolls",
+    "kind": "amenity=fast_food",
+    "metres": 164,
+    "east": 93,
+    "north": 135
+  },
+  {
+    "name": "Bhukkad's Cafe",
+    "kind": "amenity=cafe",
+    "metres": 164,
+    "east": 109,
+    "north": 123
+  },
+  {
+    "name": "Flare",
+    "kind": "amenity=music_school",
+    "metres": 165,
+    "east": 63,
+    "north": 153
+  },
+  {
+    "name": "Labib's",
+    "kind": "amenity=restaurant",
+    "metres": 166,
+    "east": 104,
+    "north": 130
+  },
+  {
+    "name": "Organic Chai Wallah",
+    "kind": "amenity=cafe",
+    "metres": 167,
+    "east": 61,
+    "north": 155
+  },
+  {
+    "name": "Chai Bay",
+    "kind": "amenity=cafe",
+    "metres": 167,
+    "east": 51,
+    "north": 159
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 169,
+    "east": 167,
+    "north": -27
+  },
+  {
+    "name": "Bistro 57",
+    "kind": "amenity=cafe",
+    "metres": 170,
+    "east": 165,
+    "north": -41
+  },
+  {
+    "name": "Nivedita Niwas",
+    "kind": "tourism=hostel",
+    "metres": 170,
+    "east": 96,
+    "north": 140
+  },
+  {
+    "name": "Cozy Chai",
+    "kind": "amenity=cafe",
+    "metres": 170,
+    "east": 59,
+    "north": 159
+  },
+  {
+    "name": "NXGT Gaming",
+    "kind": "leisure=amusement_arcade",
+    "metres": 171,
+    "east": 170,
+    "north": -19
+  },
+  {
+    "name": "nic",
+    "kind": "amenity=ice_cream",
+    "metres": 171,
+    "east": 169,
+    "north": -23
+  },
+  {
+    "name": "Akbari Gate",
+    "kind": "amenity=restaurant",
+    "metres": 171,
+    "east": 167,
+    "north": -36
+  },
+  {
+    "name": "The Belgian Waffle",
+    "kind": "amenity=restaurant",
+    "metres": 171,
+    "east": 166,
+    "north": -39
+  },
+  {
+    "name": "Namlo Cafe",
+    "kind": "amenity=cafe",
+    "metres": 171,
+    "east": 95,
+    "north": 142
+  },
+  {
+    "name": "Naturals",
+    "kind": "amenity=ice_cream",
+    "metres": 172,
+    "east": 158,
+    "north": -68
+  },
+  {
+    "name": "Gouri Hospital Ltd",
+    "kind": "amenity=hospital",
+    "metres": 173,
+    "east": 173,
+    "north": -10
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 173,
+    "east": 173,
+    "north": 2
+  },
+  {
+    "name": "Sarai Danish Mand Khan",
+    "kind": "place=neighbourhood",
+    "metres": 174,
+    "east": -159,
+    "north": -71
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 174,
+    "east": 174,
+    "north": 4
+  },
+  {
+    "name": "Shawarma Wala",
+    "kind": "amenity=fast_food",
+    "metres": 174,
+    "east": 115,
+    "north": 131
+  },
+  {
+    "name": "Starbucks",
+    "kind": "amenity=cafe",
+    "metres": 175,
+    "east": 154,
+    "north": -83
+  },
+  {
+    "name": "Momos Point",
+    "kind": "amenity=fast_food",
+    "metres": 175,
+    "east": 126,
+    "north": 121
+  },
+  {
+    "name": "La Pino'z Pizza",
+    "kind": "amenity=fast_food",
+    "metres": 175,
+    "east": 175,
+    "north": 7
+  },
+  {
+    "name": "Taco Bell",
+    "kind": "amenity=fast_food",
+    "metres": 176,
+    "east": 176,
+    "north": 12
+  },
+  {
+    "name": "Cafe Coffee Day",
+    "kind": "amenity=cafe",
+    "metres": 176,
+    "east": 176,
+    "north": 10
+  },
+  {
+    "name": "Ricos",
+    "kind": "amenity=cafe",
+    "metres": 176,
+    "east": 152,
+    "north": -89
+  },
+  {
+    "name": "Bhukkad's Cafe",
+    "kind": "amenity=cafe",
+    "metres": 177,
+    "east": 104,
+    "north": 143
+  },
+  {
+    "name": "Navratan Tea Stall",
+    "kind": "amenity=cafe",
+    "metres": 179,
+    "east": -179,
+    "north": -9
+  },
+  {
+    "name": "The Biryani House",
+    "kind": "amenity=restaurant",
+    "metres": 182,
+    "east": 132,
+    "north": 125
+  },
+  {
+    "name": "benta cafe",
+    "kind": "amenity=cafe",
+    "metres": 184,
+    "east": 150,
+    "north": -107
+  },
+  {
+    "name": "Labib's",
+    "kind": "amenity=restaurant",
+    "metres": 184,
+    "east": 134,
+    "north": 126
+  },
+  {
+    "name": "Aamchi Vada Pav",
+    "kind": "amenity=fast_food",
+    "metres": 184,
+    "east": 46,
+    "north": 178
+  },
+  {
+    "name": "Burger King",
+    "kind": "amenity=fast_food",
+    "metres": 189,
+    "east": 167,
+    "north": 89
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 190,
+    "east": 170,
+    "north": 84
+  },
+  {
+    "name": "Laphings",
+    "kind": "amenity=fast_food",
+    "metres": 190,
+    "east": 82,
+    "north": 171
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 193,
+    "east": 128,
+    "north": 145
+  },
+  {
+    "name": "Shake's Brew",
+    "kind": "amenity=cafe",
+    "metres": 193,
+    "east": 36,
+    "north": 190
+  },
+  {
+    "name": "Zaika Muradabadi",
+    "kind": "amenity=restaurant",
+    "metres": 194,
+    "east": 189,
+    "north": 45
+  },
+  {
+    "name": "ISKCON Delhi University Centre",
+    "kind": "amenity=place_of_worship",
+    "metres": 194,
+    "east": 186,
+    "north": 54
+  },
+  {
+    "name": "Municipal Corporation of Delhi Primary School",
+    "kind": "amenity=school",
+    "metres": 201,
+    "east": -199,
+    "north": 25
+  },
+  {
+    "name": "FuiyOh!",
+    "kind": "amenity=restaurant",
+    "metres": 203,
+    "east": 35,
+    "north": 200
+  },
+  {
+    "name": "Cafe Loco Moco",
+    "kind": "amenity=cafe",
+    "metres": 203,
+    "east": 27,
+    "north": 201
+  },
+  {
+    "name": "Roll Box",
+    "kind": "amenity=fast_food",
+    "metres": 206,
+    "east": 26,
+    "north": 204
+  },
+  {
+    "name": "Nandini Girls",
+    "kind": "tourism=hostel",
+    "metres": 211,
+    "east": 11,
+    "north": 211
+  },
+  {
+    "name": "The Last Kitchen",
+    "kind": "amenity=fast_food",
+    "metres": 216,
+    "east": -216,
+    "north": -9
+  },
+  {
+    "name": "Khao Piyo",
+    "kind": "amenity=fast_food",
+    "metres": 216,
+    "east": 56,
+    "north": 209
+  },
+  {
+    "name": "The Crazy Food",
+    "kind": "amenity=fast_food",
+    "metres": 218,
+    "east": 43,
+    "north": 214
+  },
+  {
+    "name": "5 Taara",
+    "kind": "amenity=restaurant",
+    "metres": 218,
+    "east": -46,
+    "north": -213
+  },
+  {
+    "name": "Tealogy Cafe",
+    "kind": "amenity=cafe",
+    "metres": 219,
+    "east": 4,
+    "north": 219
+  },
+  {
+    "name": "Hot & Spicy Pasang Momos",
+    "kind": "amenity=fast_food",
+    "metres": 219,
+    "east": 54,
+    "north": 212
+  },
+  {
+    "name": "Chaat Mandi",
+    "kind": "amenity=fast_food",
+    "metres": 221,
+    "east": 79,
+    "north": 206
+  },
+  {
+    "name": "Hot And Spicy Junction",
+    "kind": "amenity=fast_food",
+    "metres": 222,
+    "east": 216,
+    "north": 51
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 226,
+    "east": 196,
+    "north": -112
+  },
+  {
+    "name": "Ved dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 227,
+    "east": -90,
+    "north": -208
+  },
+  {
+    "name": "Snowbrew",
+    "kind": "amenity=ice_cream",
+    "metres": 235,
+    "east": 3,
+    "north": 235
+  },
+  {
+    "name": "Rapha",
+    "kind": "amenity=fast_food",
+    "metres": 238,
+    "east": -8,
+    "north": 238
+  },
+  {
+    "name": "Tenzen Bites",
+    "kind": "amenity=fast_food",
+    "metres": 240,
+    "east": 1,
+    "north": 240
+  },
+  {
+    "name": "Parantha Point",
+    "kind": "amenity=fast_food",
+    "metres": 241,
+    "east": 163,
+    "north": -177
+  },
+  {
+    "name": "Next Door Pharma",
+    "kind": "amenity=pharmacy",
+    "metres": 243,
+    "east": 168,
+    "north": -176
+  },
+  {
+    "name": "Glossy Bites",
+    "kind": "amenity=fast_food",
+    "metres": 243,
+    "east": -1,
+    "north": 243
+  },
+  {
+    "name": "Brew Berry Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 246,
+    "east": 18,
+    "north": 245
+  },
+  {
+    "name": "Bole To Vada Pav",
+    "kind": "amenity=fast_food",
+    "metres": 248,
+    "east": -20,
+    "north": 247
+  }
+]

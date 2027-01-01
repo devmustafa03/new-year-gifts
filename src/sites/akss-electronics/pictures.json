@@ -1,0 +1,38 @@
+{
+  "pile": {
+    "title": "Voltaic pile, Europe, 1800-1899 Wellcome L0057740",
+    "creator": "",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Voltaic_pile,_Europe,_1800-1899_Wellcome_L0057740.jpg",
+    "width": 1600,
+    "height": 2404
+  },
+  "microwave": {
+    "title": "Microwave Apparatus - Jagadish Chandra Bose Museum - Bose Institute - Kolkata 2011-07-26 4051",
+    "creator": "Biswarup Ganguly",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Microwave_Apparatus_-_Jagadish_Chandra_Bose_Museum_-_Bose_Institute_-_Kolkata_2011-07-26_4051.JPG",
+    "width": 1600,
+    "height": 1063
+  },
+  "bose": {
+    "title": "Sir Jagadis C. Bose",
+    "creator": "w:Patrick Geddes",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Sir_Jagadis_C._Bose.png",
+    "width": 1221,
+    "height": 1873
+  },
+  "lahori-gate": {
+    "title": "Lahore Gate - Red Fort, Delhi (45442624525)",
+    "creator": "Andrew Moore from Johannesburg, South Africa",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lahore_Gate_-_Red_Fort,_Delhi_(45442624525).jpg",
+    "width": 1600,
+    "height": 1067
+  }
+}

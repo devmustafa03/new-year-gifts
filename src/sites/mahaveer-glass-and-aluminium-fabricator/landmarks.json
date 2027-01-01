@@ -1,0 +1,632 @@
+[
+  {
+    "name": "GACSS Pharmarcy",
+    "kind": "amenity=pharmacy",
+    "metres": 41,
+    "east": -32,
+    "north": 25
+  },
+  {
+    "name": "Fitreaks Gym & Spa",
+    "kind": "leisure=fitness_centre",
+    "metres": 70,
+    "east": 39,
+    "north": -58
+  },
+  {
+    "name": "Singla's",
+    "kind": "amenity=fast_food",
+    "metres": 77,
+    "east": 31,
+    "north": -70
+  },
+  {
+    "name": "Prachin Shri Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 84,
+    "east": 19,
+    "north": -82
+  },
+  {
+    "name": "Mitra Rangmanch",
+    "kind": "amenity=studio",
+    "metres": 133,
+    "east": -62,
+    "north": -118
+  },
+  {
+    "name": "Shri Hinglaj Bhawani Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 139,
+    "east": -94,
+    "north": 102
+  },
+  {
+    "name": "Holy Trinity School",
+    "kind": "amenity=school",
+    "metres": 143,
+    "east": 63,
+    "north": -128
+  },
+  {
+    "name": "Bibliotheca",
+    "kind": "amenity=library",
+    "metres": 144,
+    "east": -104,
+    "north": 99
+  },
+  {
+    "name": "Pradhan Mantri Bharatiya Jan Aushadhi Kendra",
+    "kind": "amenity=pharmacy",
+    "metres": 146,
+    "east": -102,
+    "north": 105
+  },
+  {
+    "name": "Neelkanth",
+    "kind": "amenity=pharmacy",
+    "metres": 154,
+    "east": -107,
+    "north": 111
+  },
+  {
+    "name": "Blossom Smart Kids",
+    "kind": "amenity=kindergarten",
+    "metres": 155,
+    "east": -122,
+    "north": 96
+  },
+  {
+    "name": "Shawarma Wala",
+    "kind": "amenity=fast_food",
+    "metres": 193,
+    "east": -72,
+    "north": -179
+  },
+  {
+    "name": "Sai Pyau",
+    "kind": "amenity=drinking_water",
+    "metres": 216,
+    "east": -70,
+    "north": -204
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 216,
+    "east": -194,
+    "north": -96
+  },
+  {
+    "name": "Madras Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 221,
+    "east": -191,
+    "north": -112
+  },
+  {
+    "name": "Krishna Dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 223,
+    "east": -191,
+    "north": -116
+  },
+  {
+    "name": "Fitnest",
+    "kind": "leisure=fitness_centre",
+    "metres": 227,
+    "east": -102,
+    "north": -203
+  },
+  {
+    "name": "EXE",
+    "kind": "leisure=fitness_centre",
+    "metres": 230,
+    "east": -80,
+    "north": -216
+  },
+  {
+    "name": "Gurudwara",
+    "kind": "amenity=place_of_worship",
+    "metres": 257,
+    "east": -241,
+    "north": 90
+  },
+  {
+    "name": "Chhota Hasanpur",
+    "kind": "place=neighbourhood",
+    "metres": 345,
+    "east": 175,
+    "north": -297
+  },
+  {
+    "name": "Shri Ram Lassi Bhandar",
+    "kind": "amenity=fast_food",
+    "metres": 372,
+    "east": 7,
+    "north": -372
+  },
+  {
+    "name": "Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 381,
+    "east": -359,
+    "north": 128
+  },
+  {
+    "name": "DDA Park",
+    "kind": "leisure=park",
+    "metres": 382,
+    "east": -380,
+    "north": -42
+  },
+  {
+    "name": "Shiv Om Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 386,
+    "east": -304,
+    "north": -238
+  },
+  {
+    "name": "Fun Valley",
+    "kind": "amenity=kindergarten",
+    "metres": 394,
+    "east": 176,
+    "north": -352
+  },
+  {
+    "name": "Dawn Bonito Nursery",
+    "kind": "amenity=school",
+    "metres": 399,
+    "east": -167,
+    "north": -362
+  },
+  {
+    "name": "DDA Market",
+    "kind": "amenity=marketplace",
+    "metres": 488,
+    "east": -478,
+    "north": -100
+  },
+  {
+    "name": "Mandir Park",
+    "kind": "leisure=park",
+    "metres": 495,
+    "east": -169,
+    "north": -465
+  },
+  {
+    "name": "Swami Dayanand Marg",
+    "kind": "bridge=yes",
+    "metres": 499,
+    "east": -297,
+    "north": 401
+  },
+  {
+    "name": "Mayurdhwaj Centre Park",
+    "kind": "leisure=park",
+    "metres": 512,
+    "east": -253,
+    "north": -445
+  },
+  {
+    "name": "Howrah - Delhi Railway",
+    "kind": "bridge=yes",
+    "metres": 513,
+    "east": -245,
+    "north": 451
+  },
+  {
+    "name": "Max Super Specialty Hospital Blood Bank, Patparganj",
+    "kind": "amenity=blood_bank",
+    "metres": 516,
+    "east": 364,
+    "north": -366
+  },
+  {
+    "name": "Community Hall",
+    "kind": "amenity=community_centre",
+    "metres": 520,
+    "east": 288,
+    "north": -433
+  },
+  {
+    "name": "Shahi Rolls",
+    "kind": "amenity=fast_food",
+    "metres": 523,
+    "east": 65,
+    "north": -519
+  },
+  {
+    "name": "Max Superspeciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 533,
+    "east": 396,
+    "north": -357
+  },
+  {
+    "name": "Railway Park",
+    "kind": "leisure=park",
+    "metres": 540,
+    "east": -509,
+    "north": 180
+  },
+  {
+    "name": "Fountain Park",
+    "kind": "leisure=park",
+    "metres": 554,
+    "east": -231,
+    "north": -504
+  },
+  {
+    "name": "Prithviraj Chauhan Vatika",
+    "kind": "leisure=playground",
+    "metres": 578,
+    "east": -309,
+    "north": -489
+  },
+  {
+    "name": "Shri Gufa Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 595,
+    "east": -399,
+    "north": 442
+  },
+  {
+    "name": "Apollo Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 629,
+    "east": 75,
+    "north": -625
+  },
+  {
+    "name": "Nirula's",
+    "kind": "amenity=ice_cream",
+    "metres": 631,
+    "east": 68,
+    "north": -627
+  },
+  {
+    "name": "Bhatia Sweets",
+    "kind": "amenity=fast_food",
+    "metres": 649,
+    "east": 76,
+    "north": -645
+  },
+  {
+    "name": "Shiv Mandir Square Park",
+    "kind": "leisure=park",
+    "metres": 657,
+    "east": -520,
+    "north": 401
+  },
+  {
+    "name": "Lions Blood Bank, East Delhi",
+    "kind": "amenity=blood_bank",
+    "metres": 674,
+    "east": 418,
+    "north": 529
+  },
+  {
+    "name": "Indraprastha Extension",
+    "kind": "place=suburb",
+    "metres": 683,
+    "east": 153,
+    "north": -666
+  },
+  {
+    "name": "Howrah - Delhi Railway (rail)",
+    "kind": "railway=rail",
+    "metres": 690,
+    "east": 23,
+    "north": 690
+  },
+  {
+    "name": "Old Dussehra Ground",
+    "kind": "leisure=park",
+    "metres": 691,
+    "east": -456,
+    "north": 519
+  },
+  {
+    "name": "The Baptist Convent Senior Secondary School",
+    "kind": "amenity=school",
+    "metres": 704,
+    "east": -101,
+    "north": -697
+  },
+  {
+    "name": "Vanasthali Public School",
+    "kind": "amenity=school",
+    "metres": 715,
+    "east": -577,
+    "north": 423
+  },
+  {
+    "name": "IP Extension",
+    "kind": "railway=subway_entrance",
+    "metres": 722,
+    "east": 565,
+    "north": -449
+  },
+  {
+    "name": "IDFC First Bank",
+    "kind": "amenity=bank",
+    "metres": 729,
+    "east": -218,
+    "north": -696
+  },
+  {
+    "name": "Shri Shyam Sweets Snacks and Namkeen",
+    "kind": "amenity=fast_food",
+    "metres": 730,
+    "east": -376,
+    "north": -626
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 737,
+    "east": -368,
+    "north": -638
+  },
+  {
+    "name": "Yes Bank",
+    "kind": "amenity=bank",
+    "metres": 740,
+    "east": -226,
+    "north": -705
+  },
+  {
+    "name": "Tandon Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 741,
+    "east": -615,
+    "north": 413
+  },
+  {
+    "name": "Pharmville",
+    "kind": "amenity=pharmacy",
+    "metres": 742,
+    "east": -617,
+    "north": 412
+  },
+  {
+    "name": "Rambir's Chaat and Caterers",
+    "kind": "amenity=fast_food",
+    "metres": 744,
+    "east": -622,
+    "north": 408
+  },
+  {
+    "name": "Science Park",
+    "kind": "tourism=artwork",
+    "metres": 745,
+    "east": -487,
+    "north": 564
+  },
+  {
+    "name": "DDA Market G-Block Preet Vihar",
+    "kind": "amenity=marketplace",
+    "metres": 745,
+    "east": -617,
+    "north": 418
+  },
+  {
+    "name": "Indraprastha Extension (platform)",
+    "kind": "railway=platform",
+    "metres": 746,
+    "east": 535,
+    "north": -520
+  },
+  {
+    "name": "Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 748,
+    "east": -232,
+    "north": -711
+  },
+  {
+    "name": "Infirmary",
+    "kind": "amenity=hospital",
+    "metres": 750,
+    "east": -507,
+    "north": 552
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 752,
+    "east": -399,
+    "north": -638
+  },
+  {
+    "name": "Union Bank Patparganj",
+    "kind": "amenity=bank",
+    "metres": 752,
+    "east": -728,
+    "north": -187
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "kind": "amenity=bank",
+    "metres": 756,
+    "east": -385,
+    "north": -651
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 756,
+    "east": -238,
+    "north": -718
+  },
+  {
+    "name": "Mac Marvels Montessori",
+    "kind": "amenity=school",
+    "metres": 762,
+    "east": -737,
+    "north": -195
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 763,
+    "east": -383,
+    "north": -660
+  },
+  {
+    "name": "Shivalik Apartments",
+    "kind": "tourism=apartment",
+    "metres": 771,
+    "east": 349,
+    "north": -687
+  },
+  {
+    "name": "Reception",
+    "kind": "tourism=information",
+    "metres": 771,
+    "east": -492,
+    "north": 594
+  },
+  {
+    "name": "Shri Sanatam Dharm Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 805,
+    "east": 195,
+    "north": -781
+  },
+  {
+    "name": "Hillwoods Academy",
+    "kind": "amenity=school",
+    "metres": 806,
+    "east": -524,
+    "north": 612
+  },
+  {
+    "name": "Canteen",
+    "kind": "amenity=fast_food",
+    "metres": 806,
+    "east": -551,
+    "north": 588
+  },
+  {
+    "name": "Football Ground",
+    "kind": "leisure=pitch",
+    "metres": 822,
+    "east": -558,
+    "north": 604
+  },
+  {
+    "name": "Road Number 57",
+    "kind": "bridge=yes",
+    "metres": 844,
+    "east": 844,
+    "north": -1
+  },
+  {
+    "name": "Auditorium",
+    "kind": "amenity=conference_centre",
+    "metres": 845,
+    "east": -572,
+    "north": 622
+  },
+  {
+    "name": "National Victor Public School",
+    "kind": "amenity=school",
+    "metres": 852,
+    "east": 648,
+    "north": -553
+  },
+  {
+    "name": "Squash Court",
+    "kind": "leisure=sports_hall",
+    "metres": 853,
+    "east": -568,
+    "north": 637
+  },
+  {
+    "name": "Central Poly Clinic Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 856,
+    "east": -856,
+    "north": 7
+  },
+  {
+    "name": "Anand Vihar",
+    "kind": "place=suburb",
+    "metres": 879,
+    "east": 714,
+    "north": 513
+  },
+  {
+    "name": "Neki Ki Deevar",
+    "kind": "amenity=give_box",
+    "metres": 879,
+    "east": -653,
+    "north": -589
+  },
+  {
+    "name": "Delhi Jal Board Building",
+    "kind": "man_made=water_works",
+    "metres": 882,
+    "east": -813,
+    "north": 343
+  },
+  {
+    "name": "East School Block",
+    "kind": "place=neighbourhood",
+    "metres": 888,
+    "east": -590,
+    "north": -663
+  },
+  {
+    "name": "Shani Dev Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 891,
+    "east": -574,
+    "north": -682
+  },
+  {
+    "name": "Mahavir Swami Park",
+    "kind": "leisure=park",
+    "metres": 903,
+    "east": -810,
+    "north": 400
+  },
+  {
+    "name": "Shri Durga Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 911,
+    "east": -881,
+    "north": 231
+  },
+  {
+    "name": "Park 2 D block",
+    "kind": "leisure=park",
+    "metres": 928,
+    "east": -912,
+    "north": 174
+  },
+  {
+    "name": "Delhi Metro Pink Line",
+    "kind": "bridge=yes",
+    "metres": 947,
+    "east": 413,
+    "north": -852
+  },
+  {
+    "name": "Sarvodaya Kanya Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 963,
+    "east": -762,
+    "north": -589
+  },
+  {
+    "name": "Karkari Mor Flyover",
+    "kind": "bridge=yes",
+    "metres": 1056,
+    "east": -628,
+    "north": 849
+  }
+]

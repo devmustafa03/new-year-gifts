@@ -1,0 +1,56 @@
+{
+  "imperial": {
+    "title": "Imperial Cinema in Paharganj, Delhi",
+    "creator": "runran from An island in the stream",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Imperial_Cinema_in_Paharganj,_Delhi.jpg",
+    "width": 1200,
+    "height": 1600
+  },
+  "westend": {
+    "title": "02 02 02 cinemas",
+    "creator": "Aayushmehra",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:02-02-02-cinemas.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "negative": {
+    "title": "35mm movie negative",
+    "creator": "Runner1616",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:35mm_movie_negative.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "contact-sheet": {
+    "title": "B&W 35mm Film Contact Sheet. Surrey UK",
+    "creator": "Si Griffiths",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:B%26W_35mm_Film_Contact_Sheet._Surrey_UK.jpg",
+    "width": 1134,
+    "height": 755
+  },
+  "folding-camera": {
+    "title": "Kamera Agfa Isolette III 2",
+    "creator": "Christian Faulhammer ( User:V-Li ), modified by Eric Gaba ( User:Sting )",
+    "licence": "CC BY-SA 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Kamera_Agfa_Isolette_III_2.jpg",
+    "width": 1600,
+    "height": 1707
+  },
+  "regal": {
+    "title": "Regal cinema, Connaught Place, New Delhi",
+    "creator": "Manoel Lemos from São Paulo, Brazil",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Regal_cinema,_Connaught_Place,_New_Delhi.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

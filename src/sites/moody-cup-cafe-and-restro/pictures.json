@@ -1,0 +1,38 @@
+{
+  "spring": {
+    "title": "Vasanta Ragini",
+    "creator": "Unknown",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Vasanta_Ragini.jpg",
+    "width": 1600,
+    "height": 2465
+  },
+  "storm": {
+    "title": "A woman brought in from a storm, from Madhu Madhavi, circa 1760 CE, Lucknow, Awadh School of Art, V&A Museum, London",
+    "creator": "SpeakingArch",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_woman_brought_in_from_a_storm,_from_Madhu_Madhavi,_circa_1760_CE,_Lucknow,_Awadh_School_of_Art,_V%26A_Museum,_London.jpg",
+    "width": 1119,
+    "height": 1500
+  },
+  "listening": {
+    "title": "Woman listening to music, circa 1780-1800 CE, Lucknow, Awadh School of Miniature Paintings, V&A Museum, London",
+    "creator": "SpeakingArch",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Woman_listening_to_music,_circa_1780-1800_CE,_Lucknow,_Awadh_School_of_Miniature_Paintings,_V%26A_Museum,_London.jpg",
+    "width": 1200,
+    "height": 1760
+  },
+  "peacocks": {
+    "title": "Ragini Madhu-Madhavi of Raga Megha",
+    "creator": "anonymous",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Ragini_Madhu-Madhavi_of_Raga_Megha.jpg",
+    "width": 1600,
+    "height": 2420
+  }
+}
