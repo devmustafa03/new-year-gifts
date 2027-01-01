@@ -12,7 +12,7 @@ import { join } from "node:path";
 import timeZoneAt from "@photostructure/tz-lookup";
 import { parseOpeningHours } from "../../src/lib/opening-hours.ts";
 import type { Shop } from "../shops/shop.ts";
-import { picturesInCategory, picturesNear } from "../pictures/commons.ts";
+import { picturesInCategories, picturesNear } from "../pictures/commons.ts";
 import { listPictures, saveContactSheet } from "../pictures/contact-sheet.ts";
 import { fetchAddress } from "../place/address.ts";
 import { saveAerials } from "../place/aerials.ts";
@@ -57,7 +57,8 @@ const business = {
   // The owner's email address stays in the shop list. Nothing here is private.
   ...{ osm: shop.id, name, country, kind, phone, street, city, state, postcode, lat, lon },
   social,
-  timeZone: timeZoneAt(lat, lon),
+  // The lookup is coarse: along the border it puts Indian towns on Nepal's clock.
+  timeZone: country === "IN" ? "Asia/Kolkata" : timeZoneAt(lat, lon),
   week: parseOpeningHours(shop.openingHours),
 };
 
@@ -66,7 +67,7 @@ const picturesOfTown = async () => {
   const category = country === "US" ? `${city}, ${US_STATES[state] ?? state}` : city;
   const candidates = await Promise.all([
     picturesNear(shop, PICTURES_WITHIN_METRES),
-    city ? picturesInCategory(category) : [],
+    city ? picturesInCategories([category], MOST_PICTURES) : [],
   ]);
   const pictures = [...new Map(candidates.flat().map((picture) => [picture.id, picture])).values()];
   const shown = pictures.slice(0, MOST_PICTURES);
