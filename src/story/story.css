@@ -82,12 +82,6 @@
     color: var(--color-fg);
   }
 
-  /* The lamp colour can be too close to the field's, so there the button swaps the field's own two. */
-  [data-on="field"] .button {
-    background: var(--color-fg);
-    color: var(--color-bg);
-  }
-
   /* How the aerial photos are printed. */
   [data-print="mono"] {
     --aerial-filter: grayscale(1) contrast(1.15) brightness(0.62);
@@ -216,6 +210,10 @@
     content: "";
   }
 
+  [data-on="field"] .open-line::before {
+    background: var(--color-fg);
+  }
+
   [data-shop="closed"] .open-line::before {
     background: var(--lamp-off);
   }
@@ -280,5 +278,20 @@
 @keyframes near {
   to {
     scale: 1.13;
+  }
+}
+
+/*
+ * The lamp colour can be too close to the field's, so there the button swaps the field's own two.
+ * Outside the layers, because the button is a utility and would win over any of them.
+ */
+[data-on="field"] .button {
+  background: var(--color-fg);
+  color: var(--color-bg);
+
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      background: color-mix(in oklab, var(--color-fg) 86%, var(--color-bg));
+    }
   }
 }

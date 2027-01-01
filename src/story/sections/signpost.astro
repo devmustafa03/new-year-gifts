@@ -61,6 +61,11 @@ const stops = section.stops.map((stop) => {
     rotate: var(--turn);
   }
 
+  [data-on="paper"] .arrow,
+  [data-on="deep"] .arrow {
+    fill: var(--color-pointer);
+  }
+
   [data-on="field"] .arrow {
     fill: var(--color-fg);
   }

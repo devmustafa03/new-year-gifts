@@ -29,6 +29,8 @@ export function themeVariables(id: ThemeId): Record<string, string> {
     "--color-lamp": lamp,
     "--color-lamp-strong": mix(lamp, contrast(onlamp, "#ffffff") < 2 ? "#000000" : "#ffffff", 0.18),
     "--color-onlamp": onlamp,
+    /** What points the way on a light section: the lamp, unless it is too pale to be seen there. */
+    "--color-pointer": contrast(lamp, paper) >= 3 ? lamp : ink,
     "--lamp-off": mix(ground, onground, 0.5),
     "--map-ground": ground,
     "--map-park": mix(ground, onground, 0.07),

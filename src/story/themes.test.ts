@@ -6,6 +6,8 @@ import { themes, type ThemeId } from "./themes";
 const TEXT = 4.5;
 /** A lit roof is a shape, not text, so it only has to stand out. */
 const SHAPE = 1.5;
+/** An arrow says something, so it needs what the accessibility guidelines ask of an icon. */
+const ICON = 3;
 const PAIRS = [
   ["onground", "ground", TEXT],
   ["onground-muted", "ground", TEXT],
@@ -17,6 +19,7 @@ const PAIRS = [
   ["onlamp", "lamp", TEXT],
   ["onlamp", "lamp-strong", TEXT],
   ["lamp", "ground", SHAPE],
+  ["pointer", "paper", ICON],
 ] as const;
 
 /** Hue in degrees, saturation and lightness from 0 to 1. */
