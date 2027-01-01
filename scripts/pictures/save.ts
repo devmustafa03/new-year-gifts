@@ -8,7 +8,7 @@
  * The optional crop is in percent of the picture. Only crop pictures whose licence allows changes
  * without sharing alike: public domain, CC0 and CC BY.
  */
-import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import sharp from "sharp";
 import { mapPool } from "../shops/map-pool.ts";
@@ -100,5 +100,16 @@ await Promise.all(
 const credits = Object.fromEntries(saved.filter((entry) => entry !== null));
 const kept = Object.entries({ ...earlier, ...credits }).filter(([file]) => !removed.includes(file));
 await writeFile(creditsFile, `${JSON.stringify(Object.fromEntries(kept), null, 2)}\n`);
+// Every shop gets pictures of its own.
+const others = (await readdir("src/sites")).filter((site) => site !== slug);
+const theirs = await Promise.all(
+  others.map((site) => readFile(join("src/sites", site, "pictures.json"), "utf8").catch(() => "")),
+);
+for (const [file, { page }] of Object.entries(credits)) {
+  const sites = others.filter((_, index) => theirs[index]?.includes(`"${page}"`));
+  if (sites.length > 0) {
+    process.stdout.write(`${file} is already on ${sites.join(", ")}: take another picture\n`);
+  }
+}
 // After the credits of the others are written, so that one bad picture doesn't cost the rest.
 if (faults.length > 0) throw new Error(faults.join("\n"));
