@@ -45,7 +45,11 @@ async function wordsOf(slug: string, business: Business): Promise<string[]> {
     readJson(folder, "pictures.json"),
     readJson(folder, "landmarks.json") as Promise<{ name: string }[]>,
     readJson(folder, "old-map.json") as Promise<{ year: number } | null>,
-    readFile(join("data/private/work", slug, "facts.md"), "utf8"),
+    readFile(join("data/private/work", slug, "facts.md"), "utf8").catch(() => {
+      throw new Error(
+        `Write down where the facts come from first: data/private/work/${slug}/facts.md`,
+      );
+    }),
   ]);
   return problemsIn(story, {
     country: business.country,

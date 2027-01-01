@@ -22,6 +22,7 @@ import { savePlaceSheet } from "../place/place-sheet.ts";
 import { fetchRoofs } from "../place/roofs.ts";
 import { fetchSatellite } from "../place/satellite.ts";
 import { fetchStreets } from "../place/street-map.ts";
+import { tellApart } from "../place/tell-apart.ts";
 import { US_STATES } from "../place/us-states.ts";
 import { GROUND_METRES } from "../../src/components/descent/camera.ts";
 
@@ -103,7 +104,7 @@ const [{ streets, oldMap }, pictures] = await Promise.all([
   picturesOfTown(),
   writeFile(join(site, "business.json"), json(business)),
 ]);
-const landmarks = streets.landmarks.slice(0, MOST_LANDMARKS);
+const landmarks = tellApart(streets.landmarks).slice(0, MOST_LANDMARKS);
 await Promise.all([
   writeFile(join(site, "street-map.json"), json(streets.map)),
   writeFile(join(site, "landmarks.json"), json(landmarks)),
