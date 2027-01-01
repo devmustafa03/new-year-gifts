@@ -4,10 +4,11 @@ import type { FacesId } from "./faces";
  * How the aerial photographs are printed.
  * - `mono`: black and white, darkened.
  * - `dark`: in shades of a deep ground colour.
- * - `bright`: in dark ink on a vivid ground colour, like a poster.
+ * - `bright`: in dark ink on a vivid ground colour, like a poster, under white words.
+ * - `pale`: the same with soft shadows, so that dark words can be read on it.
  * - `natural`: as photographed, a little darker.
  */
-export type Print = "mono" | "dark" | "bright" | "natural";
+export type Print = "mono" | "dark" | "bright" | "pale" | "natural";
 
 /** Every other photograph: black and white, in the ground's own ink, or as it is. */
 export type Photos = "mono" | "ink" | "natural";
@@ -77,7 +78,7 @@ export const themes = {
   },
   mustard: {
     faces: "anton",
-    print: "bright",
+    print: "pale",
     photos: "ink",
     ground: "#e7b116",
     onground: BLACK,
@@ -129,7 +130,7 @@ export const themes = {
   },
   sky: {
     faces: "caprasimo",
-    print: "bright",
+    print: "pale",
     photos: "ink",
     ground: "#8cc4f0",
     onground: "#10233a",
@@ -156,7 +157,7 @@ export const themes = {
   },
   orchid: {
     faces: "bagel",
-    print: "bright",
+    print: "pale",
     photos: "ink",
     ground: "#ff9cc0",
     onground: "#35101f",
@@ -209,7 +210,7 @@ export const themes = {
   },
   tangerine: {
     faces: "epilogue",
-    print: "bright",
+    print: "pale",
     photos: "ink",
     ground: "#ff7d24",
     onground: "#150a05",

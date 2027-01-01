@@ -102,12 +102,18 @@
     --tint: screen;
   }
 
-  [data-print="bright"] {
-    --aerial-filter: grayscale(1) contrast(1.05) brightness(1.75);
+  [data-print="bright"],
+  [data-print="pale"] {
+    --aerial-filter: grayscale(1) contrast(1.05) brightness(1.75) var(--soften,);
     /* Pale roofs would vanish into the ground, and the close photo is the one worth looking at. */
-    --close-filter: grayscale(1) contrast(1.25) brightness(1.2);
+    --close-filter: grayscale(1) contrast(1.25) brightness(1.2) var(--soften,);
     --tint: multiply;
     --scrim: 0.5;
+  }
+
+  /* Nothing darker than 60%, which leaves the darkest words of these themes a contrast of three to one. */
+  [data-print="pale"] {
+    --soften: contrast(0.25) brightness(1.6);
   }
 
   [data-photos="mono"] {
@@ -119,7 +125,7 @@
     --photo-blend: screen;
   }
 
-  [data-photos="ink"][data-print="bright"] {
+  [data-photos="ink"]:is([data-print="bright"], [data-print="pale"]) {
     --photo-filter: grayscale(1) contrast(1.15) brightness(1.3);
     --photo-blend: multiply;
   }

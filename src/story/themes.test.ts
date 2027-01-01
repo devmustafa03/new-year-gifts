@@ -42,9 +42,19 @@ describe.each(Object.keys(themes) as ThemeId[])("theme %s", (id) => {
     expect(hue >= 22 && hue <= 62 && saturation >= 0.16 && light >= 0.88).toBe(false);
   });
 
+  it("has soft shadows in the aerial photos when its words are dark", () => {
+    const { print, onground } = themes[id];
+    const areWordsDark = contrast(onground, "#000000") < contrast(onground, "#ffffff");
+    expect(print === "pale").toBe(areWordsDark);
+  });
+
   const colours = themeVariables(id);
   it.each(PAIRS)("%s on %s can be read", (front, back, least) => {
-    const [one = "", other = ""] = [colours[`--color-${front}`], colours[`--color-${back}`]];
+    const [one = "none", other = "none"] = [
+      colours[`--color-${front}`],
+      colours[`--color-${back}`],
+    ];
+    expect([one, other]).toEqual([one, other].filter((colour) => /^#[\da-f]{6}$/i.test(colour)));
     expect(contrast(one, other)).toBeGreaterThanOrEqual(least);
   });
 });
