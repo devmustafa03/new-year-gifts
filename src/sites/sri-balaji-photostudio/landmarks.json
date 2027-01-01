@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Professional Couriers",
+    "kind": "amenity=post_office",
+    "metres": 3,
+    "east": 1,
+    "north": 3
+  },
+  {
+    "name": "Balaji Super Xerox",
+    "kind": "amenity=internet_cafe",
+    "metres": 6,
+    "east": 1,
+    "north": 6
+  },
+  {
+    "name": "Shri Veer Teja Medical And General Store",
+    "kind": "amenity=pharmacy",
+    "metres": 23,
+    "east": -15,
+    "north": -18
+  },
+  {
+    "name": "Marusa Food Family Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 26,
+    "east": 1,
+    "north": -26
+  },
+  {
+    "name": "Sri Vinayaka Sri Basavanna devalaya Sri Subramanyam",
+    "kind": "amenity=place_of_worship",
+    "metres": 38,
+    "east": -18,
+    "north": 33
+  },
+  {
+    "name": "Sri Thirumala Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 64,
+    "east": -11,
+    "north": -63
+  },
+  {
+    "name": "Government Primary Health Centre",
+    "kind": "amenity=hospital",
+    "metres": 69,
+    "east": -56,
+    "north": 40
+  },
+  {
+    "name": "Temple (Ram Temple)",
+    "kind": "amenity=place_of_worship",
+    "metres": 90,
+    "east": -84,
+    "north": 33
+  },
+  {
+    "name": "Shri Kodandarama Swamy Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 112,
+    "east": -92,
+    "north": 63
+  },
+  {
+    "name": "Ambedkar Colony",
+    "kind": "place=neighbourhood",
+    "metres": 115,
+    "east": 97,
+    "north": -62
+  },
+  {
+    "name": "Ambur Biriyani",
+    "kind": "amenity=restaurant",
+    "metres": 140,
+    "east": -38,
+    "north": -135
+  },
+  {
+    "name": "Shamanna Reddy Layout",
+    "kind": "place=neighbourhood",
+    "metres": 154,
+    "east": -116,
+    "north": -101
+  },
+  {
+    "name": "Rahul's Den",
+    "kind": "tourism=apartment",
+    "metres": 221,
+    "east": -41,
+    "north": -217
+  },
+  {
+    "name": "MedPlus",
+    "kind": "amenity=pharmacy",
+    "metres": 227,
+    "east": -69,
+    "north": 216
+  },
+  {
+    "name": "Doddanekundi",
+    "kind": "place=quarter",
+    "metres": 237,
+    "east": 237,
+    "north": -15
+  },
+  {
+    "name": "Mahadev Medical and General Store",
+    "kind": "amenity=pharmacy",
+    "metres": 262,
+    "east": -70,
+    "north": -252
+  },
+  {
+    "name": "Colive Drava",
+    "kind": "tourism=apartment",
+    "metres": 275,
+    "east": 51,
+    "north": -270
+  },
+  {
+    "name": "Maya Clinic Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 281,
+    "east": -73,
+    "north": -271
+  },
+  {
+    "name": "Gopal Dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 286,
+    "east": -86,
+    "north": -273
+  },
+  {
+    "name": "Lassi Shop",
+    "kind": "amenity=fast_food",
+    "metres": 295,
+    "east": -87,
+    "north": -282
+  },
+  {
+    "name": "Nisarga Layout",
+    "kind": "place=neighbourhood",
+    "metres": 301,
+    "east": 197,
+    "north": -228
+  },
+  {
+    "name": "Hot Chips",
+    "kind": "amenity=fast_food",
+    "metres": 306,
+    "east": -89,
+    "north": -293
+  },
+  {
+    "name": "Momo Center",
+    "kind": "amenity=fast_food",
+    "metres": 308,
+    "east": -79,
+    "north": -298
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 371,
+    "east": 362,
+    "north": 82
+  },
+  {
+    "name": "Doddanekundi Lake Walk",
+    "kind": "bridge=yes",
+    "metres": 374,
+    "east": -358,
+    "north": 107
+  },
+  {
+    "name": "Lake View Sports Arena Tennis Court",
+    "kind": "leisure=pitch",
+    "metres": 377,
+    "east": -222,
+    "north": 305
+  },
+  {
+    "name": "Doddanekkundi Post Office",
+    "kind": "amenity=post_office",
+    "metres": 395,
+    "east": 2,
+    "north": -395
+  },
+  {
+    "name": "Lake View Sports Arena Badminton Court",
+    "kind": "leisure=pitch",
+    "metres": 399,
+    "east": -215,
+    "north": 336
+  },
+  {
+    "name": "Lake View Sports Arena",
+    "kind": "leisure=sports_centre",
+    "metres": 402,
+    "east": -220,
+    "north": 337
+  },
+  {
+    "name": "Lake View Sports Arena Soccer Field",
+    "kind": "leisure=pitch",
+    "metres": 417,
+    "east": -201,
+    "north": 365
+  },
+  {
+    "name": "Hosanna Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 420,
+    "east": 306,
+    "north": -287
+  },
+  {
+    "name": "Wasa Layout",
+    "kind": "place=neighbourhood",
+    "metres": 429,
+    "east": 418,
+    "north": -95
+  },
+  {
+    "name": "Flechazo",
+    "kind": "amenity=restaurant",
+    "metres": 471,
+    "east": 336,
+    "north": 330
+  },
+  {
+    "name": "The Liverpool Hotels",
+    "kind": "tourism=hotel",
+    "metres": 481,
+    "east": 314,
+    "north": 365
+  },
+  {
+    "name": "Sri Udupi Park",
+    "kind": "amenity=restaurant",
+    "metres": 492,
+    "east": 316,
+    "north": 377
+  },
+  {
+    "name": "Green Leaf Kerela Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 498,
+    "east": -131,
+    "north": 480
+  },
+  {
+    "name": "Mill Pond",
+    "kind": "tourism=motel",
+    "metres": 518,
+    "east": -476,
+    "north": -204
+  },
+  {
+    "name": "DJ Sports Arena",
+    "kind": "leisure=sports_centre",
+    "metres": 519,
+    "east": 60,
+    "north": 516
+  },
+  {
+    "name": "A-Z Pharma",
+    "kind": "amenity=pharmacy",
+    "metres": 520,
+    "east": 263,
+    "north": 449
+  },
+  {
+    "name": "Foodoo Bites",
+    "kind": "amenity=fast_food",
+    "metres": 526,
+    "east": 525,
+    "north": 27
+  },
+  {
+    "name": "U. R. Rao Sports Complex",
+    "kind": "leisure=sports_centre",
+    "metres": 534,
+    "east": 379,
+    "north": -376
+  },
+  {
+    "name": "Sri Krishna Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 535,
+    "east": 535,
+    "north": 1
+  },
+  {
+    "name": "Doddanekkundi Main Road",
+    "kind": "bridge=yes",
+    "metres": 541,
+    "east": -21,
+    "north": 541
+  },
+  {
+    "name": "Devaki Ladies PG",
+    "kind": "tourism=hostel",
+    "metres": 564,
+    "east": 563,
+    "north": -38
+  },
+  {
+    "name": "Big Burger Co",
+    "kind": "amenity=fast_food",
+    "metres": 569,
+    "east": 541,
+    "north": 175
+  },
+  {
+    "name": "Children's play park",
+    "kind": "leisure=park",
+    "metres": 573,
+    "east": 563,
+    "north": -107
+  },
+  {
+    "name": "cult.fit",
+    "kind": "leisure=fitness_centre",
+    "metres": 576,
+    "east": 342,
+    "north": 464
+  },
+  {
+    "name": "Rainbow Children's Hospital",
+    "kind": "amenity=hospital",
+    "metres": 576,
+    "east": 384,
+    "north": 429
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 577,
+    "east": 336,
+    "north": 469
+  },
+  {
+    "name": "Apollo Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 581,
+    "east": 557,
+    "north": 165
+  },
+  {
+    "name": "Petals School",
+    "kind": "amenity=school",
+    "metres": 584,
+    "east": -126,
+    "north": 570
+  },
+  {
+    "name": "Center For Children With Autism And Other Developmental Disabilities",
+    "kind": "amenity=school",
+    "metres": 589,
+    "east": 585,
+    "north": -66
+  },
+  {
+    "name": "Karthik Nagar",
+    "kind": "place=quarter",
+    "metres": 628,
+    "east": 584,
+    "north": -231
+  },
+  {
+    "name": "Tango",
+    "kind": "amenity=restaurant",
+    "metres": 628,
+    "east": 613,
+    "north": 135
+  },
+  {
+    "name": "Chai Point",
+    "kind": "amenity=cafe",
+    "metres": 633,
+    "east": 618,
+    "north": -135
+  },
+  {
+    "name": "HAL Management Academy",
+    "kind": "amenity=college",
+    "metres": 642,
+    "east": -111,
+    "north": -632
+  },
+  {
+    "name": "Gayathri Mandira",
+    "kind": "tourism=apartment",
+    "metres": 664,
+    "east": -503,
+    "north": -434
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 664,
+    "east": 643,
+    "north": -164
+  },
+  {
+    "name": "ArmaDQ",
+    "kind": "amenity=restaurant",
+    "metres": 672,
+    "east": 129,
+    "north": 659
+  },
+  {
+    "name": "LRDE Layout",
+    "kind": "place=neighbourhood",
+    "metres": 674,
+    "east": 623,
+    "north": -257
+  },
+  {
+    "name": "Disha Marvel",
+    "kind": "tourism=apartment",
+    "metres": 677,
+    "east": -542,
+    "north": -405
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 682,
+    "east": 656,
+    "north": -185
+  },
+  {
+    "name": "Anthara",
+    "kind": "amenity=restaurant",
+    "metres": 688,
+    "east": 659,
+    "north": -198
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 705,
+    "east": 672,
+    "north": -213
+  },
+  {
+    "name": "Le Jardin",
+    "kind": "amenity=restaurant",
+    "metres": 706,
+    "east": 267,
+    "north": 654
+  },
+  {
+    "name": "Gowdru Rajanna Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 711,
+    "east": 245,
+    "north": 667
+  },
+  {
+    "name": "Third Wave Coffee",
+    "kind": "amenity=cafe",
+    "metres": 716,
+    "east": 679,
+    "north": -227
+  },
+  {
+    "name": "Whitefield United Sports Arena",
+    "kind": "leisure=sports_centre",
+    "metres": 726,
+    "east": 723,
+    "north": 63
+  },
+  {
+    "name": "The Secret Garden",
+    "kind": "amenity=restaurant",
+    "metres": 730,
+    "east": 272,
+    "north": 677
+  },
+  {
+    "name": "Srushti Degree College",
+    "kind": "amenity=college",
+    "metres": 735,
+    "east": 692,
+    "north": -247
+  },
+  {
+    "name": "Dum Durrust",
+    "kind": "amenity=restaurant",
+    "metres": 738,
+    "east": 727,
+    "north": 127
+  },
+  {
+    "name": "Cafe Coffee Day",
+    "kind": "amenity=cafe",
+    "metres": 767,
+    "east": 714,
+    "north": -279
+  },
+  {
+    "name": "Doddanekundi Lake Park",
+    "kind": "leisure=park",
+    "metres": 772,
+    "east": -688,
+    "north": 350
+  },
+  {
+    "name": "Vibgyor Roots And Rise School",
+    "kind": "amenity=school",
+    "metres": 778,
+    "east": -254,
+    "north": 735
+  },
+  {
+    "name": "Brunchilly",
+    "kind": "amenity=restaurant",
+    "metres": 799,
+    "east": 27,
+    "north": 799
+  },
+  {
+    "name": "Shri Maramma Devi Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 799,
+    "east": 153,
+    "north": 784
+  },
+  {
+    "name": "Sri Ganesh Medicals & General Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 810,
+    "east": 794,
+    "north": 158
+  },
+  {
+    "name": "Sarovar Portico",
+    "kind": "tourism=hotel",
+    "metres": 814,
+    "east": 32,
+    "north": 813
+  },
+  {
+    "name": "Magic Inn",
+    "kind": "tourism=hotel",
+    "metres": 816,
+    "east": 137,
+    "north": 804
+  },
+  {
+    "name": "Doddanekundi Lake",
+    "kind": "natural=water",
+    "metres": 821,
+    "east": -698,
+    "north": 432
+  },
+  {
+    "name": "Kabab Magic",
+    "kind": "amenity=restaurant",
+    "metres": 823,
+    "east": 133,
+    "north": 812
+  },
+  {
+    "name": "IDFC First Bank",
+    "kind": "amenity=bank",
+    "metres": 827,
+    "east": 778,
+    "north": -279
+  },
+  {
+    "name": "Regenta Inn",
+    "kind": "tourism=hotel",
+    "metres": 831,
+    "east": 314,
+    "north": 769
+  },
+  {
+    "name": "Jai Maruthi Juice Corner",
+    "kind": "amenity=fast_food",
+    "metres": 838,
+    "east": 242,
+    "north": 802
+  },
+  {
+    "name": "Namma Bengaluru Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 839,
+    "east": 229,
+    "north": 807
+  },
+  {
+    "name": "Bijoor Biryani House",
+    "kind": "amenity=restaurant",
+    "metres": 841,
+    "east": 141,
+    "north": 829
+  },
+  {
+    "name": "Ganesh Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 842,
+    "east": 120,
+    "north": 833
+  },
+  {
+    "name": "Naivedhya Tiffin's",
+    "kind": "amenity=fast_food",
+    "metres": 849,
+    "east": 203,
+    "north": 824
+  },
+  {
+    "name": "Bangarpet Chats",
+    "kind": "amenity=fast_food",
+    "metres": 851,
+    "east": 172,
+    "north": 833
+  },
+  {
+    "name": "The Shawarma Man",
+    "kind": "amenity=fast_food",
+    "metres": 851,
+    "east": 108,
+    "north": 844
+  }
+]

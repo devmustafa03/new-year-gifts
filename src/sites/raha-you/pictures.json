@@ -1,0 +1,38 @@
+{
+  "siesta": {
+    "title": "Vincent van Gogh - The siesta (after Millet) - Google Art Project",
+    "creator": "Vincent van Gogh",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_siesta_(after_Millet)_-_Google_Art_Project.jpg",
+    "width": 1600,
+    "height": 1261
+  },
+  "penni": {
+    "title": "1 penni 1909, Grand Duchy of Finland (reverse)",
+    "creator": "Person or Persons Unknown",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:1_penni_1909,_Grand_Duchy_of_Finland_(reverse).jpg",
+    "width": 960,
+    "height": 963
+  },
+  "papaya": {
+    "title": "Papaw or papaya (Carica papaya); flowering branch, sectioned Wellcome V0044304",
+    "creator": "",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Papaw_or_papaya_(Carica_papaya);_flowering_branch,_sectioned_Wellcome_V0044304.jpg",
+    "width": 1600,
+    "height": 2048
+  },
+  "pomegranate": {
+    "title": "Naturalis Biodiversity Center - RMNH.ART.626 - Punica granatum - Yūshi Ishizaki - Cock Blomhoff Collection - pencil drawing - water colour",
+    "creator": "Ishizaki Yūshi",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.626_-_Punica_granatum_-_Y%C5%ABshi_Ishizaki_-_Cock_Blomhoff_Collection_-_pencil_drawing_-_water_colour.jpg",
+    "width": 1280,
+    "height": 1714
+  }
+}

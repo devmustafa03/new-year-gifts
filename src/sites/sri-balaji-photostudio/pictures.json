@@ -1,0 +1,38 @@
+{
+  "stone": {
+    "title": "Doddanekkundi 1304CE Inscription",
+    "creator": "Udaya Kumar P L",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Doddanekkundi_1304CE_Inscription.jpg",
+    "width": 1600,
+    "height": 1071
+  },
+  "camera": {
+    "title": "Susse Frères Daguerreotype camera 1839",
+    "creator": "Liudmila & Nelson",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Susse_Fr%C3%A8res_Daguerreotype_camera_1839.jpg",
+    "width": 1280,
+    "height": 1020
+  },
+  "egrets": {
+    "title": "Egrets at Doddanekundi lake, Bengaluru, Karnataka",
+    "creator": "Subhashish Panigrahi",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Egrets_at_Doddanekundi_lake,_Bengaluru,_Karnataka.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "lake-sunrise": {
+    "title": "Sunrise in Doddanekundi lake, Bengaluru, Karnataka",
+    "creator": "Psubhashish Panigrahi",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sunrise_in_Doddanekundi_lake,_Bengaluru,_Karnataka.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

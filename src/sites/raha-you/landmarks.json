@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Raha You",
+    "kind": "amenity=cafe",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "The Karnataka State Co-operative Apex Bank",
+    "kind": "amenity=bank",
+    "metres": 17,
+    "east": 17,
+    "north": 2
+  },
+  {
+    "name": "Raghavendra Swamy Mutt",
+    "kind": "amenity=place_of_worship",
+    "metres": 66,
+    "east": -54,
+    "north": 38
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 110,
+    "east": 71,
+    "north": 84
+  },
+  {
+    "name": "Talwalkars",
+    "kind": "leisure=fitness_centre",
+    "metres": 113,
+    "east": 75,
+    "north": 84
+  },
+  {
+    "name": "Lakshmi Medical Centre",
+    "kind": "amenity=pharmacy",
+    "metres": 125,
+    "east": 102,
+    "north": -73
+  },
+  {
+    "name": "Pattabhirama Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 129,
+    "east": -97,
+    "north": 85
+  },
+  {
+    "name": "Jayanagar 4th Block Post Office",
+    "kind": "amenity=post_office",
+    "metres": 164,
+    "east": -164,
+    "north": 5
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 183,
+    "east": -166,
+    "north": -77
+  },
+  {
+    "name": "Beijing Bites",
+    "kind": "amenity=restaurant",
+    "metres": 196,
+    "east": -186,
+    "north": 63
+  },
+  {
+    "name": "Shanti Hospital",
+    "kind": "amenity=hospital",
+    "metres": 199,
+    "east": -196,
+    "north": -35
+  },
+  {
+    "name": "IndusInd Bank",
+    "kind": "amenity=bank",
+    "metres": 199,
+    "east": 185,
+    "north": -74
+  },
+  {
+    "name": "Chats Adda",
+    "kind": "amenity=fast_food",
+    "metres": 211,
+    "east": 64,
+    "north": -201
+  },
+  {
+    "name": "New Shanthi Upahar",
+    "kind": "amenity=fast_food",
+    "metres": 213,
+    "east": 200,
+    "north": -74
+  },
+  {
+    "name": "Sathya Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 218,
+    "east": 204,
+    "north": -77
+  },
+  {
+    "name": "Shree Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 225,
+    "east": 65,
+    "north": -215
+  },
+  {
+    "name": "Vivaan Pharma",
+    "kind": "amenity=pharmacy",
+    "metres": 230,
+    "east": 199,
+    "north": -115
+  },
+  {
+    "name": "Apple Fitness",
+    "kind": "leisure=sports_centre",
+    "metres": 240,
+    "east": 240,
+    "north": 0
+  },
+  {
+    "name": "Chikmagalur Queen's Coffee",
+    "kind": "amenity=cafe",
+    "metres": 245,
+    "east": 102,
+    "north": -223
+  },
+  {
+    "name": "Himalaya Health Care",
+    "kind": "amenity=pharmacy",
+    "metres": 250,
+    "east": -152,
+    "north": 198
+  },
+  {
+    "name": "Eden Park Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 251,
+    "east": -248,
+    "north": -38
+  },
+  {
+    "name": "goSTOPS Bengaluru",
+    "kind": "tourism=hostel",
+    "metres": 255,
+    "east": -185,
+    "north": 176
+  },
+  {
+    "name": "Bramha Cafe",
+    "kind": "amenity=fast_food",
+    "metres": 255,
+    "east": 198,
+    "north": -161
+  },
+  {
+    "name": "Iris Cafe",
+    "kind": "amenity=cafe",
+    "metres": 259,
+    "east": -247,
+    "north": -79
+  },
+  {
+    "name": "Krishna Cafe",
+    "kind": "amenity=cafe",
+    "metres": 265,
+    "east": -256,
+    "north": -69
+  },
+  {
+    "name": "Shriniwas Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 266,
+    "east": -151,
+    "north": 219
+  },
+  {
+    "name": "Polar Bear",
+    "kind": "amenity=ice_cream",
+    "metres": 268,
+    "east": 200,
+    "north": -178
+  },
+  {
+    "name": "Little Gurukula Montessori House of Children",
+    "kind": "amenity=kindergarten",
+    "metres": 271,
+    "east": 148,
+    "north": -227
+  },
+  {
+    "name": "South Foods",
+    "kind": "amenity=fast_food",
+    "metres": 272,
+    "east": 233,
+    "north": -140
+  },
+  {
+    "name": "Shree Vadanga Juices & Condiments",
+    "kind": "amenity=cafe",
+    "metres": 273,
+    "east": -187,
+    "north": 199
+  },
+  {
+    "name": "Jayanagar Thindi Mane",
+    "kind": "amenity=restaurant",
+    "metres": 276,
+    "east": -271,
+    "north": -51
+  },
+  {
+    "name": "Satvik Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 277,
+    "east": -275,
+    "north": -33
+  },
+  {
+    "name": "KAHALE - Filter kaapi bar",
+    "kind": "amenity=cafe",
+    "metres": 277,
+    "east": -267,
+    "north": 74
+  },
+  {
+    "name": "ibaco",
+    "kind": "amenity=fast_food",
+    "metres": 285,
+    "east": -54,
+    "north": 280
+  },
+  {
+    "name": "Manish Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 288,
+    "east": 53,
+    "north": 283
+  },
+  {
+    "name": "Kolab Coworking Spaces",
+    "kind": "amenity=coworking_space",
+    "metres": 290,
+    "east": 44,
+    "north": -287
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 291,
+    "east": -195,
+    "north": -216
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 291,
+    "east": -277,
+    "north": 89
+  },
+  {
+    "name": "Hande Hall",
+    "kind": "amenity=community_centre",
+    "metres": 296,
+    "east": -271,
+    "north": 119
+  },
+  {
+    "name": "Corner House",
+    "kind": "amenity=fast_food",
+    "metres": 299,
+    "east": -280,
+    "north": -104
+  },
+  {
+    "name": "Cafe Coffee Day",
+    "kind": "amenity=cafe",
+    "metres": 299,
+    "east": 199,
+    "north": -223
+  },
+  {
+    "name": "Katte Kulture",
+    "kind": "amenity=cafe",
+    "metres": 306,
+    "east": 203,
+    "north": 229
+  },
+  {
+    "name": "Basket Ball Training",
+    "kind": "leisure=pitch",
+    "metres": 307,
+    "east": 267,
+    "north": 151
+  },
+  {
+    "name": "Adyar Ananda Bhavan",
+    "kind": "amenity=restaurant",
+    "metres": 313,
+    "east": -224,
+    "north": -219
+  },
+  {
+    "name": "Holy Christ English School",
+    "kind": "amenity=school",
+    "metres": 323,
+    "east": -323,
+    "north": 7
+  },
+  {
+    "name": "Jana Small Finance Bank",
+    "kind": "amenity=bank",
+    "metres": 324,
+    "east": -317,
+    "north": -67
+  },
+  {
+    "name": "Bangarpet Chats Center",
+    "kind": "amenity=fast_food",
+    "metres": 325,
+    "east": -240,
+    "north": -219
+  },
+  {
+    "name": "MES School 4th Blk Jayanagar",
+    "kind": "amenity=school",
+    "metres": 325,
+    "east": -323,
+    "north": 32
+  },
+  {
+    "name": "Nandanvan Childrens play Park",
+    "kind": "leisure=park",
+    "metres": 326,
+    "east": 179,
+    "north": -273
+  },
+  {
+    "name": "Sunnys",
+    "kind": "amenity=restaurant",
+    "metres": 327,
+    "east": -273,
+    "north": -180
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 328,
+    "east": 242,
+    "north": 221
+  },
+  {
+    "name": "Ganesh Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 331,
+    "east": -220,
+    "north": -247
+  },
+  {
+    "name": "Ice Cream Works",
+    "kind": "amenity=ice_cream",
+    "metres": 333,
+    "east": -244,
+    "north": -226
+  },
+  {
+    "name": "Fast Coffee",
+    "kind": "amenity=cafe",
+    "metres": 336,
+    "east": -314,
+    "north": -120
+  },
+  {
+    "name": "MDP Coffee House",
+    "kind": "amenity=restaurant",
+    "metres": 338,
+    "east": -250,
+    "north": -227
+  },
+  {
+    "name": "Toffee & Talk",
+    "kind": "amenity=restaurant",
+    "metres": 342,
+    "east": 333,
+    "north": -76
+  },
+  {
+    "name": "Palestra",
+    "kind": "leisure=fitness_centre",
+    "metres": 342,
+    "east": 313,
+    "north": -138
+  },
+  {
+    "name": "Pai Vijay",
+    "kind": "tourism=hotel",
+    "metres": 343,
+    "east": -187,
+    "north": 288
+  },
+  {
+    "name": "Go Native Jayanagar",
+    "kind": "amenity=restaurant",
+    "metres": 343,
+    "east": -316,
+    "north": -134
+  },
+  {
+    "name": "Jayanagar heart Centre",
+    "kind": "amenity=hospital",
+    "metres": 347,
+    "east": -339,
+    "north": -72
+  },
+  {
+    "name": "Little Ville",
+    "kind": "amenity=kindergarten",
+    "metres": 348,
+    "east": 328,
+    "north": -116
+  },
+  {
+    "name": "Chikmagalur Estate Coffee",
+    "kind": "amenity=cafe",
+    "metres": 350,
+    "east": -313,
+    "north": 157
+  },
+  {
+    "name": "Chat Bandi",
+    "kind": "amenity=restaurant",
+    "metres": 352,
+    "east": -280,
+    "north": -213
+  },
+  {
+    "name": "First Coffee",
+    "kind": "amenity=cafe",
+    "metres": 354,
+    "east": -280,
+    "north": -217
+  },
+  {
+    "name": "The Bloom",
+    "kind": "amenity=cafe",
+    "metres": 356,
+    "east": 248,
+    "north": 256
+  },
+  {
+    "name": "Blue Tokai Coffee Roasters",
+    "kind": "amenity=cafe",
+    "metres": 359,
+    "east": -321,
+    "north": -161
+  },
+  {
+    "name": "Guru Pharma",
+    "kind": "amenity=pharmacy",
+    "metres": 360,
+    "east": 118,
+    "north": -340
+  },
+  {
+    "name": "Ace Iyengar",
+    "kind": "amenity=fast_food",
+    "metres": 360,
+    "east": 112,
+    "north": -342
+  },
+  {
+    "name": "Krispy Kreme",
+    "kind": "amenity=fast_food",
+    "metres": 363,
+    "east": -118,
+    "north": 343
+  },
+  {
+    "name": "Reading Room",
+    "kind": "amenity=library",
+    "metres": 364,
+    "east": -271,
+    "north": -243
+  },
+  {
+    "name": "Bangalore Educational Society",
+    "kind": "amenity=school",
+    "metres": 366,
+    "east": 109,
+    "north": 349
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 378,
+    "east": -149,
+    "north": 347
+  },
+  {
+    "name": "Maya",
+    "kind": "amenity=restaurant",
+    "metres": 380,
+    "east": -322,
+    "north": -202
+  },
+  {
+    "name": "BES Educational Institutions",
+    "kind": "amenity=college",
+    "metres": 383,
+    "east": 143,
+    "north": 355
+  },
+  {
+    "name": "Ortho Med Pharma",
+    "kind": "amenity=pharmacy",
+    "metres": 388,
+    "east": 380,
+    "north": -77
+  },
+  {
+    "name": "Shakti Ganapathi Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 389,
+    "east": 358,
+    "north": 151
+  },
+  {
+    "name": "Bengaluru Art Gallery",
+    "kind": "tourism=gallery",
+    "metres": 395,
+    "east": -47,
+    "north": 392
+  },
+  {
+    "name": "La Casa",
+    "kind": "amenity=restaurant",
+    "metres": 396,
+    "east": -296,
+    "north": 263
+  },
+  {
+    "name": "Eat First",
+    "kind": "amenity=restaurant",
+    "metres": 398,
+    "east": -314,
+    "north": -245
+  },
+  {
+    "name": "Starbucks",
+    "kind": "amenity=cafe",
+    "metres": 405,
+    "east": -395,
+    "north": 88
+  },
+  {
+    "name": "Geeta HPS",
+    "kind": "amenity=school",
+    "metres": 407,
+    "east": -104,
+    "north": 393
+  },
+  {
+    "name": "Christha Prabhalaya Epiphany Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 408,
+    "east": 41,
+    "north": 406
+  },
+  {
+    "name": "Milano",
+    "kind": "amenity=ice_cream",
+    "metres": 411,
+    "east": -393,
+    "north": -119
+  },
+  {
+    "name": "Chaayos",
+    "kind": "amenity=cafe",
+    "metres": 411,
+    "east": -394,
+    "north": 116
+  },
+  {
+    "name": "Chai Point",
+    "kind": "amenity=cafe",
+    "metres": 412,
+    "east": -292,
+    "north": 291
+  },
+  {
+    "name": "Moai",
+    "kind": "amenity=restaurant",
+    "metres": 412,
+    "east": -391,
+    "north": 130
+  },
+  {
+    "name": "Milano Pizza",
+    "kind": "amenity=fast_food",
+    "metres": 412,
+    "east": -393,
+    "north": -122
+  },
+  {
+    "name": "Meghana Foods",
+    "kind": "amenity=restaurant",
+    "metres": 413,
+    "east": -315,
+    "north": 267
+  },
+  {
+    "name": "Poornima Convention Centre",
+    "kind": "amenity=community_centre",
+    "metres": 417,
+    "east": 190,
+    "north": 371
+  },
+  {
+    "name": "Shalini Ground",
+    "kind": "leisure=pitch",
+    "metres": 417,
+    "east": -242,
+    "north": -340
+  }
+]

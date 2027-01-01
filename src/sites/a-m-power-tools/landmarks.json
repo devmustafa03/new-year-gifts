@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Silver Jubilee Park",
+    "kind": "leisure=park",
+    "metres": 129,
+    "east": -66,
+    "north": -111
+  },
+  {
+    "name": "Dharmaraya Swamy Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 249,
+    "east": 240,
+    "north": 66
+  },
+  {
+    "name": "New Bamboo Bazaar Road",
+    "kind": "bridge=yes",
+    "metres": 270,
+    "east": -59,
+    "north": -263
+  },
+  {
+    "name": "Chatpat",
+    "kind": "amenity=restaurant",
+    "metres": 275,
+    "east": -103,
+    "north": 255
+  },
+  {
+    "name": "K100",
+    "kind": "waterway=drain",
+    "metres": 284,
+    "east": -243,
+    "north": -147
+  },
+  {
+    "name": "Unani Hospital",
+    "kind": "amenity=hospital",
+    "metres": 289,
+    "east": -232,
+    "north": -173
+  },
+  {
+    "name": "Jamia Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 295,
+    "east": -280,
+    "north": -94
+  },
+  {
+    "name": "Shree Prasanna gangadhareshwara samudaya bhavana",
+    "kind": "amenity=events_venue",
+    "metres": 311,
+    "east": 303,
+    "north": 70
+  },
+  {
+    "name": "Ganigarpet",
+    "kind": "place=neighbourhood",
+    "metres": 317,
+    "east": 235,
+    "north": 213
+  },
+  {
+    "name": "Chamundeshwari Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 351,
+    "east": -197,
+    "north": 290
+  },
+  {
+    "name": "Union Bank",
+    "kind": "amenity=bank",
+    "metres": 369,
+    "east": 332,
+    "north": -161
+  },
+  {
+    "name": "Dasappa Maternity Hospital",
+    "kind": "amenity=hospital",
+    "metres": 371,
+    "east": 366,
+    "north": -58
+  },
+  {
+    "name": "K100 (water)",
+    "kind": "natural=water",
+    "metres": 372,
+    "east": 79,
+    "north": -364
+  },
+  {
+    "name": "Government School",
+    "kind": "amenity=school",
+    "metres": 375,
+    "east": -76,
+    "north": -367
+  },
+  {
+    "name": "KR Market Bus Terminus",
+    "kind": "amenity=bus_station",
+    "metres": 375,
+    "east": -364,
+    "north": -89
+  },
+  {
+    "name": "BGS Flyover",
+    "kind": "bridge=yes",
+    "metres": 385,
+    "east": -375,
+    "north": -85
+  },
+  {
+    "name": "Chikka Anamma Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 400,
+    "east": 283,
+    "north": 282
+  },
+  {
+    "name": "Dargah Hazrath Syed Mahamood Sha Khadri R-A",
+    "kind": "amenity=place_of_worship",
+    "metres": 416,
+    "east": -413,
+    "north": 51
+  },
+  {
+    "name": "Dargha Hazrath Mir Bahadur Sha Al Maroof Syed Pacha Shaheed",
+    "kind": "amenity=place_of_worship",
+    "metres": 433,
+    "east": -432,
+    "north": -33
+  },
+  {
+    "name": "YADGAAR STORE",
+    "kind": "amenity=fast_food",
+    "metres": 437,
+    "east": -436,
+    "north": -36
+  },
+  {
+    "name": "Avenue Road Police Chowky",
+    "kind": "amenity=police",
+    "metres": 439,
+    "east": -265,
+    "north": 350
+  },
+  {
+    "name": "Chickpet Cross",
+    "kind": "tourism=attraction",
+    "metres": 442,
+    "east": -272,
+    "north": 349
+  },
+  {
+    "name": "ADA Ranga Mandira",
+    "kind": "amenity=theatre",
+    "metres": 451,
+    "east": 340,
+    "north": -296
+  },
+  {
+    "name": "Lourdes High School",
+    "kind": "amenity=school",
+    "metres": 453,
+    "east": 428,
+    "north": 147
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 456,
+    "east": 453,
+    "north": -55
+  },
+  {
+    "name": "Sri Ammebal Subbarao Pai",
+    "kind": "historic=memorial",
+    "metres": 472,
+    "east": 467,
+    "north": -69
+  },
+  {
+    "name": "Balaji Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 476,
+    "east": -229,
+    "north": 417
+  },
+  {
+    "name": "S.J. Park Police",
+    "kind": "amenity=police",
+    "metres": 487,
+    "east": 215,
+    "north": -437
+  },
+  {
+    "name": "Dhanlaxmi Bank",
+    "kind": "amenity=bank",
+    "metres": 488,
+    "east": 284,
+    "north": -397
+  },
+  {
+    "name": "Canara Bank Park",
+    "kind": "leisure=park",
+    "metres": 492,
+    "east": 449,
+    "north": -201
+  },
+  {
+    "name": "Kittur Rani Chennama Statue",
+    "kind": "historic=memorial",
+    "metres": 501,
+    "east": 473,
+    "north": -164
+  },
+  {
+    "name": "KR Market Sub Post Office",
+    "kind": "amenity=post_office",
+    "metres": 511,
+    "east": -511,
+    "north": -5
+  },
+  {
+    "name": "Kumbaragundi Road",
+    "kind": "bridge=yes",
+    "metres": 513,
+    "east": 219,
+    "north": -464
+  },
+  {
+    "name": "Abbas Khan College",
+    "kind": "amenity=college",
+    "metres": 516,
+    "east": 494,
+    "north": 148
+  },
+  {
+    "name": "Ravindra Kalakshetra",
+    "kind": "amenity=theatre",
+    "metres": 519,
+    "east": 429,
+    "north": -292
+  },
+  {
+    "name": "Sir Puttanna Chetty Town Hall",
+    "kind": "amenity=conference_centre",
+    "metres": 519,
+    "east": 504,
+    "north": -122
+  },
+  {
+    "name": "Hazrat Hamid Shah Dargah",
+    "kind": "amenity=place_of_worship",
+    "metres": 523,
+    "east": 471,
+    "north": 227
+  },
+  {
+    "name": "Aradhana Gowri Condiments & Chats",
+    "kind": "amenity=fast_food",
+    "metres": 524,
+    "east": -194,
+    "north": 487
+  },
+  {
+    "name": "Chikkanna Tiffin Room",
+    "kind": "amenity=fast_food",
+    "metres": 529,
+    "east": 358,
+    "north": 390
+  },
+  {
+    "name": "Karur Vysya Bank",
+    "kind": "amenity=bank",
+    "metres": 530,
+    "east": -195,
+    "north": 493
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 532,
+    "east": 262,
+    "north": -463
+  },
+  {
+    "name": "Nayana Auditorium",
+    "kind": "amenity=theatre",
+    "metres": 532,
+    "east": 403,
+    "north": -348
+  },
+  {
+    "name": "Krishna Rajendra Market Police Station",
+    "kind": "amenity=police",
+    "metres": 538,
+    "east": -538,
+    "north": 8
+  },
+  {
+    "name": "Bnr Bar",
+    "kind": "amenity=bar",
+    "metres": 538,
+    "east": 379,
+    "north": 382
+  },
+  {
+    "name": "Chintalapalli Venkatamuni Setty's Free Boarding Hostel and Choultry",
+    "kind": "amenity=community_centre",
+    "metres": 538,
+    "east": -197,
+    "north": 501
+  },
+  {
+    "name": "Punarjyoti Eye Hospital, Bengaluru Urban",
+    "kind": "amenity=hospital",
+    "metres": 538,
+    "east": 352,
+    "north": 407
+  },
+  {
+    "name": "City Market",
+    "kind": "amenity=marketplace",
+    "metres": 538,
+    "east": -530,
+    "north": 93
+  },
+  {
+    "name": "Pai Vihar",
+    "kind": "amenity=restaurant",
+    "metres": 541,
+    "east": 529,
+    "north": 112
+  },
+  {
+    "name": "Sri Parvati Someshwara Swamy Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 542,
+    "east": -181,
+    "north": 511
+  },
+  {
+    "name": "Ravindra Kalakshetra Canteen",
+    "kind": "amenity=fast_food",
+    "metres": 554,
+    "east": 495,
+    "north": -248
+  },
+  {
+    "name": "St. Theresa's Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 554,
+    "east": 364,
+    "north": -418
+  },
+  {
+    "name": "Hotel Annakuteera vegetarian",
+    "kind": "amenity=restaurant",
+    "metres": 557,
+    "east": -508,
+    "north": -228
+  },
+  {
+    "name": "JC Road",
+    "kind": "bridge=yes",
+    "metres": 560,
+    "east": 263,
+    "north": -494
+  },
+  {
+    "name": "Cane Crush",
+    "kind": "amenity=cafe",
+    "metres": 562,
+    "east": -161,
+    "north": 538
+  },
+  {
+    "name": "Mamulpete",
+    "kind": "place=neighbourhood",
+    "metres": 562,
+    "east": -363,
+    "north": 429
+  },
+  {
+    "name": "Coffee",
+    "kind": "amenity=cafe",
+    "metres": 563,
+    "east": 335,
+    "north": 453
+  },
+  {
+    "name": "Trustwell Hospitals",
+    "kind": "amenity=hospital",
+    "metres": 564,
+    "east": 314,
+    "north": -469
+  },
+  {
+    "name": "Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 565,
+    "east": -152,
+    "north": 544
+  },
+  {
+    "name": "Samsa Bayalu Ranga Mandira",
+    "kind": "amenity=theatre",
+    "metres": 566,
+    "east": 467,
+    "north": -319
+  },
+  {
+    "name": "Kannada Flag",
+    "kind": "tourism=attraction",
+    "metres": 576,
+    "east": -344,
+    "north": 462
+  },
+  {
+    "name": "Government Dental College and Research Institute",
+    "kind": "amenity=college",
+    "metres": 582,
+    "east": -570,
+    "north": -120
+  },
+  {
+    "name": "Sri Guru Shanaischara Swamy Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 584,
+    "east": -146,
+    "north": 565
+  },
+  {
+    "name": "Koti Sri Anjaneya Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 585,
+    "east": -528,
+    "north": -251
+  },
+  {
+    "name": "ING",
+    "kind": "amenity=bank",
+    "metres": 588,
+    "east": -129,
+    "north": 574
+  },
+  {
+    "name": "Old Tharagupete",
+    "kind": "place=neighbourhood",
+    "metres": 590,
+    "east": -491,
+    "north": 328
+  },
+  {
+    "name": "Banaras Sweets",
+    "kind": "amenity=fast_food",
+    "metres": 590,
+    "east": -155,
+    "north": 569
+  },
+  {
+    "name": "Cubbonpet",
+    "kind": "place=neighbourhood",
+    "metres": 599,
+    "east": 442,
+    "north": 404
+  },
+  {
+    "name": "Kamat",
+    "kind": "amenity=restaurant",
+    "metres": 600,
+    "east": 596,
+    "north": -72
+  },
+  {
+    "name": "Yes Bank",
+    "kind": "amenity=bank",
+    "metres": 609,
+    "east": 195,
+    "north": -577
+  },
+  {
+    "name": "Jalakanteshwara Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 611,
+    "east": -489,
+    "north": -367
+  },
+  {
+    "name": "First Traffic Signal",
+    "kind": "historic=memorial",
+    "metres": 611,
+    "east": 607,
+    "north": 69
+  },
+  {
+    "name": "Hotel Tap Comfort",
+    "kind": "tourism=hotel",
+    "metres": 614,
+    "east": -188,
+    "north": 585
+  },
+  {
+    "name": "Sir Mirza Ismail Chowk Flyover",
+    "kind": "bridge=yes",
+    "metres": 620,
+    "east": -620,
+    "north": -8
+  },
+  {
+    "name": "Bangalore Fort",
+    "kind": "historic=fort",
+    "metres": 622,
+    "east": -582,
+    "north": -219
+  },
+  {
+    "name": "Hotel Madhuvan",
+    "kind": "amenity=restaurant",
+    "metres": 625,
+    "east": -120,
+    "north": 613
+  },
+  {
+    "name": "G R Veerabhadrappa's Veerashaiva Choultry, Sanskrit and Veda Pathashala",
+    "kind": "amenity=community_centre",
+    "metres": 626,
+    "east": -436,
+    "north": 449
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 628,
+    "east": 230,
+    "north": -584
+  },
+  {
+    "name": "Ballapurpet Market",
+    "kind": "amenity=marketplace",
+    "metres": 628,
+    "east": -182,
+    "north": 601
+  },
+  {
+    "name": "Jain University",
+    "kind": "amenity=college",
+    "metres": 634,
+    "east": 454,
+    "north": -442
+  },
+  {
+    "name": "Sri Ranganathaswamy Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 639,
+    "east": -206,
+    "north": 605
+  },
+  {
+    "name": "Global Institute of Medical Science",
+    "kind": "amenity=college",
+    "metres": 643,
+    "east": 485,
+    "north": 422
+  },
+  {
+    "name": "Koti Dhanvanthri Ganesha Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 646,
+    "east": -583,
+    "north": -279
+  },
+  {
+    "name": "Kalasipalyam Bus Stand",
+    "kind": "amenity=bus_station",
+    "metres": 661,
+    "east": -434,
+    "north": -498
+  },
+  {
+    "name": "Halasuru Gate Traffic Police Station",
+    "kind": "amenity=police",
+    "metres": 663,
+    "east": 636,
+    "north": 186
+  },
+  {
+    "name": "Kempe Gowda Statue",
+    "kind": "historic=memorial",
+    "metres": 668,
+    "east": 651,
+    "north": 149
+  },
+  {
+    "name": "Vani Villas College",
+    "kind": "amenity=school",
+    "metres": 668,
+    "east": -567,
+    "north": -354
+  },
+  {
+    "name": "Union Bank of India",
+    "kind": "amenity=bank",
+    "metres": 670,
+    "east": 147,
+    "north": -654
+  },
+  {
+    "name": "Banappa Park",
+    "kind": "leisure=park",
+    "metres": 670,
+    "east": 462,
+    "north": 485
+  },
+  {
+    "name": "Narasimharaja Square",
+    "kind": "place=square",
+    "metres": 673,
+    "east": 658,
+    "north": 139
+  },
+  {
+    "name": "United Mission PUC and Degree College",
+    "kind": "amenity=college",
+    "metres": 676,
+    "east": 671,
+    "north": -79
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "osm": "node/13609012402",
+  "name": "Raha You",
+  "country": "IN",
+  "kind": "amenity=cafe",
+  "phone": "+916364461575",
+  "street": "15th Main Road",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "postcode": "560041",
+  "lat": 12.9238153,
+  "lon": 77.5875543,
+  "social": "https://www.instagram.com/rahayou.blr/",
+  "timeZone": "Asia/Kolkata",
+  "week": null
+}

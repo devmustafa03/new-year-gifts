@@ -1,0 +1,47 @@
+{
+  "black-gram": {
+    "title": "Black gram",
+    "creator": "Sanjay Acharya",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Black_gram.jpg",
+    "width": 1600,
+    "height": 1138
+  },
+  "rice": {
+    "title": "Oryza sativa Blanco1.102",
+    "creator": "Francisco Manuel Blanco (O.S.A.)",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Oryza_sativa_Blanco1.102.png",
+    "width": 1280,
+    "height": 1861
+  },
+  "ghee": {
+    "title": "Desi ghee",
+    "creator": "Hartej.hundal",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Desi_ghee.JPG",
+    "width": 1600,
+    "height": 2133
+  },
+  "neem": {
+    "title": "Margosa (Azadirachta indica A. Juss.); branch with flowers a Wellcome V0042617",
+    "creator": "",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Margosa_(Azadirachta_indica_A._Juss.);_branch_with_flowers_a_Wellcome_V0042617.jpg",
+    "width": 1600,
+    "height": 1278
+  },
+  "peepal": {
+    "title": "Peepul tree (Ficus religiosa); fruiting stem. Coloured litho Wellcome V0043954",
+    "creator": "",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Peepul_tree_(Ficus_religiosa);_fruiting_stem._Coloured_litho_Wellcome_V0043954.jpg",
+    "width": 1600,
+    "height": 2221
+  }
+}

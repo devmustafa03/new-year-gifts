@@ -1,0 +1,59 @@
+{
+  "osm": "node/9573022058",
+  "name": "The Chocolate Confectionery",
+  "country": "IN",
+  "kind": "amenity=cafe",
+  "phone": "+91 8884 918744",
+  "street": "Nandigudda Road",
+  "city": "Mangalore",
+  "state": "Karnataka",
+  "postcode": "575001",
+  "lat": 12.8649629,
+  "lon": 74.8453833,
+  "social": "https://www.facebook.com/thechocolateconfectionery/",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "11:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "14:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "21:00"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,632 @@
+[
+  {
+    "name": "The Chocolate Confectionery",
+    "kind": "amenity=cafe",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Midnight Bistro",
+    "kind": "amenity=fast_food",
+    "metres": 41,
+    "east": -34,
+    "north": -23
+  },
+  {
+    "name": "Royal Plaza Suites",
+    "kind": "tourism=hotel",
+    "metres": 51,
+    "east": -16,
+    "north": 48
+  },
+  {
+    "name": "Amantran",
+    "kind": "tourism=guest_house",
+    "metres": 53,
+    "east": 52,
+    "north": -11
+  },
+  {
+    "name": "Metro Plaza Hotel",
+    "kind": "tourism=hotel",
+    "metres": 58,
+    "east": -44,
+    "north": -38
+  },
+  {
+    "name": "Shamoon Palace",
+    "kind": "tourism=hotel",
+    "metres": 65,
+    "east": -63,
+    "north": 15
+  },
+  {
+    "name": "OYO 17214 Sama Deluxe",
+    "kind": "tourism=hotel",
+    "metres": 85,
+    "east": -78,
+    "north": -33
+  },
+  {
+    "name": "Vijaya Vihar",
+    "kind": "tourism=guest_house",
+    "metres": 88,
+    "east": 61,
+    "north": -63
+  },
+  {
+    "name": "Mukka Sea Food Industries Pvt",
+    "kind": "amenity=restaurant",
+    "metres": 89,
+    "east": -89,
+    "north": 8
+  },
+  {
+    "name": "Hotel Kairali",
+    "kind": "tourism=hotel",
+    "metres": 89,
+    "east": -87,
+    "north": 20
+  },
+  {
+    "name": "Parcel Office",
+    "kind": "amenity=post_office",
+    "metres": 146,
+    "east": -146,
+    "north": 3
+  },
+  {
+    "name": "Attavara Katte Park",
+    "kind": "leisure=park",
+    "metres": 157,
+    "east": 117,
+    "north": -104
+  },
+  {
+    "name": "snackies",
+    "kind": "amenity=cafe",
+    "metres": 194,
+    "east": 190,
+    "north": -39
+  },
+  {
+    "name": "Kairali Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 195,
+    "east": -88,
+    "north": 174
+  },
+  {
+    "name": "Hotel Sama Delux",
+    "kind": "tourism=hotel",
+    "metres": 211,
+    "east": -198,
+    "north": 74
+  },
+  {
+    "name": "Sagar Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 220,
+    "east": 164,
+    "north": -146
+  },
+  {
+    "name": "Rinku Punjabi Dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 220,
+    "east": 150,
+    "north": -161
+  },
+  {
+    "name": "albatros;induslnd bank",
+    "kind": "amenity=cafe;bank",
+    "metres": 230,
+    "east": 229,
+    "north": 25
+  },
+  {
+    "name": "Jaison Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 243,
+    "east": 108,
+    "north": -218
+  },
+  {
+    "name": "CASA GRANDE pitch",
+    "kind": "leisure=pitch",
+    "metres": 246,
+    "east": 144,
+    "north": -199
+  },
+  {
+    "name": "Millagres Church Hall",
+    "kind": "amenity=public_building",
+    "metres": 252,
+    "east": -4,
+    "north": 252
+  },
+  {
+    "name": "Moti Mahal",
+    "kind": "tourism=hotel",
+    "metres": 263,
+    "east": 54,
+    "north": 257
+  },
+  {
+    "name": "Milagres Church",
+    "kind": "amenity=grave_yard",
+    "metres": 266,
+    "east": -57,
+    "north": 260
+  },
+  {
+    "name": "A/C Waiting Hall(30Rs/hour)",
+    "kind": "amenity=shelter",
+    "metres": 270,
+    "east": -224,
+    "north": -150
+  },
+  {
+    "name": "Supervisors Training Center",
+    "kind": "amenity=training",
+    "metres": 276,
+    "east": -270,
+    "north": -59
+  },
+  {
+    "name": "Prepaid Auto Rickshaw Stand",
+    "kind": "amenity=taxi",
+    "metres": 276,
+    "east": -239,
+    "north": -138
+  },
+  {
+    "name": "Mangaluru Central",
+    "kind": "railway=station",
+    "metres": 291,
+    "east": -233,
+    "north": -174
+  },
+  {
+    "name": "Sarojini Madhusudan Kushe School",
+    "kind": "amenity=school",
+    "metres": 300,
+    "east": 43,
+    "north": -297
+  },
+  {
+    "name": "Skei",
+    "kind": "amenity=ice_cream",
+    "metres": 313,
+    "east": -219,
+    "north": -224
+  },
+  {
+    "name": "Food Track",
+    "kind": "amenity=fast_food",
+    "metres": 326,
+    "east": -225,
+    "north": -236
+  },
+  {
+    "name": "Dubai Market",
+    "kind": "amenity=marketplace",
+    "metres": 333,
+    "east": 69,
+    "north": -326
+  },
+  {
+    "name": "Government Wenlock Hospital , Mangalore",
+    "kind": "amenity=hospital",
+    "metres": 346,
+    "east": -267,
+    "north": 220
+  },
+  {
+    "name": "The District Surgeon - Wenlock District Hospital Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 358,
+    "east": -259,
+    "north": 247
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 362,
+    "east": -131,
+    "north": 338
+  },
+  {
+    "name": "one night in japan",
+    "kind": "amenity=cafe",
+    "metres": 377,
+    "east": 370,
+    "north": 71
+  },
+  {
+    "name": "asian patio",
+    "kind": "amenity=restaurant",
+    "metres": 386,
+    "east": 296,
+    "north": 248
+  },
+  {
+    "name": "Mangaluru Central Station Ground",
+    "kind": "leisure=playground",
+    "metres": 387,
+    "east": -276,
+    "north": -271
+  },
+  {
+    "name": "Jeeth Bar",
+    "kind": "amenity=bar",
+    "metres": 401,
+    "east": 177,
+    "north": -360
+  },
+  {
+    "name": "University College Mangalore",
+    "kind": "amenity=college",
+    "metres": 410,
+    "east": -406,
+    "north": 56
+  },
+  {
+    "name": "malabar guest house",
+    "kind": "tourism=apartment",
+    "metres": 421,
+    "east": 253,
+    "north": 337
+  },
+  {
+    "name": "kmc mens hostel",
+    "kind": "tourism=hostel",
+    "metres": 423,
+    "east": 361,
+    "north": -220
+  },
+  {
+    "name": "Taj Mahal",
+    "kind": "tourism=hotel",
+    "metres": 427,
+    "east": -269,
+    "north": 331
+  },
+  {
+    "name": "malabar bites",
+    "kind": "amenity=fast_food",
+    "metres": 431,
+    "east": 243,
+    "north": 356
+  },
+  {
+    "name": "Milagres Pre University College",
+    "kind": "amenity=school",
+    "metres": 449,
+    "east": -175,
+    "north": 413
+  },
+  {
+    "name": "Athena Healthcare Pvt. Ltd.",
+    "kind": "amenity=hospital",
+    "metres": 455,
+    "east": 303,
+    "north": 340
+  },
+  {
+    "name": "mfc",
+    "kind": "amenity=fast_food",
+    "metres": 458,
+    "east": 348,
+    "north": 298
+  },
+  {
+    "name": "New City Lodge",
+    "kind": "tourism=hostel",
+    "metres": 471,
+    "east": -361,
+    "north": 302
+  },
+  {
+    "name": "City Lodge",
+    "kind": "tourism=guest_house",
+    "metres": 475,
+    "east": -365,
+    "north": 304
+  },
+  {
+    "name": "Hotel Megha Residency",
+    "kind": "tourism=hotel",
+    "metres": 477,
+    "east": -236,
+    "north": 415
+  },
+  {
+    "name": "brick house",
+    "kind": "amenity=restaurant",
+    "metres": 477,
+    "east": 270,
+    "north": 393
+  },
+  {
+    "name": "Ideal Ice Cream",
+    "kind": "amenity=cafe",
+    "metres": 489,
+    "east": -385,
+    "north": 302
+  },
+  {
+    "name": "Hotel Surya",
+    "kind": "tourism=hotel",
+    "metres": 499,
+    "east": -3,
+    "north": 499
+  },
+  {
+    "name": "Hampanakatte",
+    "kind": "place=locality",
+    "metres": 508,
+    "east": -450,
+    "north": 236
+  },
+  {
+    "name": "union bank",
+    "kind": "amenity=bank",
+    "metres": 514,
+    "east": -37,
+    "north": 513
+  },
+  {
+    "name": "Shake Factory - Hangout",
+    "kind": "amenity=cafe",
+    "metres": 515,
+    "east": -25,
+    "north": 514
+  },
+  {
+    "name": "Adarsh Lodge",
+    "kind": "tourism=hostel",
+    "metres": 516,
+    "east": -419,
+    "north": 302
+  },
+  {
+    "name": "Pereira Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 521,
+    "east": -475,
+    "north": 213
+  },
+  {
+    "name": "shake factory",
+    "kind": "amenity=cafe",
+    "metres": 522,
+    "east": -13,
+    "north": 522
+  },
+  {
+    "name": "Hotel New Swagath",
+    "kind": "amenity=restaurant",
+    "metres": 525,
+    "east": 256,
+    "north": -458
+  },
+  {
+    "name": "kmc falnir pg & intern ladis hostel",
+    "kind": "tourism=hostel",
+    "metres": 527,
+    "east": 523,
+    "north": 66
+  },
+  {
+    "name": "mfc food mart",
+    "kind": "amenity=fast_food",
+    "metres": 527,
+    "east": 439,
+    "north": 292
+  },
+  {
+    "name": "Syndicate Bank",
+    "kind": "amenity=bank",
+    "metres": 527,
+    "east": -172,
+    "north": 498
+  },
+  {
+    "name": "Manipal College Of Dental Sciences",
+    "kind": "amenity=college",
+    "metres": 531,
+    "east": -115,
+    "north": 518
+  },
+  {
+    "name": "Ajji Ill",
+    "kind": "amenity=restaurant",
+    "metres": 534,
+    "east": 260,
+    "north": -466
+  },
+  {
+    "name": "sharief bhai",
+    "kind": "amenity=restaurant",
+    "metres": 535,
+    "east": 14,
+    "north": 535
+  },
+  {
+    "name": "roopa hotel",
+    "kind": "tourism=hotel",
+    "metres": 536,
+    "east": 31,
+    "north": 535
+  },
+  {
+    "name": "SL Mathias Park",
+    "kind": "leisure=park",
+    "metres": 540,
+    "east": 527,
+    "north": -117
+  },
+  {
+    "name": "mar thoma syrian church",
+    "kind": "amenity=place_of_worship",
+    "metres": 544,
+    "east": 341,
+    "north": 424
+  },
+  {
+    "name": "Hotel Salva",
+    "kind": "tourism=hotel",
+    "metres": 553,
+    "east": -299,
+    "north": 465
+  },
+  {
+    "name": "Government B. Ed. College",
+    "kind": "amenity=college",
+    "metres": 553,
+    "east": -541,
+    "north": -115
+  },
+  {
+    "name": "halo garden cafe",
+    "kind": "amenity=cafe",
+    "metres": 555,
+    "east": 361,
+    "north": 422
+  },
+  {
+    "name": "Mangalore Clock Tower",
+    "kind": "tourism=attraction",
+    "metres": 563,
+    "east": -561,
+    "north": 44
+  },
+  {
+    "name": "Attavar",
+    "kind": "place=suburb",
+    "metres": 571,
+    "east": 291,
+    "north": -491
+  },
+  {
+    "name": "bamboo house",
+    "kind": "amenity=restaurant",
+    "metres": 574,
+    "east": 466,
+    "north": 335
+  },
+  {
+    "name": "ING Vysya Bank Branch",
+    "kind": "amenity=bank",
+    "metres": 577,
+    "east": -306,
+    "north": 489
+  },
+  {
+    "name": "Ideal Ice cream",
+    "kind": "amenity=cafe",
+    "metres": 579,
+    "east": -513,
+    "north": 269
+  },
+  {
+    "name": "KMC University Medical Centre Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 579,
+    "east": -113,
+    "north": 568
+  },
+  {
+    "name": "grub mokey",
+    "kind": "amenity=restaurant",
+    "metres": 586,
+    "east": 481,
+    "north": 334
+  },
+  {
+    "name": "Chakrapani Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 587,
+    "east": 280,
+    "north": -516
+  },
+  {
+    "name": "st marys preparatory school",
+    "kind": "amenity=school",
+    "metres": 588,
+    "east": 576,
+    "north": 118
+  },
+  {
+    "name": "Mangaluru",
+    "kind": "place=city",
+    "metres": 599,
+    "east": -257,
+    "north": 541
+  },
+  {
+    "name": "Poonja Arcade",
+    "kind": "tourism=hotel",
+    "metres": 600,
+    "east": -398,
+    "north": 449
+  },
+  {
+    "name": "st mary compsite pre university",
+    "kind": "amenity=college",
+    "metres": 600,
+    "east": 537,
+    "north": 267
+  },
+  {
+    "name": "Maya Lunch Home",
+    "kind": "amenity=restaurant",
+    "metres": 605,
+    "east": -527,
+    "north": 297
+  },
+  {
+    "name": "Kasturba Medical College",
+    "kind": "amenity=college",
+    "metres": 608,
+    "east": -126,
+    "north": 595
+  },
+  {
+    "name": "Hotel Gauthami",
+    "kind": "tourism=hotel",
+    "metres": 613,
+    "east": 250,
+    "north": -560
+  },
+  {
+    "name": "Gandhi Park",
+    "kind": "leisure=park",
+    "metres": 613,
+    "east": -613,
+    "north": -9
+  },
+  {
+    "name": "Indira Hospital",
+    "kind": "amenity=hospital",
+    "metres": 614,
+    "east": 508,
+    "north": 345
+  },
+  {
+    "name": "Kadal",
+    "kind": "amenity=restaurant",
+    "metres": 614,
+    "east": -176,
+    "north": 588
+  },
+  {
+    "name": "Nalapad Residency",
+    "kind": "tourism=hotel",
+    "metres": 619,
+    "east": -184,
+    "north": 591
+  }
+]
