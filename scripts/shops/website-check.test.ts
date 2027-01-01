@@ -1,5 +1,12 @@
-import { describe, expect, it } from "vitest";
-import { belongsTo, candidateDomains, type Page } from "./website-check.ts";
+import { describe, expect, it, vi } from "vitest";
+import { belongsTo, candidateDomains, findWebsites, type Page } from "./website-check.ts";
+
+vi.mock("node:dns/promises", () => ({
+  Resolver: class {
+    setServers() {}
+    resolve4 = () => Promise.reject(new Error("queryA ECONNREFUSED"));
+  },
+}));
 
 const place = {
   name: "Example Medical Store",
@@ -92,5 +99,11 @@ describe("belongsTo", () => {
   it("ignores a parked domain", () => {
     const html = "<h1>Example Medical Store</h1><p>This domain is for sale</p>";
     expect(belongsTo(page(html), "examplemedicalstore.com", place)).toBe(false);
+  });
+});
+
+describe("findWebsites", () => {
+  it("doesn't take a computer that is offline for a town without websites", async () => {
+    await expect(findWebsites([])).rejects.toThrow(/offline/);
   });
 });

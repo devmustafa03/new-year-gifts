@@ -40,6 +40,8 @@ const PARKED =
 const REFUSED_STATUSES = new Set([401, 403, 405, 406, 429, 503]);
 
 const DNS_SERVERS = ["1.1.1.1", "8.8.8.8"];
+/** Tells "no such address" from "no connection": this one always exists. */
+const ALWAYS_THERE = "openstreetmap.org";
 const LOOKUPS_AT_ONCE = 40;
 const PAGES_AT_ONCE = 120;
 const PAGE_TIMEOUT_MS = 5_000;
@@ -200,6 +202,9 @@ export async function findWebsites(shops: readonly Shop[]): Promise<ReadonlyMap<
   const isLive = await mapPool(guessesByDomain, LOOKUPS_AT_ONCE, ([domain]) =>
     resolvesPublicly(domain),
   );
+  if (!(await resolvesPublicly(ALWAYS_THERE))) {
+    throw new Error("The name servers don't answer. Is this computer offline?");
+  }
   const live = guessesByDomain.filter((_, index) => isLive[index]);
   console.info(`${guessesByDomain.length} addresses tried, ${live.length} exist`);
 

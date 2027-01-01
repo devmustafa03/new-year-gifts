@@ -44,7 +44,9 @@ async function sheetsAt({ lat, lon }: Coordinates): Promise<Sheet[]> {
     f: "json",
   }).toString();
   const reply = await fetch(url, { signal: AbortSignal.timeout(PATIENCE_MS) });
-  const { features = [] } = (await reply.json()) as { features?: { attributes: Sheet }[] };
+  // An error comes as a page of its own, with status 200 and no features.
+  const { features } = (await reply.json()) as { features?: { attributes: Sheet }[] };
+  if (!reply.ok || !features) throw new Error(`The old map service answered ${reply.status}`);
   return features.map(({ attributes }) => attributes).filter((sheet) => sheet.Map_Name);
 }
 
