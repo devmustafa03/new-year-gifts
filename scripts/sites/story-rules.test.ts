@@ -124,6 +124,16 @@ describe("problemsIn", () => {
     expect(problemsIn(story, { ...gathered, landmarks: [] }).join()).toMatch(/River/);
   });
 
+  it("reads the name a landmark is given on the page, not the one on the map", () => {
+    const listed = "Mill - The Old One";
+    const landmarks = [...gathered.landmarks, listed];
+    const withStop = (stop: string | [string, string]) =>
+      problemsIn(withSection(2, { stops: ["River", "Bridge", stop] }), { ...gathered, landmarks });
+    expect(withStop([listed, "The old mill"])).toEqual([]);
+    expect(withStop(listed).join()).toMatch(/dash/);
+    expect(withStop(["Mill", listed]).join()).toMatch(/dash/);
+  });
+
   it("wants the telephone link to dial the number it shows", () => {
     const phone = { label: "(503) 555-0142", href: "tel:+15035550199" };
     expect(problemsIn({ ...story, phone }, gathered).join()).toMatch(/telephone/);

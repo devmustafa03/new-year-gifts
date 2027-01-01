@@ -30,12 +30,12 @@ async function faultsInPage(): Promise<string[]> {
   const isPainted = (element: Element) =>
     element.matches("img, svg, video") ||
     !/^(transparent|rgba\(.*, 0\))$/.test(getComputedStyle(element).backgroundColor);
-  const isCovered = (element: Element) =>
-    [...textIn(element).getClientRects()].some(({ left, right, top, bottom }) =>
-      [left + SLACK, (left + right) / 2, right - SLACK].some((x) => {
+  const coversOf = (element: Element) =>
+    [...textIn(element).getClientRects()].flatMap(({ left, right, top, bottom }) =>
+      [left + SLACK, (left + right) / 2, right - SLACK].flatMap((x) => {
         const stack = document.elementsFromPoint(x, (top + bottom) / 2);
         const own = stack.findIndex((one) => one.contains(element) || element.contains(one));
-        return stack.slice(0, Math.max(0, own)).some(isPainted);
+        return stack.slice(0, Math.max(0, own)).filter(isPainted);
       }),
     );
   // Otherwise the page leaves out whatever lets the pointer through, a title for one.
@@ -51,8 +51,12 @@ async function faultsInPage(): Promise<string[]> {
       element.checkVisibility({ opacityProperty: true, visibilityProperty: true }) &&
       element.getBoundingClientRect().top < window.innerHeight,
   );
-  for (const element of inSight.filter(isCovered)) {
-    faults.push(`covered by something: ${quote(element)}`);
+  for (const element of inSight) {
+    const [cover] = coversOf(element);
+    if (cover) {
+      const what = `<${cover.localName} class="${cover.getAttribute("class") ?? ""}">`;
+      faults.push(`covered by ${what} ${quote(cover)}: ${quote(element)}`);
+    }
   }
   everything.remove();
   // Further down, pinned words may pass over others. On the first screen nothing may touch.

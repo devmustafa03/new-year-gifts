@@ -64,8 +64,11 @@ const LONG_NUMBER = /\d[\d,]*\d/g;
 /** Fields that hold names and settings rather than words for the page. */
 const NOT_WORDS = new Set(["href", "id", "as", "on", "theme", "opening", "photos", "sources"]);
 
+/** A picture's file name, and what the map calls a landmark that the page calls something else. */
+const NEVER_SHOWN = /picture\.name$|\.stops\.\d+\.0$/;
+
 function wordsIn(value: unknown, path: string): Words[] {
-  if (typeof value === "string") return path.endsWith("picture.name") ? [] : [[path, value]];
+  if (typeof value === "string") return NEVER_SHOWN.test(path) ? [] : [[path, value]];
   if (typeof value !== "object" || value === null) return [];
   return Object.entries(value).flatMap(([key, inside]) =>
     NOT_WORDS.has(key) ? [] : wordsIn(inside, path ? `${path}.${key}` : key),
