@@ -33,14 +33,15 @@ export function emWidth(line: string, id: FacesId): number {
 
 /**
  * A line as it is drawn. Letters stand a little way in from both ends of their line, by `lead` at
- * the start, so a line sized and moved by these two reaches both margins exactly.
+ * the start and `tail` at the end, so a line sized by `width` and moved by `lead` reaches both
+ * margins exactly.
  */
-export function inkOf(line: string, id: FacesId): { width: number; lead: number } {
+export function inkOf(line: string, id: FacesId): { width: number; lead: number; tail: number } {
   const { lefts, rights }: Letters = measured.faces[id];
   const text = asSet(line, faces[id]);
   const lead = (at(lefts, text[0]) ?? 0) / UNITS_PER_EM;
   const tail = (at(rights, text.at(-1)) ?? 0) / UNITS_PER_EM;
-  return { width: emWidth(line, id) - lead - tail, lead };
+  return { width: emWidth(line, id) - lead - tail, lead, tail };
 }
 
 export type NameShape = ReturnType<typeof nameShape>;

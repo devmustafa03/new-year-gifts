@@ -25,6 +25,12 @@ describe("inkOf", () => {
     expect(width).toBeLessThan(emWidth("Rosa", "work") - lead);
   });
 
+  it("says how far the last letter's box goes on past its ink", () => {
+    const { width, lead, tail } = inkOf("EMI", "work");
+    expect(tail).toBeGreaterThan(0);
+    expect(width + lead + tail).toBeCloseTo(emWidth("EMI", "work"), 6);
+  });
+
   it("reaches out for a letter that hangs over its edge", () => {
     expect(inkOf("J", "rokkitt").lead).toBeLessThan(0);
   });

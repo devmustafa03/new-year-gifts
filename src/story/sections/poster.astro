@@ -12,8 +12,8 @@ interface Props {
 
 const { shop, section } = Astro.props;
 const measured = (line: string) => {
-  const { width, lead } = inkOf(line, themes[shop.story.theme].faces);
-  return `--em:${width.toFixed(3)};--lead:${lead}`;
+  const { width, lead, tail } = inkOf(line, themes[shop.story.theme].faces);
+  return `--em:${width.toFixed(3)};--lead:${lead};--tail:${Math.max(tail, 0.001)}`;
 };
 ---
 
@@ -47,7 +47,13 @@ const measured = (line: string) => {
 
   .line {
     margin-left: calc(-1em * var(--lead));
-    font-size: min(calc((100cqw - 2 * var(--spacing-margin)) / var(--em)), 62svh);
+    /* As wide as the page and no taller than the screen. A short word gets so large that the empty end
+       of its last letter's box would reach past the margin and off the screen. */
+    font-size: min(
+      calc((100cqw - 2 * var(--spacing-margin)) / var(--em)),
+      62svh,
+      calc(var(--spacing-margin) / var(--tail))
+    );
     line-height: max(calc(var(--face-leading) * 0.94), 0.82);
     white-space: nowrap;
     /* Letters this size have tall empty boxes, which would lie over the words above them. */
