@@ -13,6 +13,7 @@ interface Business {
   week: Week | null;
 }
 
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const shops = Object.entries(
   import.meta.glob<Business>("../sites/*/business.json", { eager: true, import: "default" }),
 )
@@ -49,12 +50,10 @@ const shops = Object.entries(
           data-week={JSON.stringify(week)}
           data-time-zone={timeZone}
         >
-          <a
-            class="text-onground-muted hover:text-onground"
-            href={`${import.meta.env.BASE_URL}/${slug}/`}
-          >
+          <a class="text-onground-muted hover:text-onground" href={`${base}/${slug}/`}>
             {name}
             {city && <span class="sr-only">, {city}</span>}
+            <span class="open sr-only">, open now</span>
           </a>
         </li>)}
       </ul>
@@ -86,7 +85,26 @@ const shops = Object.entries(
     transition: color 400ms ease;
   }
 
+  li {
+    position: relative;
+  }
+
   [data-open] a {
     color: var(--color-lamp);
+  }
+
+  /* A lit window in the gap before the name, for whoever can't tell the two colours apart. */
+  [data-open]::before {
+    position: absolute;
+    top: 0.46em;
+    left: -0.38em;
+    width: 0.2em;
+    height: 0.26em;
+    background: var(--color-lamp);
+    content: "";
+  }
+
+  li:not([data-open]) .open {
+    display: none;
   }
 </style>
