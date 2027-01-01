@@ -111,7 +111,7 @@ const story: Story = {
       menu: "Find it",
       on: "deep",
       title: "Nine till eight, all week",
-      lead: "Araul, Kanpur district. The map puts it by the highway, and Justdial says Kothi Road, near Indian Bank.",
+      lead: "Araul, Kanpur district. A short walk off the highway; Justdial says Kothi Road, near Indian Bank.",
       note: "These are the hours on its map listing. Ring 79050 51281 if coming from far.",
     },
   ],

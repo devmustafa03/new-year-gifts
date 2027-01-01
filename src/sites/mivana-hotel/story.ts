@@ -25,7 +25,7 @@ const story: Story = {
           year: "1540",
           title: "Inns go up",
           text: [
-            "Sher Shah Suri widened the road and gave it inns, stepwells and mile pillars. His son added another inn between each pair on the way to Bengal.",
+            "Sher Shah Suri repaired the road and gave it inns, stepwells and mile pillars. His son added another inn between each pair on the way to Bengal.",
           ],
           picture: {
             name: "gateway",

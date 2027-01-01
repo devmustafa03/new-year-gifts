@@ -73,7 +73,6 @@ const story: Story = {
       lead: "By its map listing the shop opens at seven in the morning and shuts at eight at night, all week.",
       offers: [
         { name: "Hairdressing", detail: "Guru once meant weighty. Take the advice lightly." },
-        { name: "Colour and highlights", detail: "Both appear against its name on Justdial." },
         { name: "Seven days", detail: "Sunday is no day off, by the listing." },
         { name: "99866 47898", detail: "Ring before a big day." },
       ],
@@ -119,10 +118,6 @@ const story: Story = {
   phone: { label: "99866 47898", href: "tel:+919986647898" },
   sources: [
     { label: "The shop's map listing", href: "https://www.openstreetmap.org/node/4375135489" },
-    {
-      label: "Justdial's salon list",
-      href: "https://www.justdial.com/Bidar/Salons-in-Ranjol-Kheni/nct-10418299",
-    },
     { label: "Wikipedia on Bidriware", href: "https://en.wikipedia.org/wiki/Bidriware" },
     { label: "Wikipedia on the village", href: "https://en.wikipedia.org/wiki/Mannaekhalli" },
     { label: "Wiktionary on guru", href: "https://en.wiktionary.org/wiki/guru" },

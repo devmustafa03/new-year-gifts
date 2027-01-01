@@ -79,9 +79,9 @@ const story: Story = {
       menu: "The counter",
       on: "field",
       title: "Everything between well and tap",
-      lead: "What the shop's own page lists.",
+      lead: "What the shop's own pages list.",
       offers: [
-        { name: "Pumpsets", detail: "Several makes. The page names CRI, Kirloskar and Texmo." },
+        { name: "Pumpsets", detail: "Several makes. The pages name CRI, Kirloskar and Texmo." },
         {
           name: "Cables",
           detail: "A pump at the far end of the yard is only as good as its wire.",

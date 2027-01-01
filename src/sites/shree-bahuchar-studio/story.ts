@@ -81,7 +81,7 @@ const story: Story = {
       as: "signpost",
       id: "around",
       title: "Frame it from SOBO Centre",
-      lead: "Arrows point the true way. The studio's name honours Bahuchara Mata of Becharaji.",
+      lead: "Arrows point the true way. Bahuchara Mata, whose name the studio shares, has her temple at Becharaji.",
       stops: [
         ["AUDA Garden South Bopal", "AUDA Garden"],
         "State Bank of India",

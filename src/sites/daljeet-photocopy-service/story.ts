@@ -10,7 +10,7 @@ const story: Story = {
   description:
     "A photocopy counter at Patel Chest by Delhi University, on a corner known by the name of a chest institute. Breathe in, copy, breathe out.",
   intro: "Photocopies, colour scans and prints at Patel Chest, by Delhi University.",
-  action: { label: "Find the counter", href: "#visit" },
+  action: { label: "Call the shop", href: "tel:+919312580221" },
   places: ["Delhi and the Yamuna", "North Delhi", "Patel Chest", "The counter's door"],
   sections: [
     {
@@ -92,7 +92,7 @@ const story: Story = {
       on: "deep",
       title: "Bring your notes to number 1",
       lead: "Shop No. 1, Patel Chest Chowk, on Shreya Mishra Marg.",
-      note: "Opening hours differ from list to list, so come by daylight and breathe easy.",
+      note: "Opening hours differ from list to list, so ring 93125 80221 or 88267 87936, and breathe easy.",
     },
   ],
   ending: {
@@ -105,6 +105,7 @@ const story: Story = {
     },
   },
   address: ["Shop No. 1, Patel Chest Chowk", "Delhi University, Delhi 110007"],
+  phone: { label: "93125 80221", href: "tel:+919312580221" },
   sources: [
     { label: "The shop's map listing", href: "https://www.openstreetmap.org/node/14107314025" },
     {

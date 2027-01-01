@@ -14,7 +14,7 @@ const story: Story = {
     open: "Open until {until}, {left} from now.",
     closed: "Shut just now. Open again {when} at {opens}.",
   },
-  action: { label: "Find the shop", href: "#visit" },
+  action: { label: "Call the shop", href: "tel:+919407058106" },
   places: [
     "The country around Chhindwara",
     "Chhindwara town",
@@ -132,6 +132,7 @@ const story: Story = {
   ],
   ending: { as: "roof", line: "Gold mends. Clay does not." },
   address: ["Railway Station Road, near the Gurudwara", "Chhindwara, Madhya Pradesh 480001"],
+  phone: { label: "94070 58106", href: "tel:+919407058106" },
   sources: [
     { label: "The shop's map listing", href: "https://www.openstreetmap.org/node/11763193861" },
     {

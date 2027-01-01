@@ -14,7 +14,7 @@ const story: Story = {
     open: "Open until {until}, {left} from now.",
     closed: "Closed now. Opens {when} at {opens}.",
   },
-  action: { label: "Find the shop", href: "#visit" },
+  action: { label: "Call the optician", href: "tel:+917307272730" },
   places: [
     "Seoni and the country around",
     "Seoni town",
@@ -156,6 +156,7 @@ const story: Story = {
     },
   },
   address: ["SH42", "Seoni, Madhya Pradesh 480600"],
+  phone: { label: "73072 72730", href: "tel:+917307272730" },
   sources: [
     { label: "The shop's map listing", href: "https://www.openstreetmap.org/node/12065774478" },
     { label: "The Jungle Book at Project Gutenberg", href: "https://www.gutenberg.org/ebooks/236" },

@@ -48,7 +48,7 @@ const story: Story = {
       menu: "The flower",
       on: "deep",
       title: "April for the flower",
-      text: "Parul is also a tree. The Daily Star of Bangladesh saw it start blooming in early April. The pharmacy of that name does not wait for April.",
+      text: "Parul is also a tree. The Daily Star of Bangladesh says it starts blooming in early April. The pharmacy of that name does not wait for April.",
       picture: {
         name: "parul-buds",
         alt: "Frilled pale yellow flowers and dark buds hanging from thin stalks",

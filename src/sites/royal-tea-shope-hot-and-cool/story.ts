@@ -81,7 +81,7 @@ const story: Story = {
         {
           title: "A poet was born here",
           text: [
-            "Moyinkutty Vaidyar, born in 1852, helped make Mappila songs popular. One of his works is about a war between rats. A memorial stands at his birthplace.",
+            "Moyinkutty Vaidyar, born in 1852, is one of the best known poets of Mappila songs. One of his works is about a war between rats. A memorial stands at his birthplace.",
           ],
           picture: {
             name: "vaidyar",

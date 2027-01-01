@@ -29,7 +29,7 @@ const story: Story = {
           year: "1728",
           title: "Time by shadow",
           text: [
-            "Around this year Jaipur began building the instruments of the Jantar Mantar. Its great sundial, 27 metres high, is said to read Jaipur's own time to about two seconds.",
+            "By this year several instruments of Jaipur's Jantar Mantar already stood. Its great sundial, 27 metres high, is said to read Jaipur's own time to about two seconds.",
             "It is very accurate and hard to strap to a wrist.",
           ],
           picture: {

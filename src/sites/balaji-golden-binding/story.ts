@@ -10,7 +10,7 @@ const story: Story = {
   description:
     "A copy and binding shop by Delhi University. A page about the gold a thesis puts on last, and the long line of book covers before it.",
   intro: "A copy shop with golden binding in its name, on Shreya Mishra Marg, Delhi.",
-  action: { label: "Find the shop", href: "#visit" },
+  action: { label: "Call the binder", href: "tel:+919811123564" },
   places: ["Delhi and the Yamuna", "North Delhi", "By the university", "The binder's door"],
   sections: [
     {
@@ -113,11 +113,12 @@ const story: Story = {
       on: "paper",
       title: "Bring the last page here",
       lead: "On Shreya Mishra Marg, by Delhi University.",
-      note: "Hours aren't listed, so don't leave it to the final evening.",
+      note: "Hours aren't listed, so don't leave it to the final evening. Ring 98111 23564 or 99111 23564.",
     },
   ],
   ending: { as: "wall", line: "The End, in gold" },
   address: ["Shreya Mishra Marg", "Delhi 110007"],
+  phone: { label: "98111 23564", href: "tel:+919811123564" },
   sources: [
     { label: "The shop's map listing", href: "https://www.openstreetmap.org/node/14107341439" },
     {

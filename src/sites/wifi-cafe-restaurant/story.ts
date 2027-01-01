@@ -43,9 +43,9 @@ const story: Story = {
           },
         },
         {
-          title: "On a very long road",
+          title: "A very long road, close by",
           text: [
-            "The map puts the cafe on the Grand Trunk Road. In the sixteenth century Sher Shah Suri widened that road and added inns for travellers along it.",
+            "The Grand Trunk Road passes a short walk from the cafe. In the sixteenth century Sher Shah Suri repaired that road and had inns built along it for travellers.",
             "Travellers still stop for the same reasons: a seat and something to eat.",
           ],
           picture: {

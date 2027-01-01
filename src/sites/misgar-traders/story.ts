@@ -51,7 +51,7 @@ const story: Story = {
         {
           title: "One pot, many hands",
           text: [
-            "In Kashmir one smith shapes the vessel and another casts its handle and rim. An engraver cuts the pattern, and a polisher has the last word.",
+            "In Kashmir one smith shapes the vessel and another casts its handle and rim. An engraver cuts the pattern, a polisher brings up the shine, and a coat of tin goes on last.",
           ],
           picture: {
             name: "samovar-stand",

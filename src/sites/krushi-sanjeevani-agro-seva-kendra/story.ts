@@ -73,7 +73,7 @@ const story: Story = {
       picture: {
         name: "mountain",
         alt: "Old painting of Hanuman flying in with a green mountain peak while a gathering waits around the fallen",
-        caption: "Hanuman brings the mountain of herbs, painted by Nainsukh",
+        caption: "Hanuman brings the mountain of herbs, painted around 1790",
       },
     },
     {
@@ -100,7 +100,7 @@ const story: Story = {
       as: "beside",
       id: "pimpal",
       on: "deep",
-      title: "And the village starts with a tree",
+      title: "The village name has a tree in it",
       lead: "Pimpalner begins with pimpal, the Marathi name of the sacred fig.",
       chapters: [
         {

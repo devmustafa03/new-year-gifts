@@ -106,7 +106,7 @@ const story: Story = {
           picture: {
             name: "ganesha",
             alt: "Coloured print of Ganesha on a throne under a red parasol, a wife in a sari on each knee, women with fans and garlands around them",
-            caption: "Ganesha, his two wives and six attendants, Wellcome Collection",
+            caption: "Ganesha with two wives, here called Siddhi and Buddhi",
           },
         },
       ],

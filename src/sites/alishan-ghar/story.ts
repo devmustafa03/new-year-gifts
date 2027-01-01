@@ -14,7 +14,7 @@ const story: Story = {
     open: "Listed as open until {until}, {left} from now.",
     closed: "Closed just now. Listed to open {when} at {opens}.",
   },
-  action: { label: "See it on Facebook", href: "https://www.facebook.com/share/1C2o1avhvv/" },
+  action: { label: "Call the shop", href: "tel:+919707575927" },
   places: [
     "Guwahati and the Brahmaputra",
     "Around Silpukhuri",
@@ -113,7 +113,9 @@ const story: Story = {
   ],
   ending: { as: "roof", line: "Make yourself at home" },
   address: ["Silpukhuri", "Guwahati, Assam 781003"],
+  phone: { label: "97075 75927", href: "tel:+919707575927" },
   sources: [
+    { label: "The shop on Facebook", href: "https://www.facebook.com/share/1C2o1avhvv/" },
     { label: "The shop's map listing", href: "https://www.openstreetmap.org/node/12776788879" },
     {
       label: "IndiaOnline directory",

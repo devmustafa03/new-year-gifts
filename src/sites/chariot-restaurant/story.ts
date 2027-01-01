@@ -61,7 +61,7 @@ const story: Story = {
           picture: {
             name: "shenoys",
             alt: "A round cream coloured theatre building with a scalloped roofline",
-            caption: "Shenoys theatre, Ernakulam",
+            caption: "Shenoys theatre before it was rebuilt",
           },
         },
       ],

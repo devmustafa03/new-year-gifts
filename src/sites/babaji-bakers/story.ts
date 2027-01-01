@@ -50,7 +50,7 @@ const story: Story = {
         {
           title: "Know your loaves",
           text: [
-            "Soft pao, crisp undo, the pocket called poie, the scissor-cut katro, and kankon, a ring said to tinkle like glass bangles when fresh. Goa does not do just bread.",
+            "Soft pao, crisp undo, the pocket called poie, the scissor-cut katre, and kankon, a ring said to tinkle like glass bangles when fresh. Goa does not do just bread.",
           ],
           picture: {
             name: "mapusa-pao",

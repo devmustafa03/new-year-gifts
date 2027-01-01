@@ -33,7 +33,7 @@ const story: Story = {
         {
           title: "Every bracket busy",
           text: [
-            "Many of the older houses, a century old and up, are covered in finely worked timber.",
+            "Some of the older houses, a century old and up, are richly ornamented with finely cut timber.",
             "The other materials were mostly local. Only the timber had to be brought from outside.",
           ],
           picture: {

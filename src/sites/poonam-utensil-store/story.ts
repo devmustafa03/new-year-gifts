@@ -10,7 +10,7 @@ const story: Story = {
   description:
     "A utensil store on Pachmarhi Road in Pipariya. Poonam is the full moon, so this page starts round and bright and then heads up the road.",
   intro: "A shop for utensils on Pachmarhi Road in Pipariya, Madhya Pradesh.",
-  action: { label: "Find the shop", href: "#visit" },
+  action: { label: "Call the shop", href: "tel:+919893067970" },
   places: [
     "The country around Pipariya",
     "Pipariya town",
@@ -46,8 +46,8 @@ const story: Story = {
         },
         { name: "All month", detail: "The moon is full only for an instant. A plate stays round." },
         {
-          name: "Call in",
-          detail: "No telephone or hours are listed, so the door is the way to ask.",
+          name: "A call first",
+          detail: "No hours are listed, so ring 98930 67970 before you set out.",
         },
       ],
       picture: {
@@ -114,6 +114,7 @@ const story: Story = {
   ],
   ending: { as: "roof", line: "Moon or no moon" },
   address: ["Pachmarhi Road", "Pipariya, Madhya Pradesh 461775"],
+  phone: { label: "98930 67970", href: "tel:+919893067970" },
   sources: [
     { label: "The shop's map listing", href: "https://www.openstreetmap.org/node/12863534024" },
     {

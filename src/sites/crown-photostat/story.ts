@@ -145,7 +145,7 @@ const story: Story = {
       on: "paper",
       title: "Bring the paper, or the machine",
       lead: "Shop 130, Mall Road, near GTB Nagar metro.",
-      note: "Hours aren't listed, so ring first on 78278 27830. A typewriter is heavy to carry twice.",
+      note: "Justdial lists 9 to 8, Monday to Saturday. Ring 78278 27830 first: a typewriter is heavy to carry twice.",
     },
   ],
   ending: { as: "roof", line: "Ting. End of line" },
@@ -156,6 +156,10 @@ const story: Story = {
     {
       label: "The shop's IndiaMART profile",
       href: "https://www.indiamart.com/crown-photostat-delhi/",
+    },
+    {
+      label: "The shop on Justdial",
+      href: "https://www.justdial.com/Delhi/Crown-Photostat-Opposite-Dtc-Bus-Stand-Near-Gtb-Nagar-Metro-Station-Gtb-Nagar/011PXX11-XX11-130521180900-X3Q4_BZDET",
     },
     { label: "Wikipedia on QWERTY", href: "https://en.wikipedia.org/wiki/QWERTY" },
     { label: "Wikipedia on Kingsway Camp", href: "https://en.wikipedia.org/wiki/Kingsway_Camp" },

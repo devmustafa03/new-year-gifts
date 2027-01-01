@@ -71,7 +71,7 @@ const story: Story = {
       menu: "The counter",
       on: "paper",
       title: "The sweet part",
-      lead: "The signboard says sweets, and the map adds quick food.",
+      lead: "The name says sweets, and the map adds quick food.",
       offers: [
         { name: "Sweets", detail: "It is in the name. No investigation was needed." },
         { name: "A quick bite", detail: "The shop is mapped as a fast food stop." },
