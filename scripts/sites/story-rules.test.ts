@@ -71,6 +71,9 @@ describe("problemsIn", () => {
     ["speaks as the shop", { lead: "We mix every color ourselves." }, /speaks as the shop/],
     ["lets a quotation speak", { lead: "“We mix it ourselves,” she said." }, null],
     ["names a US road", { lead: "Just off US 20." }, null],
+    ["names a church", { lead: "Opposite Our Lady of Hope." }, null],
+    ["speaks to the owner", { lead: "The red one is your door." }, /speaks to the owner/],
+    ["offers to deliver", { lead: "Ask about delivery to your door." }, null],
     ["uses a stock phrase", { lead: "A hidden gem with a red door." }, /hidden gem/i],
     ["uses a dash", { lead: "Paint, brushes — and advice." }, /dash/],
     ["spells the British way", { lead: "Every colour on one wall." }, /colour/],
@@ -80,6 +83,14 @@ describe("problemsIn", () => {
     const problems = problemsIn(withSection(0, change), gathered);
     if (expected) expect(problems.join("\n")).toMatch(expected);
     else expect(problems).toEqual([]);
+  });
+
+  it("names the source that has no https address", () => {
+    const sources = [...story.sources, { label: "Old directory", href: "http://example.com/" }];
+    expect(problemsIn({ ...story, sources }, gathered)).toEqual([
+      'the source "Old directory" needs an https address',
+    ]);
+    expect(problemsIn({ ...story, sources: [] }, gathered)).toEqual(["there is no source"]);
   });
 
   it("lets a shop's own name say My, and nothing else", () => {

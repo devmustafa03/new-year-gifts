@@ -14,7 +14,12 @@ const story: Story = {
     closed: "Shut just now. Opens {when} at {opens}, by its listing.",
   },
   action: { label: "Call the pharmacy", href: "tel:+12124231110" },
-  places: ["New York from far above", "Upper Manhattan", "Around East 96th Street", "Your door"],
+  places: [
+    "New York from far above",
+    "Upper Manhattan",
+    "Around East 96th Street",
+    "The pharmacy's door",
+  ],
   sections: [
     {
       as: "years",

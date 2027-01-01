@@ -28,7 +28,7 @@ const story: Story = {
         {
           title: "Open for a few days",
           text: [
-            "The emperor Humayun held the first. The fairs came round with Nowruz, the New Year, and ran five to eight days. This one on your street keeps going all year.",
+            "The emperor Humayun held the first. The fairs came round with Nowruz, the New Year, and ran five to eight days. This one keeps going all year.",
           ],
           picture: {
             name: "chhatta-painting",

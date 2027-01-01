@@ -53,7 +53,10 @@ const SHORTEST_ALT = 15;
 
 const QUOTATION = /“[^”]*”/g;
 /** These pages are about a shop and not by it. "US" in capitals is a country or a road. */
-const AS_THE_SHOP = /\b(?:[Ww]e(?:'(?:re|ve|ll))?|[Oo]urs?|us|[Mm]y)\b/;
+const AS_THE_SHOP = /\b(?:[Ww]e(?:'(?:re|ve|ll))?|[Oo]urs?(?! Lady\b)|us|[Mm]y)\b/;
+/** Nor are they a letter to its owner, who knows where the door is. */
+const TO_THE_OWNER =
+  /(?<!\bto )\b[Yy]our (?:door|doorstep|shop|store|counter|sign|signboard|customers|shutters?)\b/;
 const STOCK_PHRASE =
   /hidden gem|nestled|bustling|vibrant|charming|quaint|passion|journey|tapestry|testament|elevates?\b|unforgettable|timeless|iconic|beloved|one-stop|state-of-the-art|more than (?:just )?an? |(?:not|isn't|wasn't) just|step (?:inside|into|back)|\bwhere \w+ meets|taste of|heart of|look no further|whether you|world-class|second to none|friendly faces|something for everyone|best-kept secret|rich history|(?:stands|serves) as|boasts|must-visit|memory lane|time stands still/i;
 const DASH = /[—–]| - /;
@@ -90,6 +93,7 @@ function wording(words: readonly Words[], country: string, name: Story["name"]):
       : text.replace(QUOTATION, "").replaceAll(name.join(" "), "");
     const found = [
       [AS_THE_SHOP.exec(own), "speaks as the shop"],
+      [TO_THE_OWNER.exec(own), "speaks to the owner"],
       [STOCK_PHRASE.exec(own), "uses a stock phrase"],
       [DASH.exec(own), "uses a dash"],
       [/!/.exec(own), "shouts"],
@@ -217,9 +221,10 @@ function facts(story: Story, gathered: Gathered): string[] {
     phone && !digits(phone.href).endsWith(digits(phone.label))
       ? "the telephone link dials another number than it shows"
       : "",
-    sources.length === 0 || sources.some(({ href }) => !href.startsWith("https://"))
-      ? "every story needs a source, with an https address"
-      : "",
+    sources.length === 0 ? "there is no source" : "",
+    ...sources
+      .filter(({ href }) => !href.startsWith("https://"))
+      .map(({ label }) => `the source "${label}" needs an https address`),
     gathered.country === "US" && !/, [A-Z]{2} \d{5}$/.test(address.at(-1) ?? "")
       ? 'the address has to end like "Salem, OR 97301"'
       : "",

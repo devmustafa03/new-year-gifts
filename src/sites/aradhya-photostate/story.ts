@@ -19,7 +19,7 @@ const story: Story = {
       menu: "The word",
       on: "paper",
       title: "Born inside out",
-      lead: "The word on your sign began as the name of a machine. Its first copies had black and white swapped.",
+      lead: "Photostat began as the name of a machine. Its first copies had black and white swapped.",
       chapters: [
         {
           title: "A camera as big as a cupboard",

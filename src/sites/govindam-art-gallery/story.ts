@@ -19,7 +19,7 @@ const story: Story = {
       menu: "Opposite",
       on: "paper",
       title: "Across from 138 rooms",
-      lead: "The gallery's neighbour across the way is Bagore ki Haveli. It is a lot of house to have in your window.",
+      lead: "The gallery's neighbour across the way is Bagore ki Haveli. It is a lot of house to have in the window.",
       chapters: [
         {
           title: "A house that became a museum",
