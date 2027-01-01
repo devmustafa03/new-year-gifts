@@ -1,0 +1,24 @@
+{
+  "osm": "node/10921798549",
+  "name": "Rosa’s Squeeze Inn",
+  "country": "US",
+  "kind": "amenity=restaurant",
+  "phone": "+1-989-734-2991",
+  "street": "16454 US-23 North",
+  "city": "Millersburg",
+  "state": "MI",
+  "postcode": "49759",
+  "lat": 45.4946289,
+  "lon": -84.0972548,
+  "social": "https://www.facebook.com/p/Rosas-Squeeze-Inn-100063511485445/",
+  "timeZone": "America/Detroit",
+  "week": [
+    [["16:00", "21:00"]],
+    [],
+    [],
+    [],
+    [["16:00", "21:00"]],
+    [["16:00", "21:00"]],
+    [["16:00", "21:00"]]
+  ]
+}

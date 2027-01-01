@@ -1,0 +1,29 @@
+{
+  "ocqueoc-bridge": {
+    "title": "Ocqueoc River Bridge",
+    "creator": "David Coats",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ocqueoc_River_Bridge.jpg",
+    "width": 1600,
+    "height": 1134
+  },
+  "hoeft-beach": {
+    "title": "Hoeft St Park - BeachLifeBoat",
+    "creator": "Peterpahl8",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hoeft_St_Park_-_BeachLifeBoat.jpg",
+    "width": 1600,
+    "height": 893
+  },
+  "forty-mile-light": {
+    "title": "Line5711 (9719586934)",
+    "creator": "NOAA Photo Library",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Line5711_(9719586934).jpg",
+    "width": 1600,
+    "height": 1064
+  }
+}

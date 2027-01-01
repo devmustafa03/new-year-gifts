@@ -1,0 +1,38 @@
+{
+  "valentine-building": {
+    "title": "Valentine Building 52",
+    "creator": "Gillfoto",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Valentine_Building_52.jpg",
+    "width": 1200,
+    "height": 1600
+  },
+  "front-street-1909": {
+    "title": "Alaska. Juneau. Front Street. LCCN2016650690",
+    "creator": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Alaska._Juneau._Front_Street._LCCN2016650690.tif",
+    "width": 1280,
+    "height": 1010
+  },
+  "mount-juneau": {
+    "title": "Juneau Front Street 14",
+    "creator": "gillfoto",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Juneau_Front_Street_14.jpg",
+    "width": 1600,
+    "height": 1098
+  },
+  "clock-in-snow": {
+    "title": "Front St Snow Clock HDR57",
+    "creator": "Gillfoto",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Front_St_Snow_Clock_HDR57.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

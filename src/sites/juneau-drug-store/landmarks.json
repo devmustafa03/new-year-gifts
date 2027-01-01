@@ -1,0 +1,317 @@
+[
+  {
+    "name": "Juneau Drug Store",
+    "kind": "amenity=pharmacy",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Rookery Cafe",
+    "kind": "amenity=cafe",
+    "metres": 16,
+    "east": -10,
+    "north": 12
+  },
+  {
+    "name": "Heritage Coffee Roasting Co.",
+    "kind": "amenity=cafe",
+    "metres": 23,
+    "east": -22,
+    "north": -5
+  },
+  {
+    "name": "20th Century Theatre",
+    "kind": "amenity=cinema",
+    "metres": 30,
+    "east": 29,
+    "north": 6
+  },
+  {
+    "name": "Alaska Robotics",
+    "kind": "tourism=gallery",
+    "metres": 31,
+    "east": 31,
+    "north": -5
+  },
+  {
+    "name": "Sealaska Heritage Institute",
+    "kind": "tourism=museum",
+    "metres": 40,
+    "east": 21,
+    "north": -34
+  },
+  {
+    "name": "Sealaska Cultural Values Pole",
+    "kind": "historic=memorial",
+    "metres": 43,
+    "east": 6,
+    "north": -43
+  },
+  {
+    "name": "Bernadette's Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 46,
+    "east": 46,
+    "north": -6
+  },
+  {
+    "name": "Little Tokyo",
+    "kind": "amenity=restaurant",
+    "metres": 64,
+    "east": -53,
+    "north": 36
+  },
+  {
+    "name": "Before I Die ...",
+    "kind": "tourism=artwork",
+    "metres": 76,
+    "east": -75,
+    "north": -9
+  },
+  {
+    "name": "Heritage Coffee Roasters",
+    "kind": "amenity=cafe",
+    "metres": 77,
+    "east": 44,
+    "north": 63
+  },
+  {
+    "name": "Imperial Saloon",
+    "kind": "amenity=bar",
+    "metres": 77,
+    "east": 74,
+    "north": -21
+  },
+  {
+    "name": "BW Signature Collection",
+    "kind": "tourism=hotel",
+    "metres": 79,
+    "east": 45,
+    "north": 65
+  },
+  {
+    "name": "Front Street Cafe",
+    "kind": "amenity=cafe",
+    "metres": 83,
+    "east": 80,
+    "north": -21
+  },
+  {
+    "name": "Silverbow Inn",
+    "kind": "tourism=hotel",
+    "metres": 89,
+    "east": -79,
+    "north": 42
+  },
+  {
+    "name": "Cerealsly Milky",
+    "kind": "amenity=ice_cream",
+    "metres": 89,
+    "east": -58,
+    "north": 68
+  },
+  {
+    "name": "Food Park",
+    "kind": "leisure=park",
+    "metres": 89,
+    "east": 88,
+    "north": 15
+  },
+  {
+    "name": "Triangle Club",
+    "kind": "amenity=bar",
+    "metres": 93,
+    "east": 91,
+    "north": -21
+  },
+  {
+    "name": "In Bocca Al Lupo",
+    "kind": "amenity=restaurant",
+    "metres": 102,
+    "east": -91,
+    "north": 47
+  },
+  {
+    "name": "Downtown Parking Garage",
+    "kind": "amenity=parking",
+    "metres": 105,
+    "east": -97,
+    "north": -40
+  },
+  {
+    "name": "Kindred Post",
+    "kind": "amenity=post_office",
+    "metres": 112,
+    "east": 111,
+    "north": -18
+  },
+  {
+    "name": "Eagle Pole",
+    "kind": "historic=memorial",
+    "metres": 115,
+    "east": 7,
+    "north": -115
+  },
+  {
+    "name": "North Franklin Parking Lot",
+    "kind": "amenity=parking",
+    "metres": 119,
+    "east": 16,
+    "north": 118
+  },
+  {
+    "name": "El Sombrero",
+    "kind": "amenity=restaurant",
+    "metres": 121,
+    "east": 118,
+    "north": -27
+  },
+  {
+    "name": "Lodestone Library",
+    "kind": "amenity=library",
+    "metres": 123,
+    "east": -10,
+    "north": 123
+  },
+  {
+    "name": "Juneau City Hall",
+    "kind": "amenity=townhall",
+    "metres": 126,
+    "east": 54,
+    "north": -114
+  },
+  {
+    "name": "Downtown",
+    "kind": "place=suburb",
+    "metres": 127,
+    "east": 120,
+    "north": -42
+  },
+  {
+    "name": "Lodestone Library",
+    "kind": "amenity=cafe",
+    "metres": 133,
+    "east": -17,
+    "north": 132
+  },
+  {
+    "name": "Pelmini",
+    "kind": "amenity=restaurant",
+    "metres": 138,
+    "east": -12,
+    "north": -137
+  },
+  {
+    "name": "Alaska Fish & Chips Company",
+    "kind": "amenity=restaurant",
+    "metres": 142,
+    "east": 5,
+    "north": -142
+  },
+  {
+    "name": "Downtown Transit Center",
+    "kind": "amenity=bus_station",
+    "metres": 143,
+    "east": -97,
+    "north": -105
+  },
+  {
+    "name": "Alaskan Hotel & Bar",
+    "kind": "tourism=hotel",
+    "metres": 149,
+    "east": 144,
+    "north": -38
+  },
+  {
+    "name": "The Flight Deck",
+    "kind": "amenity=restaurant",
+    "metres": 150,
+    "east": 4,
+    "north": -150
+  },
+  {
+    "name": "Grumpy's Deli",
+    "kind": "amenity=cafe",
+    "metres": 153,
+    "east": 143,
+    "north": -54
+  },
+  {
+    "name": "60 Degrees North",
+    "kind": "amenity=cafe",
+    "metres": 156,
+    "east": -12,
+    "north": -156
+  },
+  {
+    "name": "Alaskan Scoops",
+    "kind": "amenity=ice_cream",
+    "metres": 158,
+    "east": -18,
+    "north": -157
+  },
+  {
+    "name": "Bishop Michael H. Kenny Memorial Peace Park",
+    "kind": "leisure=park",
+    "metres": 158,
+    "east": -117,
+    "north": 106
+  },
+  {
+    "name": "Pizzeria Roma",
+    "kind": "amenity=restaurant",
+    "metres": 160,
+    "east": -55,
+    "north": -150
+  },
+  {
+    "name": "Lucky Lady",
+    "kind": "amenity=pub",
+    "metres": 161,
+    "east": 135,
+    "north": -88
+  },
+  {
+    "name": "The Hanger",
+    "kind": "amenity=restaurant",
+    "metres": 165,
+    "east": -36,
+    "north": -161
+  },
+  {
+    "name": "Four Points by Sheraton Juneau",
+    "kind": "tourism=hotel",
+    "metres": 181,
+    "east": -154,
+    "north": -95
+  },
+  {
+    "name": "Marine Park",
+    "kind": "leisure=park",
+    "metres": 186,
+    "east": 62,
+    "north": -175
+  },
+  {
+    "name": "Windfall Fisherman",
+    "kind": "tourism=artwork",
+    "metres": 189,
+    "east": -165,
+    "north": 93
+  },
+  {
+    "name": "Manila Bay",
+    "kind": "amenity=fast_food",
+    "metres": 196,
+    "east": 97,
+    "north": -170
+  },
+  {
+    "name": "McGivney's Sports Bar & Grill - Downtown",
+    "kind": "amenity=restaurant",
+    "metres": 204,
+    "east": -174,
+    "north": -107
+  }
+]

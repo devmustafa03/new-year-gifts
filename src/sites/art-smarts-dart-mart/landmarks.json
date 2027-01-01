@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Shawarma Palace",
+    "kind": "amenity=fast_food",
+    "metres": 27,
+    "east": -1,
+    "north": 27
+  },
+  {
+    "name": "East Brady Street Historic District",
+    "kind": "historic=district",
+    "metres": 38,
+    "east": 30,
+    "north": 23
+  },
+  {
+    "name": "Jona's Pit Stop",
+    "kind": "amenity=ice_cream",
+    "metres": 42,
+    "east": -42,
+    "north": 2
+  },
+  {
+    "name": "Dryhootch Coffeehouse",
+    "kind": "amenity=cafe",
+    "metres": 46,
+    "east": -27,
+    "north": 37
+  },
+  {
+    "name": "Dryhootch",
+    "kind": "historic=building",
+    "metres": 52,
+    "east": -28,
+    "north": 44
+  },
+  {
+    "name": "Eventi",
+    "kind": "amenity=events_venue",
+    "metres": 54,
+    "east": -48,
+    "north": 24
+  },
+  {
+    "name": "Saint Hedwig Catholic Church",
+    "kind": "historic=building",
+    "metres": 60,
+    "east": 48,
+    "north": 36
+  },
+  {
+    "name": "Three Holy Women Parish Offices",
+    "kind": "historic=building",
+    "metres": 74,
+    "east": 38,
+    "north": 64
+  },
+  {
+    "name": "Emperor of China",
+    "kind": "historic=building",
+    "metres": 79,
+    "east": -69,
+    "north": 39
+  },
+  {
+    "name": "Glorioso's Italian Market",
+    "kind": "historic=building",
+    "metres": 79,
+    "east": -79,
+    "north": -8
+  },
+  {
+    "name": "Brady Street",
+    "kind": "place=neighbourhood",
+    "metres": 80,
+    "east": 66,
+    "north": -45
+  },
+  {
+    "name": "Hedwig House Apartments",
+    "kind": "historic=building",
+    "metres": 91,
+    "east": 42,
+    "north": 81
+  },
+  {
+    "name": "Regano's Roman Coin",
+    "kind": "amenity=pub",
+    "metres": 91,
+    "east": -85,
+    "north": 33
+  },
+  {
+    "name": "Hosed on Brady",
+    "kind": "amenity=bar",
+    "metres": 106,
+    "east": 104,
+    "north": -19
+  },
+  {
+    "name": "Tamarack Waldorf Elementary School",
+    "kind": "amenity=school",
+    "metres": 106,
+    "east": 94,
+    "north": 48
+  },
+  {
+    "name": "Thainamite",
+    "kind": "amenity=restaurant",
+    "metres": 116,
+    "east": -113,
+    "north": 25
+  },
+  {
+    "name": "The Deep Groove",
+    "kind": "amenity=cafe",
+    "metres": 132,
+    "east": 130,
+    "north": 24
+  },
+  {
+    "name": "Kompali Taqueria",
+    "kind": "amenity=restaurant",
+    "metres": 137,
+    "east": 137,
+    "north": -1
+  },
+  {
+    "name": "Brewed Cafe",
+    "kind": "amenity=cafe",
+    "metres": 150,
+    "east": 148,
+    "north": 22
+  },
+  {
+    "name": "Up and Under Pub",
+    "kind": "amenity=pub",
+    "metres": 162,
+    "east": 160,
+    "north": 23
+  },
+  {
+    "name": "Pitch's Lounge & Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 187,
+    "east": 4,
+    "north": 187
+  },
+  {
+    "name": "East Village Condos",
+    "kind": "historic=building",
+    "metres": 189,
+    "east": 99,
+    "north": 161
+  },
+  {
+    "name": "Easy Tyger",
+    "kind": "amenity=restaurant",
+    "metres": 199,
+    "east": 198,
+    "north": 23
+  },
+  {
+    "name": "Twisted Plants",
+    "kind": "amenity=restaurant",
+    "metres": 201,
+    "east": 201,
+    "north": -2
+  },
+  {
+    "name": "The Standard Tavern",
+    "kind": "historic=building",
+    "metres": 206,
+    "east": 143,
+    "north": 148
+  },
+  {
+    "name": "Pete's Pub",
+    "kind": "amenity=pub",
+    "metres": 212,
+    "east": 211,
+    "north": 24
+  },
+  {
+    "name": "Peters, Weiland & Company",
+    "kind": "historic=building",
+    "metres": 213,
+    "east": 188,
+    "north": 101
+  },
+  {
+    "name": "Sip & Purr Cat Café",
+    "kind": "amenity=cafe",
+    "metres": 235,
+    "east": -235,
+    "north": 2
+  },
+  {
+    "name": "Buemming House",
+    "kind": "historic=house",
+    "metres": 245,
+    "east": -72,
+    "north": -234
+  },
+  {
+    "name": "1800 Pulaski",
+    "kind": "tourism=artwork",
+    "metres": 249,
+    "east": 159,
+    "north": 191
+  },
+  {
+    "name": "Hi Hat Garage",
+    "kind": "historic=building",
+    "metres": 250,
+    "east": 247,
+    "north": 41
+  },
+  {
+    "name": "Hi Hat Lounge",
+    "kind": "amenity=pub",
+    "metres": 256,
+    "east": 255,
+    "north": 24
+  },
+  {
+    "name": "DORSIA",
+    "kind": "historic=building",
+    "metres": 258,
+    "east": 258,
+    "north": -10
+  },
+  {
+    "name": "Daync Studio MKE",
+    "kind": "leisure=dance",
+    "metres": 265,
+    "east": -172,
+    "north": 202
+  },
+  {
+    "name": "Thurman’s 15",
+    "kind": "historic=building",
+    "metres": 266,
+    "east": 250,
+    "north": 92
+  },
+  {
+    "name": "Jo-Cat's Pub",
+    "kind": "amenity=pub",
+    "metres": 267,
+    "east": 267,
+    "north": 0
+  },
+  {
+    "name": "Scaffidi’s Hideout",
+    "kind": "amenity=bar",
+    "metres": 269,
+    "east": 5,
+    "north": 269
+  },
+  {
+    "name": "Neutral Ground Martial Arts & Fitness",
+    "kind": "leisure=sports_centre",
+    "metres": 272,
+    "east": -126,
+    "north": -241
+  },
+  {
+    "name": "The Diplomat",
+    "kind": "amenity=restaurant",
+    "metres": 276,
+    "east": -276,
+    "north": 4
+  },
+  {
+    "name": "Brady Street",
+    "kind": "tourism=information",
+    "metres": 276,
+    "east": 275,
+    "north": 23
+  },
+  {
+    "name": "East Village",
+    "kind": "place=neighbourhood",
+    "metres": 276,
+    "east": -163,
+    "north": 223
+  },
+  {
+    "name": "Rochambo Coffee & Tea House",
+    "kind": "amenity=cafe",
+    "metres": 278,
+    "east": 278,
+    "north": 0
+  },
+  {
+    "name": "La Masa Empanada Bar",
+    "kind": "amenity=restaurant",
+    "metres": 288,
+    "east": 286,
+    "north": 31
+  },
+  {
+    "name": "Jack's American Pub",
+    "kind": "amenity=pub",
+    "metres": 291,
+    "east": 291,
+    "north": -2
+  },
+  {
+    "name": "Apollo Cafe",
+    "kind": "amenity=cafe",
+    "metres": 295,
+    "east": 293,
+    "north": 31
+  },
+  {
+    "name": "Wolski's Tavern",
+    "kind": "historic=building",
+    "metres": 297,
+    "east": 136,
+    "north": 264
+  },
+  {
+    "name": "Eagle Park Brewing Company",
+    "kind": "amenity=pub",
+    "metres": 301,
+    "east": -259,
+    "north": 153
+  },
+  {
+    "name": "Zipcar Brady & Arlington",
+    "kind": "amenity=car_sharing",
+    "metres": 306,
+    "east": 297,
+    "north": 73
+  },
+  {
+    "name": "Malone's on Brady",
+    "kind": "amenity=bar",
+    "metres": 309,
+    "east": 309,
+    "north": -1
+  },
+  {
+    "name": "MKE's Smallest Bar",
+    "kind": "amenity=bar",
+    "metres": 315,
+    "east": 315,
+    "north": -7
+  },
+  {
+    "name": "Fro Zone",
+    "kind": "amenity=ice_cream",
+    "metres": 317,
+    "east": 315,
+    "north": 32
+  },
+  {
+    "name": "Cass Street Park",
+    "kind": "tourism=artwork",
+    "metres": 318,
+    "east": -249,
+    "north": -198
+  },
+  {
+    "name": "Cass Street Park",
+    "kind": "leisure=park",
+    "metres": 323,
+    "east": -263,
+    "north": -188
+  },
+  {
+    "name": "The King Crab Shack",
+    "kind": "amenity=restaurant",
+    "metres": 324,
+    "east": 323,
+    "north": 23
+  },
+  {
+    "name": "Cass Street Park",
+    "kind": "tourism=artwork",
+    "metres": 326,
+    "east": -258,
+    "north": -200
+  },
+  {
+    "name": "Pulaski Street Playfield",
+    "kind": "leisure=park",
+    "metres": 330,
+    "east": 180,
+    "north": 276
+  },
+  {
+    "name": "Club Brady",
+    "kind": "amenity=bar",
+    "metres": 333,
+    "east": 333,
+    "north": -1
+  },
+  {
+    "name": "Futen Dojo",
+    "kind": "amenity=dojo",
+    "metres": 334,
+    "east": 333,
+    "north": 22
+  },
+  {
+    "name": "Old Mount Zion New Jerusalem",
+    "kind": "amenity=place_of_worship",
+    "metres": 335,
+    "east": -139,
+    "north": -305
+  },
+  {
+    "name": "Jamo's",
+    "kind": "amenity=bar",
+    "metres": 338,
+    "east": 283,
+    "north": 185
+  },
+  {
+    "name": "Gallun",
+    "kind": "man_made=advertising",
+    "metres": 338,
+    "east": -278,
+    "north": 193
+  },
+  {
+    "name": "Cass Street Park",
+    "kind": "tourism=artwork",
+    "metres": 345,
+    "east": -270,
+    "north": -214
+  },
+  {
+    "name": "Jimmy John's",
+    "kind": "historic=building",
+    "metres": 345,
+    "east": 343,
+    "north": 34
+  },
+  {
+    "name": "Casablanca",
+    "kind": "historic=building",
+    "metres": 347,
+    "east": -345,
+    "north": 38
+  },
+  {
+    "name": "The 1818 Lofts",
+    "kind": "historic=building",
+    "metres": 349,
+    "east": -276,
+    "north": 214
+  },
+  {
+    "name": "Red Lion Pub on Tannery Row",
+    "kind": "amenity=pub",
+    "metres": 350,
+    "east": -217,
+    "north": 274
+  },
+  {
+    "name": "Gallun Tannery Row",
+    "kind": "historic=area",
+    "metres": 350,
+    "east": -273,
+    "north": 219
+  },
+  {
+    "name": "The Gyro Grill",
+    "kind": "amenity=restaurant",
+    "metres": 355,
+    "east": 32,
+    "north": 354
+  },
+  {
+    "name": "Qdoba",
+    "kind": "amenity=fast_food",
+    "metres": 355,
+    "east": 353,
+    "north": 34
+  },
+  {
+    "name": "Fink’s",
+    "kind": "amenity=bar",
+    "metres": 357,
+    "east": 0,
+    "north": 357
+  },
+  {
+    "name": "Cass Street School",
+    "kind": "amenity=school",
+    "metres": 363,
+    "east": -343,
+    "north": -119
+  },
+  {
+    "name": "East Village Historic District",
+    "kind": "historic=district",
+    "metres": 365,
+    "east": 221,
+    "north": 291
+  },
+  {
+    "name": "Cass Street Boys & Girls Club",
+    "kind": "amenity=community_centre",
+    "metres": 366,
+    "east": -336,
+    "north": -146
+  },
+  {
+    "name": "Cass Street Park",
+    "kind": "tourism=artwork",
+    "metres": 368,
+    "east": -283,
+    "north": -235
+  },
+  {
+    "name": "Nomad World Pub",
+    "kind": "amenity=pub",
+    "metres": 369,
+    "east": 369,
+    "north": -19
+  },
+  {
+    "name": "Arlington Place",
+    "kind": "historic=building",
+    "metres": 369,
+    "east": 293,
+    "north": 225
+  },
+  {
+    "name": "Zayna's Pizza",
+    "kind": "historic=building",
+    "metres": 374,
+    "east": -372,
+    "north": 42
+  },
+  {
+    "name": "Riverwalk",
+    "kind": "tourism=information",
+    "metres": 378,
+    "east": -308,
+    "north": 219
+  },
+  {
+    "name": "Cass Street Park",
+    "kind": "tourism=artwork",
+    "metres": 381,
+    "east": -298,
+    "north": -237
+  },
+  {
+    "name": "Little Free Library",
+    "kind": "amenity=public_bookcase",
+    "metres": 383,
+    "east": -298,
+    "north": -241
+  },
+  {
+    "name": "Smith Beer & Liquor Mart",
+    "kind": "historic=building",
+    "metres": 383,
+    "east": 383,
+    "north": -12
+  },
+  {
+    "name": "Desmond-Farnham-Hustis House",
+    "kind": "historic=house",
+    "metres": 383,
+    "east": -241,
+    "north": -298
+  },
+  {
+    "name": "BelAir Cantina",
+    "kind": "amenity=restaurant",
+    "metres": 386,
+    "east": 7,
+    "north": 386
+  },
+  {
+    "name": "Walgreens",
+    "kind": "amenity=pharmacy",
+    "metres": 392,
+    "east": 391,
+    "north": 32
+  },
+  {
+    "name": "Three Holy Women Parish - Saint Rita Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 393,
+    "east": -339,
+    "north": -199
+  },
+  {
+    "name": "Blue Star Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 394,
+    "east": 371,
+    "north": -133
+  },
+  {
+    "name": "Lucky Liu's",
+    "kind": "amenity=restaurant",
+    "metres": 396,
+    "east": -388,
+    "north": -77
+  },
+  {
+    "name": "Brady St Pizza",
+    "kind": "amenity=restaurant",
+    "metres": 397,
+    "east": 397,
+    "north": -2
+  },
+  {
+    "name": "Tauro Cocina",
+    "kind": "amenity=restaurant",
+    "metres": 399,
+    "east": -383,
+    "north": 111
+  },
+  {
+    "name": "Angelo's Piano Lounge",
+    "kind": "amenity=bar",
+    "metres": 399,
+    "east": -399,
+    "north": -15
+  }
+]

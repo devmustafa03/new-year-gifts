@@ -1,0 +1,317 @@
+[
+  {
+    "name": "Rosa’s Squeeze Inn",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Chuckwagon",
+    "kind": "amenity=restaurant",
+    "metres": 14,
+    "east": 12,
+    "north": -8
+  },
+  {
+    "name": "Deluxe Double Cabin",
+    "kind": "tourism=chalet",
+    "metres": 331,
+    "east": -304,
+    "north": 130
+  },
+  {
+    "name": "Ocqueoc Cabins & Campsites",
+    "kind": "tourism=camp_site",
+    "metres": 335,
+    "east": -293,
+    "north": 162
+  },
+  {
+    "name": "Ocqueoc Bearinger Fire Department",
+    "kind": "amenity=fire_station",
+    "metres": 369,
+    "east": 310,
+    "north": -201
+  },
+  {
+    "name": "Huron Beach Community Hall",
+    "kind": "amenity=community_centre",
+    "metres": 404,
+    "east": 358,
+    "north": -187
+  },
+  {
+    "name": "Huron Beach",
+    "kind": "place=hamlet",
+    "metres": 448,
+    "east": 305,
+    "north": -328
+  },
+  {
+    "name": "Mackinac State Forest - Atlanta Unit",
+    "kind": "leisure=nature_reserve",
+    "metres": 32547,
+    "east": 18483,
+    "north": -26790
+  },
+  {
+    "name": "Thunder Bay National Marine Sanctuary",
+    "kind": "leisure=nature_reserve",
+    "metres": 69530,
+    "east": 59570,
+    "north": -35858
+  },
+  {
+    "name": "Lake Huron",
+    "kind": "natural=water",
+    "metres": 174473,
+    "east": 146995,
+    "north": -93985
+  },
+  {
+    "name": "Lower Peninsula",
+    "kind": "natural=peninsula",
+    "metres": 199260,
+    "east": -40938,
+    "north": -195009
+  },
+  {
+    "name": "Ocqueoc Lake",
+    "kind": "natural=water",
+    "metres": 2489,
+    "east": -1300,
+    "north": -2122
+  },
+  {
+    "name": "Orchard Lake",
+    "kind": "natural=water",
+    "metres": 2886,
+    "east": -2637,
+    "north": -1172
+  },
+  {
+    "name": "Clear Lake",
+    "kind": "natural=water",
+    "metres": 5121,
+    "east": -3904,
+    "north": 3314
+  },
+  {
+    "name": "Black Mallard Lake",
+    "kind": "natural=water",
+    "metres": 6300,
+    "east": -3970,
+    "north": 4892
+  },
+  {
+    "name": "Lake Sixteen",
+    "kind": "natural=water",
+    "metres": 8300,
+    "east": -8246,
+    "north": 944
+  },
+  {
+    "name": "Ocqueoc Falls",
+    "kind": "waterway=waterfall",
+    "metres": 11339,
+    "east": 3061,
+    "north": -10918
+  },
+  {
+    "name": "Highway Point",
+    "kind": "natural=cape",
+    "metres": 11547,
+    "east": -4731,
+    "north": 10533
+  },
+  {
+    "name": "Hammond Bay State Harbor",
+    "kind": "leisure=marina",
+    "metres": 11680,
+    "east": -4992,
+    "north": 10560
+  },
+  {
+    "name": "Onaway State Park",
+    "kind": "leisure=park",
+    "metres": 12416,
+    "east": -10489,
+    "north": -6643
+  },
+  {
+    "name": "Twin Lakes",
+    "kind": "natural=water",
+    "metres": 12485,
+    "east": 12388,
+    "north": -1554
+  },
+  {
+    "name": "Black Lake",
+    "kind": "natural=water",
+    "metres": 13788,
+    "east": -13412,
+    "north": -3200
+  },
+  {
+    "name": "Beechnut Lake",
+    "kind": "natural=water",
+    "metres": 14050,
+    "east": 12079,
+    "north": -7177
+  },
+  {
+    "name": "Forty Mile Point Light",
+    "kind": "historic=yes",
+    "metres": 14357,
+    "east": 14326,
+    "north": -942
+  },
+  {
+    "name": "Forty Mile Point",
+    "kind": "natural=cape",
+    "metres": 14671,
+    "east": 14639,
+    "north": -968
+  },
+  {
+    "name": "Rainy River",
+    "kind": "waterway=river",
+    "metres": 15499,
+    "east": -6529,
+    "north": -14057
+  },
+  {
+    "name": "Ocqueoc River",
+    "kind": "waterway=river",
+    "metres": 16070,
+    "east": 5023,
+    "north": -15265
+  },
+  {
+    "name": "Twin Lakes",
+    "kind": "natural=water",
+    "metres": 16181,
+    "east": -15328,
+    "north": 5183
+  },
+  {
+    "name": "P.H. Hoeft State Park",
+    "kind": "leisure=park",
+    "metres": 17387,
+    "east": 17040,
+    "north": -3454
+  },
+  {
+    "name": "Millersburg",
+    "kind": "place=village",
+    "metres": 18055,
+    "east": 2842,
+    "north": -17830
+  },
+  {
+    "name": "Edna Lound Recreational Park",
+    "kind": "leisure=park",
+    "metres": 18150,
+    "east": -10473,
+    "north": -14823
+  },
+  {
+    "name": "Onaway",
+    "kind": "place=village",
+    "metres": 18184,
+    "east": -9883,
+    "north": -15264
+  },
+  {
+    "name": "Richard Lake",
+    "kind": "natural=water",
+    "metres": 18979,
+    "east": 7777,
+    "north": -17312
+  },
+  {
+    "name": "Upper Barnhart Lake",
+    "kind": "natural=water",
+    "metres": 20162,
+    "east": 5955,
+    "north": -19263
+  },
+  {
+    "name": "Mud Lake",
+    "kind": "natural=water",
+    "metres": 20408,
+    "east": 7240,
+    "north": -19081
+  },
+  {
+    "name": "Lower Barnhart Lake",
+    "kind": "natural=water",
+    "metres": 20717,
+    "east": 6560,
+    "north": -19651
+  },
+  {
+    "name": "McIntosh Lake",
+    "kind": "natural=water",
+    "metres": 21031,
+    "east": 5437,
+    "north": -20316
+  },
+  {
+    "name": "Bullhead Lake",
+    "kind": "natural=water",
+    "metres": 21107,
+    "east": 7528,
+    "north": -19719
+  },
+  {
+    "name": "Seagull Point Park",
+    "kind": "leisure=park",
+    "metres": 21323,
+    "east": 20279,
+    "north": -6591
+  },
+  {
+    "name": "Kleber Pond",
+    "kind": "natural=water",
+    "metres": 21534,
+    "east": -17256,
+    "north": -12882
+  },
+  {
+    "name": "Kleber Dam",
+    "kind": "waterway=dam",
+    "metres": 21752,
+    "east": -18457,
+    "north": -11510
+  },
+  {
+    "name": "Gifford Lake",
+    "kind": "natural=water",
+    "metres": 22020,
+    "east": 6069,
+    "north": -21167
+  },
+  {
+    "name": "Twin Lakes",
+    "kind": "natural=water",
+    "metres": 22293,
+    "east": 6607,
+    "north": -21291
+  },
+  {
+    "name": "North Shore Park",
+    "kind": "leisure=park",
+    "metres": 22744,
+    "east": 21429,
+    "north": -7623
+  },
+  {
+    "name": "Klees Pond",
+    "kind": "natural=water",
+    "metres": 22927,
+    "east": 16458,
+    "north": -15962
+  }
+]
