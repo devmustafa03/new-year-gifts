@@ -1,0 +1,38 @@
+{
+  "hen": {
+    "title": "Henriette Ronner (1821-1909) - Hen with Chickens - 1-198C - Perth Art Gallery",
+    "creator": "Henriëtte Ronner-Knip",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Henriette_Ronner_(1821-1909)_-_Hen_with_Chickens_-_1-198C_-_Perth_Art_Gallery.jpg",
+    "width": 960,
+    "height": 714
+  },
+  "cow": {
+    "title": "Anton Mauve - Liggende Koe",
+    "creator": "Anton Mauve",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Anton_Mauve_-_Liggende_Koe.jpg",
+    "width": 960,
+    "height": 629
+  },
+  "manasbal-1900": {
+    "title": "Manasbal Lake, Kashmir, circa 1900, by George Strahan",
+    "creator": "Colonel George Strahan (1839 – 7 January 1911)",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Manasbal_Lake,_Kashmir,_circa_1900,_by_George_Strahan.jpg",
+    "width": 1280,
+    "height": 910
+  },
+  "lake": {
+    "title": "Manasbal Lake",
+    "creator": "Asif.mirr201",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Manasbal_Lake.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

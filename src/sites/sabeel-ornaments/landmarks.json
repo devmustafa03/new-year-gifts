@@ -1,0 +1,534 @@
+[
+  {
+    "name": "Zulfikar Memorial Educational Institute",
+    "kind": "amenity=school",
+    "metres": 22,
+    "east": 13,
+    "north": 18
+  },
+  {
+    "name": "Standard Public High School",
+    "kind": "amenity=school",
+    "metres": 27,
+    "east": -16,
+    "north": 22
+  },
+  {
+    "name": "Upper Soura",
+    "kind": "place=neighbourhood",
+    "metres": 82,
+    "east": -68,
+    "north": 46
+  },
+  {
+    "name": "Masjid Salman Farsi",
+    "kind": "amenity=place_of_worship",
+    "metres": 184,
+    "east": -114,
+    "north": -145
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 239,
+    "east": -29,
+    "north": -237
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 242,
+    "east": -63,
+    "north": -234
+  },
+  {
+    "name": "Al-Baik",
+    "kind": "amenity=fast_food",
+    "metres": 375,
+    "east": -78,
+    "north": -367
+  },
+  {
+    "name": "Babul Shifa Medicate",
+    "kind": "amenity=pharmacy",
+    "metres": 382,
+    "east": -47,
+    "north": -379
+  },
+  {
+    "name": "Masjid Abu Bakr",
+    "kind": "amenity=place_of_worship",
+    "metres": 415,
+    "east": -49,
+    "north": -412
+  },
+  {
+    "name": "Masjid Usmania Shagi Mohalla Soura",
+    "kind": "amenity=place_of_worship",
+    "metres": 431,
+    "east": -216,
+    "north": -373
+  },
+  {
+    "name": "Chillz The Pizza Shop",
+    "kind": "amenity=restaurant",
+    "metres": 457,
+    "east": -33,
+    "north": 456
+  },
+  {
+    "name": "Malik Sahib Graveyard",
+    "kind": "amenity=grave_yard",
+    "metres": 468,
+    "east": -188,
+    "north": -429
+  },
+  {
+    "name": "Community hall Malik Sahib Soura",
+    "kind": "amenity=community_centre",
+    "metres": 477,
+    "east": -109,
+    "north": -464
+  },
+  {
+    "name": "Elen Buds Creche Cum Preparatory School",
+    "kind": "amenity=school",
+    "metres": 517,
+    "east": -22,
+    "north": 517
+  },
+  {
+    "name": "Malik Sahib Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 521,
+    "east": -209,
+    "north": -477
+  },
+  {
+    "name": "Buchpora",
+    "kind": "place=suburb",
+    "metres": 536,
+    "east": 59,
+    "north": 533
+  },
+  {
+    "name": "Lalpuri Ice Cream Parlor",
+    "kind": "amenity=ice_cream",
+    "metres": 561,
+    "east": 532,
+    "north": -179
+  },
+  {
+    "name": "Health Care",
+    "kind": "amenity=pharmacy",
+    "metres": 582,
+    "east": 557,
+    "north": -168
+  },
+  {
+    "name": "Mir Sultan Complex",
+    "kind": "amenity=marketplace",
+    "metres": 587,
+    "east": 558,
+    "north": -182
+  },
+  {
+    "name": "Foodie Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 597,
+    "east": 552,
+    "north": 228
+  },
+  {
+    "name": "Masjid Shah-i-Hamdan",
+    "kind": "amenity=place_of_worship",
+    "metres": 600,
+    "east": 99,
+    "north": -592
+  },
+  {
+    "name": "Mir Cottage",
+    "kind": "tourism=attraction",
+    "metres": 613,
+    "east": -184,
+    "north": 585
+  },
+  {
+    "name": "Food City Hotel and Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 629,
+    "east": -44,
+    "north": -627
+  },
+  {
+    "name": "Anchar",
+    "kind": "place=neighbourhood",
+    "metres": 629,
+    "east": -423,
+    "north": -465
+  },
+  {
+    "name": "Safa Marwah Hospital",
+    "kind": "amenity=hospital",
+    "metres": 640,
+    "east": 584,
+    "north": -262
+  },
+  {
+    "name": "Park & Playground Jenab Sahib",
+    "kind": "leisure=park",
+    "metres": 644,
+    "east": -460,
+    "north": -450
+  },
+  {
+    "name": "Jenab Sahib Park",
+    "kind": "leisure=park",
+    "metres": 652,
+    "east": -506,
+    "north": -411
+  },
+  {
+    "name": "Ramzan Memorial Educational Institute",
+    "kind": "amenity=school",
+    "metres": 665,
+    "east": -31,
+    "north": -664
+  },
+  {
+    "name": "Soura Market",
+    "kind": "amenity=marketplace",
+    "metres": 686,
+    "east": -46,
+    "north": -684
+  },
+  {
+    "name": "Dullbagh park Fountain",
+    "kind": "amenity=fountain",
+    "metres": 688,
+    "east": 151,
+    "north": -671
+  },
+  {
+    "name": "Jenab Sahib Anchar",
+    "kind": "amenity=place_of_worship",
+    "metres": 692,
+    "east": -548,
+    "north": -422
+  },
+  {
+    "name": "Bilal Masjid Park",
+    "kind": "leisure=park",
+    "metres": 693,
+    "east": 322,
+    "north": -614
+  },
+  {
+    "name": "Masjid Rehmat",
+    "kind": "amenity=place_of_worship",
+    "metres": 695,
+    "east": -11,
+    "north": -695
+  },
+  {
+    "name": "Taqwa Complex",
+    "kind": "amenity=pharmacy",
+    "metres": 697,
+    "east": 36,
+    "north": -696
+  },
+  {
+    "name": "Dulbagh Park",
+    "kind": "leisure=park",
+    "metres": 699,
+    "east": 155,
+    "north": -682
+  },
+  {
+    "name": "Nice Bakery and Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 707,
+    "east": -66,
+    "north": -704
+  },
+  {
+    "name": "Jammu and Kashmir Bank",
+    "kind": "amenity=bank",
+    "metres": 710,
+    "east": 1,
+    "north": 710
+  },
+  {
+    "name": "Ellquai Dehati Bank",
+    "kind": "amenity=bank",
+    "metres": 718,
+    "east": 20,
+    "north": 718
+  },
+  {
+    "name": "Govt. Middle School Buchpora",
+    "kind": "amenity=school",
+    "metres": 720,
+    "east": -126,
+    "north": 709
+  },
+  {
+    "name": "Bilal Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 721,
+    "east": 323,
+    "north": -645
+  },
+  {
+    "name": "Jenab Saeb Graveyard",
+    "kind": "amenity=grave_yard",
+    "metres": 726,
+    "east": -453,
+    "north": -567
+  },
+  {
+    "name": "Oasis Child Development Centre",
+    "kind": "amenity=school",
+    "metres": 740,
+    "east": 275,
+    "north": 687
+  },
+  {
+    "name": "Jamia Masjid Buchpora",
+    "kind": "amenity=place_of_worship",
+    "metres": 741,
+    "east": -73,
+    "north": 737
+  },
+  {
+    "name": "Usmania Model High School",
+    "kind": "amenity=school",
+    "metres": 744,
+    "east": 148,
+    "north": 729
+  },
+  {
+    "name": "Masjid Ahle-Bayt",
+    "kind": "amenity=place_of_worship",
+    "metres": 748,
+    "east": 181,
+    "north": 726
+  },
+  {
+    "name": "Shahi Mohalla",
+    "kind": "place=neighbourhood",
+    "metres": 756,
+    "east": 683,
+    "north": -324
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 760,
+    "east": 571,
+    "north": -501
+  },
+  {
+    "name": "Mehmoodabad Park",
+    "kind": "leisure=park",
+    "metres": 773,
+    "east": -129,
+    "north": 762
+  },
+  {
+    "name": "Girls Higher Secondary School Soura",
+    "kind": "amenity=school",
+    "metres": 779,
+    "east": -309,
+    "north": -715
+  },
+  {
+    "name": "Maternity Hospital SKIMS Soura",
+    "kind": "amenity=hospital",
+    "metres": 785,
+    "east": 70,
+    "north": -782
+  },
+  {
+    "name": "N Star Network",
+    "kind": "amenity=studio",
+    "metres": 793,
+    "east": 538,
+    "north": -583
+  },
+  {
+    "name": "Mughal Darbar 90",
+    "kind": "amenity=fast_food",
+    "metres": 793,
+    "east": 570,
+    "north": -552
+  },
+  {
+    "name": "Ellahi Medicare and Clinic",
+    "kind": "amenity=pharmacy",
+    "metres": 794,
+    "east": 538,
+    "north": 584
+  },
+  {
+    "name": "Grillz",
+    "kind": "amenity=restaurant",
+    "metres": 795,
+    "east": 568,
+    "north": -556
+  },
+  {
+    "name": "Hamza Colony",
+    "kind": "place=neighbourhood",
+    "metres": 798,
+    "east": 781,
+    "north": -165
+  },
+  {
+    "name": "Soura Station",
+    "kind": "railway=proposed",
+    "metres": 806,
+    "east": 557,
+    "north": -582
+  },
+  {
+    "name": "Power House Unisex Gym and Spa",
+    "kind": "leisure=fitness_centre",
+    "metres": 807,
+    "east": 346,
+    "north": -729
+  },
+  {
+    "name": "Hazratbal Crossing Station",
+    "kind": "railway=proposed",
+    "metres": 808,
+    "east": 558,
+    "north": 585
+  },
+  {
+    "name": "IMS Tourist Taxi Stand",
+    "kind": "amenity=taxi",
+    "metres": 809,
+    "east": -22,
+    "north": -809
+  },
+  {
+    "name": "GD Goenka Toddler House",
+    "kind": "amenity=school",
+    "metres": 814,
+    "east": 568,
+    "north": -583
+  },
+  {
+    "name": "Handoo Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 819,
+    "east": 460,
+    "north": 678
+  },
+  {
+    "name": "The Ice Villa",
+    "kind": "amenity=ice_cream",
+    "metres": 824,
+    "east": 534,
+    "north": 628
+  },
+  {
+    "name": "Biryani Darbaar",
+    "kind": "amenity=restaurant",
+    "metres": 837,
+    "east": -44,
+    "north": -836
+  },
+  {
+    "name": "SBI Bank and Atm",
+    "kind": "amenity=bank",
+    "metres": 838,
+    "east": -57,
+    "north": -836
+  },
+  {
+    "name": "Bus Stop Ellahi Bagh",
+    "kind": "amenity=shelter",
+    "metres": 840,
+    "east": 564,
+    "north": 622
+  },
+  {
+    "name": "Masjid Illahi",
+    "kind": "amenity=place_of_worship",
+    "metres": 841,
+    "east": 681,
+    "north": 493
+  },
+  {
+    "name": "Asba Associates",
+    "kind": "amenity=pharmacy",
+    "metres": 842,
+    "east": -38,
+    "north": -841
+  },
+  {
+    "name": "Boys Higher Secondary School Soura",
+    "kind": "amenity=school",
+    "metres": 848,
+    "east": 415,
+    "north": -740
+  },
+  {
+    "name": "Soura Bus Stand",
+    "kind": "amenity=bus_station",
+    "metres": 852,
+    "east": 3,
+    "north": -852
+  },
+  {
+    "name": "Masjid Tawheed",
+    "kind": "amenity=place_of_worship",
+    "metres": 858,
+    "east": 814,
+    "north": -271
+  },
+  {
+    "name": "Jamia Hanfia Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 886,
+    "east": 525,
+    "north": 714
+  },
+  {
+    "name": "Dawood Shafa Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 892,
+    "east": -63,
+    "north": -890
+  },
+  {
+    "name": "Sher-i-Kashmir Institute of Medical Sciences",
+    "kind": "amenity=hospital",
+    "metres": 1200,
+    "east": -210,
+    "north": -1181
+  },
+  {
+    "name": "Achaar Lake",
+    "kind": "natural=water",
+    "metres": 1948,
+    "east": -992,
+    "north": 1677
+  },
+  {
+    "name": "Line-2: Hazuri Bagh - Osmanabad (12.5 km)",
+    "kind": "railway=proposed",
+    "metres": 3576,
+    "east": 941,
+    "north": -3450
+  },
+  {
+    "name": "Anchar Lake",
+    "kind": "natural=wetland",
+    "metres": 5785,
+    "east": -5234,
+    "north": 2464
+  }
+]

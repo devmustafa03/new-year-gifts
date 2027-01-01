@@ -1,0 +1,54 @@
+{
+  "osm": "node/10908048869",
+  "name": "abdur rahman and sons",
+  "country": "IN",
+  "kind": "shop=wholesale",
+  "phone": "+919797789489",
+  "street": "01 Manasbal-Ganderbal road",
+  "city": "Thuru",
+  "state": "Jammu and Kashmir",
+  "postcode": "191131",
+  "lat": 34.2295632,
+  "lon": 74.7514134,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "08:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "18:00"
+      ]
+    ]
+  ]
+}

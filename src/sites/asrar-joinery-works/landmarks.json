@@ -1,0 +1,135 @@
+[
+  {
+    "name": "Shalteng",
+    "kind": "place=village",
+    "metres": 209,
+    "east": -75,
+    "north": -195
+  },
+  {
+    "name": "Shalteng Bridge",
+    "kind": "man_made=bridge",
+    "metres": 335,
+    "east": 277,
+    "north": -189
+  },
+  {
+    "name": "Govt. Unani Hospital",
+    "kind": "amenity=hospital",
+    "metres": 388,
+    "east": 87,
+    "north": -378
+  },
+  {
+    "name": "J&K Grameen Bank",
+    "kind": "amenity=bank",
+    "metres": 516,
+    "east": -351,
+    "north": -378
+  },
+  {
+    "name": "Government Unani Hospital Shalteng",
+    "kind": "amenity=hospital",
+    "metres": 543,
+    "east": -98,
+    "north": -534
+  },
+  {
+    "name": "JAMMU AND KASHMIR BANK SHALTENG",
+    "kind": "amenity=bank",
+    "metres": 594,
+    "east": -470,
+    "north": -364
+  },
+  {
+    "name": "AXIS BANK SHALTENG",
+    "kind": "amenity=bank",
+    "metres": 607,
+    "east": -487,
+    "north": -363
+  },
+  {
+    "name": "Masjid Gousia",
+    "kind": "amenity=place_of_worship",
+    "metres": 645,
+    "east": 270,
+    "north": -586
+  },
+  {
+    "name": "Ghalibabad",
+    "kind": "place=locality",
+    "metres": 668,
+    "east": -643,
+    "north": 180
+  },
+  {
+    "name": "Goripora",
+    "kind": "place=village",
+    "metres": 757,
+    "east": 104,
+    "north": 750
+  },
+  {
+    "name": "Palpora",
+    "kind": "place=village",
+    "metres": 760,
+    "east": 721,
+    "north": 241
+  },
+  {
+    "name": "HMT Junction Station",
+    "kind": "railway=proposed",
+    "metres": 775,
+    "east": -685,
+    "north": -363
+  },
+  {
+    "name": "The West Bank Cafe and Restaurant T20",
+    "kind": "amenity=restaurant",
+    "metres": 786,
+    "east": -717,
+    "north": -322
+  },
+  {
+    "name": "SBI STATE BANK OF INDIA SHALTENG with ATM",
+    "kind": "amenity=bank",
+    "metres": 872,
+    "east": -789,
+    "north": -371
+  },
+  {
+    "name": "Masjid Iqbal",
+    "kind": "amenity=place_of_worship",
+    "metres": 876,
+    "east": -815,
+    "north": -320
+  },
+  {
+    "name": "Cafe Day Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 891,
+    "east": 464,
+    "north": -761
+  },
+  {
+    "name": "Line-1: Indra Nagar - HMT Junction (12.5 km)",
+    "kind": "railway=proposed",
+    "metres": 5038,
+    "east": 4085,
+    "north": -2949
+  },
+  {
+    "name": "Jhelum River",
+    "kind": "waterway=river",
+    "metres": 11541,
+    "east": 10456,
+    "north": -4885
+  },
+  {
+    "name": "دریائے جہلم",
+    "kind": "waterway=river",
+    "metres": 174942,
+    "east": -92942,
+    "north": -148211
+  }
+]

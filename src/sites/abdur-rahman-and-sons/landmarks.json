@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Thuru",
+    "kind": "place=village",
+    "metres": 176,
+    "east": -58,
+    "north": 166
+  },
+  {
+    "name": "Jamia masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 895,
+    "east": 794,
+    "north": -414
+  },
+  {
+    "name": "Tullamulla",
+    "kind": "place=hamlet",
+    "metres": 1921,
+    "east": -1701,
+    "north": -893
+  },
+  {
+    "name": "Kheer Bhawani Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 2183,
+    "east": -1967,
+    "north": -946
+  },
+  {
+    "name": "Ganderbal",
+    "kind": "place=town",
+    "metres": 2228,
+    "east": 1670,
+    "north": -1475
+  },
+  {
+    "name": "Wayil",
+    "kind": "place=village",
+    "metres": 6563,
+    "east": 4745,
+    "north": 4534
+  },
+  {
+    "name": "Anchar Lake",
+    "kind": "natural=wetland",
+    "metres": 6848,
+    "east": -527,
+    "north": -6828
+  },
+  {
+    "name": "Manasbal Lake",
+    "kind": "natural=water",
+    "metres": 7811,
+    "east": -7445,
+    "north": 2362
+  },
+  {
+    "name": "Achaar Lake",
+    "kind": "natural=water",
+    "metres": 8471,
+    "east": 3710,
+    "north": -7615
+  },
+  {
+    "name": "Sumbal",
+    "kind": "place=town",
+    "metres": 9816,
+    "east": -9815,
+    "north": 164
+  },
+  {
+    "name": "Buchpora",
+    "kind": "place=suburb",
+    "metres": 9969,
+    "east": 4760,
+    "north": -8759
+  },
+  {
+    "name": "Green Valley Educational Institute",
+    "kind": "amenity=school",
+    "metres": 10121,
+    "east": 6057,
+    "north": -8108
+  },
+  {
+    "name": "Soura",
+    "kind": "place=suburb",
+    "metres": 11227,
+    "east": 4666,
+    "north": -10211
+  },
+  {
+    "name": "Sher-i-Kashmir Institute of Medical Sciences",
+    "kind": "amenity=hospital",
+    "metres": 11395,
+    "east": 4491,
+    "north": -10473
+  },
+  {
+    "name": "Kashmir Law College",
+    "kind": "amenity=college",
+    "metres": 12141,
+    "east": 5310,
+    "north": -10918
+  },
+  {
+    "name": "Nowshera",
+    "kind": "place=suburb",
+    "metres": 12162,
+    "east": 5008,
+    "north": -11083
+  },
+  {
+    "name": "Burzahom Archaeological Site",
+    "kind": "historic=archaeological_site",
+    "metres": 12523,
+    "east": 10643,
+    "north": -6600
+  },
+  {
+    "name": "Parihaspore Ruins",
+    "kind": "historic=archaeological_site",
+    "metres": 12668,
+    "east": -9705,
+    "north": -8142
+  },
+  {
+    "name": "Gil Sar",
+    "kind": "natural=water",
+    "metres": 12804,
+    "east": 4777,
+    "north": -11879
+  },
+  {
+    "name": "Naseem Bagh",
+    "kind": "leisure=garden",
+    "metres": 12953,
+    "east": 7996,
+    "north": -10191
+  },
+  {
+    "name": "Lal Bazar",
+    "kind": "place=suburb",
+    "metres": 12998,
+    "east": 6204,
+    "north": -11422
+  },
+  {
+    "name": "University of Kashmir",
+    "kind": "amenity=university",
+    "metres": 13211,
+    "east": 7853,
+    "north": -10624
+  },
+  {
+    "name": "Khushal Sar",
+    "kind": "natural=water",
+    "metres": 13690,
+    "east": 4460,
+    "north": -12943
+  },
+  {
+    "name": "Hazratbal",
+    "kind": "place=suburb",
+    "metres": 13782,
+    "east": 7755,
+    "north": -11393
+  },
+  {
+    "name": "Zadibal",
+    "kind": "place=suburb",
+    "metres": 13938,
+    "east": 4962,
+    "north": -13025
+  },
+  {
+    "name": "Dargah Hazratbal",
+    "kind": "amenity=place_of_worship",
+    "metres": 13991,
+    "east": 8386,
+    "north": -11199
+  },
+  {
+    "name": "Imambara Qadeem Zadibal",
+    "kind": "historic=religious",
+    "metres": 14058,
+    "east": 4736,
+    "north": -13236
+  },
+  {
+    "name": "Nigeen Lake",
+    "kind": "natural=water",
+    "metres": 14081,
+    "east": 7291,
+    "north": -12046
+  },
+  {
+    "name": "Shalimar Bagh",
+    "kind": "tourism=attraction",
+    "metres": 14297,
+    "east": 11186,
+    "north": -8904
+  },
+  {
+    "name": "National Institute of Technology, Srinagar",
+    "kind": "amenity=university",
+    "metres": 14336,
+    "east": 8279,
+    "north": -11704
+  },
+  {
+    "name": "Aali Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 14424,
+    "east": 3932,
+    "north": -13878
+  },
+  {
+    "name": "Kangan",
+    "kind": "place=village",
+    "metres": 14494,
+    "east": 13990,
+    "north": 3790
+  },
+  {
+    "name": "Sangeen Darwaza",
+    "kind": "historic=city_gate",
+    "metres": 14494,
+    "east": 5561,
+    "north": -13385
+  },
+  {
+    "name": "Islamia College of Science and Commerce",
+    "kind": "amenity=college",
+    "metres": 14872,
+    "east": 5422,
+    "north": -13848
+  },
+  {
+    "name": "Hari Parbat",
+    "kind": "natural=peak",
+    "metres": 15002,
+    "east": 5980,
+    "north": -13759
+  },
+  {
+    "name": "Akhund Mullah Shah Mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 15282,
+    "east": 6052,
+    "north": -14033
+  },
+  {
+    "name": "Kathi Darwaza",
+    "kind": "historic=city_gate",
+    "metres": 15413,
+    "east": 6449,
+    "north": -13999
+  },
+  {
+    "name": "Jamia Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 15548,
+    "east": 5361,
+    "north": -14595
+  },
+  {
+    "name": "Nowhatta",
+    "kind": "place=suburb",
+    "metres": 15648,
+    "east": 5595,
+    "north": -14614
+  },
+  {
+    "name": "Tomb of Zain-ul-Abudin's mother",
+    "kind": "historic=tomb",
+    "metres": 15803,
+    "east": 5044,
+    "north": -14976
+  },
+  {
+    "name": "Hokersar WLS",
+    "kind": "natural=wetland",
+    "metres": 15932,
+    "east": -3614,
+    "north": -15517
+  },
+  {
+    "name": "Dal Lake",
+    "kind": "natural=water",
+    "metres": 16036,
+    "east": 9508,
+    "north": -12913
+  },
+  {
+    "name": "Pathar masjid",
+    "kind": "historic=yes",
+    "metres": 16118,
+    "east": 5004,
+    "north": -15322
+  },
+  {
+    "name": "Oont Kadal",
+    "kind": "historic=ruins",
+    "metres": 16247,
+    "east": 11059,
+    "north": -11902
+  },
+  {
+    "name": "Nishat",
+    "kind": "place=suburb",
+    "metres": 16328,
+    "east": 11845,
+    "north": -11238
+  },
+  {
+    "name": "SMHS Hospital",
+    "kind": "amenity=hospital",
+    "metres": 16477,
+    "east": 4303,
+    "north": -15905
+  },
+  {
+    "name": "Nishat Bagh",
+    "kind": "tourism=attraction",
+    "metres": 16688,
+    "east": 11979,
+    "north": -11618
+  },
+  {
+    "name": "GMC Srinagar",
+    "kind": "amenity=college",
+    "metres": 16696,
+    "east": 4406,
+    "north": -16104
+  },
+  {
+    "name": "Karan Nagar",
+    "kind": "place=suburb",
+    "metres": 16735,
+    "east": 4177,
+    "north": -16205
+  },
+  {
+    "name": "Raghunath Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 16779,
+    "east": 4977,
+    "north": -16024
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 16847,
+    "east": 4258,
+    "north": -16300
+  },
+  {
+    "name": "Brari Nambal",
+    "kind": "natural=water",
+    "metres": 16987,
+    "east": 5862,
+    "north": -15944
+  },
+  {
+    "name": "kawoosa Khalisa",
+    "kind": "place=village",
+    "metres": 17004,
+    "east": -9793,
+    "north": -13901
+  },
+  {
+    "name": "Bemina",
+    "kind": "place=suburb",
+    "metres": 17124,
+    "east": 1541,
+    "north": -17055
+  },
+  {
+    "name": "Habba Kadal Bridge",
+    "kind": "man_made=bridge",
+    "metres": 17185,
+    "east": 5031,
+    "north": -16432
+  },
+  {
+    "name": "Kawoosa Khalisa",
+    "kind": "place=village",
+    "metres": 17274,
+    "east": -10110,
+    "north": -14006
+  },
+  {
+    "name": "Char Chinar",
+    "kind": "place=islet",
+    "metres": 17621,
+    "east": 10608,
+    "north": -14070
+  },
+  {
+    "name": "Mazhama Railway Station",
+    "kind": "railway=station",
+    "metres": 17999,
+    "east": -12171,
+    "north": -13260
+  },
+  {
+    "name": "Mazhom",
+    "kind": "railway=station",
+    "metres": 18010,
+    "east": -12182,
+    "north": -13265
+  },
+  {
+    "name": "Shri Pratap College",
+    "kind": "amenity=college",
+    "metres": 18021,
+    "east": 6018,
+    "north": -16986
+  },
+  {
+    "name": "Sher Garhi Palace",
+    "kind": "historic=castle",
+    "metres": 18126,
+    "east": 5011,
+    "north": -17420
+  },
+  {
+    "name": "Maisuma",
+    "kind": "place=suburb",
+    "metres": 18193,
+    "east": 5205,
+    "north": -17433
+  },
+  {
+    "name": "Batamaloo",
+    "kind": "place=suburb",
+    "metres": 18229,
+    "east": 3708,
+    "north": -17848
+  },
+  {
+    "name": "Budshah Bridge",
+    "kind": "man_made=bridge",
+    "metres": 18319,
+    "east": 5129,
+    "north": -17586
+  },
+  {
+    "name": "Lal Chowk",
+    "kind": "tourism=attraction",
+    "metres": 18443,
+    "east": 5438,
+    "north": -17623
+  },
+  {
+    "name": "لال چوک",
+    "kind": "historic=yes",
+    "metres": 18444,
+    "east": 5448,
+    "north": -17621
+  },
+  {
+    "name": "Amira Kadal Bridge",
+    "kind": "bridge=yes",
+    "metres": 18519,
+    "east": 5119,
+    "north": -17797
+  },
+  {
+    "name": "Pattan",
+    "kind": "railway=station",
+    "metres": 18710,
+    "east": -17313,
+    "north": -7095
+  },
+  {
+    "name": "Shankaracharya Hill",
+    "kind": "natural=peak",
+    "metres": 18787,
+    "east": 8496,
+    "north": -16756
+  },
+  {
+    "name": "Shankaracharya Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 18795,
+    "east": 8484,
+    "north": -16771
+  },
+  {
+    "name": "Lal Mandi Footbridge",
+    "kind": "man_made=bridge",
+    "metres": 18818,
+    "east": 5620,
+    "north": -17959
+  },
+  {
+    "name": "SPS Museum",
+    "kind": "tourism=museum",
+    "metres": 18988,
+    "east": 5683,
+    "north": -18118
+  },
+  {
+    "name": "Indira Gandhi Memorial Tulip Garden",
+    "kind": "tourism=attraction",
+    "metres": 18995,
+    "east": 11916,
+    "north": -14792
+  },
+  {
+    "name": "Abdullah Bridge",
+    "kind": "man_made=bridge",
+    "metres": 19067,
+    "east": 7055,
+    "north": -17714
+  },
+  {
+    "name": "Sonwar Bagh",
+    "kind": "place=suburb",
+    "metres": 19190,
+    "east": 8065,
+    "north": -17413
+  },
+  {
+    "name": "Zero Bridge",
+    "kind": "tourism=attraction",
+    "metres": 19190,
+    "east": 7238,
+    "north": -17773
+  },
+  {
+    "name": "Rajbagh",
+    "kind": "place=suburb",
+    "metres": 19523,
+    "east": 7040,
+    "north": -18209
+  },
+  {
+    "name": "Pattan (town)",
+    "kind": "place=town",
+    "metres": 19566,
+    "east": -17986,
+    "north": -7703
+  },
+  {
+    "name": "Jawahar Nagar",
+    "kind": "place=suburb",
+    "metres": 19604,
+    "east": 5549,
+    "north": -18802
+  },
+  {
+    "name": "Shankargaurisvara Temple",
+    "kind": "historic=archaeological_site",
+    "metres": 19604,
+    "east": -17900,
+    "north": -7995
+  },
+  {
+    "name": "Wular Lake",
+    "kind": "natural=water",
+    "metres": 19945,
+    "east": -14792,
+    "north": 13379
+  },
+  {
+    "name": "Indira Nagar",
+    "kind": "place=suburb",
+    "metres": 19957,
+    "east": 8786,
+    "north": -17919
+  },
+  {
+    "name": "Jhelum River",
+    "kind": "waterway=river",
+    "metres": 20563,
+    "east": 10184,
+    "north": -17864
+  },
+  {
+    "name": "Badgam station",
+    "kind": "railway=station",
+    "metres": 21313,
+    "east": -1417,
+    "north": -21266
+  },
+  {
+    "name": "دریائے جہلم",
+    "kind": "waterway=river",
+    "metres": 21618,
+    "east": -17419,
+    "north": 12803
+  },
+  {
+    "name": "Pandrethan Shiva temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 21731,
+    "east": 10045,
+    "north": -19270
+  },
+  {
+    "name": "Hamre",
+    "kind": "railway=station",
+    "metres": 22034,
+    "east": -22020,
+    "north": -780
+  },
+  {
+    "name": "Mount Mahadev",
+    "kind": "natural=peak",
+    "metres": 23369,
+    "east": 21721,
+    "north": -8619
+  },
+  {
+    "name": "Badgam",
+    "kind": "place=town",
+    "metres": 23986,
+    "east": -2706,
+    "north": -23833
+  },
+  {
+    "name": "Bandipora",
+    "kind": "place=town",
+    "metres": 24036,
+    "east": -10626,
+    "north": 21560
+  }
+]

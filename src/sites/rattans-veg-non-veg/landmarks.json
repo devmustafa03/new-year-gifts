@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Rattan's veg & non veg",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Lal Chowk",
+    "kind": "tourism=attraction",
+    "metres": 21,
+    "east": 13,
+    "north": -17
+  },
+  {
+    "name": "Ghanta Ghar",
+    "kind": "amenity=clock",
+    "metres": 28,
+    "east": 24,
+    "north": -15
+  },
+  {
+    "name": "لال چوک",
+    "kind": "historic=yes",
+    "metres": 28,
+    "east": 24,
+    "north": -15
+  },
+  {
+    "name": "India Post- Post Office(Lal Chowk Sub post Office)",
+    "kind": "amenity=post_office",
+    "metres": 39,
+    "east": 26,
+    "north": 29
+  },
+  {
+    "name": "UCO Bank Lal Chowk Branch",
+    "kind": "amenity=bank",
+    "metres": 53,
+    "east": -30,
+    "north": 44
+  },
+  {
+    "name": "Aftab Market Budshah Chowk",
+    "kind": "amenity=marketplace",
+    "metres": 58,
+    "east": -57,
+    "north": 13
+  },
+  {
+    "name": "Jammu and Kashmir Bank SSI Branch",
+    "kind": "amenity=bank",
+    "metres": 59,
+    "east": -45,
+    "north": 38
+  },
+  {
+    "name": "New Market Forest Lane",
+    "kind": "amenity=marketplace",
+    "metres": 68,
+    "east": 33,
+    "north": -59
+  },
+  {
+    "name": "Food Street By J&K Tourism",
+    "kind": "amenity=restaurant",
+    "metres": 96,
+    "east": 25,
+    "north": 93
+  },
+  {
+    "name": "Lal Chowk Station",
+    "kind": "railway=proposed",
+    "metres": 106,
+    "east": -94,
+    "north": 49
+  },
+  {
+    "name": "Hotel Taj",
+    "kind": "tourism=hotel",
+    "metres": 108,
+    "east": -88,
+    "north": 63
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 117,
+    "east": 108,
+    "north": 44
+  },
+  {
+    "name": "Biscoe Boys School",
+    "kind": "amenity=school",
+    "metres": 119,
+    "east": 111,
+    "north": -44
+  },
+  {
+    "name": "Budshah Chowk",
+    "kind": "tourism=attraction",
+    "metres": 121,
+    "east": -107,
+    "north": 57
+  },
+  {
+    "name": "IT Market",
+    "kind": "amenity=marketplace",
+    "metres": 151,
+    "east": -77,
+    "north": -130
+  },
+  {
+    "name": "Makkah market",
+    "kind": "amenity=marketplace",
+    "metres": 154,
+    "east": 136,
+    "north": 72
+  },
+  {
+    "name": "Mummy Please Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 164,
+    "east": -113,
+    "north": -119
+  },
+  {
+    "name": "J&K Bank and Atm Amira Kadal",
+    "kind": "amenity=bank",
+    "metres": 177,
+    "east": -20,
+    "north": 176
+  },
+  {
+    "name": "Tyndale Biscoe and Mallinson School",
+    "kind": "amenity=school",
+    "metres": 177,
+    "east": 155,
+    "north": -86
+  },
+  {
+    "name": "Tourist Taxi Stand",
+    "kind": "amenity=taxi",
+    "metres": 195,
+    "east": 183,
+    "north": 68
+  },
+  {
+    "name": "Mallinson Girls School",
+    "kind": "amenity=school",
+    "metres": 204,
+    "east": 140,
+    "north": -148
+  },
+  {
+    "name": "Hanfia Haji Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 211,
+    "east": -42,
+    "north": 207
+  },
+  {
+    "name": "Kashmir Emporium Kukar Bazar",
+    "kind": "tourism=gallery",
+    "metres": 236,
+    "east": -208,
+    "north": -112
+  },
+  {
+    "name": "Sumo Stand Exchange Road",
+    "kind": "amenity=taxi",
+    "metres": 244,
+    "east": 184,
+    "north": 160
+  },
+  {
+    "name": "Central Market Abi Guzar",
+    "kind": "amenity=marketplace",
+    "metres": 259,
+    "east": 251,
+    "north": 65
+  },
+  {
+    "name": "Jhelum cafe",
+    "kind": "amenity=restaurant",
+    "metres": 264,
+    "east": -258,
+    "north": 55
+  },
+  {
+    "name": "Budshah Guest House",
+    "kind": "tourism=hotel",
+    "metres": 266,
+    "east": -262,
+    "north": 48
+  },
+  {
+    "name": "Lower court",
+    "kind": "amenity=courthouse",
+    "metres": 270,
+    "east": -13,
+    "north": -270
+  },
+  {
+    "name": "Budshah Bridge",
+    "kind": "bridge=yes",
+    "metres": 270,
+    "east": -269,
+    "north": 28
+  },
+  {
+    "name": "Jhelum Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 277,
+    "east": -272,
+    "north": 52
+  },
+  {
+    "name": "Maisuma",
+    "kind": "place=suburb",
+    "metres": 280,
+    "east": -220,
+    "north": 173
+  },
+  {
+    "name": "Masjid al-Noor",
+    "kind": "amenity=place_of_worship",
+    "metres": 282,
+    "east": -135,
+    "north": -248
+  },
+  {
+    "name": "Erina Ice Cream Parlor",
+    "kind": "amenity=ice_cream",
+    "metres": 301,
+    "east": 291,
+    "north": 78
+  },
+  {
+    "name": "Lee Heritage",
+    "kind": "tourism=hotel",
+    "metres": 316,
+    "east": 309,
+    "north": -65
+  },
+  {
+    "name": "Masjid Aisha",
+    "kind": "amenity=place_of_worship",
+    "metres": 332,
+    "east": 301,
+    "north": -140
+  },
+  {
+    "name": "House Boat Romeo",
+    "kind": "tourism=guest_house",
+    "metres": 346,
+    "east": 61,
+    "north": -341
+  },
+  {
+    "name": "Pratap Park",
+    "kind": "leisure=park",
+    "metres": 359,
+    "east": 333,
+    "north": 134
+  },
+  {
+    "name": "Amira Kadal Bridge",
+    "kind": "bridge=yes",
+    "metres": 361,
+    "east": -306,
+    "north": -191
+  },
+  {
+    "name": "Amira Kadal",
+    "kind": "man_made=bridge",
+    "metres": 361,
+    "east": -306,
+    "north": -191
+  },
+  {
+    "name": "Gowkadal Fire station",
+    "kind": "amenity=fire_station",
+    "metres": 367,
+    "east": 103,
+    "north": 352
+  },
+  {
+    "name": "New Amira Kadal foot bridge",
+    "kind": "tourism=attraction",
+    "metres": 371,
+    "east": -306,
+    "north": -209
+  },
+  {
+    "name": "Hazuri bagh",
+    "kind": "place=suburb",
+    "metres": 384,
+    "east": 371,
+    "north": -100
+  },
+  {
+    "name": "Gawkadal Bridge",
+    "kind": "man_made=bridge",
+    "metres": 387,
+    "east": -111,
+    "north": 371
+  },
+  {
+    "name": "Lal Mandi Foot Bridge",
+    "kind": "bridge=yes",
+    "metres": 404,
+    "east": 196,
+    "north": -353
+  },
+  {
+    "name": "Lal Mandi Footbridge",
+    "kind": "man_made=bridge",
+    "metres": 404,
+    "east": 196,
+    "north": -353
+  },
+  {
+    "name": "Gawkadal",
+    "kind": "place=suburb",
+    "metres": 426,
+    "east": -110,
+    "north": 412
+  },
+  {
+    "name": "SPS Library",
+    "kind": "amenity=library",
+    "metres": 426,
+    "east": 360,
+    "north": 227
+  },
+  {
+    "name": "Shiv Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 438,
+    "east": 432,
+    "north": -72
+  },
+  {
+    "name": "City Museum",
+    "kind": "tourism=museum",
+    "metres": 445,
+    "east": -390,
+    "north": 214
+  },
+  {
+    "name": "Hari singh high street",
+    "kind": "amenity=marketplace",
+    "metres": 452,
+    "east": -406,
+    "north": -199
+  },
+  {
+    "name": "Sher Garhi Palace",
+    "kind": "historic=castle",
+    "metres": 454,
+    "east": -414,
+    "north": 187
+  },
+  {
+    "name": "Kothi Bagh",
+    "kind": "place=neighbourhood",
+    "metres": 457,
+    "east": 291,
+    "north": 353
+  },
+  {
+    "name": "Dil Bahaar Kulfi",
+    "kind": "amenity=ice_cream",
+    "metres": 468,
+    "east": -417,
+    "north": -212
+  },
+  {
+    "name": "Budshah Flyover",
+    "kind": "bridge=yes",
+    "metres": 481,
+    "east": -481,
+    "north": 14
+  },
+  {
+    "name": "Punjab National Bank and Atm",
+    "kind": "amenity=bank",
+    "metres": 493,
+    "east": -492,
+    "north": 38
+  },
+  {
+    "name": "Gadadhar temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 502,
+    "east": -381,
+    "north": 327
+  },
+  {
+    "name": "Hotel Jahangir",
+    "kind": "tourism=hotel",
+    "metres": 503,
+    "east": -502,
+    "north": 38
+  },
+  {
+    "name": "Nabeera Complex",
+    "kind": "amenity=marketplace",
+    "metres": 503,
+    "east": -497,
+    "north": 78
+  },
+  {
+    "name": "Institute of Advanced Studies in Education (IASE)",
+    "kind": "amenity=college",
+    "metres": 504,
+    "east": 427,
+    "north": 268
+  },
+  {
+    "name": "Gulnar Restaurant Hotel Jehangir",
+    "kind": "amenity=restaurant",
+    "metres": 505,
+    "east": -502,
+    "north": 54
+  },
+  {
+    "name": "Central Library",
+    "kind": "amenity=library",
+    "metres": 505,
+    "east": 258,
+    "north": -434
+  },
+  {
+    "name": "Max Superspeciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 506,
+    "east": -503,
+    "north": 51
+  },
+  {
+    "name": "Punjab and Sindh Bank",
+    "kind": "amenity=bank",
+    "metres": 515,
+    "east": -511,
+    "north": 66
+  },
+  {
+    "name": "Bbq",
+    "kind": "amenity=cafe",
+    "metres": 519,
+    "east": 465,
+    "north": -231
+  },
+  {
+    "name": "Hotel Sadaf",
+    "kind": "tourism=hotel",
+    "metres": 537,
+    "east": 408,
+    "north": 349
+  },
+  {
+    "name": "14th Avenue Cafe and Grill",
+    "kind": "amenity=cafe",
+    "metres": 537,
+    "east": 430,
+    "north": -321
+  },
+  {
+    "name": "Hotel Sunrise Lal Mandi",
+    "kind": "tourism=hotel",
+    "metres": 543,
+    "east": 29,
+    "north": -542
+  },
+  {
+    "name": "Dastgeer Sahab",
+    "kind": "amenity=place_of_worship",
+    "metres": 543,
+    "east": -488,
+    "north": -239
+  },
+  {
+    "name": "The Hideout Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 544,
+    "east": -104,
+    "north": -534
+  },
+  {
+    "name": "Masjid Imam Zaman",
+    "kind": "amenity=place_of_worship",
+    "metres": 555,
+    "east": 553,
+    "north": -42
+  },
+  {
+    "name": "Samandar Bagh Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 559,
+    "east": 421,
+    "north": 367
+  },
+  {
+    "name": "Hamdard Dawakhana Numaan",
+    "kind": "amenity=pharmacy",
+    "metres": 561,
+    "east": -333,
+    "north": -451
+  },
+  {
+    "name": "SPS Museum",
+    "kind": "tourism=museum",
+    "metres": 574,
+    "east": 259,
+    "north": -512
+  },
+  {
+    "name": "Girls Higher Secondary School Kothi Bagh",
+    "kind": "amenity=school",
+    "metres": 578,
+    "east": 323,
+    "north": 479
+  },
+  {
+    "name": "Dhar Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 582,
+    "east": -379,
+    "north": -442
+  },
+  {
+    "name": "foot bridge",
+    "kind": "bridge=covered",
+    "metres": 589,
+    "east": 542,
+    "north": 231
+  },
+  {
+    "name": "Al-Qudas Market",
+    "kind": "amenity=marketplace",
+    "metres": 593,
+    "east": -586,
+    "north": -90
+  },
+  {
+    "name": "Lalla Ded Hospital",
+    "kind": "amenity=hospital",
+    "metres": 593,
+    "east": -213,
+    "north": -553
+  },
+  {
+    "name": "Rambagh Flyover",
+    "kind": "bridge=yes",
+    "metres": 597,
+    "east": -596,
+    "north": -35
+  },
+  {
+    "name": "Ruby Hotel",
+    "kind": "tourism=hotel",
+    "metres": 604,
+    "east": 601,
+    "north": 57
+  },
+  {
+    "name": "Kapar Market",
+    "kind": "amenity=marketplace",
+    "metres": 605,
+    "east": -482,
+    "north": -366
+  },
+  {
+    "name": "Hotel Abc Reidency Plaza",
+    "kind": "amenity=marketplace",
+    "metres": 605,
+    "east": -403,
+    "north": -451
+  },
+  {
+    "name": "Rambagh Flyover Ramp",
+    "kind": "bridge=yes",
+    "metres": 611,
+    "east": -607,
+    "north": -67
+  },
+  {
+    "name": "Mumtaz Hotel",
+    "kind": "tourism=hotel",
+    "metres": 621,
+    "east": -604,
+    "north": -144
+  },
+  {
+    "name": "Government Lal Ded Hospital Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 624,
+    "east": -235,
+    "north": -578
+  },
+  {
+    "name": "Jammu and Kashmir High Court",
+    "kind": "amenity=courthouse",
+    "metres": 636,
+    "east": -618,
+    "north": 150
+  },
+  {
+    "name": "Ram Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 639,
+    "east": 265,
+    "north": 581
+  },
+  {
+    "name": "شری پرتاپ کالج",
+    "kind": "amenity=college",
+    "metres": 641,
+    "east": 564,
+    "north": 305
+  },
+  {
+    "name": "Tankipora Bridge",
+    "kind": "man_made=bridge",
+    "metres": 656,
+    "east": -487,
+    "north": 440
+  }
+]
