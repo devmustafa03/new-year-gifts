@@ -11,7 +11,7 @@ const SETTLED = 0.0004;
 
 function startDescent(section: HTMLElement): void {
   const all = (selector: string) => [...section.querySelectorAll<HTMLElement>(selector)];
-  const layers = all("[data-layer]");
+  const layers = [...section.querySelectorAll<HTMLImageElement>("[data-layer]")];
   const places = all("[data-place]");
   const [lamp] = all("[data-lamp]");
   const roof = section.querySelector<SVGElement>("[data-roof]");
@@ -69,6 +69,9 @@ function startDescent(section: HTMLElement): void {
     requestAnimationFrame(frame);
   };
 
+  // Hidden photos are only unpacked when they appear, which is too late for a fast scroller. One that
+  // can't be unpacked now is tried again by the browser when it appears.
+  for (const photo of layers) photo.decode().catch(() => undefined);
   shown = target();
   draw(shown);
   window.addEventListener("scroll", wake, { passive: true });
