@@ -34,12 +34,28 @@ describe("parseOpeningHours", () => {
     expect(parseOpeningHours("24/7")?.every((day) => day[0]?.[1] === "24:00")).toBe(true);
   });
 
-  it.each(["", "sunrise-sunset", "Apr-Oct Mo-Fr 09:00-17:00", "Mo-Fr 09:00+", "by appointment"])(
-    "gives up on %j instead of guessing",
-    (text) => {
-      expect(parseOpeningHours(text)).toBeNull();
-    },
-  );
+  it.each([
+    ["mo-su 09:30-22:30", "Mo-Su 09:30-22:30"],
+    ["Mo- Su 9:00 - 22:00", "Mo-Su 09:00-22:00"],
+    ["Mo-Fr 08:00-17:00, Sa 08:00-12:00, Su Closed", "Mo-Fr 08:00-17:00; Sa 08:00-12:00; Su off"],
+    ["Mo-Sa 10:00-17:00; Su,PH off", "Mo-Sa 10:00-17:00; Su off"],
+    ["Mo-Su,PH 10:00-22:00", "Mo-Su 10:00-22:00"],
+  ])("reads %j, as people type it, like %j", (typed, proper) => {
+    expect(parseOpeningHours(typed)).toEqual(parseOpeningHours(proper));
+    expect(parseOpeningHours(typed)).not.toBeNull();
+  });
+
+  it.each([
+    "",
+    "sunrise-sunset",
+    "Apr-Oct Mo-Fr 09:00-17:00",
+    "Mo-Fr 09:00+",
+    "by appointment",
+    "Mo-Sa 10:00-16:00; Su",
+    "Th-Sa 11:00-16:00, Th[1] 09:00-17:00",
+  ])("gives up on %j instead of guessing", (text) => {
+    expect(parseOpeningHours(text)).toBeNull();
+  });
 });
 
 describe("shopStatus", () => {
@@ -93,13 +109,13 @@ describe("describeStatus", () => {
     describeStatus(status, words, "en-US");
 
   it.each([
-    [192, "3 hours 12 minutes"],
-    [60, "1 hour"],
-    [61, "1 hour 1 minute"],
-    [1, "1 minute"],
+    [192, "3\u00a0hours 12\u00a0minutes"],
+    [60, "1\u00a0hour"],
+    [61, "1\u00a0hour 1\u00a0minute"],
+    [1, "1\u00a0minute"],
   ])("puts %i minutes in words", (minutes, left) => {
     expect(say({ open: true, until: "17:30", minutes })).toBe(
-      `The light is on until 5:30 pm. That leaves ${left} to linger.`,
+      `The light is on until 5:30\u00a0pm. That leaves ${left} to linger.`,
     );
   });
 
@@ -109,7 +125,7 @@ describe("describeStatus", () => {
     [2, "on Monday"],
   ])("names the next opening %i days away", (daysAway, when) => {
     expect(say({ open: false, opens: "09:00", daysAway, day: 1 })).toBe(
-      `The light is off. It comes back on ${when} at 9 am.`,
+      `The light is off. It comes back on ${when} at 9\u00a0am.`,
     );
   });
 });

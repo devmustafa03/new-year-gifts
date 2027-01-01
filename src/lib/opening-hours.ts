@@ -14,6 +14,15 @@ const SHIFT = String.raw`\d{1,2}:\d{2}-\d{1,2}:\d{2}`;
 const RULE = new RegExp(`^(${DAY_LIST})?\\s*(${SHIFT}(?:,\\s*${SHIFT})*|off|closed|24/7)$`);
 const HOLIDAY_RULE = /^(PH|SH)\b/;
 
+/** Small letters, loose spaces, holidays among the days, and commas where rules should part. */
+const tidied = (text: string) =>
+  text
+    .replace(/\b(mo|tu|we|th|fr|sa|su)\b/gi, (day) => day.charAt(0).toUpperCase() + day.slice(1))
+    .replace(/\b(off|closed)\b/gi, (word) => word.toLowerCase())
+    .replace(/\s*-\s*/g, "-")
+    .replace(/,\s*PH\b/g, "")
+    .replace(new RegExp(`(?<=\\d|off|closed),\\s*(?=${DAY}\\b)`, "g"), ";");
+
 const DAY_MINUTES = 24 * 60;
 
 function daysIn(list: string | undefined): number[] {
@@ -37,7 +46,7 @@ function shiftsIn(hours: string): Shift[] {
 
 /** Reads OpenStreetMap opening hours. Null for anything seasonal or unclear: never guess hours. */
 export function parseOpeningHours(text: string): Week | null {
-  const rules = text
+  const rules = tidied(text)
     .split(";")
     .map((rule) => rule.trim())
     .filter((rule) => rule && !HOLIDAY_RULE.test(rule))
@@ -123,6 +132,9 @@ export const dayName = (day: number, locale: string) =>
 const counted = (count: number, unit: string) =>
   count === 0 ? [] : [`${count} ${unit}${count === 1 ? "" : "s"}`];
 
+/** Keeps a number and what it counts on one line: 12 hours, 5:30 pm. */
+const unbroken = (text: string) => text.replaceAll(/(\d) /g, "$1\u00a0");
+
 /** Fills `{until}` and `{left}`, or `{when}` and `{opens}`, in a shop's own wording. */
 export function describeStatus(
   status: ShopStatus,
@@ -134,10 +146,12 @@ export function describeStatus(
       ...counted(Math.floor(status.minutes / 60), "hour"),
       ...counted(status.minutes % 60, "minute"),
     ].join(" ");
-    return words.open.replace("{until}", clockTime(status.until)).replace("{left}", left);
+    return unbroken(words.open.replace("{until}", clockTime(status.until)).replace("{left}", left));
   }
   const when = ["today", "tomorrow"][status.daysAway] ?? `on ${dayName(status.day, locale)}`;
-  return (words.closed ?? "").replace("{when}", when).replace("{opens}", clockTime(status.opens));
+  return unbroken(
+    (words.closed ?? "").replace("{when}", when).replace("{opens}", clockTime(status.opens)),
+  );
 }
 
 /** The week as a visitor would say it: neighbouring days with the same hours share a row. */
