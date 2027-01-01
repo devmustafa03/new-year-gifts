@@ -1,0 +1,534 @@
+[
+  {
+    "name": "Barat Ghar",
+    "kind": "amenity=townhall",
+    "metres": 30,
+    "east": -30,
+    "north": -3
+  },
+  {
+    "name": "Police assistance booth",
+    "kind": "amenity=police",
+    "metres": 43,
+    "east": 3,
+    "north": -43
+  },
+  {
+    "name": "La Vie Pizzeria",
+    "kind": "amenity=fast_food",
+    "metres": 47,
+    "east": 8,
+    "north": -46
+  },
+  {
+    "name": "Shree Gopal Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 63,
+    "east": -27,
+    "north": -57
+  },
+  {
+    "name": "Salerm Javed",
+    "kind": "amenity=restaurant",
+    "metres": 80,
+    "east": -13,
+    "north": -79
+  },
+  {
+    "name": "Latitude",
+    "kind": "amenity=restaurant",
+    "metres": 81,
+    "east": 60,
+    "north": 55
+  },
+  {
+    "name": "Starbucks",
+    "kind": "amenity=cafe",
+    "metres": 91,
+    "east": -27,
+    "north": -87
+  },
+  {
+    "name": "Khan Market",
+    "kind": "railway=subway_entrance",
+    "metres": 98,
+    "east": 47,
+    "north": 86
+  },
+  {
+    "name": "Khan Chacha",
+    "kind": "amenity=fast_food",
+    "metres": 106,
+    "east": -4,
+    "north": -106
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 110,
+    "east": 27,
+    "north": -107
+  },
+  {
+    "name": "The Big Chill",
+    "kind": "amenity=restaurant",
+    "metres": 112,
+    "east": 16,
+    "north": -111
+  },
+  {
+    "name": "Lutyens's",
+    "kind": "amenity=restaurant",
+    "metres": 112,
+    "east": 58,
+    "north": 96
+  },
+  {
+    "name": "Youplus",
+    "kind": "amenity=pharmacy",
+    "metres": 114,
+    "east": -15,
+    "north": -113
+  },
+  {
+    "name": "South Indian Food",
+    "kind": "amenity=restaurant",
+    "metres": 117,
+    "east": 73,
+    "north": 92
+  },
+  {
+    "name": "Smokeys",
+    "kind": "amenity=restaurant",
+    "metres": 119,
+    "east": -1,
+    "north": -119
+  },
+  {
+    "name": "Wok In The Clouds",
+    "kind": "amenity=restaurant",
+    "metres": 121,
+    "east": 4,
+    "north": -121
+  },
+  {
+    "name": "Ahuja’s Money Exchange",
+    "kind": "amenity=bureau_de_change",
+    "metres": 122,
+    "east": 74,
+    "north": 97
+  },
+  {
+    "name": "Qureshi kabab",
+    "kind": "amenity=restaurant",
+    "metres": 127,
+    "east": 77,
+    "north": 101
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 139,
+    "east": 48,
+    "north": -130
+  },
+  {
+    "name": "The Ambassador",
+    "kind": "tourism=hotel",
+    "metres": 147,
+    "east": 147,
+    "north": 10
+  },
+  {
+    "name": "Anglow",
+    "kind": "amenity=restaurant",
+    "metres": 150,
+    "east": -6,
+    "north": -150
+  },
+  {
+    "name": "Costa Coffee",
+    "kind": "amenity=cafe",
+    "metres": 151,
+    "east": 28,
+    "north": -148
+  },
+  {
+    "name": "Cafe Delhi Heights",
+    "kind": "amenity=cafe",
+    "metres": 157,
+    "east": 9,
+    "north": -157
+  },
+  {
+    "name": "Preet Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 158,
+    "east": -31,
+    "north": -155
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 159,
+    "east": 14,
+    "north": -158
+  },
+  {
+    "name": "Cafe Turtle",
+    "kind": "amenity=cafe",
+    "metres": 161,
+    "east": 1,
+    "north": -161
+  },
+  {
+    "name": "Anand Drug Store",
+    "kind": "amenity=pharmacy",
+    "metres": 169,
+    "east": 9,
+    "north": -169
+  },
+  {
+    "name": "Gola Sizzlers",
+    "kind": "amenity=restaurant",
+    "metres": 179,
+    "east": -52,
+    "north": -171
+  },
+  {
+    "name": "Police Post, Khan Market",
+    "kind": "amenity=police",
+    "metres": 182,
+    "east": -107,
+    "north": -147
+  },
+  {
+    "name": "Laziz Kabab",
+    "kind": "amenity=fast_food",
+    "metres": 191,
+    "east": -156,
+    "north": -110
+  },
+  {
+    "name": "Public Affair",
+    "kind": "amenity=bar",
+    "metres": 203,
+    "east": -70,
+    "north": -191
+  },
+  {
+    "name": "The Grammar Room",
+    "kind": "amenity=restaurant",
+    "metres": 212,
+    "east": -109,
+    "north": -182
+  },
+  {
+    "name": "Perch - Wine & Coffee Bar",
+    "kind": "amenity=bar",
+    "metres": 217,
+    "east": -102,
+    "north": -191
+  },
+  {
+    "name": "Bloom Café & Cakery",
+    "kind": "amenity=cafe",
+    "metres": 220,
+    "east": -97,
+    "north": -198
+  },
+  {
+    "name": "Cicchetti Italiano",
+    "kind": "amenity=restaurant",
+    "metres": 221,
+    "east": -97,
+    "north": -199
+  },
+  {
+    "name": "Route 04",
+    "kind": "amenity=bar",
+    "metres": 230,
+    "east": -119,
+    "north": -197
+  },
+  {
+    "name": "Out Of The Box (OTB)",
+    "kind": "amenity=cafe",
+    "metres": 237,
+    "east": -112,
+    "north": -209
+  },
+  {
+    "name": "Good Earth",
+    "kind": "amenity=bar",
+    "metres": 237,
+    "east": -94,
+    "north": -218
+  },
+  {
+    "name": "Judah Hyam synagogue",
+    "kind": "amenity=place_of_worship",
+    "metres": 242,
+    "east": -159,
+    "north": 183
+  },
+  {
+    "name": "Blue Tokai Coffee Roasters",
+    "kind": "amenity=cafe",
+    "metres": 243,
+    "east": -114,
+    "north": -215
+  },
+  {
+    "name": "Fat Lulu's",
+    "kind": "amenity=restaurant",
+    "metres": 245,
+    "east": -102,
+    "north": -223
+  },
+  {
+    "name": "Raghubir Singh Junior Modern School",
+    "kind": "amenity=school",
+    "metres": 263,
+    "east": 67,
+    "north": 254
+  },
+  {
+    "name": "Bible Bhavan",
+    "kind": "amenity=place_of_worship",
+    "metres": 294,
+    "east": -294,
+    "north": 3
+  },
+  {
+    "name": "Pandara Road Colony Park",
+    "kind": "leisure=park",
+    "metres": 381,
+    "east": 151,
+    "north": 350
+  },
+  {
+    "name": "Junior School Ground",
+    "kind": "amenity=school",
+    "metres": 409,
+    "east": -69,
+    "north": -403
+  },
+  {
+    "name": "Rabindra Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 452,
+    "east": -343,
+    "north": -294
+  },
+  {
+    "name": "The Taj Mahal Hotel",
+    "kind": "tourism=hotel",
+    "metres": 512,
+    "east": -377,
+    "north": 347
+  },
+  {
+    "name": "Sardar Patel Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 517,
+    "east": -81,
+    "north": -511
+  },
+  {
+    "name": "Baby Doux",
+    "kind": "amenity=kindergarten",
+    "metres": 539,
+    "east": -521,
+    "north": 138
+  },
+  {
+    "name": "Shyama Prasad Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 568,
+    "east": -166,
+    "north": -543
+  },
+  {
+    "name": "Pandara Market",
+    "kind": "tourism=attraction",
+    "metres": 577,
+    "east": 197,
+    "north": 542
+  },
+  {
+    "name": "Lycée Français de Delhi",
+    "kind": "amenity=school",
+    "metres": 587,
+    "east": -569,
+    "north": 146
+  },
+  {
+    "name": "Pandara Park",
+    "kind": "place=neighbourhood",
+    "metres": 606,
+    "east": 203,
+    "north": 571
+  },
+  {
+    "name": "Lodhi Estate",
+    "kind": "place=neighbourhood",
+    "metres": 720,
+    "east": -103,
+    "north": -713
+  },
+  {
+    "name": "Have more",
+    "kind": "amenity=restaurant",
+    "metres": 724,
+    "east": 238,
+    "north": 684
+  },
+  {
+    "name": "Athpula Bridge",
+    "kind": "bridge=yes",
+    "metres": 724,
+    "east": -437,
+    "north": -577
+  },
+  {
+    "name": "Pindi",
+    "kind": "amenity=restaurant",
+    "metres": 726,
+    "east": 223,
+    "north": 691
+  },
+  {
+    "name": "Vidya Bhawan Mahavidyalaya Senior Secondary School",
+    "kind": "amenity=school",
+    "metres": 726,
+    "east": -73,
+    "north": -722
+  },
+  {
+    "name": "Ichiban",
+    "kind": "amenity=restaurant",
+    "metres": 727,
+    "east": 248,
+    "north": 683
+  },
+  {
+    "name": "Veg Gulati",
+    "kind": "amenity=restaurant",
+    "metres": 728,
+    "east": 253,
+    "north": 683
+  },
+  {
+    "name": "Krishna di Kulfi",
+    "kind": "amenity=fast_food",
+    "metres": 732,
+    "east": 260,
+    "north": 684
+  },
+  {
+    "name": "Golf Links",
+    "kind": "place=neighbourhood",
+    "metres": 734,
+    "east": 374,
+    "north": -632
+  },
+  {
+    "name": "Gianis",
+    "kind": "amenity=ice_cream",
+    "metres": 735,
+    "east": 223,
+    "north": 700
+  },
+  {
+    "name": "Baskin-Robbins",
+    "kind": "amenity=ice_cream",
+    "metres": 738,
+    "east": 223,
+    "north": 703
+  },
+  {
+    "name": "Gulati",
+    "kind": "amenity=restaurant",
+    "metres": 740,
+    "east": 266,
+    "north": 691
+  },
+  {
+    "name": "DTEA Senior Secondary School",
+    "kind": "amenity=school",
+    "metres": 748,
+    "east": -159,
+    "north": -731
+  },
+  {
+    "name": "Cornwallis Colony",
+    "kind": "place=neighbourhood",
+    "metres": 803,
+    "east": 692,
+    "north": 407
+  },
+  {
+    "name": "Tomb of Sikandar Lodhi",
+    "kind": "historic=tomb",
+    "metres": 821,
+    "east": -566,
+    "north": -595
+  },
+  {
+    "name": "Sikandar Lodhi's grave",
+    "kind": "historic=monument",
+    "metres": 828,
+    "east": -566,
+    "north": -604
+  },
+  {
+    "name": "Bikaner Bus Depot",
+    "kind": "amenity=bus_station",
+    "metres": 833,
+    "east": 280,
+    "north": 785
+  },
+  {
+    "name": "Khairpur",
+    "kind": "tourism=information",
+    "metres": 837,
+    "east": -655,
+    "north": -521
+  },
+  {
+    "name": "L'Opéra",
+    "kind": "amenity=cafe",
+    "metres": 853,
+    "east": 227,
+    "north": 822
+  },
+  {
+    "name": "Delhi Golf Course",
+    "kind": "leisure=golf_course",
+    "metres": 945,
+    "east": 875,
+    "north": -356
+  },
+  {
+    "name": "India International Center",
+    "kind": "amenity=arts_centre",
+    "metres": 1017,
+    "east": -502,
+    "north": -884
+  },
+  {
+    "name": "Lodhi Gardens",
+    "kind": "leisure=park",
+    "metres": 1185,
+    "east": -760,
+    "north": -909
+  },
+  {
+    "name": "Delhi Metro Violet Line",
+    "kind": "railway=subway",
+    "metres": 1994,
+    "east": -54,
+    "north": 1993
+  }
+]

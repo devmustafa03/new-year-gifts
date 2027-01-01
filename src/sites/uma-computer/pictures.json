@@ -1,0 +1,56 @@
+{
+  "everest": {
+    "title": "Everest",
+    "creator": "r hyland",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Everest.jpg",
+    "width": 1600,
+    "height": 1063
+  },
+  "survey-chart": {
+    "title": "1870 Index Chart to GTS India-1",
+    "creator": "Survey of India",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:1870_Index_Chart_to_GTS_India-1.jpg",
+    "width": 1600,
+    "height": 1534
+  },
+  "theodolite": {
+    "title": "Ramsden Great Theodolite",
+    "creator": "Hawksworth (engraver)",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Ramsden_Great_Theodolite.jpg",
+    "width": 1280,
+    "height": 2072
+  },
+  "baseline": {
+    "title": "Calcutta Baseline 1832",
+    "creator": "Sketch by James Prinsep",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Calcutta_Baseline_1832.jpg",
+    "width": 960,
+    "height": 699
+  },
+  "sikdar": {
+    "title": "Pune Zero Point 10A",
+    "creator": "Rangan Datta Wiki",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pune_Zero_Point_10A.jpg",
+    "width": 1600,
+    "height": 2054
+  },
+  "evening": {
+    "title": "Everest and Lhotse in the last rays of the setting Sun. - panoramio",
+    "creator": "Sergey Pashko",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Everest_and_Lhotse_in_the_last_rays_of_the_setting_Sun._-_panoramio.jpg",
+    "width": 1600,
+    "height": 1067
+  }
+}

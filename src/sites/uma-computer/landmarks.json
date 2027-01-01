@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Aapni Rasoi",
+    "kind": "amenity=fast_food",
+    "metres": 25,
+    "east": -24,
+    "north": -7
+  },
+  {
+    "name": "Mr. Littiwalla",
+    "kind": "amenity=fast_food",
+    "metres": 27,
+    "east": 25,
+    "north": 10
+  },
+  {
+    "name": "Delhi Municipal Corporation Model Boys/Girls School",
+    "kind": "amenity=school",
+    "metres": 30,
+    "east": 20,
+    "north": -23
+  },
+  {
+    "name": "DDA Park",
+    "kind": "leisure=park",
+    "metres": 50,
+    "east": -38,
+    "north": -32
+  },
+  {
+    "name": "Shri Gaurishankar Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 51,
+    "east": 51,
+    "north": 5
+  },
+  {
+    "name": "Heaven Cafe",
+    "kind": "amenity=fast_food",
+    "metres": 59,
+    "east": 57,
+    "north": -17
+  },
+  {
+    "name": "Government Coeducational Senior Secondary School",
+    "kind": "amenity=school",
+    "metres": 84,
+    "east": -5,
+    "north": -84
+  },
+  {
+    "name": "Masjid Alfatah",
+    "kind": "amenity=place_of_worship",
+    "metres": 95,
+    "east": 78,
+    "north": -55
+  },
+  {
+    "name": "Gurudwara Shri Guru Singh Sabha",
+    "kind": "amenity=place_of_worship",
+    "metres": 96,
+    "east": -89,
+    "north": -35
+  },
+  {
+    "name": "Gabbar Fitness Club",
+    "kind": "leisure=fitness_centre",
+    "metres": 117,
+    "east": -108,
+    "north": -44
+  },
+  {
+    "name": "Mayur Public School",
+    "kind": "amenity=school",
+    "metres": 121,
+    "east": -97,
+    "north": -72
+  },
+  {
+    "name": "Urdu Study Centre",
+    "kind": "amenity=language_school",
+    "metres": 130,
+    "east": -127,
+    "north": 26
+  },
+  {
+    "name": "Vishnu Kashyap Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 143,
+    "east": -55,
+    "north": -132
+  },
+  {
+    "name": "Madrassa Jamia Islamia Latifia",
+    "kind": "amenity=school",
+    "metres": 146,
+    "east": -136,
+    "north": 54
+  },
+  {
+    "name": "Servotron",
+    "kind": "man_made=works",
+    "metres": 150,
+    "east": -149,
+    "north": 19
+  },
+  {
+    "name": "The Neev School",
+    "kind": "amenity=school",
+    "metres": 152,
+    "east": -140,
+    "north": -58
+  },
+  {
+    "name": "Baba Kalyaneshwar Nathan Prachin Shiv Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 152,
+    "east": 151,
+    "north": -15
+  },
+  {
+    "name": "Al Maroosh",
+    "kind": "amenity=fast_food",
+    "metres": 163,
+    "east": 74,
+    "north": -145
+  },
+  {
+    "name": "Manoj Naan Wala",
+    "kind": "amenity=fast_food",
+    "metres": 165,
+    "east": -80,
+    "north": -144
+  },
+  {
+    "name": "Red Chilli",
+    "kind": "amenity=fast_food",
+    "metres": 172,
+    "east": -75,
+    "north": -155
+  },
+  {
+    "name": "Buddh Bazar",
+    "kind": "amenity=marketplace",
+    "metres": 174,
+    "east": -111,
+    "north": -134
+  },
+  {
+    "name": "Life Line Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 186,
+    "east": 112,
+    "north": -148
+  },
+  {
+    "name": "Baba Roti Wale",
+    "kind": "amenity=fast_food",
+    "metres": 190,
+    "east": -187,
+    "north": -34
+  },
+  {
+    "name": "Kalra Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 192,
+    "east": 119,
+    "north": -151
+  },
+  {
+    "name": "Delhi Modern Zaika",
+    "kind": "amenity=fast_food",
+    "metres": 200,
+    "east": -200,
+    "north": -4
+  },
+  {
+    "name": "Black Cat Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 201,
+    "east": -184,
+    "north": -81
+  },
+  {
+    "name": "Haji Nizam Dhaba",
+    "kind": "amenity=fast_food",
+    "metres": 202,
+    "east": -202,
+    "north": 0
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 203,
+    "east": -187,
+    "north": -80
+  },
+  {
+    "name": "Health India",
+    "kind": "leisure=fitness_centre",
+    "metres": 210,
+    "east": 138,
+    "north": -158
+  },
+  {
+    "name": "Pratap Library",
+    "kind": "amenity=library",
+    "metres": 214,
+    "east": -196,
+    "north": -85
+  },
+  {
+    "name": "Fitness 4 Life Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 221,
+    "east": -203,
+    "north": -88
+  },
+  {
+    "name": "Life Care Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 222,
+    "east": -203,
+    "north": -89
+  },
+  {
+    "name": "Bade Miyan & Sons Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 225,
+    "east": 224,
+    "north": -24
+  },
+  {
+    "name": "Special Chhole Bhature",
+    "kind": "amenity=fast_food",
+    "metres": 228,
+    "east": 155,
+    "north": -167
+  },
+  {
+    "name": "Shrinath Mix Ice Cream",
+    "kind": "amenity=ice_cream",
+    "metres": 230,
+    "east": -205,
+    "north": -104
+  },
+  {
+    "name": "Uzair Tea Stall",
+    "kind": "amenity=cafe",
+    "metres": 234,
+    "east": -215,
+    "north": -92
+  },
+  {
+    "name": "Rajkumar Chaat Bhandar",
+    "kind": "amenity=fast_food",
+    "metres": 236,
+    "east": -212,
+    "north": -103
+  },
+  {
+    "name": "SandBurg Grill",
+    "kind": "amenity=fast_food",
+    "metres": 237,
+    "east": -223,
+    "north": -79
+  },
+  {
+    "name": "Money Plus Cooperative (Urban) Thrift and Credit Society Limited",
+    "kind": "amenity=bank",
+    "metres": 246,
+    "east": -225,
+    "north": 99
+  },
+  {
+    "name": "Zaika Muradabadi",
+    "kind": "amenity=fast_food",
+    "metres": 251,
+    "east": -241,
+    "north": -70
+  },
+  {
+    "name": "Durga Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 252,
+    "east": -217,
+    "north": 129
+  },
+  {
+    "name": "Kiddos Family Play School",
+    "kind": "amenity=kindergarten",
+    "metres": 253,
+    "east": 226,
+    "north": -114
+  },
+  {
+    "name": "Amit Kulfi Bhandar",
+    "kind": "amenity=ice_cream",
+    "metres": 253,
+    "east": -234,
+    "north": -96
+  },
+  {
+    "name": "Pandit Ji Samose Wale",
+    "kind": "amenity=fast_food",
+    "metres": 255,
+    "east": 227,
+    "north": -117
+  },
+  {
+    "name": "Kwality Walls",
+    "kind": "amenity=ice_cream",
+    "metres": 258,
+    "east": 154,
+    "north": -207
+  },
+  {
+    "name": "Vishnu Kashyap Veg Biryani",
+    "kind": "amenity=fast_food",
+    "metres": 259,
+    "east": -241,
+    "north": -96
+  },
+  {
+    "name": "Mother Dairy",
+    "kind": "amenity=ice_cream",
+    "metres": 260,
+    "east": 158,
+    "north": -206
+  },
+  {
+    "name": "Amul",
+    "kind": "amenity=ice_cream",
+    "metres": 269,
+    "east": -257,
+    "north": -80
+  },
+  {
+    "name": "Health First Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 276,
+    "east": -269,
+    "north": -61
+  },
+  {
+    "name": "Mohammadi Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 283,
+    "east": -278,
+    "north": -52
+  },
+  {
+    "name": "Doctor Ambedkar Pyau",
+    "kind": "amenity=drinking_water",
+    "metres": 292,
+    "east": 242,
+    "north": -164
+  },
+  {
+    "name": "Doctor Rajendra Prasad Park",
+    "kind": "leisure=park",
+    "metres": 304,
+    "east": 283,
+    "north": -110
+  },
+  {
+    "name": "Wisteria Play Way School",
+    "kind": "amenity=kindergarten",
+    "metres": 326,
+    "east": -322,
+    "north": 50
+  },
+  {
+    "name": "Shri Durga Mata Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 327,
+    "east": -326,
+    "north": -25
+  },
+  {
+    "name": "Silver Line Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 341,
+    "east": 333,
+    "north": -72
+  },
+  {
+    "name": "Shri Yatiraj Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 342,
+    "east": 326,
+    "north": -103
+  },
+  {
+    "name": "Xeriscape",
+    "kind": "leisure=park",
+    "metres": 351,
+    "east": -342,
+    "north": -79
+  },
+  {
+    "name": "Devi Ahilyabai Holker Park",
+    "kind": "leisure=park",
+    "metres": 376,
+    "east": 362,
+    "north": -101
+  },
+  {
+    "name": "Neki Ki Deevar",
+    "kind": "amenity=give_box",
+    "metres": 397,
+    "east": 364,
+    "north": -159
+  },
+  {
+    "name": "West Vinod Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 405,
+    "east": 403,
+    "north": -35
+  },
+  {
+    "name": "Mangalam Hospital",
+    "kind": "amenity=hospital",
+    "metres": 407,
+    "east": 402,
+    "north": -63
+  },
+  {
+    "name": "Puratan Kalyaneshwar Shiv Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 408,
+    "east": -339,
+    "north": 227
+  },
+  {
+    "name": "Lakhi Public School",
+    "kind": "amenity=school",
+    "metres": 410,
+    "east": 134,
+    "north": 388
+  },
+  {
+    "name": "Pindi Chaap",
+    "kind": "amenity=fast_food",
+    "metres": 447,
+    "east": -281,
+    "north": -347
+  },
+  {
+    "name": "NH24 Bypass",
+    "kind": "bridge=yes",
+    "metres": 448,
+    "east": 221,
+    "north": -390
+  },
+  {
+    "name": "Shri Badrinath Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 449,
+    "east": 445,
+    "north": -59
+  },
+  {
+    "name": "Vijay Chaat Bhandar",
+    "kind": "amenity=fast_food",
+    "metres": 450,
+    "east": -274,
+    "north": -357
+  },
+  {
+    "name": "Uncle Momos",
+    "kind": "amenity=fast_food",
+    "metres": 451,
+    "east": -273,
+    "north": -359
+  },
+  {
+    "name": "Old Zaiqa Kathi Roll and Momos",
+    "kind": "amenity=fast_food",
+    "metres": 458,
+    "east": -303,
+    "north": -343
+  },
+  {
+    "name": "Shankar Public School",
+    "kind": "amenity=school",
+    "metres": 460,
+    "east": 214,
+    "north": 407
+  },
+  {
+    "name": "Zaiqa Kathi Rolls",
+    "kind": "amenity=fast_food",
+    "metres": 461,
+    "east": -292,
+    "north": -357
+  },
+  {
+    "name": "Som Pal Naan Wala",
+    "kind": "amenity=fast_food",
+    "metres": 465,
+    "east": -290,
+    "north": -364
+  },
+  {
+    "name": "Government Model Girls School",
+    "kind": "amenity=school",
+    "metres": 482,
+    "east": 441,
+    "north": -195
+  },
+  {
+    "name": "MCD Model School",
+    "kind": "amenity=school",
+    "metres": 530,
+    "east": 262,
+    "north": 461
+  },
+  {
+    "name": "Flyover",
+    "kind": "bridge=yes",
+    "metres": 567,
+    "east": 490,
+    "north": -286
+  },
+  {
+    "name": "Delhi - Meerut Expressway",
+    "kind": "bridge=yes",
+    "metres": 578,
+    "east": 495,
+    "north": -299
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 623,
+    "east": 623,
+    "north": -23
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 632,
+    "east": 46,
+    "north": -630
+  },
+  {
+    "name": "Ravidas Camp",
+    "kind": "place=neighbourhood",
+    "metres": 648,
+    "east": -639,
+    "north": -108
+  },
+  {
+    "name": "Mandawali Fazalpur",
+    "kind": "place=suburb",
+    "metres": 679,
+    "east": 331,
+    "north": 593
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 683,
+    "east": 419,
+    "north": -540
+  },
+  {
+    "name": "Pracheen Shivalaya",
+    "kind": "amenity=place_of_worship",
+    "metres": 684,
+    "east": 454,
+    "north": -511
+  },
+  {
+    "name": "Pocket E Park",
+    "kind": "leisure=park",
+    "metres": 721,
+    "east": 224,
+    "north": -685
+  },
+  {
+    "name": "Nazeer Foods",
+    "kind": "amenity=restaurant",
+    "metres": 734,
+    "east": -673,
+    "north": 294
+  },
+  {
+    "name": "Ganesh Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 745,
+    "east": -723,
+    "north": 181
+  },
+  {
+    "name": "Fatami Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 755,
+    "east": -665,
+    "north": -357
+  },
+  {
+    "name": "Delhi Juice and Shakes",
+    "kind": "amenity=cafe",
+    "metres": 762,
+    "east": -607,
+    "north": -461
+  },
+  {
+    "name": "Mandawli Chandra Vihar",
+    "kind": "railway=platform",
+    "metres": 772,
+    "east": -423,
+    "north": 646
+  },
+  {
+    "name": "Howrah - Delhi Railway",
+    "kind": "railway=rail",
+    "metres": 780,
+    "east": -616,
+    "north": 479
+  },
+  {
+    "name": "Chawla",
+    "kind": "amenity=restaurant",
+    "metres": 787,
+    "east": -662,
+    "north": -425
+  }
+]

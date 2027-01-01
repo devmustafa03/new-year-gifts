@@ -1,0 +1,625 @@
+[
+  {
+    "name": "Jain Documentation",
+    "kind": "amenity=internet_cafe",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Pumping House Station Number 3",
+    "kind": "man_made=pumping_station",
+    "metres": 15,
+    "east": 13,
+    "north": -7
+  },
+  {
+    "name": "Sri Digambar Jain Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 45,
+    "east": 38,
+    "north": -25
+  },
+  {
+    "name": "Jai Baba Veer Bulaki",
+    "kind": "amenity=place_of_worship",
+    "metres": 48,
+    "east": -21,
+    "north": -43
+  },
+  {
+    "name": "Shiv Shakti Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 56,
+    "east": 36,
+    "north": 43
+  },
+  {
+    "name": "Shivam Medicos Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 97,
+    "east": 60,
+    "north": -76
+  },
+  {
+    "name": "Geeta Shiksha Kendra",
+    "kind": "amenity=school",
+    "metres": 104,
+    "east": 29,
+    "north": -100
+  },
+  {
+    "name": "Malik Scrape",
+    "kind": "amenity=recycling",
+    "metres": 108,
+    "east": 72,
+    "north": -81
+  },
+  {
+    "name": "Sadar Bazar Park",
+    "kind": "leisure=park",
+    "metres": 110,
+    "east": 70,
+    "north": 85
+  },
+  {
+    "name": "Geeta Ashram",
+    "kind": "amenity=place_of_worship",
+    "metres": 126,
+    "east": -2,
+    "north": -126
+  },
+  {
+    "name": "Sanatan Dharam Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 131,
+    "east": 64,
+    "north": -114
+  },
+  {
+    "name": "Sadar Bazar Sabzi Mandi",
+    "kind": "amenity=marketplace",
+    "metres": 134,
+    "east": 108,
+    "north": -79
+  },
+  {
+    "name": "Kannur Korner",
+    "kind": "amenity=fast_food",
+    "metres": 143,
+    "east": 107,
+    "north": 95
+  },
+  {
+    "name": "Shiv Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 143,
+    "east": 101,
+    "north": 101
+  },
+  {
+    "name": "Al-Dijaaj",
+    "kind": "amenity=restaurant",
+    "metres": 151,
+    "east": 150,
+    "north": -13
+  },
+  {
+    "name": "Bengali Dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 158,
+    "east": 158,
+    "north": -5
+  },
+  {
+    "name": "Shri Santan Dharam Coeducational Secondary School",
+    "kind": "amenity=school",
+    "metres": 158,
+    "east": 49,
+    "north": -150
+  },
+  {
+    "name": "Ram Lubhaya",
+    "kind": "amenity=fast_food",
+    "metres": 166,
+    "east": 165,
+    "north": -20
+  },
+  {
+    "name": "Dosa Point",
+    "kind": "amenity=fast_food",
+    "metres": 168,
+    "east": 168,
+    "north": -8
+  },
+  {
+    "name": "Learning Angels Play School",
+    "kind": "amenity=school",
+    "metres": 171,
+    "east": 167,
+    "north": 39
+  },
+  {
+    "name": "Quereshi's Cantt Biryani Corner",
+    "kind": "amenity=restaurant",
+    "metres": 179,
+    "east": 126,
+    "north": 127
+  },
+  {
+    "name": "Bhartiya Medical General Store",
+    "kind": "amenity=pharmacy",
+    "metres": 196,
+    "east": 184,
+    "north": -68
+  },
+  {
+    "name": "Sethi Medical And General Store",
+    "kind": "amenity=pharmacy",
+    "metres": 196,
+    "east": 180,
+    "north": -78
+  },
+  {
+    "name": "Shubham's Cookhouse",
+    "kind": "amenity=restaurant",
+    "metres": 197,
+    "east": 189,
+    "north": -56
+  },
+  {
+    "name": "Ramleela Maidan",
+    "kind": "leisure=park",
+    "metres": 199,
+    "east": -52,
+    "north": -192
+  },
+  {
+    "name": "Shri Guru Nanak Khalsa Girls Senior Secondary School",
+    "kind": "amenity=school",
+    "metres": 199,
+    "east": 27,
+    "north": -197
+  },
+  {
+    "name": "Sahu Namkeen",
+    "kind": "amenity=fast_food",
+    "metres": 200,
+    "east": 194,
+    "north": 48
+  },
+  {
+    "name": "Jama Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 203,
+    "east": 122,
+    "north": 162
+  },
+  {
+    "name": "Gurudwara Sahib Sadar Bazar",
+    "kind": "amenity=place_of_worship",
+    "metres": 216,
+    "east": 35,
+    "north": -213
+  },
+  {
+    "name": "South Indian Hot Chips",
+    "kind": "amenity=fast_food",
+    "metres": 221,
+    "east": 207,
+    "north": 76
+  },
+  {
+    "name": "South Indian Dosa Corner",
+    "kind": "amenity=fast_food",
+    "metres": 222,
+    "east": 208,
+    "north": 77
+  },
+  {
+    "name": "Dancing Feet Studio Private Limited",
+    "kind": "leisure=dance",
+    "metres": 227,
+    "east": 199,
+    "north": 110
+  },
+  {
+    "name": "Sadar Bazar",
+    "kind": "place=neighbourhood",
+    "metres": 232,
+    "east": 220,
+    "north": 74
+  },
+  {
+    "name": "Sabco Travel And Forex Private Limited",
+    "kind": "amenity=bureau_de_change",
+    "metres": 235,
+    "east": 61,
+    "north": -227
+  },
+  {
+    "name": "Sardar Jee",
+    "kind": "amenity=restaurant",
+    "metres": 236,
+    "east": 217,
+    "north": 93
+  },
+  {
+    "name": "Punjab & Sind Bank",
+    "kind": "amenity=bank",
+    "metres": 238,
+    "east": 59,
+    "north": -231
+  },
+  {
+    "name": "Cantonment Board Children Park",
+    "kind": "leisure=park",
+    "metres": 241,
+    "east": -48,
+    "north": 236
+  },
+  {
+    "name": "Desk to Desk Courier And Cargo",
+    "kind": "amenity=post_office",
+    "metres": 248,
+    "east": 53,
+    "north": -242
+  },
+  {
+    "name": "Sweat Factory",
+    "kind": "leisure=fitness_station",
+    "metres": 256,
+    "east": -23,
+    "north": -255
+  },
+  {
+    "name": "Dilli' See Us",
+    "kind": "amenity=restaurant",
+    "metres": 262,
+    "east": 250,
+    "north": 79
+  },
+  {
+    "name": "Union Bank of India",
+    "kind": "amenity=bank",
+    "metres": 265,
+    "east": 252,
+    "north": 83
+  },
+  {
+    "name": "Girls' Hostel",
+    "kind": "tourism=hostel",
+    "metres": 267,
+    "east": -74,
+    "north": -257
+  },
+  {
+    "name": "Sainik Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 272,
+    "east": 230,
+    "north": 145
+  },
+  {
+    "name": "Indian Overseas Bank",
+    "kind": "amenity=bank",
+    "metres": 274,
+    "east": 39,
+    "north": -271
+  },
+  {
+    "name": "First Fitness Gym",
+    "kind": "leisure=fitness_station",
+    "metres": 278,
+    "east": -12,
+    "north": -278
+  },
+  {
+    "name": "Senior Citizen Facility Hall",
+    "kind": "amenity=community_centre",
+    "metres": 282,
+    "east": 236,
+    "north": 155
+  },
+  {
+    "name": "Nashta Nukkad",
+    "kind": "amenity=restaurant",
+    "metres": 288,
+    "east": 265,
+    "north": 114
+  },
+  {
+    "name": "Hot Box A-One",
+    "kind": "amenity=fast_food",
+    "metres": 298,
+    "east": 243,
+    "north": 172
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 298,
+    "east": 270,
+    "north": 127
+  },
+  {
+    "name": "Shahi Pakwan",
+    "kind": "amenity=restaurant",
+    "metres": 302,
+    "east": 245,
+    "north": 176
+  },
+  {
+    "name": "Kendriya Vidyalaya 1",
+    "kind": "amenity=school",
+    "metres": 307,
+    "east": -183,
+    "north": -246
+  },
+  {
+    "name": "Vachanalaya",
+    "kind": "amenity=library",
+    "metres": 316,
+    "east": 255,
+    "north": 186
+  },
+  {
+    "name": "Pump House No. 6",
+    "kind": "man_made=pumping_station",
+    "metres": 328,
+    "east": 26,
+    "north": -327
+  },
+  {
+    "name": "Janta Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 345,
+    "east": 294,
+    "north": 180
+  },
+  {
+    "name": "Central Government Health Scheme Wellness Centre",
+    "kind": "amenity=hospital",
+    "metres": 352,
+    "east": -17,
+    "north": -352
+  },
+  {
+    "name": "Delhi Cantonment Children Park 3",
+    "kind": "leisure=park",
+    "metres": 360,
+    "east": 334,
+    "north": 135
+  },
+  {
+    "name": "Dayanand Anglo-Vedic Secondary School",
+    "kind": "amenity=school",
+    "metres": 362,
+    "east": 185,
+    "north": 311
+  },
+  {
+    "name": "ML Enterprises",
+    "kind": "amenity=internet_cafe",
+    "metres": 369,
+    "east": 279,
+    "north": 241
+  },
+  {
+    "name": "Army Medical And General Store",
+    "kind": "amenity=pharmacy",
+    "metres": 377,
+    "east": 282,
+    "north": 250
+  },
+  {
+    "name": "Skating Ground",
+    "kind": "leisure=pitch",
+    "metres": 378,
+    "east": -205,
+    "north": -317
+  },
+  {
+    "name": "Krishna Store",
+    "kind": "amenity=pharmacy",
+    "metres": 381,
+    "east": 284,
+    "north": 254
+  },
+  {
+    "name": "Shama Chicken Corner",
+    "kind": "amenity=fast_food",
+    "metres": 385,
+    "east": 285,
+    "north": 259
+  },
+  {
+    "name": "Balaji Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 390,
+    "east": 287,
+    "north": 264
+  },
+  {
+    "name": "Pizza Cantt",
+    "kind": "amenity=fast_food",
+    "metres": 394,
+    "east": 289,
+    "north": 268
+  },
+  {
+    "name": "Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 407,
+    "east": 295,
+    "north": 280
+  },
+  {
+    "name": "Court",
+    "kind": "leisure=pitch",
+    "metres": 417,
+    "east": -246,
+    "north": -337
+  },
+  {
+    "name": "Boys' Hostel",
+    "kind": "tourism=hostel",
+    "metres": 417,
+    "east": -290,
+    "north": -300
+  },
+  {
+    "name": "SG Travels",
+    "kind": "amenity=internet_cafe",
+    "metres": 426,
+    "east": 304,
+    "north": 299
+  },
+  {
+    "name": "Central Bank of India",
+    "kind": "amenity=bank",
+    "metres": 430,
+    "east": 305,
+    "north": 303
+  },
+  {
+    "name": "Fast Food Corner",
+    "kind": "amenity=fast_food",
+    "metres": 436,
+    "east": 308,
+    "north": 309
+  },
+  {
+    "name": "Sardar Vallabhbhai Patel Senior Secondary School",
+    "kind": "amenity=school",
+    "metres": 458,
+    "east": 241,
+    "north": 389
+  },
+  {
+    "name": "Kripa Centre For Differently Abled Children",
+    "kind": "amenity=school",
+    "metres": 473,
+    "east": 306,
+    "north": 361
+  },
+  {
+    "name": "Sarvodaya Kanya Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 499,
+    "east": 469,
+    "north": -169
+  },
+  {
+    "name": "Silver Oak",
+    "kind": "amenity=school",
+    "metres": 510,
+    "east": 396,
+    "north": 322
+  },
+  {
+    "name": "Delhi Area Primary School 2",
+    "kind": "amenity=school",
+    "metres": 526,
+    "east": -289,
+    "north": -439
+  },
+  {
+    "name": "Delhi Cantonment Children Park 1",
+    "kind": "leisure=park",
+    "metres": 547,
+    "east": 541,
+    "north": -78
+  },
+  {
+    "name": "Sarvodaya Bal Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 561,
+    "east": 526,
+    "north": -194
+  },
+  {
+    "name": "Delhi Cantonment",
+    "kind": "place=city",
+    "metres": 573,
+    "east": 332,
+    "north": 467
+  },
+  {
+    "name": "Brahmachari Lal Langot Dhari Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 603,
+    "east": 537,
+    "north": -275
+  },
+  {
+    "name": "Taurus Officers' Hostel",
+    "kind": "tourism=hostel",
+    "metres": 620,
+    "east": -99,
+    "north": -612
+  },
+  {
+    "name": "Taurus Army Pre-Primary School",
+    "kind": "amenity=school",
+    "metres": 627,
+    "east": 587,
+    "north": -221
+  },
+  {
+    "name": "Delhi Cantt Police Station",
+    "kind": "amenity=police",
+    "metres": 666,
+    "east": 385,
+    "north": 544
+  },
+  {
+    "name": "Delhi Cantonment General Hospital",
+    "kind": "amenity=hospital",
+    "metres": 689,
+    "east": 476,
+    "north": 498
+  },
+  {
+    "name": "Sannaiyat Lines",
+    "kind": "place=neighbourhood",
+    "metres": 766,
+    "east": 479,
+    "north": -598
+  },
+  {
+    "name": "Mother Dairy Milk Parlour",
+    "kind": "amenity=vending_machine",
+    "metres": 800,
+    "east": 772,
+    "north": 211
+  },
+  {
+    "name": "Sidh Shakti Peeth",
+    "kind": "amenity=place_of_worship",
+    "metres": 807,
+    "east": -177,
+    "north": -787
+  },
+  {
+    "name": "Armed Forces Transfusion Centre Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 866,
+    "east": -229,
+    "north": -835
+  },
+  {
+    "name": "Assembly Ground",
+    "kind": "amenity=school",
+    "metres": 905,
+    "east": 382,
+    "north": 820
+  },
+  {
+    "name": "Army Public School",
+    "kind": "amenity=school",
+    "metres": 960,
+    "east": 421,
+    "north": 863
+  }
+]

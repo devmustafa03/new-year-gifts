@@ -1,0 +1,38 @@
+{
+  "camera-on-stand": {
+    "title": "Photostat pic1",
+    "creator": "Alf van Beem",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Photostat_pic1.JPG",
+    "width": 1600,
+    "height": 2133
+  },
+  "bellows": {
+    "title": "Photostat pic3",
+    "creator": "Alf van Beem",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Photostat_pic3.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "machine-room": {
+    "title": "Photograph of Automatic Photostat Machine, Photographic Lab, National Archives - DPLA - affa48b6bdbb7a42ac1c751829cba7ce",
+    "creator": "General Services Administration",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Photograph_of_Automatic_Photostat_Machine,_Photographic_Lab,_National_Archives_-_DPLA_-_affa48b6bdbb7a42ac1c751829cba7ce.jpg",
+    "width": 1600,
+    "height": 1197
+  },
+  "copied-handbill": {
+    "title": "Photostat, Advertisement for a Megalethoscope, Invented by Charles Ponti, 1862–65 (CH 18443907)",
+    "creator": "Unknown artist",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Photostat,_Advertisement_for_a_Megalethoscope,_Invented_by_Charles_Ponti,_1862%E2%80%9365_(CH_18443907).jpg",
+    "width": 1600,
+    "height": 1135
+  }
+}

@@ -1,0 +1,359 @@
+[
+  {
+    "name": "The Metro Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 9,
+    "east": -8,
+    "north": 5
+  },
+  {
+    "name": "Shiva Ayurvedic Store",
+    "kind": "amenity=pharmacy",
+    "metres": 10,
+    "east": 8,
+    "north": -6
+  },
+  {
+    "name": "Sachdeva Momos",
+    "kind": "amenity=fast_food",
+    "metres": 58,
+    "east": 45,
+    "north": -37
+  },
+  {
+    "name": "Medicine Bazaar",
+    "kind": "amenity=pharmacy",
+    "metres": 64,
+    "east": -51,
+    "north": 38
+  },
+  {
+    "name": "Shiv Medicos Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 71,
+    "east": -57,
+    "north": 42
+  },
+  {
+    "name": "Kirti Natya Niketan",
+    "kind": "amenity=dancing_school",
+    "metres": 84,
+    "east": 10,
+    "north": 83
+  },
+  {
+    "name": "Footprints",
+    "kind": "amenity=kindergarten",
+    "metres": 86,
+    "east": 81,
+    "north": -29
+  },
+  {
+    "name": "LR College of Advanced Studies",
+    "kind": "amenity=college",
+    "metres": 89,
+    "east": 86,
+    "north": -23
+  },
+  {
+    "name": "Delhi International Junior School",
+    "kind": "amenity=school",
+    "metres": 93,
+    "east": 93,
+    "north": -3
+  },
+  {
+    "name": "VSPK International School (Juniors)",
+    "kind": "amenity=school",
+    "metres": 100,
+    "east": -62,
+    "north": -79
+  },
+  {
+    "name": "Fluidic Dance Academy",
+    "kind": "amenity=dancing_school",
+    "metres": 107,
+    "east": -51,
+    "north": -94
+  },
+  {
+    "name": "Shiva Dance and Music Academy",
+    "kind": "amenity=music_school",
+    "metres": 134,
+    "east": -106,
+    "north": 82
+  },
+  {
+    "name": "Ryan International School",
+    "kind": "amenity=school",
+    "metres": 145,
+    "east": -89,
+    "north": -115
+  },
+  {
+    "name": "Shaheed Bhagat Singh Park",
+    "kind": "leisure=park",
+    "metres": 175,
+    "east": -13,
+    "north": -175
+  },
+  {
+    "name": "V FNN",
+    "kind": "leisure=fitness_centre",
+    "metres": 179,
+    "east": 3,
+    "north": 179
+  },
+  {
+    "name": "Dr's Cafe",
+    "kind": "amenity=cafe",
+    "metres": 196,
+    "east": 115,
+    "north": 159
+  },
+  {
+    "name": "House of Happiness",
+    "kind": "amenity=kindergarten",
+    "metres": 197,
+    "east": 111,
+    "north": 163
+  },
+  {
+    "name": "Sector-11, Green Belt",
+    "kind": "leisure=park",
+    "metres": 204,
+    "east": -190,
+    "north": 73
+  },
+  {
+    "name": "Shree Shyam Confectionery",
+    "kind": "amenity=cafe",
+    "metres": 212,
+    "east": 186,
+    "north": 102
+  },
+  {
+    "name": "The Food Booth",
+    "kind": "amenity=fast_food",
+    "metres": 214,
+    "east": 189,
+    "north": 100
+  },
+  {
+    "name": "Hong Kong Chinese",
+    "kind": "amenity=fast_food",
+    "metres": 215,
+    "east": 191,
+    "north": 98
+  },
+  {
+    "name": "Brijwasi",
+    "kind": "amenity=fast_food",
+    "metres": 233,
+    "east": 215,
+    "north": 91
+  },
+  {
+    "name": "Mahesh",
+    "kind": "amenity=fast_food",
+    "metres": 238,
+    "east": 222,
+    "north": 85
+  },
+  {
+    "name": "Sant Soham Hospital",
+    "kind": "amenity=hospital",
+    "metres": 288,
+    "east": 287,
+    "north": 20
+  },
+  {
+    "name": "Bhagwan Parshuram Institute of Technology",
+    "kind": "amenity=college",
+    "metres": 298,
+    "east": 205,
+    "north": 216
+  },
+  {
+    "name": "Shri Balaji Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 311,
+    "east": -5,
+    "north": 311
+  },
+  {
+    "name": "Sector - 11, Green Belt",
+    "kind": "leisure=park",
+    "metres": 351,
+    "east": -333,
+    "north": -112
+  },
+  {
+    "name": "Chinese Wok",
+    "kind": "amenity=fast_food",
+    "metres": 355,
+    "east": 348,
+    "north": -68
+  },
+  {
+    "name": "G3S Cinemas",
+    "kind": "amenity=cinema",
+    "metres": 356,
+    "east": 347,
+    "north": -81
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 363,
+    "east": 340,
+    "north": -126
+  },
+  {
+    "name": "Vimal's 36 China Town",
+    "kind": "amenity=fast_food",
+    "metres": 364,
+    "east": 364,
+    "north": 18
+  },
+  {
+    "name": "Pizza Hut",
+    "kind": "amenity=restaurant",
+    "metres": 371,
+    "east": 360,
+    "north": -88
+  },
+  {
+    "name": "F Block Pocket 2 Park",
+    "kind": "leisure=park",
+    "metres": 371,
+    "east": -202,
+    "north": -311
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 372,
+    "east": 363,
+    "north": -82
+  },
+  {
+    "name": "The Burger Bistro",
+    "kind": "amenity=fast_food",
+    "metres": 393,
+    "east": 385,
+    "north": -81
+  },
+  {
+    "name": "IDBI Bank",
+    "kind": "amenity=bank",
+    "metres": 397,
+    "east": 389,
+    "north": -77
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 402,
+    "east": 375,
+    "north": -144
+  },
+  {
+    "name": "Champaran Handi Mutton & Chicken",
+    "kind": "amenity=fast_food",
+    "metres": 409,
+    "east": 405,
+    "north": -60
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 438,
+    "east": 425,
+    "north": -107
+  },
+  {
+    "name": "Pratibha School Volleyball Court",
+    "kind": "leisure=pitch",
+    "metres": 457,
+    "east": 309,
+    "north": -337
+  },
+  {
+    "name": "Pratibha School Vatika",
+    "kind": "leisure=garden",
+    "metres": 485,
+    "east": 299,
+    "north": -382
+  },
+  {
+    "name": "Balaji Mandir Park",
+    "kind": "leisure=park",
+    "metres": 571,
+    "east": -242,
+    "north": -517
+  },
+  {
+    "name": "Millenium Methodist Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 612,
+    "east": -589,
+    "north": -166
+  },
+  {
+    "name": "Balaji Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 648,
+    "east": -290,
+    "north": -579
+  },
+  {
+    "name": "Shri Parshuram Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 676,
+    "east": 622,
+    "north": 264
+  },
+  {
+    "name": "Snip Fitness",
+    "kind": "leisure=fitness_centre",
+    "metres": 869,
+    "east": 584,
+    "north": -643
+  },
+  {
+    "name": "Balaji Shake Wala",
+    "kind": "amenity=fast_food",
+    "metres": 882,
+    "east": 762,
+    "north": 444
+  },
+  {
+    "name": "Madras Cafe",
+    "kind": "amenity=fast_food",
+    "metres": 888,
+    "east": 768,
+    "north": 446
+  },
+  {
+    "name": "Bansi Wala",
+    "kind": "amenity=fast_food",
+    "metres": 896,
+    "east": 808,
+    "north": -387
+  },
+  {
+    "name": "Shaheed Sukhdev College of Business Studies",
+    "kind": "amenity=college",
+    "metres": 931,
+    "east": 879,
+    "north": -306
+  },
+  {
+    "name": "Underground Reservoir and Booster Pumping Station",
+    "kind": "man_made=pumping_station",
+    "metres": 982,
+    "east": 280,
+    "north": -941
+  }
+]

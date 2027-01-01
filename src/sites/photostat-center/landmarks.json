@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Bunzo",
+    "kind": "amenity=fast_food",
+    "metres": 43,
+    "east": 23,
+    "north": 36
+  },
+  {
+    "name": "Rangshala",
+    "kind": "amenity=theatre",
+    "metres": 71,
+    "east": -59,
+    "north": 40
+  },
+  {
+    "name": "Tom Uncle Maggi Point",
+    "kind": "amenity=fast_food",
+    "metres": 86,
+    "east": -13,
+    "north": -85
+  },
+  {
+    "name": "Green Cafeteria",
+    "kind": "amenity=food_court",
+    "metres": 112,
+    "east": 108,
+    "north": 30
+  },
+  {
+    "name": "Delhi University Social Centre School",
+    "kind": "amenity=school",
+    "metres": 139,
+    "east": -135,
+    "north": -34
+  },
+  {
+    "name": "Maurice Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 143,
+    "east": -103,
+    "north": -99
+  },
+  {
+    "name": "Girls' Common Room",
+    "kind": "amenity=community_centre",
+    "metres": 154,
+    "east": 76,
+    "north": -134
+  },
+  {
+    "name": "Shri Raikedarnath Memorial Statue",
+    "kind": "tourism=artwork",
+    "metres": 157,
+    "east": 95,
+    "north": -125
+  },
+  {
+    "name": "Daulat Ram College",
+    "kind": "amenity=college",
+    "metres": 178,
+    "east": -135,
+    "north": 116
+  },
+  {
+    "name": "Taau Ji Ke Kulche Chhole",
+    "kind": "amenity=fast_food",
+    "metres": 218,
+    "east": 102,
+    "north": 193
+  },
+  {
+    "name": "Centre for Hindu Studies",
+    "kind": "amenity=research_institute",
+    "metres": 219,
+    "east": 157,
+    "north": 153
+  },
+  {
+    "name": "Vande Mataram Hall",
+    "kind": "amenity=conference_centre",
+    "metres": 223,
+    "east": 197,
+    "north": 104
+  },
+  {
+    "name": "Ramjas College",
+    "kind": "amenity=college",
+    "metres": 235,
+    "east": 57,
+    "north": -228
+  },
+  {
+    "name": "Tea Stall",
+    "kind": "amenity=cafe",
+    "metres": 247,
+    "east": 246,
+    "north": 19
+  },
+  {
+    "name": "Machandra Snacks",
+    "kind": "amenity=cafe",
+    "metres": 261,
+    "east": 244,
+    "north": -94
+  },
+  {
+    "name": "Prachin Durga Mata Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 266,
+    "east": 126,
+    "north": 234
+  },
+  {
+    "name": "Swami Vivekananda",
+    "kind": "tourism=artwork",
+    "metres": 279,
+    "east": 223,
+    "north": 167
+  },
+  {
+    "name": "Sudama Tea stall",
+    "kind": "amenity=cafe",
+    "metres": 298,
+    "east": 188,
+    "north": -231
+  },
+  {
+    "name": "Shri Ram College of Commerce",
+    "kind": "amenity=college",
+    "metres": 305,
+    "east": -44,
+    "north": 302
+  },
+  {
+    "name": "Tagore Hall",
+    "kind": "amenity=conference_centre",
+    "metres": 325,
+    "east": 195,
+    "north": 260
+  },
+  {
+    "name": "Arts Library",
+    "kind": "amenity=library",
+    "metres": 327,
+    "east": 185,
+    "north": 270
+  },
+  {
+    "name": "HPMC",
+    "kind": "amenity=fast_food",
+    "metres": 335,
+    "east": 331,
+    "north": 53
+  },
+  {
+    "name": "Uncle Momos",
+    "kind": "amenity=fast_food",
+    "metres": 341,
+    "east": 152,
+    "north": 305
+  },
+  {
+    "name": "World University Service Hostel",
+    "kind": "amenity=dormitory",
+    "metres": 351,
+    "east": 349,
+    "north": 34
+  },
+  {
+    "name": "Braille Library",
+    "kind": "amenity=library",
+    "metres": 365,
+    "east": 195,
+    "north": 308
+  },
+  {
+    "name": "Ratan Tata Library",
+    "kind": "amenity=library",
+    "metres": 371,
+    "east": 243,
+    "north": -281
+  },
+  {
+    "name": "Integrated Police Booth",
+    "kind": "amenity=police",
+    "metres": 379,
+    "east": 360,
+    "north": 119
+  },
+  {
+    "name": "JP Tea Stall",
+    "kind": "amenity=cafe",
+    "metres": 393,
+    "east": 285,
+    "north": -271
+  },
+  {
+    "name": "Delhi School of Economics",
+    "kind": "amenity=college",
+    "metres": 395,
+    "east": 229,
+    "north": -322
+  },
+  {
+    "name": "Pump House",
+    "kind": "man_made=pumping_station",
+    "metres": 396,
+    "east": 374,
+    "north": 131
+  },
+  {
+    "name": "Professor Autal Singh Paintal Memorial Museum",
+    "kind": "tourism=museum",
+    "metres": 401,
+    "east": 191,
+    "north": 353
+  },
+  {
+    "name": "National Centre of Respiratory Allergy, Asthma and Immunology",
+    "kind": "amenity=research_institute",
+    "metres": 402,
+    "east": 204,
+    "north": 346
+  },
+  {
+    "name": "Doctor Indra Chandra Shastri Vatika",
+    "kind": "leisure=park",
+    "metres": 404,
+    "east": -271,
+    "north": -300
+  },
+  {
+    "name": "Department of Geography",
+    "kind": "amenity=university",
+    "metres": 406,
+    "east": 186,
+    "north": -361
+  },
+  {
+    "name": "Sant kirpal singh marg",
+    "kind": "bridge=yes",
+    "metres": 408,
+    "east": -361,
+    "north": 190
+  },
+  {
+    "name": "Conference Centre",
+    "kind": "amenity=conference_centre",
+    "metres": 410,
+    "east": 409,
+    "north": 31
+  },
+  {
+    "name": "Charcha",
+    "kind": "amenity=restaurant",
+    "metres": 411,
+    "east": -124,
+    "north": -392
+  },
+  {
+    "name": "Shri Ram Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 417,
+    "east": 148,
+    "north": 390
+  },
+  {
+    "name": "Roop Nagar Fire Station",
+    "kind": "amenity=fire_station",
+    "metres": 417,
+    "east": -305,
+    "north": -284
+  },
+  {
+    "name": "Anytime Fitness",
+    "kind": "leisure=fitness_centre",
+    "metres": 423,
+    "east": -139,
+    "north": -400
+  },
+  {
+    "name": "Patel Niwas Hostel",
+    "kind": "amenity=dormitory",
+    "metres": 423,
+    "east": 153,
+    "north": 394
+  },
+  {
+    "name": "California Burrito",
+    "kind": "amenity=restaurant",
+    "metres": 433,
+    "east": -136,
+    "north": -411
+  },
+  {
+    "name": "Design Innovative Centre",
+    "kind": "amenity=research_institute",
+    "metres": 440,
+    "east": 410,
+    "north": 159
+  },
+  {
+    "name": "Agricultural Economics Research Centre",
+    "kind": "amenity=research_institute",
+    "metres": 441,
+    "east": 191,
+    "north": -397
+  },
+  {
+    "name": "Legha Park",
+    "kind": "leisure=park",
+    "metres": 445,
+    "east": -413,
+    "north": -167
+  },
+  {
+    "name": "Centre for Himalayan Studies",
+    "kind": "amenity=research_institute",
+    "metres": 446,
+    "east": 419,
+    "north": 153
+  },
+  {
+    "name": "Department of Commerce",
+    "kind": "amenity=college",
+    "metres": 449,
+    "east": 303,
+    "north": -331
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 452,
+    "east": 373,
+    "north": -255
+  },
+  {
+    "name": "Cluster Innovative Centre",
+    "kind": "amenity=research_institute",
+    "metres": 456,
+    "east": 431,
+    "north": 150
+  },
+  {
+    "name": "Vault",
+    "kind": "leisure=fitness_centre",
+    "metres": 468,
+    "east": -29,
+    "north": -467
+  },
+  {
+    "name": "Vallabhbhai Patel",
+    "kind": "tourism=artwork",
+    "metres": 471,
+    "east": 220,
+    "north": 416
+  },
+  {
+    "name": "Roop Nagar Police Station",
+    "kind": "amenity=police",
+    "metres": 471,
+    "east": -376,
+    "north": -284
+  },
+  {
+    "name": "VPCI Canteen",
+    "kind": "amenity=fast_food",
+    "metres": 472,
+    "east": 269,
+    "north": 388
+  },
+  {
+    "name": "Amitabh Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 474,
+    "east": -185,
+    "north": -436
+  },
+  {
+    "name": "Christian Colony",
+    "kind": "place=neighbourhood",
+    "metres": 476,
+    "east": 53,
+    "north": 473
+  },
+  {
+    "name": "Paintal Memorial Golden Jubilee Auditorium",
+    "kind": "amenity=conference_centre",
+    "metres": 476,
+    "east": 290,
+    "north": 378
+  },
+  {
+    "name": "Ashray Living",
+    "kind": "tourism=hostel",
+    "metres": 478,
+    "east": -249,
+    "north": -408
+  },
+  {
+    "name": "Vallabhbhai Patel Chest Institute",
+    "kind": "amenity=college",
+    "metres": 481,
+    "east": 303,
+    "north": 374
+  },
+  {
+    "name": "Faculty of Management Studies",
+    "kind": "amenity=college",
+    "metres": 483,
+    "east": 247,
+    "north": -415
+  },
+  {
+    "name": "Diana Cold Coffee",
+    "kind": "amenity=cafe",
+    "metres": 495,
+    "east": -426,
+    "north": 252
+  },
+  {
+    "name": "North Campus",
+    "kind": "place=suburb",
+    "metres": 498,
+    "east": 498,
+    "north": 10
+  },
+  {
+    "name": "Viswanathan Chest Hospital",
+    "kind": "amenity=hospital",
+    "metres": 499,
+    "east": 357,
+    "north": 349
+  },
+  {
+    "name": "Shree Nandhini Cafe",
+    "kind": "amenity=cafe",
+    "metres": 501,
+    "east": -430,
+    "north": 258
+  },
+  {
+    "name": "Little Hut",
+    "kind": "amenity=fast_food",
+    "metres": 502,
+    "east": 228,
+    "north": 447
+  },
+  {
+    "name": "Chaap Adda",
+    "kind": "amenity=fast_food",
+    "metres": 503,
+    "east": 234,
+    "north": 445
+  },
+  {
+    "name": "Taste of Tibet",
+    "kind": "amenity=restaurant",
+    "metres": 503,
+    "east": -420,
+    "north": 277
+  },
+  {
+    "name": "Hot & Fresh Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 505,
+    "east": 247,
+    "north": 440
+  },
+  {
+    "name": "Empire Cafe House",
+    "kind": "amenity=cafe",
+    "metres": 506,
+    "east": 174,
+    "north": 475
+  },
+  {
+    "name": "Amazing Solution Cyber Cafe",
+    "kind": "amenity=internet_cafe",
+    "metres": 506,
+    "east": 160,
+    "north": 480
+  },
+  {
+    "name": "Department of Geology",
+    "kind": "amenity=university",
+    "metres": 506,
+    "east": 456,
+    "north": 219
+  },
+  {
+    "name": "Jai Jawan Stall",
+    "kind": "amenity=fast_food",
+    "metres": 507,
+    "east": 268,
+    "north": 430
+  },
+  {
+    "name": "Brothers Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 507,
+    "east": 159,
+    "north": 481
+  },
+  {
+    "name": "Brothers Medicare",
+    "kind": "amenity=pharmacy",
+    "metres": 508,
+    "east": 142,
+    "north": 488
+  },
+  {
+    "name": "Roll Express",
+    "kind": "amenity=restaurant",
+    "metres": 511,
+    "east": -424,
+    "north": 285
+  },
+  {
+    "name": "Kirori Mal College",
+    "kind": "amenity=college",
+    "metres": 516,
+    "east": 33,
+    "north": -515
+  },
+  {
+    "name": "Time to Fitness",
+    "kind": "leisure=fitness_centre",
+    "metres": 522,
+    "east": 56,
+    "north": -519
+  },
+  {
+    "name": "Pink Booth",
+    "kind": "amenity=police",
+    "metres": 526,
+    "east": 232,
+    "north": 472
+  },
+  {
+    "name": "India's First Carbon Garden",
+    "kind": "leisure=garden",
+    "metres": 526,
+    "east": 523,
+    "north": 56
+  },
+  {
+    "name": "Newar Chinese Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 529,
+    "east": 48,
+    "north": 527
+  },
+  {
+    "name": "Break Time Cafe",
+    "kind": "amenity=fast_food",
+    "metres": 533,
+    "east": 51,
+    "north": 531
+  },
+  {
+    "name": "Science Dhaba",
+    "kind": "amenity=fast_food",
+    "metres": 535,
+    "east": 529,
+    "north": -83
+  },
+  {
+    "name": "Five Elements Hotel",
+    "kind": "tourism=hotel",
+    "metres": 536,
+    "east": -21,
+    "north": -536
+  },
+  {
+    "name": "Master Food Restaurant",
+    "kind": "amenity=fast_food",
+    "metres": 536,
+    "east": 38,
+    "north": 535
+  },
+  {
+    "name": "Al-Zaika Murdabai Chicken Biryani",
+    "kind": "amenity=fast_food",
+    "metres": 536,
+    "east": 41,
+    "north": 534
+  },
+  {
+    "name": "Central Science Library",
+    "kind": "amenity=library",
+    "metres": 536,
+    "east": 512,
+    "north": 158
+  },
+  {
+    "name": "Delhi Computer",
+    "kind": "amenity=internet_cafe",
+    "metres": 537,
+    "east": 36,
+    "north": 536
+  },
+  {
+    "name": "The Non-Veg Adda",
+    "kind": "amenity=fast_food",
+    "metres": 537,
+    "east": 37,
+    "north": 536
+  },
+  {
+    "name": "Khushbu Vaishav Dhaba",
+    "kind": "amenity=fast_food",
+    "metres": 539,
+    "east": 32,
+    "north": 538
+  },
+  {
+    "name": "Department of Geology Centre for Advanced Studies",
+    "kind": "amenity=university",
+    "metres": 540,
+    "east": 487,
+    "north": 234
+  },
+  {
+    "name": "North Avenue Hotel",
+    "kind": "tourism=hotel",
+    "metres": 542,
+    "east": -20,
+    "north": -542
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "osm": "node/6404118986",
+  "name": "Amrit Book Company",
+  "country": "IN",
+  "kind": "shop=books",
+  "phone": "+91 11 2331 7331",
+  "street": "N-21 Outer Circle",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "postcode": "110001",
+  "lat": 28.6303818,
+  "lon": 77.2209003,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": null
+}

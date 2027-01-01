@@ -1,0 +1,47 @@
+{
+  "moon-from-shuttle": {
+    "title": "Full moon partially obscured by atmosphere",
+    "creator": "NASA",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Full_moon_partially_obscured_by_atmosphere.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "berzelius": {
+    "title": "Portret van Jöns Jacob Berzelius, RP-P-1910-250",
+    "creator": "Rijksmuseum",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Portret_van_J%C3%B6ns_Jacob_Berzelius,_RP-P-1910-250.jpg",
+    "width": 1600,
+    "height": 2270
+  },
+  "grey-selenium": {
+    "title": "Selenium 3D balls B",
+    "creator": "Ben Mills",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Selenium-3D-balls-B.png",
+    "width": 960,
+    "height": 1030
+  },
+  "moon-face": {
+    "title": "Moon front-view (Clementine dataset)",
+    "creator": "NASA/Goddard Space Flight Center Scientific Visualization Studio",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Moon_front-view_(Clementine_dataset).png",
+    "width": 1600,
+    "height": 900
+  },
+  "feeder-tray": {
+    "title": "Sharp MX-M700N feeder tray",
+    "creator": "BrokenSphere",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Sharp_MX-M700N_feeder_tray.JPG",
+    "width": 1600,
+    "height": 1200
+  }
+}

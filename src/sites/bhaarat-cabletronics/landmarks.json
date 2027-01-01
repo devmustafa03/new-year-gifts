@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Nehru Enclave Clothes Market",
+    "kind": "tourism=attraction",
+    "metres": 14,
+    "east": 8,
+    "north": 12
+  },
+  {
+    "name": "New Vishal Corner",
+    "kind": "amenity=fast_food",
+    "metres": 20,
+    "east": 19,
+    "north": 6
+  },
+  {
+    "name": "SVC Co-operative Bank",
+    "kind": "amenity=bank",
+    "metres": 32,
+    "east": 2,
+    "north": 32
+  },
+  {
+    "name": "Sona",
+    "kind": "amenity=fast_food",
+    "metres": 41,
+    "east": -38,
+    "north": 16
+  },
+  {
+    "name": "Snack Junction",
+    "kind": "amenity=fast_food",
+    "metres": 49,
+    "east": 26,
+    "north": 42
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 50,
+    "east": -22,
+    "north": 45
+  },
+  {
+    "name": "Meena Juice Bar",
+    "kind": "amenity=fast_food",
+    "metres": 58,
+    "east": 36,
+    "north": 46
+  },
+  {
+    "name": "Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 74,
+    "east": -73,
+    "north": -9
+  },
+  {
+    "name": "Pind Balluchi",
+    "kind": "amenity=restaurant",
+    "metres": 75,
+    "east": -36,
+    "north": 66
+  },
+  {
+    "name": "Only Bar",
+    "kind": "amenity=restaurant",
+    "metres": 85,
+    "east": -84,
+    "north": -13
+  },
+  {
+    "name": "Western Union",
+    "kind": "amenity=money_transfer",
+    "metres": 94,
+    "east": -54,
+    "north": -77
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 107,
+    "east": -87,
+    "north": -63
+  },
+  {
+    "name": "Central Bank of India",
+    "kind": "amenity=bank",
+    "metres": 108,
+    "east": 85,
+    "north": 67
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 112,
+    "east": -77,
+    "north": -82
+  },
+  {
+    "name": "Cafe Einstein",
+    "kind": "amenity=cafe",
+    "metres": 118,
+    "east": -113,
+    "north": -34
+  },
+  {
+    "name": "Bank of India",
+    "kind": "amenity=bank",
+    "metres": 119,
+    "east": -12,
+    "north": -118
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 121,
+    "east": -29,
+    "north": -117
+  },
+  {
+    "name": "Haldiram's",
+    "kind": "amenity=fast_food",
+    "metres": 127,
+    "east": -40,
+    "north": -121
+  },
+  {
+    "name": "DHL",
+    "kind": "amenity=post_office",
+    "metres": 139,
+    "east": -98,
+    "north": 99
+  },
+  {
+    "name": "Punjabi Khana",
+    "kind": "amenity=restaurant",
+    "metres": 140,
+    "east": -101,
+    "north": 97
+  },
+  {
+    "name": "Masala Bite",
+    "kind": "amenity=restaurant",
+    "metres": 146,
+    "east": -114,
+    "north": 92
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 155,
+    "east": 149,
+    "north": -43
+  },
+  {
+    "name": "Sona Dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 164,
+    "east": 136,
+    "north": 92
+  },
+  {
+    "name": "Bandhan Bank",
+    "kind": "amenity=bank",
+    "metres": 166,
+    "east": 131,
+    "north": 102
+  },
+  {
+    "name": "Money Changer",
+    "kind": "amenity=bureau_de_change",
+    "metres": 166,
+    "east": -134,
+    "north": 98
+  },
+  {
+    "name": "Rajshree South Indian Corner",
+    "kind": "amenity=restaurant",
+    "metres": 180,
+    "east": -109,
+    "north": 143
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "kind": "amenity=bank",
+    "metres": 184,
+    "east": -116,
+    "north": 143
+  },
+  {
+    "name": "Nehru Place Flyover",
+    "kind": "bridge=yes",
+    "metres": 190,
+    "east": -34,
+    "north": -187
+  },
+  {
+    "name": "Pizza Hut",
+    "kind": "amenity=restaurant",
+    "metres": 193,
+    "east": -93,
+    "north": 169
+  },
+  {
+    "name": "INOX Nehru Place Cinema",
+    "kind": "amenity=cinema",
+    "metres": 195,
+    "east": -66,
+    "north": 184
+  },
+  {
+    "name": "Sukiya Tokyo Bowls",
+    "kind": "amenity=restaurant",
+    "metres": 202,
+    "east": -92,
+    "north": 180
+  },
+  {
+    "name": "Massey's",
+    "kind": "amenity=restaurant",
+    "metres": 206,
+    "east": -67,
+    "north": 195
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 207,
+    "east": -110,
+    "north": -175
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 212,
+    "east": -79,
+    "north": 197
+  },
+  {
+    "name": "Satyam Cineplex",
+    "kind": "amenity=cinema",
+    "metres": 216,
+    "east": -96,
+    "north": 193
+  },
+  {
+    "name": "Royal China",
+    "kind": "amenity=restaurant",
+    "metres": 216,
+    "east": -14,
+    "north": 216
+  },
+  {
+    "name": "Clark Inn",
+    "kind": "tourism=hotel",
+    "metres": 216,
+    "east": 98,
+    "north": -192
+  },
+  {
+    "name": "Clark’s Inn",
+    "kind": "tourism=hotel",
+    "metres": 217,
+    "east": 98,
+    "north": -194
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 219,
+    "east": -82,
+    "north": 203
+  },
+  {
+    "name": "Federal Bank",
+    "kind": "amenity=bank",
+    "metres": 219,
+    "east": 216,
+    "north": -35
+  },
+  {
+    "name": "All Women police assistance booth",
+    "kind": "amenity=police",
+    "metres": 222,
+    "east": -117,
+    "north": 189
+  },
+  {
+    "name": "Barclays",
+    "kind": "amenity=bank",
+    "metres": 225,
+    "east": 4,
+    "north": 225
+  },
+  {
+    "name": "Nehru Enclave",
+    "kind": "railway=subway_entrance",
+    "metres": 225,
+    "east": 15,
+    "north": -225
+  },
+  {
+    "name": "Sandoz",
+    "kind": "amenity=restaurant",
+    "metres": 226,
+    "east": -155,
+    "north": 165
+  },
+  {
+    "name": "Blue Parrott Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 229,
+    "east": 182,
+    "north": -139
+  },
+  {
+    "name": "IDFC First Bank",
+    "kind": "amenity=bank",
+    "metres": 230,
+    "east": 228,
+    "north": -31
+  },
+  {
+    "name": "The Orion Plaza",
+    "kind": "tourism=hotel",
+    "metres": 231,
+    "east": 182,
+    "north": -143
+  },
+  {
+    "name": "Bank of Bahrain and Kuwait B.S.C.",
+    "kind": "amenity=bank",
+    "metres": 231,
+    "east": -25,
+    "north": 230
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 242,
+    "east": 7,
+    "north": 242
+  },
+  {
+    "name": "The Oakland Plaza",
+    "kind": "tourism=hotel",
+    "metres": 256,
+    "east": 210,
+    "north": -147
+  },
+  {
+    "name": "Hotel South View",
+    "kind": "tourism=hotel",
+    "metres": 273,
+    "east": -246,
+    "north": -119
+  },
+  {
+    "name": "Fortis C-DOC Hospital",
+    "kind": "amenity=hospital",
+    "metres": 277,
+    "east": -239,
+    "north": -140
+  },
+  {
+    "name": "Laziz Kathi Roll",
+    "kind": "amenity=fast_food",
+    "metres": 282,
+    "east": -51,
+    "north": 277
+  },
+  {
+    "name": "Bharat Taxi Assistance Center",
+    "kind": "amenity=taxi",
+    "metres": 282,
+    "east": -36,
+    "north": 280
+  },
+  {
+    "name": "Mother's Pride",
+    "kind": "amenity=kindergarten",
+    "metres": 283,
+    "east": -278,
+    "north": -53
+  },
+  {
+    "name": "Minimal Access Smart Surgery Hospital",
+    "kind": "amenity=hospital",
+    "metres": 284,
+    "east": -232,
+    "north": -163
+  },
+  {
+    "name": "Shervani",
+    "kind": "tourism=hotel",
+    "metres": 287,
+    "east": -222,
+    "north": -182
+  },
+  {
+    "name": "Triton Hospital",
+    "kind": "amenity=hospital",
+    "metres": 293,
+    "east": 273,
+    "north": -107
+  },
+  {
+    "name": "Nehru Place Metro Station Gate Number 2",
+    "kind": "railway=subway_entrance",
+    "metres": 340,
+    "east": -17,
+    "north": 340
+  },
+  {
+    "name": "Chaayos",
+    "kind": "amenity=cafe",
+    "metres": 343,
+    "east": -5,
+    "north": 343
+  },
+  {
+    "name": "Nehru Place Metro Station Lift Number 3",
+    "kind": "railway=subway_entrance",
+    "metres": 343,
+    "east": -46,
+    "north": 340
+  },
+  {
+    "name": "Starbucks",
+    "kind": "amenity=cafe",
+    "metres": 344,
+    "east": 18,
+    "north": 344
+  },
+  {
+    "name": "INOX Insignia Epicuria Cinema",
+    "kind": "amenity=cinema",
+    "metres": 344,
+    "east": -36,
+    "north": 342
+  },
+  {
+    "name": "Nehru Place Metro Station Gate Number 3",
+    "kind": "railway=subway_entrance",
+    "metres": 344,
+    "east": -49,
+    "north": 340
+  },
+  {
+    "name": "Eros Hotel",
+    "kind": "tourism=hotel",
+    "metres": 345,
+    "east": -269,
+    "north": 216
+  },
+  {
+    "name": "Nando's",
+    "kind": "amenity=restaurant",
+    "metres": 350,
+    "east": -26,
+    "north": 349
+  },
+  {
+    "name": "Lord of the Drinks Forum",
+    "kind": "amenity=bar",
+    "metres": 350,
+    "east": 4,
+    "north": 350
+  },
+  {
+    "name": "Burger King",
+    "kind": "amenity=fast_food",
+    "metres": 350,
+    "east": -52,
+    "north": 346
+  },
+  {
+    "name": "Nehru Place",
+    "kind": "railway=stop",
+    "metres": 351,
+    "east": -19,
+    "north": 350
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 351,
+    "east": -43,
+    "north": 348
+  },
+  {
+    "name": "Karim's",
+    "kind": "amenity=fast_food",
+    "metres": 351,
+    "east": -52,
+    "north": 347
+  },
+  {
+    "name": "Keventers",
+    "kind": "amenity=fast_food",
+    "metres": 353,
+    "east": -52,
+    "north": 349
+  },
+  {
+    "name": "Dunkin'",
+    "kind": "amenity=fast_food",
+    "metres": 354,
+    "east": -13,
+    "north": 354
+  },
+  {
+    "name": "The Irish House",
+    "kind": "amenity=bar",
+    "metres": 355,
+    "east": -43,
+    "north": 352
+  },
+  {
+    "name": "Chicago Pizza",
+    "kind": "amenity=fast_food",
+    "metres": 355,
+    "east": -22,
+    "north": 354
+  },
+  {
+    "name": "Popeyes",
+    "kind": "amenity=fast_food",
+    "metres": 357,
+    "east": -29,
+    "north": 356
+  },
+  {
+    "name": "Yuzu",
+    "kind": "amenity=restaurant",
+    "metres": 358,
+    "east": 3,
+    "north": 358
+  },
+  {
+    "name": "Dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 359,
+    "east": -25,
+    "north": 358
+  },
+  {
+    "name": "United Coffee House",
+    "kind": "amenity=cafe",
+    "metres": 360,
+    "east": -38,
+    "north": 358
+  },
+  {
+    "name": "Wow! Momo",
+    "kind": "amenity=fast_food",
+    "metres": 360,
+    "east": -56,
+    "north": 356
+  },
+  {
+    "name": "Nehru Place Social",
+    "kind": "amenity=restaurant",
+    "metres": 361,
+    "east": -47,
+    "north": 358
+  },
+  {
+    "name": "Sagar Ratna",
+    "kind": "amenity=fast_food",
+    "metres": 363,
+    "east": -56,
+    "north": 359
+  },
+  {
+    "name": "Burger Singh",
+    "kind": "amenity=fast_food",
+    "metres": 366,
+    "east": -56,
+    "north": 362
+  },
+  {
+    "name": "Bikanervala",
+    "kind": "amenity=fast_food",
+    "metres": 369,
+    "east": -39,
+    "north": 367
+  },
+  {
+    "name": "Khan Chacha",
+    "kind": "amenity=fast_food",
+    "metres": 370,
+    "east": -45,
+    "north": 367
+  },
+  {
+    "name": "Hong's Kitchen",
+    "kind": "amenity=fast_food",
+    "metres": 370,
+    "east": -50,
+    "north": 367
+  },
+  {
+    "name": "Nehru Place Metro Station Gate Number 1",
+    "kind": "railway=subway_entrance",
+    "metres": 371,
+    "east": -18,
+    "north": 371
+  },
+  {
+    "name": "Nehru Place (bus_station)",
+    "kind": "amenity=bus_station",
+    "metres": 373,
+    "east": 371,
+    "north": 35
+  },
+  {
+    "name": "The Chatter House",
+    "kind": "amenity=pub",
+    "metres": 375,
+    "east": 1,
+    "north": 375
+  },
+  {
+    "name": "Nehru Place Police Station",
+    "kind": "amenity=police",
+    "metres": 375,
+    "east": 337,
+    "north": 164
+  }
+]

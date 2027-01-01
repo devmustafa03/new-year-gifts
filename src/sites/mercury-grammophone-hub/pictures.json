@@ -1,0 +1,38 @@
+{
+  "shop-front": {
+    "title": "Mercury Gramophone Hub",
+    "creator": "TheMarkMan",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mercury_Gramophone_Hub.jpg",
+    "width": 1600,
+    "height": 2133
+  },
+  "lac-insect": {
+    "title": "02-Indian-Insect-Life - Harold Maxwell-Lefroy - Kerria-Lacca",
+    "creator": "Harold Maxwell-Lefroy; artist F.M. Howlett",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:02-Indian-Insect-Life_-_Harold_Maxwell-Lefroy_-_Kerria-Lacca.jpg",
+    "width": 1280,
+    "height": 2146
+  },
+  "khan-market": {
+    "title": "New Delhi India ~Khan Market",
+    "creator": "VasenkaPhotography",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:New_Delhi_India_~Khan_Market.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "needle": {
+    "title": "Schellackplatte",
+    "creator": "Djeli34",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schellackplatte.png",
+    "width": 1600,
+    "height": 1063
+  }
+}

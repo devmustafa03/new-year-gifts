@@ -1,0 +1,38 @@
+{
+  "cable-tank": {
+    "title": "Cable tank aboard the cable ship Anglia (US Census Bulletin 102, 1909)",
+    "creator": "Unknown photographer",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Cable_tank_aboard_the_cable_ship_Anglia_(US_Census_Bulletin_102,_1909).png",
+    "width": 1600,
+    "height": 1204
+  },
+  "gutta-plant": {
+    "title": "Palaquium gutta leaves and flowers",
+    "creator": "Odoardo Beccari",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Palaquium_gutta_leaves_and_flowers.jpg",
+    "width": 1600,
+    "height": 2627
+  },
+  "nehru-place": {
+    "title": "Nehru Place, New Delhi, Delhi 110019, India - panoramio",
+    "creator": "Ali Rizvi",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nehru_Place,_New_Delhi,_Delhi_110019,_India_-_panoramio.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "nehru-place-2": {
+    "title": "Nehru Place, New Delhi, Delhi 110019, India - panoramio (2)",
+    "creator": "Ali Rizvi",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nehru_Place,_New_Delhi,_Delhi_110019,_India_-_panoramio_(2).jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

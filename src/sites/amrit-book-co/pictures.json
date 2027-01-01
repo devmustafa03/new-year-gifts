@@ -1,0 +1,38 @@
+{
+  "novels": {
+    "title": "Vincent van Gogh - Piles of French novels - Google Art Project",
+    "creator": "Vincent van Gogh",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Piles_of_French_novels_-_Google_Art_Project.jpg",
+    "width": 1600,
+    "height": 1172
+  },
+  "old-books": {
+    "title": "Stilleven met boeken Rijksmuseum SK-A-2565",
+    "creator": "Jan Davidsz. de Heem",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Stilleven_met_boeken_Rijksmuseum_SK-A-2565.jpeg",
+    "width": 1600,
+    "height": 1032
+  },
+  "librarian": {
+    "title": "Arcimboldo Librarian Stokholm",
+    "creator": "Giuseppe Arcimboldo",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Arcimboldo_Librarian_Stokholm.jpg",
+    "width": 960,
+    "height": 1307
+  },
+  "ambedkar": {
+    "title": "B.R. Ambedkar in 1950",
+    "creator": "Unknown author",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:B.R._Ambedkar_in_1950.jpg",
+    "width": 960,
+    "height": 640
+  }
+}

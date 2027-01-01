@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Gwyer Hall Canteen",
+    "kind": "amenity=fast_food",
+    "metres": 27,
+    "east": -1,
+    "north": -27
+  },
+  {
+    "name": "Vijayendra Kasturi Ranga Varadaraja Rao Hostel",
+    "kind": "tourism=hostel",
+    "metres": 73,
+    "east": 52,
+    "north": -51
+  },
+  {
+    "name": "International Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 102,
+    "east": -47,
+    "north": 90
+  },
+  {
+    "name": "Gwyer Hall",
+    "kind": "tourism=hostel",
+    "metres": 118,
+    "east": 6,
+    "north": -118
+  },
+  {
+    "name": "Annam South Indian Canteen (P. G. Men's Hostel)",
+    "kind": "amenity=fast_food",
+    "metres": 138,
+    "east": -60,
+    "north": -124
+  },
+  {
+    "name": "Daulat Singh Kothari Hostel",
+    "kind": "tourism=hostel",
+    "metres": 147,
+    "east": 109,
+    "north": -98
+  },
+  {
+    "name": "Post Graduate Men's Hostel",
+    "kind": "tourism=hostel",
+    "metres": 160,
+    "east": -32,
+    "north": -157
+  },
+  {
+    "name": "Sri Shankar Lal Concert Hall",
+    "kind": "amenity=theatre",
+    "metres": 179,
+    "east": 87,
+    "north": 156
+  },
+  {
+    "name": "Cavalry Line",
+    "kind": "place=neighbourhood",
+    "metres": 193,
+    "east": -51,
+    "north": 186
+  },
+  {
+    "name": "Faculty of Music and Fine Arts",
+    "kind": "amenity=college",
+    "metres": 194,
+    "east": 143,
+    "north": 131
+  },
+  {
+    "name": "University Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 200,
+    "east": -65,
+    "north": -189
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 214,
+    "east": -147,
+    "north": -155
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 214,
+    "east": -149,
+    "north": -154
+  },
+  {
+    "name": "Jubilee Hall",
+    "kind": "tourism=hostel",
+    "metres": 225,
+    "east": 211,
+    "north": 77
+  },
+  {
+    "name": "India Post",
+    "kind": "amenity=post_office",
+    "metres": 240,
+    "east": -158,
+    "north": -180
+  },
+  {
+    "name": "Delhi School of Social Work",
+    "kind": "amenity=college",
+    "metres": 243,
+    "east": 29,
+    "north": 241
+  },
+  {
+    "name": "University Stadium",
+    "kind": "leisure=sports_centre",
+    "metres": 247,
+    "east": -245,
+    "north": -32
+  },
+  {
+    "name": "Cluster Innovation Centre",
+    "kind": "amenity=research_institute",
+    "metres": 249,
+    "east": -247,
+    "north": -28
+  },
+  {
+    "name": "Delhi University Sports Council",
+    "kind": "amenity=university",
+    "metres": 249,
+    "east": -248,
+    "north": -18
+  },
+  {
+    "name": "Delhi School of Journalism",
+    "kind": "amenity=college",
+    "metres": 251,
+    "east": -248,
+    "north": -41
+  },
+  {
+    "name": "Shankar ke Mashoor Chhole Kulche",
+    "kind": "amenity=fast_food",
+    "metres": 253,
+    "east": -227,
+    "north": 111
+  },
+  {
+    "name": "Jubilee Hall Canteen",
+    "kind": "amenity=fast_food",
+    "metres": 254,
+    "east": 252,
+    "north": 35
+  },
+  {
+    "name": "Institute of Genomics and Integrative Biology North Campus",
+    "kind": "amenity=research_institute",
+    "metres": 255,
+    "east": 162,
+    "north": 197
+  },
+  {
+    "name": "Bhim Rao Ambedkar Auditorium",
+    "kind": "amenity=conference_centre",
+    "metres": 261,
+    "east": 38,
+    "north": 258
+  },
+  {
+    "name": "The King Royal Cafe",
+    "kind": "amenity=cafe",
+    "metres": 285,
+    "east": 97,
+    "north": 268
+  },
+  {
+    "name": "University Sports Complex",
+    "kind": "leisure=sports_centre",
+    "metres": 287,
+    "east": -287,
+    "north": -8
+  },
+  {
+    "name": "Centennial Arboretum",
+    "kind": "leisure=garden",
+    "metres": 323,
+    "east": -304,
+    "north": -109
+  },
+  {
+    "name": "Jawahar Gulab Vatika",
+    "kind": "leisure=garden",
+    "metres": 340,
+    "east": -292,
+    "north": -175
+  },
+  {
+    "name": "Multipurpose Hall",
+    "kind": "leisure=sports_centre",
+    "metres": 346,
+    "east": -338,
+    "north": 73
+  },
+  {
+    "name": "Gola Sizzlers",
+    "kind": "amenity=restaurant",
+    "metres": 369,
+    "east": 11,
+    "north": 369
+  },
+  {
+    "name": "SK-27 Gym",
+    "kind": "leisure=sports_hall",
+    "metres": 376,
+    "east": -1,
+    "north": 376
+  },
+  {
+    "name": "Starbucks",
+    "kind": "amenity=cafe",
+    "metres": 378,
+    "east": -9,
+    "north": 378
+  },
+  {
+    "name": "Cling",
+    "kind": "amenity=restaurant",
+    "metres": 379,
+    "east": 1,
+    "north": 379
+  },
+  {
+    "name": "Departmental Canteen",
+    "kind": "amenity=fast_food",
+    "metres": 393,
+    "east": -225,
+    "north": -322
+  },
+  {
+    "name": "School of Open Learning",
+    "kind": "amenity=university",
+    "metres": 396,
+    "east": -329,
+    "north": 221
+  },
+  {
+    "name": "North Campus",
+    "kind": "place=suburb",
+    "metres": 397,
+    "east": -311,
+    "north": -246
+  },
+  {
+    "name": "Flagstaff Tower",
+    "kind": "historic=building",
+    "metres": 400,
+    "east": 147,
+    "north": -372
+  },
+  {
+    "name": "Eleven Course",
+    "kind": "amenity=restaurant",
+    "metres": 409,
+    "east": -54,
+    "north": 405
+  },
+  {
+    "name": "Vishwavidyalaya Metro Gate No. 3",
+    "kind": "railway=subway_entrance",
+    "metres": 413,
+    "east": -173,
+    "north": 375
+  },
+  {
+    "name": "School of Open Learning Canteen",
+    "kind": "amenity=restaurant",
+    "metres": 414,
+    "east": -369,
+    "north": 187
+  },
+  {
+    "name": "Cuisaro",
+    "kind": "amenity=restaurant",
+    "metres": 414,
+    "east": -52,
+    "north": 411
+  },
+  {
+    "name": "Meghdoot Hostel",
+    "kind": "tourism=hostel",
+    "metres": 416,
+    "east": -400,
+    "north": 115
+  },
+  {
+    "name": "Globiq",
+    "kind": "amenity=fast_food",
+    "metres": 420,
+    "east": -176,
+    "north": 381
+  },
+  {
+    "name": "Nigam Pratibha Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 431,
+    "east": 283,
+    "north": 325
+  },
+  {
+    "name": "Convention Hall",
+    "kind": "amenity=conference_centre",
+    "metres": 433,
+    "east": -328,
+    "north": -283
+  },
+  {
+    "name": "Vishwa Vidyalaya",
+    "kind": "railway=stop",
+    "metres": 457,
+    "east": -188,
+    "north": 417
+  },
+  {
+    "name": "Namah 25° north Xpress",
+    "kind": "amenity=cafe",
+    "metres": 462,
+    "east": -244,
+    "north": 392
+  },
+  {
+    "name": "Vishwavidyalaya Metro Gate No. 4",
+    "kind": "railway=subway_entrance",
+    "metres": 463,
+    "east": -231,
+    "north": 401
+  },
+  {
+    "name": "Vishwavidyalaya Metro Gate No. 2",
+    "kind": "railway=subway_entrance",
+    "metres": 463,
+    "east": -146,
+    "north": 439
+  },
+  {
+    "name": "Hindi Academy, Delhi",
+    "kind": "amenity=college",
+    "metres": 466,
+    "east": -403,
+    "north": 233
+  },
+  {
+    "name": "Vice Chancellor's Lawn",
+    "kind": "leisure=park",
+    "metres": 468,
+    "east": -429,
+    "north": -187
+  },
+  {
+    "name": "University Hostel for Women",
+    "kind": "tourism=hostel",
+    "metres": 471,
+    "east": -446,
+    "north": 150
+  },
+  {
+    "name": "Gandhi Bhawan",
+    "kind": "amenity=community_centre",
+    "metres": 473,
+    "east": -405,
+    "north": 244
+  },
+  {
+    "name": "KofiKafi",
+    "kind": "amenity=cafe",
+    "metres": 474,
+    "east": -247,
+    "north": 405
+  },
+  {
+    "name": "Chain Chulha",
+    "kind": "amenity=cafe",
+    "metres": 476,
+    "east": -249,
+    "north": 406
+  },
+  {
+    "name": "Shiv Dayal Bhelpuri Evam Sevpuri",
+    "kind": "amenity=fast_food",
+    "metres": 478,
+    "east": -246,
+    "north": 410
+  },
+  {
+    "name": "Burger Bros",
+    "kind": "amenity=fast_food",
+    "metres": 479,
+    "east": -252,
+    "north": 407
+  },
+  {
+    "name": "Nagori Snackers Hub",
+    "kind": "amenity=fast_food",
+    "metres": 481,
+    "east": -254,
+    "north": 408
+  },
+  {
+    "name": "Sharma Pizza Point",
+    "kind": "amenity=fast_food",
+    "metres": 481,
+    "east": -182,
+    "north": 445
+  },
+  {
+    "name": "Next Door Cafe",
+    "kind": "amenity=cafe",
+    "metres": 483,
+    "east": -257,
+    "north": 409
+  },
+  {
+    "name": "HPMC",
+    "kind": "amenity=fast_food",
+    "metres": 485,
+    "east": -216,
+    "north": 434
+  },
+  {
+    "name": "Faculty of Technology",
+    "kind": "amenity=university",
+    "metres": 487,
+    "east": -244,
+    "north": -421
+  },
+  {
+    "name": "Nainital Momos",
+    "kind": "amenity=fast_food",
+    "metres": 487,
+    "east": -262,
+    "north": 411
+  },
+  {
+    "name": "Gautam Buddha",
+    "kind": "tourism=artwork",
+    "metres": 490,
+    "east": -441,
+    "north": -213
+  },
+  {
+    "name": "The Bombay Rajwadi Chai",
+    "kind": "amenity=cafe",
+    "metres": 490,
+    "east": -266,
+    "north": 412
+  },
+  {
+    "name": "Bhel Nimbu Masale Ki",
+    "kind": "amenity=fast_food",
+    "metres": 490,
+    "east": -258,
+    "north": 416
+  },
+  {
+    "name": "Rahul Egg Centre",
+    "kind": "amenity=fast_food",
+    "metres": 494,
+    "east": -264,
+    "north": 418
+  },
+  {
+    "name": "Bole to Vadapav",
+    "kind": "amenity=fast_food",
+    "metres": 498,
+    "east": -274,
+    "north": 416
+  },
+  {
+    "name": "Faculty of Law",
+    "kind": "amenity=university",
+    "metres": 499,
+    "east": -249,
+    "north": -433
+  },
+  {
+    "name": "Nagori Tea",
+    "kind": "amenity=cafe",
+    "metres": 501,
+    "east": -277,
+    "north": 417
+  },
+  {
+    "name": "Usha Ganguli Shishu Vihar",
+    "kind": "amenity=school",
+    "metres": 501,
+    "east": -493,
+    "north": 90
+  },
+  {
+    "name": "Dilli Da Adda",
+    "kind": "amenity=fast_food",
+    "metres": 501,
+    "east": -250,
+    "north": -434
+  },
+  {
+    "name": "Durgabai Deshmukh Balwadi",
+    "kind": "amenity=school",
+    "metres": 503,
+    "east": -497,
+    "north": 79
+  },
+  {
+    "name": "Tingle Taste",
+    "kind": "amenity=fast_food",
+    "metres": 504,
+    "east": -281,
+    "north": 418
+  },
+  {
+    "name": "Aunti Ji Chai Wali",
+    "kind": "amenity=cafe",
+    "metres": 507,
+    "east": -285,
+    "north": 419
+  },
+  {
+    "name": "Vishwavidyalaya Metro Gate No. 1",
+    "kind": "railway=subway_entrance",
+    "metres": 508,
+    "east": -206,
+    "north": 464
+  },
+  {
+    "name": "Mumbai ka Kala Khatta",
+    "kind": "amenity=fast_food",
+    "metres": 508,
+    "east": -281,
+    "north": 423
+  },
+  {
+    "name": "Darjeeling Momos",
+    "kind": "amenity=fast_food",
+    "metres": 515,
+    "east": -290,
+    "north": 426
+  },
+  {
+    "name": "Deepak Chaat Bhandar",
+    "kind": "amenity=fast_food",
+    "metres": 520,
+    "east": -294,
+    "north": 429
+  },
+  {
+    "name": "Chhole Kulche",
+    "kind": "amenity=fast_food",
+    "metres": 520,
+    "east": -287,
+    "north": 434
+  },
+  {
+    "name": "Vishwavidyalaya ki Mashoor Veg Biriyani",
+    "kind": "amenity=fast_food",
+    "metres": 520,
+    "east": -291,
+    "north": 431
+  },
+  {
+    "name": "Government Sarvodaya Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 521,
+    "east": -72,
+    "north": 516
+  },
+  {
+    "name": "Chemistry Lab New Building M.C. Room",
+    "kind": "man_made=street_cabinet",
+    "metres": 531,
+    "east": -281,
+    "north": -451
+  },
+  {
+    "name": "Desi Culture",
+    "kind": "amenity=fast_food",
+    "metres": 537,
+    "east": -530,
+    "north": 86
+  },
+  {
+    "name": "Civil Lines Police Station",
+    "kind": "amenity=police",
+    "metres": 538,
+    "east": 476,
+    "north": -250
+  },
+  {
+    "name": "Assistant Commisioner of Police",
+    "kind": "amenity=police",
+    "metres": 553,
+    "east": 497,
+    "north": -243
+  },
+  {
+    "name": "Department of Anthropology Indu Prakash Singh Wing",
+    "kind": "amenity=university",
+    "metres": 553,
+    "east": -525,
+    "north": -174
+  },
+  {
+    "name": "Department of Zoology",
+    "kind": "amenity=university",
+    "metres": 558,
+    "east": -545,
+    "north": -122
+  },
+  {
+    "name": "Department of Anthropology",
+    "kind": "amenity=university",
+    "metres": 558,
+    "east": -476,
+    "north": -291
+  },
+  {
+    "name": "Metro Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 560,
+    "east": -370,
+    "north": 420
+  }
+]

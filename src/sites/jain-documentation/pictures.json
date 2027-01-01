@@ -1,0 +1,47 @@
+{
+  "leaf-bundles": {
+    "title": "Palm leaf manuscripts which were used by Ezhuthachan(Kadupattan)",
+    "creator": "AjayPayattuparambil",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palm_leaf_manuscripts_which_were_used_by_Ezhuthachan(Kadupattan).jpg",
+    "width": 1600,
+    "height": 1555
+  },
+  "jain-leaf": {
+    "title": "India, 15th-16th century - Leaf from a Jaina Manuscript - 1933.501 - Cleveland Museum of Art",
+    "creator": "",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:India,_15th-16th_century_-_Leaf_from_a_Jaina_Manuscript_-_1933.501_-_Cleveland_Museum_of_Art.jpg",
+    "width": 1600,
+    "height": 708
+  },
+  "painted-page": {
+    "title": "Śrīpāla-kathā by Ratnaśekhara, edifying poem of the Jain Śvetāmbara tradition. In Prakrit with some Gujarati",
+    "creator": "Unknown artist",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:%C5%9Ar%C4%ABp%C4%81la-kath%C4%81_by_Ratna%C5%9Bekhara,_edifying_poem_of_the_Jain_%C5%9Avet%C4%81mbara_tradition._In_Prakrit_with_some_Gujarati.png",
+    "width": 1280,
+    "height": 616
+  },
+  "jaisalmer": {
+    "title": "Jaisalmer - panoramio (3)",
+    "creator": "Blue cab",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jaisalmer_-_panoramio_(3).jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "temple-inside": {
+    "title": "Jaisalmer Jain Temple 32",
+    "creator": "Antoine Taveneaux",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jaisalmer_Jain_Temple_32.jpg",
+    "width": 1600,
+    "height": 1071
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "osm": "node/11889127511",
+  "name": "Jain Documentation",
+  "country": "IN",
+  "kind": "amenity=internet_cafe",
+  "phone": "+91 98116 49724",
+  "street": "Jain Mandir Road",
+  "city": "Delhi Cantonment",
+  "state": "Delhi",
+  "postcode": "110046",
+  "lat": 28.5940912,
+  "lon": 77.1200689,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": null
+}

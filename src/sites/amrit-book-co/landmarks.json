@@ -1,0 +1,632 @@
+[
+  {
+    "name": "DS Dosa Factory",
+    "kind": "amenity=restaurant",
+    "metres": 10,
+    "east": -9,
+    "north": -4
+  },
+  {
+    "name": "The Junkyard Cafe",
+    "kind": "amenity=cafe",
+    "metres": 17,
+    "east": -17,
+    "north": 0
+  },
+  {
+    "name": "Barbeque Nation",
+    "kind": "amenity=restaurant",
+    "metres": 18,
+    "east": -18,
+    "north": -3
+  },
+  {
+    "name": "Castle's Barbeque",
+    "kind": "amenity=restaurant",
+    "metres": 22,
+    "east": -22,
+    "north": -3
+  },
+  {
+    "name": "Taste of China",
+    "kind": "amenity=restaurant",
+    "metres": 24,
+    "east": -23,
+    "north": -5
+  },
+  {
+    "name": "Blues",
+    "kind": "amenity=restaurant",
+    "metres": 27,
+    "east": -26,
+    "north": -6
+  },
+  {
+    "name": "Beer Cafe",
+    "kind": "amenity=bar",
+    "metres": 41,
+    "east": 15,
+    "north": 38
+  },
+  {
+    "name": "Starbucks",
+    "kind": "amenity=cafe",
+    "metres": 42,
+    "east": -41,
+    "north": -10
+  },
+  {
+    "name": "The Art House Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 42,
+    "east": 37,
+    "north": 20
+  },
+  {
+    "name": "Gupta Foods",
+    "kind": "amenity=restaurant",
+    "metres": 48,
+    "east": -19,
+    "north": 44
+  },
+  {
+    "name": "Mughlai Junction",
+    "kind": "amenity=restaurant",
+    "metres": 54,
+    "east": -35,
+    "north": 41
+  },
+  {
+    "name": "Karigari",
+    "kind": "amenity=restaurant",
+    "metres": 57,
+    "east": -7,
+    "north": -57
+  },
+  {
+    "name": "Local",
+    "kind": "amenity=restaurant",
+    "metres": 58,
+    "east": 16,
+    "north": -56
+  },
+  {
+    "name": "Tirumala",
+    "kind": "amenity=restaurant",
+    "metres": 58,
+    "east": -45,
+    "north": 37
+  },
+  {
+    "name": "Qureshi Kabab",
+    "kind": "amenity=fast_food",
+    "metres": 66,
+    "east": -62,
+    "north": 24
+  },
+  {
+    "name": "Biryani Blues",
+    "kind": "amenity=restaurant",
+    "metres": 69,
+    "east": -31,
+    "north": -62
+  },
+  {
+    "name": "Taco Bell",
+    "kind": "amenity=fast_food",
+    "metres": 69,
+    "east": -67,
+    "north": -17
+  },
+  {
+    "name": "Kill The Bill",
+    "kind": "amenity=bar",
+    "metres": 75,
+    "east": -11,
+    "north": 74
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 75,
+    "east": -52,
+    "north": 54
+  },
+  {
+    "name": "Rajdhani",
+    "kind": "amenity=restaurant",
+    "metres": 76,
+    "east": -41,
+    "north": -64
+  },
+  {
+    "name": "Ardor 2.1",
+    "kind": "amenity=restaurant",
+    "metres": 77,
+    "east": -75,
+    "north": -19
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 79,
+    "east": -79,
+    "north": 1
+  },
+  {
+    "name": "Excuse Me Boss",
+    "kind": "amenity=bar",
+    "metres": 83,
+    "east": 0,
+    "north": 83
+  },
+  {
+    "name": "ctt transportation office",
+    "kind": "tourism=information",
+    "metres": 84,
+    "east": -82,
+    "north": 18
+  },
+  {
+    "name": "Chawla Forex",
+    "kind": "amenity=bureau_de_change",
+    "metres": 91,
+    "east": -89,
+    "north": -20
+  },
+  {
+    "name": "r",
+    "kind": "amenity=fast_food",
+    "metres": 93,
+    "east": 88,
+    "north": 31
+  },
+  {
+    "name": "Punjab & Sind Bank",
+    "kind": "amenity=bank",
+    "metres": 96,
+    "east": -65,
+    "north": -70
+  },
+  {
+    "name": "Holiday Inn Hotels and Resorts",
+    "kind": "tourism=hotel",
+    "metres": 97,
+    "east": 7,
+    "north": 97
+  },
+  {
+    "name": "Cold Love Artisanal Ice Cream",
+    "kind": "amenity=ice_cream",
+    "metres": 102,
+    "east": -98,
+    "north": -30
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 105,
+    "east": -75,
+    "north": -73
+  },
+  {
+    "name": "Nik Baker's",
+    "kind": "amenity=restaurant",
+    "metres": 105,
+    "east": -105,
+    "north": 8
+  },
+  {
+    "name": "My Bar",
+    "kind": "amenity=bar",
+    "metres": 107,
+    "east": -104,
+    "north": 25
+  },
+  {
+    "name": "Chaayos",
+    "kind": "amenity=cafe",
+    "metres": 114,
+    "east": -38,
+    "north": 108
+  },
+  {
+    "name": "Plum",
+    "kind": "amenity=bar",
+    "metres": 115,
+    "east": -113,
+    "north": -21
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 115,
+    "east": 115,
+    "north": -4
+  },
+  {
+    "name": "Tafree",
+    "kind": "amenity=bar",
+    "metres": 118,
+    "east": -31,
+    "north": 114
+  },
+  {
+    "name": "Cafe Sandoz",
+    "kind": "amenity=bar",
+    "metres": 118,
+    "east": -114,
+    "north": -30
+  },
+  {
+    "name": "Blue Tokai Coffee Roasters",
+    "kind": "amenity=cafe",
+    "metres": 119,
+    "east": 95,
+    "north": 72
+  },
+  {
+    "name": "OMG Bar & Kitchen",
+    "kind": "amenity=bar",
+    "metres": 122,
+    "east": -44,
+    "north": 114
+  },
+  {
+    "name": "Union Bank of India",
+    "kind": "amenity=bank",
+    "metres": 124,
+    "east": -36,
+    "north": 119
+  },
+  {
+    "name": "Nando's",
+    "kind": "amenity=restaurant",
+    "metres": 128,
+    "east": -109,
+    "north": 67
+  },
+  {
+    "name": "Bhogal's Chhole Bhature",
+    "kind": "amenity=fast_food",
+    "metres": 128,
+    "east": -48,
+    "north": -119
+  },
+  {
+    "name": "CDS Money Exchange",
+    "kind": "amenity=bureau_de_change",
+    "metres": 130,
+    "east": -123,
+    "north": -42
+  },
+  {
+    "name": "Tamasha",
+    "kind": "amenity=bar",
+    "metres": 133,
+    "east": 108,
+    "north": -78
+  },
+  {
+    "name": "The Host",
+    "kind": "amenity=restaurant",
+    "metres": 146,
+    "east": 4,
+    "north": 146
+  },
+  {
+    "name": "Rajiv Chowk Metro Gate No 5",
+    "kind": "railway=subway_entrance",
+    "metres": 153,
+    "east": -67,
+    "north": 138
+  },
+  {
+    "name": "Grace India Holidays",
+    "kind": "tourism=information",
+    "metres": 160,
+    "east": -40,
+    "north": -155
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 167,
+    "east": 127,
+    "north": -108
+  },
+  {
+    "name": "FRUIT & CHATT CORNER",
+    "kind": "amenity=food_court",
+    "metres": 168,
+    "east": 153,
+    "north": -69
+  },
+  {
+    "name": "Western Union money changer",
+    "kind": "amenity=bureau_de_change",
+    "metres": 173,
+    "east": -113,
+    "north": -131
+  },
+  {
+    "name": "Pind Balluchi",
+    "kind": "amenity=restaurant",
+    "metres": 175,
+    "east": -112,
+    "north": -134
+  },
+  {
+    "name": "The Beer Cafè",
+    "kind": "amenity=bar",
+    "metres": 176,
+    "east": -112,
+    "north": -136
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 178,
+    "east": 177,
+    "north": 17
+  },
+  {
+    "name": "Hard Rock Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 179,
+    "east": -112,
+    "north": -139
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 190,
+    "east": 130,
+    "north": 138
+  },
+  {
+    "name": "Oriental Bank of Commerce",
+    "kind": "amenity=bank",
+    "metres": 191,
+    "east": 115,
+    "north": 152
+  },
+  {
+    "name": "Chili's",
+    "kind": "amenity=restaurant",
+    "metres": 192,
+    "east": 139,
+    "north": 132
+  },
+  {
+    "name": "Chelvies Coffee Company",
+    "kind": "amenity=cafe",
+    "metres": 193,
+    "east": 126,
+    "north": 146
+  },
+  {
+    "name": "Federal Bank",
+    "kind": "amenity=bank",
+    "metres": 195,
+    "east": 87,
+    "north": 175
+  },
+  {
+    "name": "Berco's",
+    "kind": "amenity=restaurant",
+    "metres": 196,
+    "east": 42,
+    "north": 191
+  },
+  {
+    "name": "QBA",
+    "kind": "amenity=restaurant",
+    "metres": 198,
+    "east": 38,
+    "north": 194
+  },
+  {
+    "name": "Gokulam",
+    "kind": "amenity=restaurant",
+    "metres": 198,
+    "east": -112,
+    "north": -163
+  },
+  {
+    "name": "Palika Park",
+    "kind": "leisure=park",
+    "metres": 204,
+    "east": -201,
+    "north": 36
+  },
+  {
+    "name": "Mittal Teas",
+    "kind": "amenity=cafe",
+    "metres": 207,
+    "east": 202,
+    "north": -46
+  },
+  {
+    "name": "Food Croner",
+    "kind": "amenity=food_court",
+    "metres": 209,
+    "east": 208,
+    "north": -24
+  },
+  {
+    "name": "Tourism Office",
+    "kind": "tourism=information",
+    "metres": 210,
+    "east": -113,
+    "north": -177
+  },
+  {
+    "name": "Rajiv Chowk Metro Gate No 6",
+    "kind": "railway=subway_entrance",
+    "metres": 212,
+    "east": -163,
+    "north": 135
+  },
+  {
+    "name": "Connaught Place",
+    "kind": "place=suburb",
+    "metres": 214,
+    "east": -149,
+    "north": 154
+  },
+  {
+    "name": "Zimero",
+    "kind": "amenity=ice_cream",
+    "metres": 223,
+    "east": 155,
+    "north": 161
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 225,
+    "east": -114,
+    "north": -194
+  },
+  {
+    "name": "iHub",
+    "kind": "amenity=library",
+    "metres": 225,
+    "east": 153,
+    "north": -165
+  },
+  {
+    "name": "United Coffee House",
+    "kind": "amenity=restaurant",
+    "metres": 227,
+    "east": 46,
+    "north": 222
+  },
+  {
+    "name": "Mocha",
+    "kind": "amenity=cafe",
+    "metres": 230,
+    "east": 160,
+    "north": 165
+  },
+  {
+    "name": "Prepaid Auto Service",
+    "kind": "amenity=police",
+    "metres": 231,
+    "east": -185,
+    "north": 139
+  },
+  {
+    "name": "Barakhambha Road",
+    "kind": "railway=subway_entrance",
+    "metres": 239,
+    "east": 239,
+    "north": 1
+  },
+  {
+    "name": "TGI Fridays",
+    "kind": "amenity=restaurant",
+    "metres": 239,
+    "east": 161,
+    "north": 177
+  },
+  {
+    "name": "Punjab Grill",
+    "kind": "amenity=restaurant",
+    "metres": 242,
+    "east": -114,
+    "north": -214
+  },
+  {
+    "name": "Janpath Old Mini Market",
+    "kind": "amenity=marketplace",
+    "metres": 246,
+    "east": -196,
+    "north": -148
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 248,
+    "east": 138,
+    "north": 206
+  },
+  {
+    "name": "Chido",
+    "kind": "amenity=bar",
+    "metres": 249,
+    "east": 164,
+    "north": 188
+  },
+  {
+    "name": "Hotel Alka Annexe",
+    "kind": "tourism=hotel",
+    "metres": 252,
+    "east": 165,
+    "north": 191
+  },
+  {
+    "name": "Third Wave Coffee Roasters",
+    "kind": "amenity=cafe",
+    "metres": 256,
+    "east": 61,
+    "north": 249
+  },
+  {
+    "name": "SBI",
+    "kind": "amenity=bank",
+    "metres": 257,
+    "east": -104,
+    "north": -235
+  },
+  {
+    "name": "34, Chowringhee Lane",
+    "kind": "amenity=fast_food",
+    "metres": 267,
+    "east": -209,
+    "north": -166
+  },
+  {
+    "name": "Bakers Pride",
+    "kind": "amenity=fast_food",
+    "metres": 269,
+    "east": -111,
+    "north": 245
+  },
+  {
+    "name": "Parikrama - The Revolving Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 271,
+    "east": 199,
+    "north": -184
+  },
+  {
+    "name": "Hira Sweets",
+    "kind": "amenity=fast_food",
+    "metres": 271,
+    "east": -144,
+    "north": 230
+  },
+  {
+    "name": "DePaul's",
+    "kind": "amenity=cafe",
+    "metres": 274,
+    "east": -218,
+    "north": -166
+  },
+  {
+    "name": "Mother Dairy",
+    "kind": "amenity=fast_food",
+    "metres": 274,
+    "east": -168,
+    "north": 217
+  },
+  {
+    "name": "Hotmess",
+    "kind": "amenity=restaurant",
+    "metres": 276,
+    "east": 138,
+    "north": 239
+  }
+]
