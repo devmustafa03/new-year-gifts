@@ -3,18 +3,25 @@
  *
  *   node scripts/sites/scaffold.ts <shop id> <folder name>
  *
- * Writes src/sites/<folder name>/{business,street-map}.json and place/aerial-*.avif, which are
- * published, and a brief with nearby landmarks and photos to data/private/work/<folder name>/.
+ * Published: src/sites/<folder name>/{business,street-map,landmarks,old-map}.json and the aerial
+ * photos and old map in public/<folder name>/place/. Private: a brief and a sheet of nearby pictures in
+ * data/private/work/<folder name>/.
  */
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import timeZoneAt from "@photostructure/tz-lookup";
 import { parseOpeningHours } from "../../src/lib/opening-hours.ts";
 import type { Shop } from "../shops/shop.ts";
-import { picturesNear } from "../pictures/commons.ts";
-import { saveContactSheet } from "../pictures/contact-sheet.ts";
+import { picturesInCategory, picturesNear } from "../pictures/commons.ts";
+import { listPictures, saveContactSheet } from "../pictures/contact-sheet.ts";
 import { saveAerials } from "../place/aerials.ts";
+import { saveThenAndNow } from "../place/old-map.ts";
 import { fetchStreets } from "../place/street-map.ts";
+import { US_STATES } from "../place/us-states.ts";
+
+const PICTURES_WITHIN_METRES = 6_000;
+const MOST_PICTURES = 48;
+const MOST_LANDMARKS = 90;
 
 const [leadId, slug] = process.argv.slice(2);
 if (!leadId || !slug || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug)) {
@@ -39,38 +46,45 @@ const business = {
   week: parseOpeningHours(shop.openingHours),
 };
 
-const pictures = async () => {
-  const found = await picturesNear(shop, 6_000);
-  await writeFile(join(work, "pictures.json"), json(found));
-  if (found.length > 0) await saveContactSheet(found, join(work, "pictures.jpg"));
-  return found;
+const picturesOfTown = async () => {
+  const region = US_STATES[state] ?? state;
+  const found = await Promise.all([
+    picturesNear(shop, PICTURES_WITHIN_METRES),
+    city && region ? picturesInCategory(`${city}, ${region}`) : [],
+  ]);
+  const pictures = [...new Map(found.flat().map((picture) => [picture.id, picture])).values()];
+  const shown = pictures.slice(0, MOST_PICTURES);
+  if (shown.length > 0) await saveContactSheet(shown, join(work, "pictures.jpg"));
+  return shown;
 };
 
-const [, streets, found] = await Promise.all([
-  country === "US" ? saveAerials(shop, join(site, "place")) : null,
+const place = join("public", slug, "place");
+const [, oldMap, streets, pictures] = await Promise.all([
+  country === "US" ? saveAerials(shop, place) : null,
+  country === "US" ? saveThenAndNow(shop, place) : null,
   fetchStreets(shop),
-  pictures(),
+  picturesOfTown(),
   writeFile(join(site, "business.json"), json(business)),
 ]);
-await writeFile(join(site, "street-map.json"), json(streets.map));
+const landmarks = streets.landmarks.slice(0, MOST_LANDMARKS);
+await Promise.all([
+  writeFile(join(site, "street-map.json"), json(streets.map)),
+  writeFile(join(site, "landmarks.json"), json(landmarks)),
+  writeFile(join(site, "old-map.json"), json(oldMap)),
+]);
 
-const brief = [
-  `# ${name}`,
-  `${shop.kind}. ${[street, city, state, postcode].filter(Boolean).join(", ")}`,
-  `Hours as listed: ${shop.openingHours || "none"}${business.week ? "" : " (not understood, check by hand)"}`,
-  `Listing last edited ${shop.lastEdited}. Social: ${shop.social || "none"}. ${shop.description}`,
-  `Building outline found: ${streets.map.roof ? "yes" : "no"}`,
-  "",
-  "## Landmarks, in metres from the door",
-  ...streets.landmarks
-    .slice(0, 40)
-    .map((place) => `- ${place.metres} ${place.name} (${place.kind})`),
-  "",
-  "## Photos taken nearby",
-  ...found.map(
-    (picture, index) =>
-      `${index + 1}. [${picture.id}] ${picture.title}. ${picture.width}x${picture.height}, ${picture.licence}, ${picture.creator}. ${picture.about.slice(0, 160)}`,
-  ),
-].join("\n");
-await writeFile(join(work, "brief.md"), `${brief}\n`);
-process.stdout.write(`${brief}\n`);
+const brief = `# ${name}
+${shop.kind}. ${[street, city, state, postcode].filter(Boolean).join(", ")}. ${phone}
+Hours as listed: ${shop.openingHours || "none"}${business.week ? "" : " (not understood, check by hand)"}
+Listing last edited ${shop.lastEdited}. Social: ${shop.social || "none"}. ${shop.description}
+Building outline found: ${streets.map.roof ? "yes" : "no"}
+Old map: ${oldMap ? `${oldMap.year}, the ${oldMap.sheet} sheet` : "none"}
+
+## Landmarks, in metres from the door
+${landmarks.map((place) => `${place.metres} ${place.name} (${place.kind.split("=")[1]})`).join(" | ")}
+
+## Pictures, numbered as on pictures.jpg
+${listPictures(pictures)}
+`;
+await writeFile(join(work, "brief.md"), brief);
+process.stdout.write(brief);

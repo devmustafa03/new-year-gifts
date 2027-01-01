@@ -31,6 +31,14 @@ export function metresFrom(origin: Coordinates, place: Coordinates): Point {
   ];
 }
 
+/** The reverse of `metresFrom`. */
+export function placeAt(origin: Coordinates, [east, north]: Point): Coordinates {
+  return {
+    lat: origin.lat + north / METRES_PER_DEGREE,
+    lon: origin.lon + east / (METRES_PER_DEGREE * Math.cos(radians(origin.lat))),
+  };
+}
+
 function edges(outline: Outline): [from: Point, to: Point][] {
   return outline.slice(1).flatMap((to, index) => {
     const from = outline[index];

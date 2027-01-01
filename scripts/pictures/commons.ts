@@ -74,6 +74,8 @@ export function toPictures(response: CommonsResponse): Picture[] {
 }
 
 export type Credit = Pick<Picture, "title" | "creator" | "licence" | "licenceUrl" | "page">;
+/** What a page needs to show a picture saved in its folder, and to credit it. */
+export type SavedPicture = Credit & Pick<Picture, "width" | "height">;
 
 /** "VIEW - Structure, street, town HABS TENN,10-ELIZ,2-3", as the US building surveys name photos. */
 const SURVEY = /^(.+?)\.? - ([^,]+),.* (?:HABS|HAER|HALS) /;
@@ -106,6 +108,22 @@ export const creditFor = ({ title, creator, licence, licenceUrl, page }: Credit)
   page,
 });
 
+/** Commons asks visitors to slow down when it is busy, so wait longer before each new try. */
+async function ask(url: URL, waits: readonly number[] = [3_000, 8_000, 15_000]) {
+  const reply = await fetch(url, {
+    headers: { "user-agent": USER_AGENT },
+    signal: AbortSignal.timeout(25_000),
+  });
+  const body = reply.ok ? ((await reply.json()) as CommonsResponse) : null;
+  if (body && !body.error) return body;
+  const [wait, ...later] = waits;
+  if (wait === undefined) {
+    throw new Error(`Wikimedia Commons: ${body?.error?.info ?? `status ${reply.status}`}`);
+  }
+  await new Promise((resolve) => setTimeout(resolve, wait));
+  return ask(url, later);
+}
+
 async function query(parameters: Record<string, string>, thumbWidth: number): Promise<Picture[]> {
   const url = new URL(API);
   url.search = new URLSearchParams({
@@ -118,14 +136,7 @@ async function query(parameters: Record<string, string>, thumbWidth: number): Pr
     iiextmetadatafilter: "LicenseShortName|LicenseUrl|Artist|DateTimeOriginal|ImageDescription",
     ...parameters,
   }).toString();
-  const reply = await fetch(url, {
-    headers: { "user-agent": USER_AGENT },
-    signal: AbortSignal.timeout(25_000),
-  });
-  if (!reply.ok) throw new Error(`Wikimedia Commons answered ${reply.status}`);
-  const body = (await reply.json()) as CommonsResponse;
-  if (body.error) throw new Error(`Wikimedia Commons: ${body.error.info}`);
-  return toPictures(body);
+  return toPictures(await ask(url));
 }
 
 export const picturesNear = ({ lat, lon }: Coordinates, metres: number) =>

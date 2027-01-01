@@ -11,10 +11,15 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import sharp from "sharp";
 import { mapPool } from "../shops/map-pool.ts";
-import { creditFor, picturesById, type Credit } from "./commons.ts";
+import { avifWithin } from "./avif.ts";
+import { creditFor, picturesById, type SavedPicture } from "./commons.ts";
 
 const USER_AGENT = "new-year-gifts-picture-finder/0.1 (node)";
-const WIDTHS = [1600, 800] as const;
+/** Each saved width, and the most bytes it may take. */
+const SIZES = [
+  [1600, 170_000],
+  [800, 60_000],
+] as const;
 const SHARE_ALIKE = /-sa/i;
 
 interface Choice {
@@ -56,7 +61,7 @@ const [slug, ...choices] = process.argv.slice(2);
 if (!slug || choices.length === 0) {
   throw new Error("Usage: node scripts/pictures/save.ts <folder name> <id>=<file name> ...");
 }
-const folder = join("src/sites", slug, "pictures");
+const folder = join("public", slug, "pictures");
 const creditsFile = join("src/sites", slug, "pictures.json");
 await mkdir(folder, { recursive: true });
 
@@ -73,20 +78,20 @@ const credits = await mapPool(wanted, 3, async ({ id, file, crop }) => {
     throw new Error(`Picture ${id} is ${picture.licence}: use it whole, or pick another`);
   }
   const image = await cropped(await download(picture.thumb), crop);
-  await Promise.all(
-    WIDTHS.map(async (width) => {
+  const [large] = await Promise.all(
+    SIZES.map(async ([width, mostBytes]) => {
       const resized = sharp(image).resize({ width, withoutEnlargement: true });
-      await writeFile(
-        join(folder, `${file}-${width}.avif`),
-        await resized.avif({ quality: 46, effort: 3 }).toBuffer(),
-      );
+      const saved = await avifWithin(resized, mostBytes);
+      await writeFile(join(folder, `${file}-${width}.avif`), saved);
+      return saved;
     }),
   );
-  return [file, creditFor(picture)] as const;
+  const { width, height } = await sharp(large).metadata();
+  return [file, { ...creditFor(picture), width, height }] as const;
 });
 
 const earlier = await readFile(creditsFile, "utf8").then(
-  (text) => JSON.parse(text) as Record<string, Credit>,
+  (text) => JSON.parse(text) as Record<string, SavedPicture>,
   () => ({}),
 );
 await writeFile(

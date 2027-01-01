@@ -12,12 +12,12 @@ export async function saveContactSheet(pictures: readonly Picture[], file: strin
     const cells = pictures
       .map(
         ({ thumb, title }, index) =>
-          `<figure><img src="${escape(thumb)}"><figcaption><b>${index + 1}</b> ${escape(title.slice(0, 60))}</figcaption></figure>`,
+          `<figure><img src="${escape(thumb)}"><figcaption><b>${index + 1}</b> ${escape(title.slice(0, 56))}</figcaption></figure>`,
       )
       .join("");
     await page.setContent(
-      `<style>body{margin:8px;display:grid;grid-template-columns:repeat(5,1fr);gap:8px;font:15px/1.2 sans-serif}
-       figure{margin:0}img{width:100%;height:215px;object-fit:contain;background:#ddd}b{font-size:20px}</style>${cells}`,
+      `<style>body{margin:8px;display:grid;grid-template-columns:repeat(6,1fr);gap:8px;font:13px/1.2 sans-serif}
+       figure{margin:0}img{width:100%;height:180px;object-fit:contain;background:#ddd}b{font-size:20px}</style>${cells}`,
       { waitUntil: "load", timeout: 40_000 },
     );
     await page.screenshot({ path: file, fullPage: true, type: "jpeg", quality: 72 });
@@ -25,3 +25,12 @@ export async function saveContactSheet(pictures: readonly Picture[], file: strin
     await browser.close();
   }
 }
+
+/** The same pictures in words, in the same order, with the id that save.ts needs. */
+export const listPictures = (pictures: readonly Picture[]) =>
+  pictures
+    .map(
+      ({ id, title, width, height, licence, creator, taken, about }, index) =>
+        `${index + 1}. [${id}] ${title}. ${width}x${height}, ${licence}, ${creator.slice(0, 50)}, ${taken.slice(0, 10)}. ${about.slice(0, 140)}`,
+    )
+    .join("\n");

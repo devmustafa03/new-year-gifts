@@ -18,7 +18,24 @@ const ROAD_CLASS: Readonly<Record<string, RoadClass>> = {
   service: "path",
   footway: "path",
 };
-const LANDMARK_KEYS = ["historic", "tourism", "amenity", "leisure", "bridge", "railway"];
+const LANDMARK_KEYS = [
+  "historic",
+  "tourism",
+  "amenity",
+  "leisure",
+  "bridge",
+  "railway",
+  "man_made",
+  "waterway",
+  "natural",
+  "place",
+];
+/** Named on the map, but nobody would give directions by them. */
+const NOT_LANDMARKS =
+  /parking|bicycle|clinic|doctors|dentist|kitchen|social|toilet|charging|childcare|bench|fuel|atm|outdoor_seating|waste|prep_school|car_wash|veterinary/;
+/** Out in the country the nearest landmarks are a drive away, so only well-known ones count. */
+const DRIVE_METRES = 30_000;
+const FEW_LANDMARKS = 12;
 
 type RoadClass = "major" | "minor" | "path";
 
@@ -34,12 +51,13 @@ export interface StreetMap {
   labels: { name: string; x: number; y: number; angle: number }[];
 }
 
+/** A named place near the shop, with how far east and north of the door it is, in metres. */
 export interface Landmark {
   name: string;
   kind: string;
   metres: number;
-  lat: number;
-  lon: number;
+  east: number;
+  north: number;
 }
 
 interface OverpassElement {
@@ -141,21 +159,40 @@ function landmarksIn(
     .flatMap(({ tags = {}, lat, lon, center, geometry }) => {
       const at = center ?? (lat !== undefined && lon !== undefined ? { lat, lon } : null);
       const key = LANDMARK_KEYS.find((candidate) => tags[candidate]);
-      if (geometry || !at || !key || !tags["name"]) return [];
-      const metres = Math.round(Math.hypot(...metresFrom(shop, at)));
-      return [{ name: tags["name"], kind: `${key}=${tags[key]}`, metres, ...at }];
+      if (geometry || !at || !key || !tags["name"] || NOT_LANDMARKS.test(tags[key] ?? ""))
+        return [];
+      const [east, north] = metresFrom(shop, at).map(Math.round) as [number, number];
+      const metres = Math.round(Math.hypot(east, north));
+      return [{ name: tags["name"], kind: `${key}=${tags[key]}`, metres, east, north }];
     })
     .sort((a, b) => a.metres - b.metres);
 }
 
-export async function fetchStreets(shop: Coordinates) {
+async function askOverpass(data: string, tries = 4): Promise<OverpassElement[]> {
   const reply = await fetch(OVERPASS, {
     method: "POST",
     headers: { "user-agent": USER_AGENT },
-    body: new URLSearchParams({ data: queryFor(shop) }),
+    body: new URLSearchParams({ data }),
     signal: AbortSignal.timeout(50_000),
   });
-  if (!reply.ok) throw new Error(`OpenStreetMap answered ${reply.status}`);
-  const { elements } = (await reply.json()) as { elements: OverpassElement[] };
-  return { map: drawMap(elements, shop), landmarks: landmarksIn(elements, shop) };
+  if (reply.ok) return ((await reply.json()) as { elements: OverpassElement[] }).elements;
+  // The server shares itself out, and answers 429 or 504 when it is busy.
+  if (tries <= 1) throw new Error(`OpenStreetMap answered ${reply.status}`);
+  await new Promise((resolve) => setTimeout(resolve, 8_000));
+  return askOverpass(data, tries - 1);
+}
+
+const knownPlacesAround = ({ lat, lon }: Coordinates) =>
+  `[out:json][timeout:40];
+nwr["name"]["wikidata"][~"^(${LANDMARK_KEYS.join("|")})$"~"."](around:${DRIVE_METRES},${lat},${lon});
+out tags center 120;`;
+
+export async function fetchStreets(shop: Coordinates) {
+  const elements = await askOverpass(queryFor(shop));
+  const close = landmarksIn(elements, shop);
+  const landmarks =
+    close.length >= FEW_LANDMARKS
+      ? close
+      : [...close, ...landmarksIn(await askOverpass(knownPlacesAround(shop)), shop)];
+  return { map: drawMap(elements, shop), landmarks };
 }
