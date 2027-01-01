@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Dr. Subhash Nagzekar Hospital",
+    "kind": "amenity=hospital",
+    "metres": 83,
+    "east": 79,
+    "north": 24
+  },
+  {
+    "name": "Medizone",
+    "kind": "amenity=pharmacy",
+    "metres": 111,
+    "east": 111,
+    "north": 6
+  },
+  {
+    "name": "St. Mary's of the Angels High School",
+    "kind": "amenity=school",
+    "metres": 141,
+    "east": 136,
+    "north": -36
+  },
+  {
+    "name": "Bharat Cafe",
+    "kind": "amenity=cafe",
+    "metres": 285,
+    "east": 241,
+    "north": -153
+  },
+  {
+    "name": "St. Joseph Vaz",
+    "kind": "tourism=artwork",
+    "metres": 285,
+    "east": 270,
+    "north": -91
+  },
+  {
+    "name": "Xaxticar",
+    "kind": "amenity=fast_food",
+    "metres": 286,
+    "east": 247,
+    "north": -144
+  },
+  {
+    "name": "Sai datta",
+    "kind": "tourism=hotel",
+    "metres": 287,
+    "east": 245,
+    "north": -150
+  },
+  {
+    "name": "Chinchinim drug house",
+    "kind": "amenity=pharmacy",
+    "metres": 294,
+    "east": 240,
+    "north": -170
+  },
+  {
+    "name": "Our Lady of Hope Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 303,
+    "east": 283,
+    "north": -107
+  },
+  {
+    "name": "Chinchinim",
+    "kind": "place=village",
+    "metres": 305,
+    "east": 261,
+    "north": -157
+  },
+  {
+    "name": "New Grand Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 313,
+    "east": 230,
+    "north": -212
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 373,
+    "east": 207,
+    "north": -310
+  },
+  {
+    "name": "MA lacerda Apartment",
+    "kind": "tourism=apartment",
+    "metres": 381,
+    "east": 281,
+    "north": 257
+  },
+  {
+    "name": "Post Office",
+    "kind": "amenity=post_office",
+    "metres": 388,
+    "east": 306,
+    "north": -239
+  },
+  {
+    "name": "Bank of Maharastra - Chinchinim",
+    "kind": "amenity=bank",
+    "metres": 442,
+    "east": 209,
+    "north": -389
+  },
+  {
+    "name": "HDFC bank",
+    "kind": "amenity=bank",
+    "metres": 466,
+    "east": 209,
+    "north": -417
+  },
+  {
+    "name": "VP co-operation society",
+    "kind": "amenity=bank",
+    "metres": 474,
+    "east": 337,
+    "north": -334
+  },
+  {
+    "name": "CRC Grounds",
+    "kind": "leisure=pitch",
+    "metres": 543,
+    "east": 134,
+    "north": -526
+  },
+  {
+    "name": "Socos Farm",
+    "kind": "tourism=attraction",
+    "metres": 637,
+    "east": 395,
+    "north": 500
+  },
+  {
+    "name": "Holy Cross(Sant Khuris)",
+    "kind": "amenity=place_of_worship",
+    "metres": 710,
+    "east": 687,
+    "north": -180
+  },
+  {
+    "name": "Saint Anthony of Padua",
+    "kind": "tourism=artwork",
+    "metres": 730,
+    "east": -562,
+    "north": 466
+  },
+  {
+    "name": "Saint Anthony's Chapel Deussua",
+    "kind": "amenity=place_of_worship",
+    "metres": 775,
+    "east": -601,
+    "north": 490
+  },
+  {
+    "name": "St. Sebastian's Chapel",
+    "kind": "amenity=place_of_worship",
+    "metres": 779,
+    "east": 372,
+    "north": 685
+  },
+  {
+    "name": "Deussua",
+    "kind": "place=village",
+    "metres": 783,
+    "east": -628,
+    "north": 468
+  },
+  {
+    "name": "Amsol",
+    "kind": "amenity=restaurant",
+    "metres": 875,
+    "east": -855,
+    "north": 185
+  }
+]

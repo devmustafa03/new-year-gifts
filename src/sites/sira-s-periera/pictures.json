@@ -1,0 +1,56 @@
+{
+  "window": {
+    "title": "Goa Village Window",
+    "creator": "Damitr",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Goa-Village-Window.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "tile": {
+    "title": "Thayyil Tharavadu roof tile manufactured by P. Albuquerque & Sons Mangalore 1868",
+    "creator": "Kadayanickadu",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thayyil_Tharavadu_roof_tile_manufactured_by_P._Albuquerque_%26_Sons_Mangalore_1868.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  "teak": {
+    "title": "Tectona grandis CoromandelCoast 1-006",
+    "creator": "Anonymous Unknown author",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Tectona_grandis_CoromandelCoast_1-006.jpg",
+    "width": 1600,
+    "height": 2212
+  },
+  "shell-panes": {
+    "title": "Shelled windows from Goa",
+    "creator": "Fredericknoronha",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shelled_windows_from_Goa.jpg",
+    "width": 1600,
+    "height": 2133
+  },
+  "tamarind": {
+    "title": "Oriental memoirs (Plate 24) (6860238722)",
+    "creator": "Forbes, James; Hooker, William Jackson",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Oriental_memoirs_(Plate_24)_(6860238722).jpg",
+    "width": 1280,
+    "height": 1685
+  },
+  "church": {
+    "title": "Our Lady of Hope Church, Chinchinim",
+    "creator": "SerChevalerie",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Our_Lady_of_Hope_Church,_Chinchinim.jpg",
+    "width": 1600,
+    "height": 1531
+  }
+}

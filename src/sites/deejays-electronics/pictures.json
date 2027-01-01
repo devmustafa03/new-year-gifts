@@ -1,0 +1,56 @@
+{
+  "coconut-shell": {
+    "title": "A cut coconut shell",
+    "creator": "Aravind Sivaraj",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_cut_coconut_shell.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "panjim": {
+    "title": "Goa, India. A view of Panjim",
+    "creator": "Fredericknoronha",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Goa,_India._A_view_of_Panjim.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "radio-1938": {
+    "title": "Philips 471A 14 1938 RadiomuseumRotterdam",
+    "creator": "Vincent Schriel",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Philips-471A-14-1938-RadiomuseumRotterdam.JPG",
+    "width": 960,
+    "height": 610
+  },
+  "radio-inside": {
+    "title": "Radio philips BX645U 1956",
+    "creator": "Spiritofdeaddog at Dutch Wikipedia",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Radio_philips_BX645U_1956.jpg",
+    "width": 960,
+    "height": 720
+  },
+  "resistors": {
+    "title": "Diverse Drahtwiderstände mit konventioneller und mechanischer Verarbeitung",
+    "creator": "YoktoBit",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Diverse_Drahtwiderst%C3%A4nde_mit_konventioneller_und_mechanischer_Verarbeitung.png",
+    "width": 1280,
+    "height": 1625
+  },
+  "hutatma-chowk": {
+    "title": "Hutatma Chowk, Mapusa, Goa",
+    "creator": "दिव्या बर्वे",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hutatma_Chowk,_Mapusa,_Goa.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

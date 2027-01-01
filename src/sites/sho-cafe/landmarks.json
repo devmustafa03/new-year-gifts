@@ -1,0 +1,478 @@
+[
+  {
+    "name": "SHO",
+    "kind": "amenity=cafe",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Because",
+    "kind": "amenity=cafe",
+    "metres": 112,
+    "east": -56,
+    "north": -97
+  },
+  {
+    "name": "Hangry Eye",
+    "kind": "amenity=cafe",
+    "metres": 119,
+    "east": -60,
+    "north": -103
+  },
+  {
+    "name": "V & M Calisto Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 121,
+    "east": -66,
+    "north": -102
+  },
+  {
+    "name": "V&M Calissto",
+    "kind": "tourism=hotel",
+    "metres": 131,
+    "east": -58,
+    "north": -117
+  },
+  {
+    "name": "The Fish Of My Dream",
+    "kind": "amenity=restaurant",
+    "metres": 134,
+    "east": -29,
+    "north": 131
+  },
+  {
+    "name": "Jamboree creek yoga",
+    "kind": "tourism=hotel",
+    "metres": 202,
+    "east": -105,
+    "north": 173
+  },
+  {
+    "name": "Miloza holiday home",
+    "kind": "tourism=guest_house",
+    "metres": 234,
+    "east": -55,
+    "north": 227
+  },
+  {
+    "name": "Sunrise",
+    "kind": "amenity=restaurant",
+    "metres": 293,
+    "east": -36,
+    "north": -291
+  },
+  {
+    "name": "Ondo",
+    "kind": "amenity=restaurant",
+    "metres": 293,
+    "east": -28,
+    "north": -292
+  },
+  {
+    "name": "Aulakhs Great Ocean View Resort",
+    "kind": "amenity=bar",
+    "metres": 352,
+    "east": 23,
+    "north": 351
+  },
+  {
+    "name": "Borsch2",
+    "kind": "amenity=bar",
+    "metres": 375,
+    "east": -104,
+    "north": -360
+  },
+  {
+    "name": "Palazzo",
+    "kind": "amenity=restaurant",
+    "metres": 395,
+    "east": -116,
+    "north": -378
+  },
+  {
+    "name": "Thomas Guest House",
+    "kind": "tourism=hotel",
+    "metres": 422,
+    "east": -125,
+    "north": -403
+  },
+  {
+    "name": "Mandrem Beach",
+    "kind": "natural=beach",
+    "metres": 423,
+    "east": -385,
+    "north": 175
+  },
+  {
+    "name": "Boris",
+    "kind": "amenity=cafe",
+    "metres": 424,
+    "east": -141,
+    "north": -400
+  },
+  {
+    "name": "Laxmi",
+    "kind": "tourism=guest_house",
+    "metres": 441,
+    "east": 403,
+    "north": -180
+  },
+  {
+    "name": "Kaia",
+    "kind": "amenity=restaurant",
+    "metres": 462,
+    "east": -137,
+    "north": -441
+  },
+  {
+    "name": "Mandrem",
+    "kind": "place=village",
+    "metres": 464,
+    "east": 267,
+    "north": -379
+  },
+  {
+    "name": "Holy Cross Chapel",
+    "kind": "amenity=place_of_worship",
+    "metres": 470,
+    "east": -157,
+    "north": -443
+  },
+  {
+    "name": "Thomas Beach Hotel",
+    "kind": "tourism=hostel",
+    "metres": 482,
+    "east": -139,
+    "north": -462
+  },
+  {
+    "name": "Golden Goa",
+    "kind": "amenity=bar",
+    "metres": 507,
+    "east": -136,
+    "north": -488
+  },
+  {
+    "name": "Ashiyana",
+    "kind": "tourism=hotel",
+    "metres": 513,
+    "east": -299,
+    "north": 417
+  },
+  {
+    "name": "Banyan",
+    "kind": "tourism=attraction",
+    "metres": 531,
+    "east": 489,
+    "north": -206
+  },
+  {
+    "name": "Bhumika Devi Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 574,
+    "east": 333,
+    "north": -468
+  },
+  {
+    "name": "Mandrem Beach-Resort",
+    "kind": "tourism=guest_house",
+    "metres": 576,
+    "east": -411,
+    "north": 404
+  },
+  {
+    "name": "Our Lady of the Rosary Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 580,
+    "east": 126,
+    "north": 566
+  },
+  {
+    "name": "Dolphin Beach Resort",
+    "kind": "tourism=chalet",
+    "metres": 629,
+    "east": -438,
+    "north": 451
+  },
+  {
+    "name": "Our Lady of the Rosary High School",
+    "kind": "amenity=school",
+    "metres": 632,
+    "east": 75,
+    "north": 628
+  },
+  {
+    "name": "Rai",
+    "kind": "tourism=hotel",
+    "metres": 645,
+    "east": -112,
+    "north": -635
+  },
+  {
+    "name": "Ashvem Beach Inn",
+    "kind": "tourism=hotel",
+    "metres": 646,
+    "east": 286,
+    "north": -579
+  },
+  {
+    "name": "Regina's place",
+    "kind": "amenity=restaurant",
+    "metres": 648,
+    "east": -123,
+    "north": -636
+  },
+  {
+    "name": "Oasis",
+    "kind": "amenity=restaurant",
+    "metres": 660,
+    "east": -454,
+    "north": 479
+  },
+  {
+    "name": "Hidden paradise",
+    "kind": "tourism=hotel",
+    "metres": 674,
+    "east": 116,
+    "north": -664
+  },
+  {
+    "name": "Amritara Aura Spa Retreat",
+    "kind": "leisure=resort",
+    "metres": 679,
+    "east": 485,
+    "north": 475
+  },
+  {
+    "name": "Mandrem Retreat",
+    "kind": "tourism=hotel",
+    "metres": 692,
+    "east": -352,
+    "north": 596
+  },
+  {
+    "name": "Koleso 24/7",
+    "kind": "amenity=cafe",
+    "metres": 703,
+    "east": -136,
+    "north": -690
+  },
+  {
+    "name": "Casa aqua mandrem",
+    "kind": "tourism=hotel",
+    "metres": 713,
+    "east": -429,
+    "north": 569
+  },
+  {
+    "name": "Riverside",
+    "kind": "amenity=restaurant",
+    "metres": 714,
+    "east": -465,
+    "north": 542
+  },
+  {
+    "name": "Spaceland",
+    "kind": "tourism=guest_house",
+    "metres": 721,
+    "east": -369,
+    "north": 619
+  },
+  {
+    "name": "Riverside Beach Resort",
+    "kind": "tourism=guest_house",
+    "metres": 745,
+    "east": -442,
+    "north": 600
+  },
+  {
+    "name": "Tom Yam Thai",
+    "kind": "amenity=cafe",
+    "metres": 751,
+    "east": -350,
+    "north": 664
+  },
+  {
+    "name": "Zamanukha Dacha",
+    "kind": "amenity=cafe",
+    "metres": 751,
+    "east": 204,
+    "north": 723
+  },
+  {
+    "name": "Asule",
+    "kind": "amenity=restaurant",
+    "metres": 762,
+    "east": -128,
+    "north": -751
+  },
+  {
+    "name": "D'souza Residency",
+    "kind": "amenity=restaurant",
+    "metres": 764,
+    "east": -344,
+    "north": 682
+  },
+  {
+    "name": "Vaayu Kula",
+    "kind": "tourism=hotel",
+    "metres": 765,
+    "east": -461,
+    "north": 610
+  },
+  {
+    "name": "Prana",
+    "kind": "amenity=restaurant",
+    "metres": 768,
+    "east": -474,
+    "north": 604
+  },
+  {
+    "name": "Café Nu",
+    "kind": "amenity=cafe",
+    "metres": 795,
+    "east": -317,
+    "north": 729
+  },
+  {
+    "name": "Mahalaxmi Devi Mandrem",
+    "kind": "amenity=place_of_worship",
+    "metres": 803,
+    "east": -313,
+    "north": 740
+  },
+  {
+    "name": "White Sands restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 808,
+    "east": -367,
+    "north": 720
+  },
+  {
+    "name": "White Sands hotel",
+    "kind": "tourism=hotel",
+    "metres": 809,
+    "east": -377,
+    "north": 716
+  },
+  {
+    "name": "Shanti",
+    "kind": "amenity=nightclub",
+    "metres": 815,
+    "east": -126,
+    "north": -805
+  },
+  {
+    "name": "Datta Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 818,
+    "east": -289,
+    "north": 765
+  },
+  {
+    "name": "Waango Waango",
+    "kind": "amenity=restaurant",
+    "metres": 826,
+    "east": -375,
+    "north": 736
+  },
+  {
+    "name": "Country Side",
+    "kind": "amenity=restaurant",
+    "metres": 831,
+    "east": -122,
+    "north": -822
+  },
+  {
+    "name": "Black Horse",
+    "kind": "amenity=restaurant",
+    "metres": 842,
+    "east": -120,
+    "north": -833
+  },
+  {
+    "name": "HOOPS Coffee",
+    "kind": "amenity=cafe",
+    "metres": 842,
+    "east": -92,
+    "north": -837
+  },
+  {
+    "name": "La Vera Boutique",
+    "kind": "leisure=resort",
+    "metres": 845,
+    "east": 492,
+    "north": 687
+  },
+  {
+    "name": "The Meem's Wazan",
+    "kind": "amenity=restaurant",
+    "metres": 851,
+    "east": -105,
+    "north": -845
+  },
+  {
+    "name": "1BR / 3BR Beachfront Cottages at Ashwem / Mandrem",
+    "kind": "tourism=guest_house",
+    "metres": 855,
+    "east": -120,
+    "north": -847
+  },
+  {
+    "name": "Urmila Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 863,
+    "east": -344,
+    "north": 792
+  },
+  {
+    "name": "Mandrem 3BR Beachfront Luxury Villa w/private pool",
+    "kind": "tourism=guest_house",
+    "metres": 863,
+    "east": -81,
+    "north": -859
+  },
+  {
+    "name": "Sonam",
+    "kind": "amenity=restaurant",
+    "metres": 870,
+    "east": -117,
+    "north": -862
+  },
+  {
+    "name": "Mandrem Village Resort",
+    "kind": "leisure=beach_resort",
+    "metres": 888,
+    "east": -349,
+    "north": 817
+  },
+  {
+    "name": "Golden Goa (restaurant)",
+    "kind": "amenity=restaurant",
+    "metres": 892,
+    "east": -95,
+    "north": -887
+  },
+  {
+    "name": "Aura",
+    "kind": "leisure=sports_centre",
+    "metres": 897,
+    "east": -81,
+    "north": -893
+  },
+  {
+    "name": "Ashvem Beach",
+    "kind": "natural=beach",
+    "metres": 1019,
+    "east": -98,
+    "north": -1014
+  },
+  {
+    "name": "Mandrem (river)",
+    "kind": "waterway=river",
+    "metres": 1799,
+    "east": 1612,
+    "north": 799
+  }
+]

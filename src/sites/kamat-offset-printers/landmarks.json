@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Coconut Tree",
+    "kind": "natural=tree",
+    "metres": 16,
+    "east": -1,
+    "north": 16
+  },
+  {
+    "name": "Mango",
+    "kind": "natural=tree",
+    "metres": 31,
+    "east": 11,
+    "north": 29
+  },
+  {
+    "name": "Satingan",
+    "kind": "natural=tree",
+    "metres": 62,
+    "east": 32,
+    "north": -53
+  },
+  {
+    "name": "St. Josephs Chapel",
+    "kind": "amenity=place_of_worship",
+    "metres": 84,
+    "east": -6,
+    "north": -84
+  },
+  {
+    "name": "Mapusa Detention Centre",
+    "kind": "amenity=prison",
+    "metres": 99,
+    "east": 64,
+    "north": -76
+  },
+  {
+    "name": "Ansabhat",
+    "kind": "place=quarter",
+    "metres": 100,
+    "east": 85,
+    "north": 53
+  },
+  {
+    "name": "Ankur Hospital",
+    "kind": "amenity=hospital",
+    "metres": 111,
+    "east": 109,
+    "north": -23
+  },
+  {
+    "name": "Mapusa Police Station",
+    "kind": "amenity=police",
+    "metres": 139,
+    "east": 108,
+    "north": -87
+  },
+  {
+    "name": "DTDC International",
+    "kind": "amenity=post_office",
+    "metres": 145,
+    "east": 45,
+    "north": -138
+  },
+  {
+    "name": "Old Tavern",
+    "kind": "amenity=bar",
+    "metres": 149,
+    "east": -149,
+    "north": 0
+  },
+  {
+    "name": "Vithalwadi",
+    "kind": "place=neighbourhood",
+    "metres": 157,
+    "east": 154,
+    "north": 32
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 161,
+    "east": 69,
+    "north": -145
+  },
+  {
+    "name": "Shree Vitthal Rukhmai Devasthan",
+    "kind": "amenity=place_of_worship",
+    "metres": 163,
+    "east": 163,
+    "north": -1
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 172,
+    "east": 66,
+    "north": -159
+  },
+  {
+    "name": "Vaishya Urban Co-operative Credit Society Ltd.",
+    "kind": "amenity=bank",
+    "metres": 187,
+    "east": 114,
+    "north": 148
+  },
+  {
+    "name": "Bank of Maharashtra",
+    "kind": "amenity=bank",
+    "metres": 191,
+    "east": 169,
+    "north": -88
+  },
+  {
+    "name": "Maruti Couriers",
+    "kind": "amenity=post_office",
+    "metres": 194,
+    "east": 10,
+    "north": -194
+  },
+  {
+    "name": "Mapusa Post Office",
+    "kind": "amenity=post_box",
+    "metres": 200,
+    "east": 133,
+    "north": -149
+  },
+  {
+    "name": "Parker Ice Cream Corner",
+    "kind": "amenity=ice_cream",
+    "metres": 206,
+    "east": -177,
+    "north": -106
+  },
+  {
+    "name": "The Goa Urban Co-operative Bank",
+    "kind": "amenity=bank",
+    "metres": 209,
+    "east": 185,
+    "north": -97
+  },
+  {
+    "name": "Govt Primary Middle School Mapusa",
+    "kind": "amenity=school",
+    "metres": 210,
+    "east": 174,
+    "north": -118
+  },
+  {
+    "name": "Dattaram Mantravadi Memorial High School",
+    "kind": "amenity=school",
+    "metres": 213,
+    "east": -27,
+    "north": 211
+  },
+  {
+    "name": "Three Martyrs",
+    "kind": "tourism=artwork",
+    "metres": 221,
+    "east": 206,
+    "north": -81
+  },
+  {
+    "name": "Chaatpata Chaat",
+    "kind": "amenity=fast_food",
+    "metres": 225,
+    "east": 196,
+    "north": -110
+  },
+  {
+    "name": "Martyrs Memorial",
+    "kind": "historic=memorial",
+    "metres": 227,
+    "east": 185,
+    "north": -131
+  },
+  {
+    "name": "Friends Corner Cafe",
+    "kind": "amenity=cafe",
+    "metres": 227,
+    "east": -198,
+    "north": -111
+  },
+  {
+    "name": "Eknath Snacks",
+    "kind": "amenity=fast_food",
+    "metres": 231,
+    "east": 192,
+    "north": -129
+  },
+  {
+    "name": "Laxmi Chat Corner",
+    "kind": "amenity=fast_food",
+    "metres": 232,
+    "east": -227,
+    "north": 47
+  },
+  {
+    "name": "Chacha Nehru Park",
+    "kind": "leisure=playground",
+    "metres": 244,
+    "east": 172,
+    "north": -173
+  },
+  {
+    "name": "Navtara",
+    "kind": "amenity=restaurant",
+    "metres": 247,
+    "east": -187,
+    "north": -161
+  },
+  {
+    "name": "Mapusa Fire Station",
+    "kind": "amenity=fire_station",
+    "metres": 251,
+    "east": 116,
+    "north": -223
+  },
+  {
+    "name": "Babaji Cafeteria",
+    "kind": "amenity=cafe",
+    "metres": 264,
+    "east": 221,
+    "north": -145
+  },
+  {
+    "name": "Keniwada",
+    "kind": "place=neighbourhood",
+    "metres": 264,
+    "east": 264,
+    "north": -1
+  },
+  {
+    "name": "Shree Maharudra Sansthan",
+    "kind": "amenity=place_of_worship",
+    "metres": 264,
+    "east": 232,
+    "north": -126
+  },
+  {
+    "name": "Bhajji Pav Stall",
+    "kind": "amenity=fast_food",
+    "metres": 271,
+    "east": 253,
+    "north": -96
+  },
+  {
+    "name": "Shree Maharudhra Sansthan Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 274,
+    "east": 234,
+    "north": -142
+  },
+  {
+    "name": "Vilas Vada Pav Stall",
+    "kind": "amenity=fast_food",
+    "metres": 278,
+    "east": -243,
+    "north": -136
+  },
+  {
+    "name": "Hanuman Natyagraha",
+    "kind": "amenity=theatre",
+    "metres": 279,
+    "east": 205,
+    "north": -189
+  },
+  {
+    "name": "Tulsi Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 287,
+    "east": 251,
+    "north": -139
+  },
+  {
+    "name": "Mapusa",
+    "kind": "place=town",
+    "metres": 289,
+    "east": 241,
+    "north": -159
+  },
+  {
+    "name": "Hotel Satyaheera",
+    "kind": "tourism=hotel",
+    "metres": 293,
+    "east": 258,
+    "north": -139
+  },
+  {
+    "name": "Shivaji Maharaj Statue",
+    "kind": "tourism=artwork",
+    "metres": 302,
+    "east": 239,
+    "north": -185
+  },
+  {
+    "name": "Hotel Atmaran",
+    "kind": "tourism=hotel",
+    "metres": 305,
+    "east": -260,
+    "north": 160
+  },
+  {
+    "name": "Anant Omlette Pav Centre",
+    "kind": "amenity=fast_food",
+    "metres": 308,
+    "east": 287,
+    "north": -111
+  },
+  {
+    "name": "HP Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 311,
+    "east": -283,
+    "north": -129
+  },
+  {
+    "name": "Taxi Stand Shelter",
+    "kind": "amenity=shelter",
+    "metres": 327,
+    "east": 230,
+    "north": -233
+  },
+  {
+    "name": "Motorcycle Pilot Stand - Mapusa Taxi Stand",
+    "kind": "amenity=taxi",
+    "metres": 328,
+    "east": 230,
+    "north": -234
+  },
+  {
+    "name": "Dr. Ram Manohar Lohia Garden",
+    "kind": "leisure=park",
+    "metres": 331,
+    "east": 274,
+    "north": -186
+  },
+  {
+    "name": "Sai Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 334,
+    "east": 245,
+    "north": -227
+  },
+  {
+    "name": "Mapusa Taxi Stand",
+    "kind": "amenity=taxi",
+    "metres": 337,
+    "east": 234,
+    "north": -242
+  },
+  {
+    "name": "Kajreshwar Devasthan",
+    "kind": "amenity=place_of_worship",
+    "metres": 338,
+    "east": 332,
+    "north": 62
+  },
+  {
+    "name": "Prakash Tea Stall",
+    "kind": "amenity=fast_food",
+    "metres": 339,
+    "east": 212,
+    "north": -264
+  },
+  {
+    "name": "Martyrs Of Freedom",
+    "kind": "historic=memorial",
+    "metres": 340,
+    "east": 292,
+    "north": -175
+  },
+  {
+    "name": "Sai Santosh Juice Centre",
+    "kind": "amenity=fast_food",
+    "metres": 344,
+    "east": 254,
+    "north": -232
+  },
+  {
+    "name": "Roque Industries",
+    "kind": "man_made=works",
+    "metres": 345,
+    "east": 332,
+    "north": -95
+  },
+  {
+    "name": "Sree Laxminarayan Sansthan",
+    "kind": "amenity=place_of_worship",
+    "metres": 346,
+    "east": 320,
+    "north": -132
+  },
+  {
+    "name": "Kalika Cold Drinks",
+    "kind": "amenity=fast_food",
+    "metres": 347,
+    "east": 257,
+    "north": -233
+  },
+  {
+    "name": "Santosh Cold Drink",
+    "kind": "amenity=fast_food",
+    "metres": 349,
+    "east": 260,
+    "north": -233
+  },
+  {
+    "name": "Shovha Cold Drinks",
+    "kind": "amenity=fast_food",
+    "metres": 351,
+    "east": 262,
+    "north": -233
+  },
+  {
+    "name": "Sandesh Chicken Centre",
+    "kind": "amenity=cafe",
+    "metres": 351,
+    "east": 263,
+    "north": -233
+  },
+  {
+    "name": "Shree Rastroli Brahman Devasthan",
+    "kind": "amenity=place_of_worship",
+    "metres": 352,
+    "east": 344,
+    "north": -74
+  },
+  {
+    "name": "Le Jardin Family Bar And Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 357,
+    "east": 318,
+    "north": -163
+  },
+  {
+    "name": "Vrundavan",
+    "kind": "amenity=restaurant",
+    "metres": 360,
+    "east": 318,
+    "north": -169
+  },
+  {
+    "name": "Ronaldo's",
+    "kind": "amenity=restaurant",
+    "metres": 362,
+    "east": 318,
+    "north": -173
+  },
+  {
+    "name": "Aram Soda",
+    "kind": "amenity=fast_food",
+    "metres": 364,
+    "east": 239,
+    "north": -275
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 373,
+    "east": -17,
+    "north": -373
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 382,
+    "east": 318,
+    "north": -212
+  },
+  {
+    "name": "Shree Ambika Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 384,
+    "east": 384,
+    "north": 2
+  },
+  {
+    "name": "Hotel Samadhan",
+    "kind": "amenity=cafe",
+    "metres": 385,
+    "east": 378,
+    "north": -72
+  },
+  {
+    "name": "Khedkars",
+    "kind": "amenity=fast_food",
+    "metres": 386,
+    "east": -363,
+    "north": -130
+  },
+  {
+    "name": "Mapusa Residency",
+    "kind": "tourism=hotel",
+    "metres": 387,
+    "east": 79,
+    "north": -379
+  },
+  {
+    "name": "Mapusa Auto Stand",
+    "kind": "amenity=taxi",
+    "metres": 390,
+    "east": 207,
+    "north": -330
+  },
+  {
+    "name": "Mapusa Pilot Stand",
+    "kind": "amenity=taxi",
+    "metres": 391,
+    "east": 198,
+    "north": -337
+  },
+  {
+    "name": "South Tiffins",
+    "kind": "amenity=fast_food",
+    "metres": 405,
+    "east": 343,
+    "north": -215
+  },
+  {
+    "name": "Sri Pandurang Prasanna",
+    "kind": "amenity=place_of_worship",
+    "metres": 409,
+    "east": 394,
+    "north": -111
+  },
+  {
+    "name": "Shalini Residency",
+    "kind": "tourism=hotel",
+    "metres": 412,
+    "east": 356,
+    "north": -208
+  },
+  {
+    "name": "Susegado Sorbet",
+    "kind": "amenity=ice_cream",
+    "metres": 413,
+    "east": 386,
+    "north": -147
+  },
+  {
+    "name": "Tali Wada",
+    "kind": "place=neighbourhood",
+    "metres": 415,
+    "east": 349,
+    "north": -225
+  },
+  {
+    "name": "St. Britto High School",
+    "kind": "amenity=school",
+    "metres": 416,
+    "east": 405,
+    "north": 93
+  },
+  {
+    "name": "Rotary Water Station",
+    "kind": "amenity=drinking_water",
+    "metres": 417,
+    "east": 232,
+    "north": -347
+  },
+  {
+    "name": "Union Chrmis And Druggist",
+    "kind": "amenity=pharmacy",
+    "metres": 417,
+    "east": 318,
+    "north": -269
+  },
+  {
+    "name": "Palm",
+    "kind": "natural=tree",
+    "metres": 418,
+    "east": 96,
+    "north": -407
+  },
+  {
+    "name": "Sirsat Lodge",
+    "kind": "tourism=guest_house",
+    "metres": 419,
+    "east": 322,
+    "north": -268
+  },
+  {
+    "name": "Mapusa KTC Bus Stand",
+    "kind": "amenity=bus_station",
+    "metres": 419,
+    "east": 226,
+    "north": -353
+  },
+  {
+    "name": "Kamalabai Sea Food Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 421,
+    "east": -403,
+    "north": -123
+  },
+  {
+    "name": "Mapusa 68 Trees - Stretch 1",
+    "kind": "leisure=garden",
+    "metres": 423,
+    "east": 86,
+    "north": -414
+  },
+  {
+    "name": "Harman Chahawala",
+    "kind": "amenity=fast_food",
+    "metres": 424,
+    "east": 243,
+    "north": -347
+  },
+  {
+    "name": "Saraswat High School and College",
+    "kind": "amenity=school",
+    "metres": 424,
+    "east": -317,
+    "north": 281
+  },
+  {
+    "name": "Union Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 425,
+    "east": 321,
+    "north": -279
+  },
+  {
+    "name": "Laxmi Cold Drinks",
+    "kind": "amenity=fast_food",
+    "metres": 425,
+    "east": 216,
+    "north": -366
+  }
+]
