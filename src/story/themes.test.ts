@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { contrast, mix } from "./colour";
+import { apart, contrast, mix } from "./colour";
 import { themeVariables } from "./theme-style";
 import { themes, type ThemeId } from "./themes";
 
@@ -52,6 +52,16 @@ describe.each(Object.keys(themes) as ThemeId[])("theme %s", (id) => {
   });
 
   const colours = themeVariables(id);
+  it("has a button that can be seen on its light sections", () => {
+    expect(apart(colours["--button-on-paper"] ?? "", themes[id].paper)).toBeGreaterThan(40);
+    expect(
+      contrast(colours["--onbutton-on-paper"] ?? "", colours["--button-on-paper"] ?? ""),
+    ).toBeGreaterThanOrEqual(TEXT);
+    expect(
+      contrast(colours["--onbutton-on-paper"] ?? "", colours["--button-on-paper-strong"] ?? ""),
+    ).toBeGreaterThanOrEqual(TEXT);
+  });
+
   it.each(PAIRS)("%s on %s can be read", (front, back, least) => {
     const [one = "none", other = "none"] = [
       colours[`--color-${front}`],
@@ -59,6 +69,13 @@ describe.each(Object.keys(themes) as ThemeId[])("theme %s", (id) => {
     ];
     expect([one, other]).toEqual([one, other].filter((colour) => /^#[\da-f]{6}$/i.test(colour)));
     expect(contrast(one, other)).toBeGreaterThanOrEqual(least);
+  });
+});
+
+describe("apart", () => {
+  it("is the widest gap in one channel", () => {
+    expect(apart("#ffffff", "#f3f3f2")).toBe(13);
+    expect(apart("#fbe43c", "#eef1f6")).toBe(186);
   });
 });
 

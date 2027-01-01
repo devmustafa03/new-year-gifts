@@ -1,4 +1,4 @@
-import { contrast, mix } from "./colour";
+import { apart, contrast, mix } from "./colour";
 import { faces, type Faces } from "./faces";
 import { themes, type ThemeId } from "./themes";
 
@@ -9,12 +9,20 @@ function muted(text: string, background: string): string {
   return mix(text, background, share ?? 0);
 }
 
+/** Closer to the paper than this, and a button can't be told from it. */
+const LEAST_APART = 40;
+
+/** What a button turns to under the pointer: a step away from its words. */
+const pressed = (button: string, words: string) =>
+  mix(button, contrast(words, "#ffffff") < 2 ? "#000000" : "#ffffff", 0.18);
+
 /** Every colour and type setting a theme decides, as custom properties for the page's <html>. */
 export function themeVariables(id: ThemeId): Record<string, string> {
   const theme = themes[id];
   const { ground, onground, paper, ink, field, onfield, lamp, onlamp } = theme;
   const face: Faces = faces[theme.faces];
   const deep = mix(paper, ink, 0.1);
+  const [button, onbutton] = apart(lamp, paper) > LEAST_APART ? [lamp, onlamp] : [field, onfield];
   return {
     "--color-ground": ground,
     "--color-onground": onground,
@@ -27,8 +35,11 @@ export function themeVariables(id: ThemeId): Record<string, string> {
     "--color-onfield": onfield,
     "--color-onfield-muted": muted(onfield, field),
     "--color-lamp": lamp,
-    "--color-lamp-strong": mix(lamp, contrast(onlamp, "#ffffff") < 2 ? "#000000" : "#ffffff", 0.18),
+    "--color-lamp-strong": pressed(lamp, onlamp),
     "--color-onlamp": onlamp,
+    "--button-on-paper": button,
+    "--button-on-paper-strong": pressed(button, onbutton),
+    "--onbutton-on-paper": onbutton,
     /** What points the way on a light section: the lamp, unless it is too pale to be seen there. */
     "--color-pointer": contrast(lamp, paper) >= 3 ? lamp : ink,
     "--lamp-off": mix(ground, onground, 0.5),

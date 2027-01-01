@@ -14,6 +14,12 @@ export function mix(from: string, to: string, share: number): string {
   return `#${mixed.map((value) => value.toString(16).padStart(2, "0")).join("")}`;
 }
 
+/** The widest gap between two colours in one channel, from 0 to 255. */
+export function apart(one: string, other: string): number {
+  const end = channels(other);
+  return Math.max(...channels(one).map((value, index) => Math.abs(value - (end[index] ?? value))));
+}
+
 const light = (value: number) => {
   const share = value / 255;
   return share <= 0.04045 ? share / 12.92 : ((share + 0.055) / 1.055) ** 2.4;

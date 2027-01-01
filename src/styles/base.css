@@ -77,8 +77,8 @@
 @utility button {
   display: inline-block;
   padding: 0.85em 1.35em;
-  background: var(--color-lamp);
-  color: var(--color-onlamp);
+  background: var(--color-button, var(--color-lamp));
+  color: var(--color-onbutton, var(--color-onlamp));
   line-height: 1.1;
   text-decoration: none;
   transition:
@@ -91,7 +91,7 @@
 
   @media (hover: hover) and (pointer: fine) {
     &:hover {
-      background: var(--color-lamp-strong);
+      background: var(--color-button-strong, var(--color-lamp-strong));
     }
   }
 }

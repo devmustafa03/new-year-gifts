@@ -18,6 +18,10 @@
   --color-lamp: #fff;
   --color-lamp-strong: #eee;
   --color-onlamp: #000;
+  /* The button and the lights, lit like the lamp unless the section is as pale as it. */
+  --color-button: var(--color-lamp);
+  --color-button-strong: var(--color-lamp-strong);
+  --color-onbutton: var(--color-onlamp);
   /* What a section is printed in. Set by data-on. */
   --color-bg: var(--color-ground);
   --color-fg: var(--color-onground);
@@ -51,6 +55,24 @@
   main {
     /* Widths in cqw leave out the scrollbar, which vw counts. */
     container-type: inline-size;
+  }
+
+  [data-on="ground"],
+  [data-on="field"] {
+    --color-button: var(--color-lamp);
+    --color-button-strong: var(--color-lamp-strong);
+    --color-onbutton: var(--color-onlamp);
+  }
+
+  [data-on="paper"],
+  [data-on="deep"] {
+    --color-button: var(--button-on-paper);
+    --color-button-strong: var(--button-on-paper-strong);
+    --color-onbutton: var(--onbutton-on-paper);
+  }
+
+  :is([data-on="paper"], [data-on="deep"]) :focus-visible {
+    outline-color: var(--color-pointer);
   }
 
   [data-on="ground"] {
@@ -206,7 +228,7 @@
     height: 0.62em;
     margin-right: 0.45em;
     border-radius: 50%;
-    background: var(--color-lamp);
+    background: var(--color-button);
     content: "";
   }
 
