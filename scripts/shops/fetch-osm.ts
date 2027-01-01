@@ -1,9 +1,9 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { setTimeout as sleep } from "node:timers/promises";
+import { COUNTRIES } from "./shop.ts";
 
 const ENDPOINT = "https://overpass-api.de/api/interpreter";
 const OUTPUT_DIR = new URL("../../data/private/osm/", import.meta.url);
-const COUNTRIES = ["IN", "US"] as const;
 const REQUEST_TIMEOUT_MS = 280_000;
 const PAUSE_BETWEEN_QUERIES_MS = 5_000;
 const FREE_MAIL =

@@ -1,5 +1,6 @@
 import { readFile, writeFile } from "node:fs/promises";
 import {
+  COUNTRIES,
   dedupeShops,
   rankShops,
   toCsv,
@@ -11,7 +12,6 @@ import {
 import { findWebsites } from "./website-check.ts";
 
 const DATA_DIR = new URL("../../data/private/", import.meta.url);
-const COUNTRIES = ["IN", "US"] as const satisfies readonly Country[];
 const TARGET = 1_000;
 
 function isOsmElement(value: unknown): value is OsmElement {

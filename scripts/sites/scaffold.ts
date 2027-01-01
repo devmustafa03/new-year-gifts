@@ -11,7 +11,7 @@ import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import timeZoneAt from "@photostructure/tz-lookup";
 import { parseOpeningHours } from "../../src/lib/opening-hours.ts";
-import type { Shop } from "../shops/shop.ts";
+import type { Country, Shop } from "../shops/shop.ts";
 import { picturesInCategories, picturesNear } from "../pictures/commons.ts";
 import { listPictures, saveContactSheet } from "../pictures/contact-sheet.ts";
 import { fetchAddress } from "../place/address.ts";
@@ -31,6 +31,15 @@ const MOST_PICTURES = 48;
 const MOST_LANDMARKS = 90;
 /** What this script writes itself, so that a run that broke off can be repeated. */
 const ITS_OWN = new Set(["business.json", "street-map.json", "landmarks.json", "old-map.json"]);
+
+/** The lookup is coarse: along a border it puts a town on its neighbor's clock. */
+const CLOCKS: Partial<Record<Country, string>> = {
+  IN: "Asia/Kolkata",
+  NP: "Asia/Kathmandu",
+  LK: "Asia/Colombo",
+  BD: "Asia/Dhaka",
+  BT: "Asia/Thimphu",
+};
 
 const [leadId, slug] = process.argv.slice(2);
 if (!leadId || !slug || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug)) {
@@ -67,8 +76,7 @@ const business = {
   // The owner's email address stays in the shop list. Nothing here is private.
   ...{ osm: shop.id, name, country, kind, phone, street, city, state, postcode, lat, lon },
   social,
-  // The lookup is coarse: along the border it puts Indian towns on Nepal's clock.
-  timeZone: country === "IN" ? "Asia/Kolkata" : timeZoneAt(lat, lon),
+  timeZone: CLOCKS[country] ?? timeZoneAt(lat, lon),
   week: parseOpeningHours(shop.openingHours),
 };
 

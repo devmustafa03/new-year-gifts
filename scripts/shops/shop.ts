@@ -1,4 +1,6 @@
-export type Country = "IN" | "US";
+/** Where shops are looked for. */
+export const COUNTRIES = ["IN", "NP", "LK", "BD", "BT", "US"] as const;
+export type Country = (typeof COUNTRIES)[number];
 export type Sector = "pharma" | "health" | "food" | "stay" | "service" | "shop";
 
 export interface OsmElement {

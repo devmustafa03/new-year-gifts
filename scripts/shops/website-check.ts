@@ -15,6 +15,10 @@ export interface Page {
 
 const ENDINGS: Readonly<Record<Country, { common: readonly string[]; rare: readonly string[] }>> = {
   IN: { common: [".com", ".in"], rare: [".co.in", ".org", ".net", ".shop", ".store"] },
+  NP: { common: [".com", ".com.np"], rare: [".org", ".net", ".org.np", ".shop"] },
+  LK: { common: [".com", ".lk"], rare: [".com.lk", ".org", ".net"] },
+  BD: { common: [".com", ".com.bd"], rare: [".org", ".net", ".shop"] },
+  BT: { common: [".com", ".bt"], rare: [".com.bt", ".org", ".net"] },
   US: { common: [".com"], rare: [".net", ".org", ".co", ".us", ".shop", ".store", ".biz"] },
 };
 const COMPANY_SUFFIXES = new Set([

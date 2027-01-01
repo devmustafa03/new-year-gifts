@@ -31,6 +31,15 @@ describe("candidateDomains", () => {
   });
 
   it.each([
+    ["NP", "examplemedicalstore.com.np"],
+    ["LK", "examplemedicalstore.lk"],
+    ["BD", "examplemedicalstore.com.bd"],
+    ["BT", "examplemedicalstore.bt"],
+  ] as const)("knows the endings used in %s", (country, domain) => {
+    expect(candidateDomains({ ...place, country })).toContain(domain);
+  });
+
+  it.each([
     ["Joe's Auto Repair, LLC", "joesautorepair.com"],
     ["Example Hill Pharmacy & Compounding Center", "examplehillpharmacy.com"],
     ["Example Drug Company", "exampledrug.com"],
