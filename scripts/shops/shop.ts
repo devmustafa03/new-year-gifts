@@ -248,7 +248,7 @@ export function toShop(element: OsmElement, country: Country): Shop | null {
     kind,
     sector,
     email,
-    phone: tags["phone"] || tags["contact:phone"] || tags["contact:mobile"] || "",
+    phone: tags["phone"] || tags["contact:phone"] || tags["mobile"] || tags["contact:mobile"] || "",
     street: numberedStreet || tags["addr:full"] || "",
     city: tags["addr:city"] || tags["addr:town"] || tags["addr:village"] || "",
     state: tags["addr:state"] ?? "",

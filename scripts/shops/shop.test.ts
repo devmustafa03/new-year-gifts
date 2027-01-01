@@ -53,6 +53,14 @@ describe("toShop", () => {
     expect(result?.email).toBe("first@gmail.com");
   });
 
+  it.each(["phone", "contact:phone", "mobile", "contact:mobile"])(
+    "takes the number from the tag %s",
+    (key) => {
+      const result = toShop(listing({ shop: "bakery", [key]: "+91 98765 43210" }), "IN");
+      expect(result?.phone).toBe("+91 98765 43210");
+    },
+  );
+
   it.each(["website", "contact:website", "website:en", "url", "contact:url"])(
     "rejects a business that lists a %s",
     (key) => {
