@@ -4,8 +4,8 @@
  *   node scripts/sites/scaffold.ts <shop id> <folder name>
  *
  * Published: src/sites/<folder name>/{business,street-map,landmarks,old-map}.json and the aerial
- * photos and old map in public/<folder name>/place/. Private: a brief and a sheet of nearby pictures in
- * data/private/work/<folder name>/.
+ * photos and old map in public/<folder name>/place/. Private, in data/private/work/<folder name>/: a
+ * brief, and two sheets to look at, one of the aerial photos and maps and one of nearby pictures.
  */
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
@@ -16,6 +16,7 @@ import { picturesInCategory, picturesNear } from "../pictures/commons.ts";
 import { listPictures, saveContactSheet } from "../pictures/contact-sheet.ts";
 import { saveAerials } from "../place/aerials.ts";
 import { saveThenAndNow } from "../place/old-map.ts";
+import { savePlaceSheet } from "../place/place-sheet.ts";
 import { fetchStreets } from "../place/street-map.ts";
 import { US_STATES } from "../place/us-states.ts";
 
@@ -71,6 +72,7 @@ await Promise.all([
   writeFile(join(site, "street-map.json"), json(streets.map)),
   writeFile(join(site, "landmarks.json"), json(landmarks)),
   writeFile(join(site, "old-map.json"), json(oldMap)),
+  savePlaceSheet(place, join(work, "place.jpg")),
 ]);
 
 const brief = `# ${name}

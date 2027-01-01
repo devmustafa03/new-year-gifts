@@ -35,8 +35,11 @@ pnpm dev                                        # work on the sites
 pnpm build                                      # build them all into dist/
 pnpm test && pnpm typecheck && pnpm lint        # the checks that run before publishing
 
+node scripts/shops/next.ts 10                                 # the next shops to look at
 node scripts/sites/scaffold.ts <shop id> <folder>             # start a site: map, aerials, photo sheet
+node scripts/pictures/find.ts <folder> "category:<name>"      # look for more free pictures
 node scripts/pictures/save.ts <folder> <picture id>=<name>    # add a Wikimedia Commons picture
+node scripts/sites/review.ts <folder>                         # check the words and the built page
 node scripts/screenshots/capture.ts <folder> --out <folder>   # one long picture of a built site
 ```
 
