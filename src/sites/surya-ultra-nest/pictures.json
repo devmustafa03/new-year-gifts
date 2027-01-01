@@ -1,0 +1,38 @@
+{
+  "thatch": {
+    "title": "A large hut at Pamulapalli",
+    "creator": "Adityamadhav83",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_large_hut_at_Pamulapalli.JPG",
+    "width": 1600,
+    "height": 1083
+  },
+  "tiled-house": {
+    "title": "House with Mangalore tiles",
+    "creator": "SnapMeUp",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:House_with_Mangalore_tiles.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "tin-roofs": {
+    "title": "MountLawleyRooftops gobeirne",
+    "creator": "Photograph by Greg O'Beirne",
+    "licence": "CC BY 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:MountLawleyRooftops_gobeirne.jpg",
+    "width": 1600,
+    "height": 1047
+  },
+  "monsoon": {
+    "title": "Monsoon clouds over Kakinada",
+    "creator": "Adityamadhav83",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monsoon_clouds_over_Kakinada.jpg",
+    "width": 1280,
+    "height": 989
+  }
+}

@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Sri Surya Vamsi Hydraulics",
+    "kind": "amenity=fixme",
+    "metres": 3,
+    "east": -1,
+    "north": -3
+  },
+  {
+    "name": "Enliv",
+    "kind": "amenity=fixme",
+    "metres": 32,
+    "east": 32,
+    "north": 2
+  },
+  {
+    "name": "Naga Babu",
+    "kind": "amenity=fixme",
+    "metres": 32,
+    "east": 29,
+    "north": 13
+  },
+  {
+    "name": "Satya Narayana",
+    "kind": "amenity=fixme",
+    "metres": 41,
+    "east": 32,
+    "north": 25
+  },
+  {
+    "name": "Sri Dhathasai",
+    "kind": "amenity=fixme",
+    "metres": 59,
+    "east": 25,
+    "north": 53
+  },
+  {
+    "name": "Hanuman",
+    "kind": "amenity=fixme",
+    "metres": 64,
+    "east": 30,
+    "north": 57
+  },
+  {
+    "name": "Star Weigh Bridge",
+    "kind": "amenity=weighbridge",
+    "metres": 64,
+    "east": -26,
+    "north": -59
+  },
+  {
+    "name": "Action Construction Equipment Limited",
+    "kind": "amenity=fixme",
+    "metres": 77,
+    "east": 37,
+    "north": 68
+  },
+  {
+    "name": "Sri Rajalakshmi",
+    "kind": "amenity=fixme",
+    "metres": 80,
+    "east": 36,
+    "north": 72
+  },
+  {
+    "name": "Teja Kasi Oils",
+    "kind": "amenity=fixme",
+    "metres": 96,
+    "east": 71,
+    "north": 64
+  },
+  {
+    "name": "Royal Traders",
+    "kind": "amenity=fixme",
+    "metres": 97,
+    "east": 84,
+    "north": -48
+  },
+  {
+    "name": "Dozer World",
+    "kind": "amenity=fixme",
+    "metres": 102,
+    "east": 45,
+    "north": 91
+  },
+  {
+    "name": "Vijayadurga Millers",
+    "kind": "amenity=fixme",
+    "metres": 113,
+    "east": 52,
+    "north": 100
+  },
+  {
+    "name": "Mj Enterprises",
+    "kind": "amenity=car_rental",
+    "metres": 113,
+    "east": -49,
+    "north": -102
+  },
+  {
+    "name": "Mk Arts&Mechanical Works",
+    "kind": "amenity=fixme",
+    "metres": 118,
+    "east": 115,
+    "north": 28
+  },
+  {
+    "name": "S. R Traders",
+    "kind": "amenity=fixme",
+    "metres": 129,
+    "east": 82,
+    "north": 99
+  },
+  {
+    "name": "Sri Vijaya Durga Industries",
+    "kind": "amenity=fixme",
+    "metres": 131,
+    "east": 123,
+    "north": 46
+  },
+  {
+    "name": "Nandhini Fancy Works",
+    "kind": "amenity=fixme",
+    "metres": 131,
+    "east": 123,
+    "north": 45
+  },
+  {
+    "name": "Vaishnavi Enterprises",
+    "kind": "amenity=fixme",
+    "metres": 135,
+    "east": -55,
+    "north": -123
+  },
+  {
+    "name": "Santhosh Kumar Engineering Turning Works",
+    "kind": "amenity=fixme",
+    "metres": 137,
+    "east": 126,
+    "north": 53
+  },
+  {
+    "name": "Sairam Enterprises",
+    "kind": "amenity=car_rental",
+    "metres": 138,
+    "east": -107,
+    "north": -87
+  },
+  {
+    "name": "Balaji Min Transport",
+    "kind": "amenity=fixme",
+    "metres": 140,
+    "east": -62,
+    "north": -126
+  },
+  {
+    "name": "Tubal Tool Tech",
+    "kind": "amenity=fixme",
+    "metres": 142,
+    "east": 129,
+    "north": 60
+  },
+  {
+    "name": "Ramsai Tyre",
+    "kind": "amenity=fixme",
+    "metres": 143,
+    "east": -59,
+    "north": -130
+  },
+  {
+    "name": "Primier",
+    "kind": "amenity=fixme",
+    "metres": 147,
+    "east": 134,
+    "north": 61
+  },
+  {
+    "name": "Hotel V.R SaiRam",
+    "kind": "tourism=hotel",
+    "metres": 148,
+    "east": 25,
+    "north": -146
+  },
+  {
+    "name": "Sri Siddhi Vinayaka",
+    "kind": "amenity=fixme",
+    "metres": 152,
+    "east": -1,
+    "north": 152
+  },
+  {
+    "name": "Sriramadas",
+    "kind": "amenity=fixme",
+    "metres": 155,
+    "east": -42,
+    "north": -149
+  },
+  {
+    "name": "Anil",
+    "kind": "amenity=fixme",
+    "metres": 158,
+    "east": -41,
+    "north": -153
+  },
+  {
+    "name": "Electric Poll",
+    "kind": "amenity=fixme",
+    "metres": 160,
+    "east": 81,
+    "north": 138
+  },
+  {
+    "name": "South India Air Break Systems",
+    "kind": "amenity=fixme",
+    "metres": 162,
+    "east": 22,
+    "north": -161
+  },
+  {
+    "name": "Indwell Square",
+    "kind": "amenity=fixme",
+    "metres": 162,
+    "east": 32,
+    "north": 159
+  },
+  {
+    "name": "Sun Auto Mobiles",
+    "kind": "amenity=fixme",
+    "metres": 168,
+    "east": 145,
+    "north": 84
+  },
+  {
+    "name": "Azeem",
+    "kind": "amenity=fixme",
+    "metres": 170,
+    "east": -44,
+    "north": -164
+  },
+  {
+    "name": "Veerababu",
+    "kind": "amenity=fixme",
+    "metres": 170,
+    "east": -44,
+    "north": -164
+  },
+  {
+    "name": "Ira",
+    "kind": "amenity=fixme",
+    "metres": 170,
+    "east": -44,
+    "north": -164
+  },
+  {
+    "name": "Mahendra",
+    "kind": "amenity=fixme",
+    "metres": 170,
+    "east": -44,
+    "north": -164
+  },
+  {
+    "name": "Kranthi",
+    "kind": "amenity=fixme",
+    "metres": 170,
+    "east": -44,
+    "north": -164
+  },
+  {
+    "name": "Sai Ganesh Scrap Mechants",
+    "kind": "amenity=fixme",
+    "metres": 171,
+    "east": 50,
+    "north": 164
+  },
+  {
+    "name": "Narayana Reddy",
+    "kind": "amenity=fixme",
+    "metres": 172,
+    "east": -43,
+    "north": -167
+  },
+  {
+    "name": "Fayaz",
+    "kind": "amenity=fixme",
+    "metres": 174,
+    "east": 55,
+    "north": 165
+  },
+  {
+    "name": "Joseph Traders",
+    "kind": "amenity=fixme",
+    "metres": 174,
+    "east": 39,
+    "north": 170
+  },
+  {
+    "name": "A.R.old Tyres",
+    "kind": "amenity=fixme",
+    "metres": 174,
+    "east": 110,
+    "north": 135
+  },
+  {
+    "name": "Ajaz Excavators",
+    "kind": "amenity=fixme",
+    "metres": 175,
+    "east": 64,
+    "north": 163
+  },
+  {
+    "name": "Mnm Earth Moving Spares",
+    "kind": "amenity=fixme",
+    "metres": 178,
+    "east": 45,
+    "north": 172
+  },
+  {
+    "name": "Barkati Motors",
+    "kind": "amenity=motorcycle_rental",
+    "metres": 179,
+    "east": 127,
+    "north": 126
+  },
+  {
+    "name": "Bharat Automotives",
+    "kind": "amenity=fixme",
+    "metres": 181,
+    "east": 125,
+    "north": 131
+  },
+  {
+    "name": "Anwar Automotives",
+    "kind": "amenity=fixme",
+    "metres": 181,
+    "east": 137,
+    "north": 119
+  },
+  {
+    "name": "A.J.traders",
+    "kind": "amenity=fixme",
+    "metres": 181,
+    "east": 148,
+    "north": 105
+  },
+  {
+    "name": "Apple Pharmacy & Clinic",
+    "kind": "amenity=pharmacy",
+    "metres": 182,
+    "east": 176,
+    "north": -48
+  },
+  {
+    "name": "Sri Sai Baba Engineering Works",
+    "kind": "amenity=fixme",
+    "metres": 182,
+    "east": 170,
+    "north": -65
+  },
+  {
+    "name": "Sri Venkata Padmavathi Motor Works",
+    "kind": "amenity=fixme",
+    "metres": 184,
+    "east": 1,
+    "north": -184
+  },
+  {
+    "name": "Razzaq Automotive",
+    "kind": "amenity=fixme",
+    "metres": 185,
+    "east": 122,
+    "north": 139
+  },
+  {
+    "name": "Bank Of Maharashtra",
+    "kind": "amenity=bank",
+    "metres": 187,
+    "east": 66,
+    "north": 175
+  },
+  {
+    "name": "Razzaq Automotives",
+    "kind": "amenity=fixme",
+    "metres": 188,
+    "east": 143,
+    "north": 122
+  },
+  {
+    "name": "Uc Tea Center",
+    "kind": "amenity=cafe",
+    "metres": 188,
+    "east": 107,
+    "north": 154
+  },
+  {
+    "name": "Dulam Sudhakr",
+    "kind": "amenity=fixme",
+    "metres": 190,
+    "east": 171,
+    "north": -83
+  },
+  {
+    "name": "Biryani Point",
+    "kind": "amenity=restaurant",
+    "metres": 191,
+    "east": 82,
+    "north": 172
+  },
+  {
+    "name": "Hydro Safe Houses",
+    "kind": "amenity=fixme",
+    "metres": 195,
+    "east": 41,
+    "north": 191
+  },
+  {
+    "name": "Star Auto Stores",
+    "kind": "amenity=fixme",
+    "metres": 197,
+    "east": 166,
+    "north": 107
+  },
+  {
+    "name": "Andhra Bojanam",
+    "kind": "amenity=restaurant",
+    "metres": 199,
+    "east": 86,
+    "north": 179
+  },
+  {
+    "name": "Indian Auto Trader's",
+    "kind": "amenity=fixme",
+    "metres": 200,
+    "east": -89,
+    "north": -179
+  },
+  {
+    "name": "AK Automobile",
+    "kind": "amenity=fixme",
+    "metres": 202,
+    "east": 170,
+    "north": 109
+  },
+  {
+    "name": "Youth Hostel Association India",
+    "kind": "tourism=hostel",
+    "metres": 203,
+    "east": 181,
+    "north": 92
+  },
+  {
+    "name": "Abdul Rawoof",
+    "kind": "amenity=fixme",
+    "metres": 205,
+    "east": 176,
+    "north": 106
+  },
+  {
+    "name": "Abdul Gayaz",
+    "kind": "amenity=fixme",
+    "metres": 205,
+    "east": 176,
+    "north": 106
+  },
+  {
+    "name": "Shameel Auto Electricals",
+    "kind": "amenity=fixme",
+    "metres": 205,
+    "east": 176,
+    "north": 106
+  },
+  {
+    "name": "Sk.Abdul",
+    "kind": "amenity=fixme",
+    "metres": 205,
+    "east": 176,
+    "north": 106
+  },
+  {
+    "name": "Srinu Arts",
+    "kind": "amenity=fixme",
+    "metres": 206,
+    "east": 7,
+    "north": -206
+  },
+  {
+    "name": "Ushodaya Studio",
+    "kind": "amenity=events_venue",
+    "metres": 206,
+    "east": -82,
+    "north": -189
+  },
+  {
+    "name": "F.Z. Traders",
+    "kind": "amenity=fixme",
+    "metres": 207,
+    "east": 182,
+    "north": 99
+  },
+  {
+    "name": "Inayathullah Khan Automobiles",
+    "kind": "amenity=fixme",
+    "metres": 207,
+    "east": 179,
+    "north": 104
+  },
+  {
+    "name": "Agni Mapaka Kendram",
+    "kind": "amenity=fire_station",
+    "metres": 208,
+    "east": 25,
+    "north": 206
+  },
+  {
+    "name": "Javeriya Moters",
+    "kind": "amenity=fixme",
+    "metres": 208,
+    "east": 180,
+    "north": 104
+  },
+  {
+    "name": "Meters And Seat Works",
+    "kind": "amenity=fixme",
+    "metres": 210,
+    "east": 163,
+    "north": 133
+  },
+  {
+    "name": "JSR Mattresses",
+    "kind": "amenity=fixme",
+    "metres": 210,
+    "east": 37,
+    "north": 207
+  },
+  {
+    "name": "Arshriya Automobiles",
+    "kind": "amenity=fixme",
+    "metres": 210,
+    "east": 188,
+    "north": 94
+  },
+  {
+    "name": "New Taj Biriyani Point",
+    "kind": "amenity=restaurant",
+    "metres": 210,
+    "east": 91,
+    "north": 189
+  },
+  {
+    "name": "A Ghani Automotives",
+    "kind": "amenity=fixme",
+    "metres": 211,
+    "east": 188,
+    "north": 96
+  },
+  {
+    "name": "Ashapura Enterpises",
+    "kind": "amenity=fixme",
+    "metres": 213,
+    "east": 30,
+    "north": 211
+  },
+  {
+    "name": "Raju Automobiles",
+    "kind": "amenity=fixme",
+    "metres": 213,
+    "east": 162,
+    "north": 138
+  },
+  {
+    "name": "MD. Irfan",
+    "kind": "amenity=fixme",
+    "metres": 214,
+    "east": 163,
+    "north": 138
+  },
+  {
+    "name": "Kaana Automobile",
+    "kind": "amenity=fixme",
+    "metres": 214,
+    "east": 192,
+    "north": 94
+  },
+  {
+    "name": "Rayan Automobile Engineering Works",
+    "kind": "amenity=fixme",
+    "metres": 216,
+    "east": 169,
+    "north": 134
+  },
+  {
+    "name": "Indian Traders",
+    "kind": "amenity=fixme",
+    "metres": 216,
+    "east": 169,
+    "north": 134
+  },
+  {
+    "name": "Rainbow Enterprise",
+    "kind": "amenity=car_rental",
+    "metres": 216,
+    "east": 169,
+    "north": 134
+  },
+  {
+    "name": "Amdul Auto Mobile",
+    "kind": "amenity=fixme",
+    "metres": 216,
+    "east": 169,
+    "north": 134
+  },
+  {
+    "name": "K Koteswari",
+    "kind": "amenity=cafe",
+    "metres": 216,
+    "east": 169,
+    "north": 134
+  },
+  {
+    "name": "Ar Arts",
+    "kind": "amenity=fixme",
+    "metres": 216,
+    "east": 169,
+    "north": 134
+  },
+  {
+    "name": "Kwality Oil Shop",
+    "kind": "man_made=petroleum_well",
+    "metres": 216,
+    "east": 169,
+    "north": 134
+  }
+]

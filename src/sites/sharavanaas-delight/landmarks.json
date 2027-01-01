@@ -1,0 +1,338 @@
+[
+  {
+    "name": "SHARAVANAA's DELIGHT the family kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "APSRTC Bus Station ,  Palakollu",
+    "kind": "amenity=bus_station",
+    "metres": 89,
+    "east": -12,
+    "north": 88
+  },
+  {
+    "name": "Palakol Municipal park",
+    "kind": "leisure=park",
+    "metres": 127,
+    "east": 125,
+    "north": 21
+  },
+  {
+    "name": "Palakol Municipal Park",
+    "kind": "leisure=park",
+    "metres": 132,
+    "east": 131,
+    "north": 15
+  },
+  {
+    "name": "Ksheera Ramalingeswara Swamy Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 208,
+    "east": 72,
+    "north": 195
+  },
+  {
+    "name": "Palakollu Church Of Christ",
+    "kind": "amenity=place_of_worship",
+    "metres": 241,
+    "east": -236,
+    "north": -50
+  },
+  {
+    "name": "Satya Sai Dental Hospital",
+    "kind": "amenity=hospital",
+    "metres": 254,
+    "east": 58,
+    "north": 247
+  },
+  {
+    "name": "ENT Hospital",
+    "kind": "amenity=hospital",
+    "metres": 310,
+    "east": 107,
+    "north": 291
+  },
+  {
+    "name": "Aadishankar Hospital",
+    "kind": "amenity=hospital",
+    "metres": 321,
+    "east": -297,
+    "north": -121
+  },
+  {
+    "name": "Adhisankara Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 348,
+    "east": -309,
+    "north": -161
+  },
+  {
+    "name": "Palakollu",
+    "kind": "place=town",
+    "metres": 364,
+    "east": -140,
+    "north": 336
+  },
+  {
+    "name": "DNR -Dasari Narayana Rao Bridge",
+    "kind": "bridge=yes",
+    "metres": 431,
+    "east": -157,
+    "north": 401
+  },
+  {
+    "name": "Sheshadri Hospital",
+    "kind": "amenity=hospital",
+    "metres": 452,
+    "east": 408,
+    "north": 194
+  },
+  {
+    "name": "Lalitha Chest Hospital",
+    "kind": "amenity=hospital",
+    "metres": 473,
+    "east": 324,
+    "north": 345
+  },
+  {
+    "name": "Undi Apparao Hospital",
+    "kind": "amenity=hospital",
+    "metres": 475,
+    "east": 264,
+    "north": 395
+  },
+  {
+    "name": "Satya Hospital",
+    "kind": "amenity=hospital",
+    "metres": 489,
+    "east": 485,
+    "north": -59
+  },
+  {
+    "name": "Sri Laksmi Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 491,
+    "east": 468,
+    "north": -147
+  },
+  {
+    "name": "Bhaskar Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 497,
+    "east": 484,
+    "north": 112
+  },
+  {
+    "name": "Suryaprakasam Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 515,
+    "east": 42,
+    "north": 513
+  },
+  {
+    "name": "R.R. Linos Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 520,
+    "east": -341,
+    "north": -393
+  },
+  {
+    "name": "Sri Sai Orthopaedic And Maternity Hospital",
+    "kind": "amenity=hospital",
+    "metres": 523,
+    "east": 240,
+    "north": 465
+  },
+  {
+    "name": "Palakollu Drain",
+    "kind": "waterway=drain",
+    "metres": 523,
+    "east": -522,
+    "north": 29
+  },
+  {
+    "name": "Ayush Speciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 533,
+    "east": 532,
+    "north": 30
+  },
+  {
+    "name": "QN hotel pallakollu",
+    "kind": "amenity=restaurant",
+    "metres": 533,
+    "east": -15,
+    "north": 533
+  },
+  {
+    "name": "Annapurna Children's Hospital",
+    "kind": "amenity=hospital",
+    "metres": 556,
+    "east": -25,
+    "north": 555
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 562,
+    "east": -49,
+    "north": 560
+  },
+  {
+    "name": "Vijaya Lakshmi Hospital",
+    "kind": "amenity=hospital",
+    "metres": 562,
+    "east": -520,
+    "north": 212
+  },
+  {
+    "name": "Sai Skin Hospital",
+    "kind": "amenity=hospital",
+    "metres": 564,
+    "east": 24,
+    "north": 563
+  },
+  {
+    "name": "Haritha Hospital",
+    "kind": "amenity=hospital",
+    "metres": 601,
+    "east": 262,
+    "north": 541
+  },
+  {
+    "name": "Sai Bhargavi Eye Hospital And Excimer Laser Centre Pvt Ltd",
+    "kind": "amenity=hospital",
+    "metres": 602,
+    "east": 284,
+    "north": 531
+  },
+  {
+    "name": "Government Hospital",
+    "kind": "amenity=hospital",
+    "metres": 645,
+    "east": -573,
+    "north": -297
+  },
+  {
+    "name": "Chaitanya Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 660,
+    "east": 154,
+    "north": 642
+  },
+  {
+    "name": "Sri Venkateswara ENT Hospital",
+    "kind": "amenity=hospital",
+    "metres": 669,
+    "east": 97,
+    "north": 662
+  },
+  {
+    "name": "Rajiv Hospital",
+    "kind": "amenity=hospital",
+    "metres": 672,
+    "east": 623,
+    "north": 253
+  },
+  {
+    "name": "Sri Surya Nursing Home - Palakollu",
+    "kind": "amenity=hospital",
+    "metres": 690,
+    "east": 197,
+    "north": 661
+  },
+  {
+    "name": "RamyaBar & Restaurant",
+    "kind": "amenity=bar",
+    "metres": 702,
+    "east": 666,
+    "north": 221
+  },
+  {
+    "name": "Sri Sowmya Hospital",
+    "kind": "amenity=hospital",
+    "metres": 706,
+    "east": 649,
+    "north": 279
+  },
+  {
+    "name": "St. Thomas Lutheran Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 718,
+    "east": -486,
+    "north": 529
+  },
+  {
+    "name": "Madhurams",
+    "kind": "amenity=cafe",
+    "metres": 725,
+    "east": 677,
+    "north": 260
+  },
+  {
+    "name": "Padmaja ENT Hospital",
+    "kind": "amenity=hospital",
+    "metres": 807,
+    "east": -747,
+    "north": 305
+  },
+  {
+    "name": "Living God's Church, Prayer house",
+    "kind": "amenity=place_of_worship",
+    "metres": 819,
+    "east": -324,
+    "north": 752
+  },
+  {
+    "name": "G.D.M Emmaus Chapel",
+    "kind": "amenity=place_of_worship",
+    "metres": 824,
+    "east": -563,
+    "north": 602
+  },
+  {
+    "name": "Hanuman Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 848,
+    "east": -771,
+    "north": 352
+  },
+  {
+    "name": "Church of Christ Pallakollu",
+    "kind": "amenity=place_of_worship",
+    "metres": 854,
+    "east": -701,
+    "north": 487
+  },
+  {
+    "name": "Krishna Bhavani Hospital",
+    "kind": "amenity=hospital",
+    "metres": 885,
+    "east": -841,
+    "north": 276
+  },
+  {
+    "name": "Palakollu Municipality 4.55 M.L.D Water treatment Plant",
+    "kind": "man_made=water_works",
+    "metres": 902,
+    "east": 60,
+    "north": 900
+  },
+  {
+    "name": "Palakollu Municipality 4.55 M.L.D Filteration Plant",
+    "kind": "man_made=water_works",
+    "metres": 918,
+    "east": -48,
+    "north": 917
+  },
+  {
+    "name": "Fresh Water Reservoir",
+    "kind": "natural=water",
+    "metres": 1056,
+    "east": 470,
+    "north": 946
+  }
+]

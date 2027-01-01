@@ -1,0 +1,59 @@
+{
+  "osm": "node/11383252243",
+  "name": "SHARAVANAA's DELIGHT the family kitchen",
+  "country": "IN",
+  "kind": "amenity=restaurant",
+  "phone": "+916262565677",
+  "street": "Srinivasa Theater, Main Rd, APSRTC Bus Stand Road",
+  "city": "Palakol",
+  "state": "Andhra Pradesh",
+  "postcode": "534260",
+  "lat": 16.5149732,
+  "lon": 81.7266397,
+  "social": "https://www.facebook.com/profile.php?id=100094680897222",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ]
+  ]
+}

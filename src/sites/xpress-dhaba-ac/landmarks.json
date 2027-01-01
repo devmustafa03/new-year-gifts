@@ -1,0 +1,632 @@
+[
+  {
+    "name": "XPress Dhaba A/C",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Gundla Palle",
+    "kind": "place=village",
+    "metres": 598,
+    "east": -313,
+    "north": 510
+  },
+  {
+    "name": "LMC",
+    "kind": "waterway=canal",
+    "metres": 881,
+    "east": 46,
+    "north": 880
+  },
+  {
+    "name": "Gundlakamma",
+    "kind": "waterway=river",
+    "metres": 40450,
+    "east": -38053,
+    "north": 13718
+  },
+  {
+    "name": "Kolachanakota",
+    "kind": "place=village",
+    "metres": 1471,
+    "east": -1258,
+    "north": -762
+  },
+  {
+    "name": "Vellam Palle",
+    "kind": "place=village",
+    "metres": 1559,
+    "east": -143,
+    "north": -1552
+  },
+  {
+    "name": "Keerthi Padu",
+    "kind": "place=hamlet",
+    "metres": 1869,
+    "east": 1551,
+    "north": -1042
+  },
+  {
+    "name": "Annangi",
+    "kind": "place=village",
+    "metres": 3059,
+    "east": -1954,
+    "north": 2353
+  },
+  {
+    "name": "Maddipadu",
+    "kind": "place=village",
+    "metres": 3705,
+    "east": 818,
+    "north": -3614
+  },
+  {
+    "name": "Daivalaravuru",
+    "kind": "place=village",
+    "metres": 7787,
+    "east": 4481,
+    "north": 6369
+  },
+  {
+    "name": "Medarametla",
+    "kind": "place=town",
+    "metres": 7981,
+    "east": 144,
+    "north": 7980
+  },
+  {
+    "name": "Inamanamellur",
+    "kind": "place=village",
+    "metres": 8495,
+    "east": 6266,
+    "north": -5736
+  },
+  {
+    "name": "Chadalawada",
+    "kind": "place=village",
+    "metres": 9593,
+    "east": 8300,
+    "north": -4810
+  },
+  {
+    "name": "Maddiralapadu",
+    "kind": "place=village",
+    "metres": 10047,
+    "east": 7427,
+    "north": -6766
+  },
+  {
+    "name": "Prasangula Padu",
+    "kind": "place=village",
+    "metres": 10257,
+    "east": 9747,
+    "north": 3194
+  },
+  {
+    "name": "Anubroluvaripalem",
+    "kind": "place=village",
+    "metres": 10309,
+    "east": 9556,
+    "north": 3868
+  },
+  {
+    "name": "Naguluppalapadu",
+    "kind": "place=village",
+    "metres": 10623,
+    "east": 10544,
+    "north": -1292
+  },
+  {
+    "name": "Edugundlapadu",
+    "kind": "place=village",
+    "metres": 10840,
+    "east": 3715,
+    "north": -10184
+  },
+  {
+    "name": "Lingamgunta",
+    "kind": "place=village",
+    "metres": 10894,
+    "east": 2386,
+    "north": -10630
+  },
+  {
+    "name": "Chekurapadu",
+    "kind": "place=village",
+    "metres": 11561,
+    "east": 7662,
+    "north": -8658
+  },
+  {
+    "name": "Endluru",
+    "kind": "place=village",
+    "metres": 11867,
+    "east": -5025,
+    "north": -10751
+  },
+  {
+    "name": "Kandlagunta",
+    "kind": "place=village",
+    "metres": 11902,
+    "east": 11128,
+    "north": 4222
+  },
+  {
+    "name": "Ravinutala",
+    "kind": "place=village",
+    "metres": 11967,
+    "east": 7129,
+    "north": 9612
+  },
+  {
+    "name": "Pamidi Padu",
+    "kind": "place=village",
+    "metres": 12217,
+    "east": 10372,
+    "north": 6456
+  },
+  {
+    "name": "Throvagunta",
+    "kind": "place=village",
+    "metres": 12284,
+    "east": 4771,
+    "north": -11320
+  },
+  {
+    "name": "Manduvavaripalem",
+    "kind": "place=village",
+    "metres": 12448,
+    "east": 3327,
+    "north": -11995
+  },
+  {
+    "name": "Torragudi Padu",
+    "kind": "place=village",
+    "metres": 12555,
+    "east": -11594,
+    "north": -4817
+  },
+  {
+    "name": "Cheervanuppala Padu",
+    "kind": "place=village",
+    "metres": 13398,
+    "east": 10952,
+    "north": -7717
+  },
+  {
+    "name": "Mukthinutala Padu (R)",
+    "kind": "place=village",
+    "metres": 13486,
+    "east": 4782,
+    "north": -12610
+  },
+  {
+    "name": "Gudimendlapadu",
+    "kind": "place=village",
+    "metres": 13866,
+    "east": 5803,
+    "north": -12593
+  },
+  {
+    "name": "Pichhikalagudipadu",
+    "kind": "place=village",
+    "metres": 14285,
+    "east": 4102,
+    "north": 13683
+  },
+  {
+    "name": "Santanutalalpadu",
+    "kind": "place=village",
+    "metres": 14708,
+    "east": -7979,
+    "north": -12356
+  },
+  {
+    "name": "Ommevaram",
+    "kind": "place=village",
+    "metres": 15099,
+    "east": 14647,
+    "north": 3668
+  },
+  {
+    "name": "Karavadi",
+    "kind": "railway=station",
+    "metres": 15407,
+    "east": 10573,
+    "north": -11206
+  },
+  {
+    "name": "Pidathalagudi Padu",
+    "kind": "place=village",
+    "metres": 15519,
+    "east": -10399,
+    "north": -11520
+  },
+  {
+    "name": "Ammanabrolu",
+    "kind": "railway=station",
+    "metres": 15700,
+    "east": 14374,
+    "north": -6314
+  },
+  {
+    "name": "Rachapudi",
+    "kind": "place=village",
+    "metres": 15708,
+    "east": 14088,
+    "north": 6947
+  },
+  {
+    "name": "Karavadi (village)",
+    "kind": "place=village",
+    "metres": 16003,
+    "east": 10657,
+    "north": -11938
+  },
+  {
+    "name": "Alavalapadu",
+    "kind": "place=village",
+    "metres": 16004,
+    "east": 5338,
+    "north": 15088
+  },
+  {
+    "name": "Raparla",
+    "kind": "place=village",
+    "metres": 16067,
+    "east": 15785,
+    "north": -2999
+  },
+  {
+    "name": "Thurpu Thakkella Padu",
+    "kind": "place=village",
+    "metres": 16305,
+    "east": 7427,
+    "north": 14515
+  },
+  {
+    "name": "Ammana Brolu",
+    "kind": "place=village",
+    "metres": 16476,
+    "east": 14335,
+    "north": -8121
+  },
+  {
+    "name": "Uppugunduru",
+    "kind": "place=village",
+    "metres": 16584,
+    "east": 16480,
+    "north": 1855
+  },
+  {
+    "name": "Kopperapadu",
+    "kind": "place=village",
+    "metres": 16805,
+    "east": 9167,
+    "north": 14084
+  },
+  {
+    "name": "Chavatapalem",
+    "kind": "place=village",
+    "metres": 16822,
+    "east": 16037,
+    "north": -5079
+  },
+  {
+    "name": "Ongole",
+    "kind": "place=city",
+    "metres": 16838,
+    "east": 3757,
+    "north": -16413
+  },
+  {
+    "name": "Nuzendla Palle",
+    "kind": "place=village",
+    "metres": 17255,
+    "east": 12681,
+    "north": 11702
+  },
+  {
+    "name": "Chimakurthi",
+    "kind": "place=town",
+    "metres": 17640,
+    "east": -15922,
+    "north": -7593
+  },
+  {
+    "name": "Elurivari palem",
+    "kind": "place=village",
+    "metres": 17721,
+    "east": -13843,
+    "north": -11064
+  },
+  {
+    "name": "Mattigunta",
+    "kind": "place=village",
+    "metres": 17860,
+    "east": 17010,
+    "north": 5445
+  },
+  {
+    "name": "Ongole (station)",
+    "kind": "railway=station",
+    "metres": 17892,
+    "east": 4527,
+    "north": -17310
+  },
+  {
+    "name": "Mangamuru",
+    "kind": "place=village",
+    "metres": 17932,
+    "east": -5114,
+    "north": -17187
+  },
+  {
+    "name": "Kothamamidipalem (R)",
+    "kind": "place=village",
+    "metres": 18120,
+    "east": -185,
+    "north": -18119
+  },
+  {
+    "name": "Konagani Vari Palem",
+    "kind": "place=village",
+    "metres": 18238,
+    "east": -13939,
+    "north": -11762
+  },
+  {
+    "name": "Chandrapalem",
+    "kind": "place=village",
+    "metres": 18246,
+    "east": -9785,
+    "north": -15400
+  },
+  {
+    "name": "Kunamnenivaripalem",
+    "kind": "place=village",
+    "metres": 18513,
+    "east": -15665,
+    "north": -9866
+  },
+  {
+    "name": "Government Medical College",
+    "kind": "amenity=college",
+    "metres": 18919,
+    "east": 3356,
+    "north": -18619
+  },
+  {
+    "name": "Uppugunduru (station)",
+    "kind": "railway=station",
+    "metres": 19148,
+    "east": 19145,
+    "north": -362
+  },
+  {
+    "name": "Ulichi",
+    "kind": "place=village",
+    "metres": 19266,
+    "east": 15159,
+    "north": -11890
+  },
+  {
+    "name": "Gangavaram",
+    "kind": "place=village",
+    "metres": 19373,
+    "east": -10151,
+    "north": -16501
+  },
+  {
+    "name": "Duddukuru",
+    "kind": "place=village",
+    "metres": 19488,
+    "east": 16638,
+    "north": 10146
+  },
+  {
+    "name": "Chejerla",
+    "kind": "place=village",
+    "metres": 19645,
+    "east": 13712,
+    "north": -14068
+  },
+  {
+    "name": "Vengamukka Palem",
+    "kind": "place=village",
+    "metres": 19687,
+    "east": -25,
+    "north": -19687
+  },
+  {
+    "name": "Chandaluru",
+    "kind": "place=village",
+    "metres": 19717,
+    "east": 13243,
+    "north": 14607
+  },
+  {
+    "name": "Koppolu (R)",
+    "kind": "place=village",
+    "metres": 19802,
+    "east": 7429,
+    "north": -18356
+  },
+  {
+    "name": "Gummalam Padu",
+    "kind": "place=village",
+    "metres": 19810,
+    "east": -11541,
+    "north": -16101
+  },
+  {
+    "name": "Ramayapalem",
+    "kind": "place=village",
+    "metres": 20204,
+    "east": -7306,
+    "north": 18837
+  },
+  {
+    "name": "Padamati Thakkella Padu",
+    "kind": "place=village",
+    "metres": 20205,
+    "east": -10352,
+    "north": -17352
+  },
+  {
+    "name": "Edumudi",
+    "kind": "place=village",
+    "metres": 20280,
+    "east": 18832,
+    "north": 7525
+  },
+  {
+    "name": "Sarvireddipalem",
+    "kind": "place=village",
+    "metres": 20407,
+    "east": -3083,
+    "north": -20173
+  },
+  {
+    "name": "Janakavaram Panguluru",
+    "kind": "place=village",
+    "metres": 20708,
+    "east": 10044,
+    "north": 18109
+  },
+  {
+    "name": "Sankarapuram",
+    "kind": "place=village",
+    "metres": 20777,
+    "east": -11480,
+    "north": 17317
+  },
+  {
+    "name": "Gonugunta",
+    "kind": "place=village",
+    "metres": 20846,
+    "east": -16526,
+    "north": -12707
+  },
+  {
+    "name": "Devaram Padu",
+    "kind": "place=village",
+    "metres": 21168,
+    "east": 18007,
+    "north": -11128
+  },
+  {
+    "name": "Cheruvukommupalem",
+    "kind": "place=village",
+    "metres": 21674,
+    "east": 2129,
+    "north": -21569
+  },
+  {
+    "name": "Yenikapadu",
+    "kind": "place=village",
+    "metres": 21821,
+    "east": -15114,
+    "north": -15739
+  },
+  {
+    "name": "Maddirala Muppalla",
+    "kind": "place=village",
+    "metres": 22063,
+    "east": 20020,
+    "north": 9273
+  },
+  {
+    "name": "Bhatla Palle",
+    "kind": "place=village",
+    "metres": 22064,
+    "east": -9185,
+    "north": 20061
+  },
+  {
+    "name": "Pelluru (R)",
+    "kind": "place=village",
+    "metres": 22271,
+    "east": 3779,
+    "north": -21948
+  },
+  {
+    "name": "Yerajerla",
+    "kind": "place=village",
+    "metres": 22319,
+    "east": -1067,
+    "north": -22293
+  },
+  {
+    "name": "Kanuparthi",
+    "kind": "place=village",
+    "metres": 22507,
+    "east": 21337,
+    "north": -7161
+  },
+  {
+    "name": "Rajupalem - Laxmipuram",
+    "kind": "place=village",
+    "metres": 22531,
+    "east": -20822,
+    "north": -8608
+  },
+  {
+    "name": "Bhatla Machavaram",
+    "kind": "place=village",
+    "metres": 22678,
+    "east": -12217,
+    "north": -19106
+  },
+  {
+    "name": "Nuzella Palle",
+    "kind": "place=village",
+    "metres": 22811,
+    "east": -10030,
+    "north": 20488
+  },
+  {
+    "name": "Mangaladri Puram",
+    "kind": "place=hamlet",
+    "metres": 23024,
+    "east": -315,
+    "north": -23022
+  },
+  {
+    "name": "Chilakapadu",
+    "kind": "place=village",
+    "metres": 23034,
+    "east": -11797,
+    "north": -19784
+  },
+  {
+    "name": "Pedda Ganjam",
+    "kind": "place=village",
+    "metres": 23040,
+    "east": 23019,
+    "north": -994
+  },
+  {
+    "name": "Vempadu",
+    "kind": "place=village",
+    "metres": 23564,
+    "east": -16345,
+    "north": 16974
+  },
+  {
+    "name": "Khambham Padu (East)",
+    "kind": "place=village",
+    "metres": 23980,
+    "east": -8679,
+    "north": 22354
+  },
+  {
+    "name": "Kalavakuru",
+    "kind": "place=village",
+    "metres": 24055,
+    "east": -2095,
+    "north": 23964
+  }
+]

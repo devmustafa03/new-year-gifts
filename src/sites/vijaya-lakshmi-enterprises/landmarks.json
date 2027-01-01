@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Roti Rachadi",
+    "kind": "tourism=hotel",
+    "metres": 6,
+    "east": 2,
+    "north": -6
+  },
+  {
+    "name": "Samba Siva Plastic",
+    "kind": "amenity=recycling",
+    "metres": 32,
+    "east": -16,
+    "north": -28
+  },
+  {
+    "name": "Sr Industries",
+    "kind": "man_made=works",
+    "metres": 36,
+    "east": -2,
+    "north": -36
+  },
+  {
+    "name": "Nikhil Company",
+    "kind": "man_made=works",
+    "metres": 53,
+    "east": -39,
+    "north": 36
+  },
+  {
+    "name": "Jai Vinayaka Kichidi Hotel",
+    "kind": "tourism=hotel",
+    "metres": 55,
+    "east": -35,
+    "north": -43
+  },
+  {
+    "name": "Jai Sai Tiffen Center",
+    "kind": "tourism=hotel",
+    "metres": 55,
+    "east": -33,
+    "north": -44
+  },
+  {
+    "name": "Sri Vinaayaka Hotel",
+    "kind": "tourism=hotel",
+    "metres": 61,
+    "east": 4,
+    "north": -61
+  },
+  {
+    "name": "Bhavani Pulka Point",
+    "kind": "amenity=fast_food",
+    "metres": 67,
+    "east": -8,
+    "north": -67
+  },
+  {
+    "name": "Jai Vinayaka",
+    "kind": "amenity=restaurant",
+    "metres": 69,
+    "east": -54,
+    "north": -43
+  },
+  {
+    "name": "Bike Mechanic Works",
+    "kind": "amenity=fixme",
+    "metres": 70,
+    "east": -68,
+    "north": -18
+  },
+  {
+    "name": "Savitha Industries",
+    "kind": "man_made=works",
+    "metres": 72,
+    "east": -71,
+    "north": -12
+  },
+  {
+    "name": "Uma Maheswara Cycles...",
+    "kind": "amenity=fixme",
+    "metres": 74,
+    "east": -51,
+    "north": -53
+  },
+  {
+    "name": "Sri Bavani Lodge",
+    "kind": "tourism=hotel",
+    "metres": 74,
+    "east": -14,
+    "north": -73
+  },
+  {
+    "name": "Sripaada Valaba Lakshmi Hotel",
+    "kind": "tourism=hotel",
+    "metres": 75,
+    "east": -48,
+    "north": -58
+  },
+  {
+    "name": "Engineering Works",
+    "kind": "amenity=fixme",
+    "metres": 79,
+    "east": 13,
+    "north": -78
+  },
+  {
+    "name": "Devi Stell Polish",
+    "kind": "man_made=works",
+    "metres": 79,
+    "east": -73,
+    "north": -31
+  },
+  {
+    "name": "Bilal Kichudi Point",
+    "kind": "tourism=hotel",
+    "metres": 80,
+    "east": -46,
+    "north": -65
+  },
+  {
+    "name": "Belal Khichdi Point",
+    "kind": "amenity=fast_food",
+    "metres": 82,
+    "east": -42,
+    "north": -71
+  },
+  {
+    "name": "Stark Enterprise",
+    "kind": "amenity=car_rental",
+    "metres": 85,
+    "east": 51,
+    "north": -68
+  },
+  {
+    "name": "Sri Padha Velaba Lakshmi Hotel",
+    "kind": "tourism=hotel",
+    "metres": 86,
+    "east": -60,
+    "north": -61
+  },
+  {
+    "name": "Shaper Jishu",
+    "kind": "amenity=fast_food",
+    "metres": 87,
+    "east": -47,
+    "north": -73
+  },
+  {
+    "name": "SK Rehman",
+    "kind": "amenity=car_rental",
+    "metres": 87,
+    "east": -46,
+    "north": -74
+  },
+  {
+    "name": "Babai Mess",
+    "kind": "amenity=fast_food",
+    "metres": 89,
+    "east": 33,
+    "north": -83
+  },
+  {
+    "name": "Kasturi Old Iron",
+    "kind": "amenity=recycling",
+    "metres": 90,
+    "east": -80,
+    "north": -41
+  },
+  {
+    "name": "Harsha",
+    "kind": "amenity=fast_food",
+    "metres": 100,
+    "east": -97,
+    "north": -23
+  },
+  {
+    "name": "Venkatesh Iron Trash",
+    "kind": "amenity=recycling",
+    "metres": 108,
+    "east": 47,
+    "north": -97
+  },
+  {
+    "name": "MGR Rubbers",
+    "kind": "amenity=fixme",
+    "metres": 123,
+    "east": 75,
+    "north": -97
+  },
+  {
+    "name": "Vijaya Durga Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 170,
+    "east": 110,
+    "north": -130
+  },
+  {
+    "name": "Anjaneya Swamy Temple",
+    "kind": "amenity=fixme",
+    "metres": 173,
+    "east": 120,
+    "north": -125
+  },
+  {
+    "name": "Shri Anjaneya",
+    "kind": "amenity=fixme",
+    "metres": 174,
+    "east": 130,
+    "north": -115
+  },
+  {
+    "name": "Chaitanya Engineering Workshop",
+    "kind": "amenity=fixme",
+    "metres": 186,
+    "east": 184,
+    "north": -26
+  },
+  {
+    "name": "Abdul Rafi Shop",
+    "kind": "amenity=fast_food",
+    "metres": 216,
+    "east": -214,
+    "north": 26
+  },
+  {
+    "name": "Sri Mahalakshmi Enterprises",
+    "kind": "amenity=fixme",
+    "metres": 227,
+    "east": -226,
+    "north": 25
+  },
+  {
+    "name": "Vrl Logistics",
+    "kind": "amenity=fixme",
+    "metres": 235,
+    "east": -233,
+    "north": 27
+  },
+  {
+    "name": "Sri Mahalakshmi",
+    "kind": "amenity=car_rental",
+    "metres": 244,
+    "east": -244,
+    "north": 2
+  },
+  {
+    "name": "Tata Motors Genuine Oil",
+    "kind": "amenity=fixme",
+    "metres": 248,
+    "east": -248,
+    "north": 2
+  },
+  {
+    "name": "Tata Motors",
+    "kind": "amenity=fixme",
+    "metres": 249,
+    "east": -249,
+    "north": 1
+  },
+  {
+    "name": "Indian Engineering Company",
+    "kind": "amenity=fixme",
+    "metres": 249,
+    "east": -249,
+    "north": 2
+  },
+  {
+    "name": "Ramesh Traders",
+    "kind": "amenity=fixme",
+    "metres": 249,
+    "east": -249,
+    "north": 1
+  },
+  {
+    "name": "M Ramana Shp",
+    "kind": "amenity=fast_food",
+    "metres": 250,
+    "east": -250,
+    "north": -12
+  },
+  {
+    "name": "Eicher",
+    "kind": "amenity=fixme",
+    "metres": 251,
+    "east": -248,
+    "north": -38
+  },
+  {
+    "name": "Eicher Spare Distributor",
+    "kind": "amenity=fixme",
+    "metres": 259,
+    "east": -257,
+    "north": -29
+  },
+  {
+    "name": "Sundaram Industries Private Limited",
+    "kind": "amenity=fixme",
+    "metres": 261,
+    "east": -260,
+    "north": 27
+  },
+  {
+    "name": "Lakshmi Ganapathi Fast Foods",
+    "kind": "amenity=fast_food",
+    "metres": 261,
+    "east": -254,
+    "north": 60
+  },
+  {
+    "name": "Electrical Pole",
+    "kind": "amenity=fixme",
+    "metres": 261,
+    "east": -259,
+    "north": -34
+  },
+  {
+    "name": "Lalitha Electricals& Engineering Services",
+    "kind": "amenity=fixme",
+    "metres": 263,
+    "east": -263,
+    "north": -5
+  },
+  {
+    "name": "Electrical Service Vijayawada",
+    "kind": "amenity=fixme",
+    "metres": 263,
+    "east": -263,
+    "north": -5
+  },
+  {
+    "name": "Lalitha Electrical & Engineering Services",
+    "kind": "amenity=fixme",
+    "metres": 264,
+    "east": -264,
+    "north": 14
+  },
+  {
+    "name": "Artemis Engineers",
+    "kind": "amenity=fixme",
+    "metres": 269,
+    "east": -265,
+    "north": -45
+  },
+  {
+    "name": "Bernard Floods",
+    "kind": "amenity=fast_food",
+    "metres": 274,
+    "east": -271,
+    "north": 39
+  },
+  {
+    "name": "Rajadani Food",
+    "kind": "amenity=fast_food",
+    "metres": 289,
+    "east": -288,
+    "north": -27
+  },
+  {
+    "name": "Avika",
+    "kind": "amenity=fixme",
+    "metres": 303,
+    "east": -103,
+    "north": 285
+  },
+  {
+    "name": "Omega Seiki Mobility",
+    "kind": "amenity=fixme",
+    "metres": 310,
+    "east": -303,
+    "north": -65
+  },
+  {
+    "name": "Vision Automobiles",
+    "kind": "amenity=fixme",
+    "metres": 311,
+    "east": -304,
+    "north": -65
+  },
+  {
+    "name": "Venkon Enterprises LLP",
+    "kind": "amenity=fixme",
+    "metres": 315,
+    "east": -298,
+    "north": -103
+  },
+  {
+    "name": "Greaves Spares",
+    "kind": "amenity=fixme",
+    "metres": 325,
+    "east": -313,
+    "north": -89
+  },
+  {
+    "name": "Mkr Complex",
+    "kind": "amenity=restaurant",
+    "metres": 328,
+    "east": -205,
+    "north": 256
+  },
+  {
+    "name": "Rahmans multi cuisine restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 333,
+    "east": -210,
+    "north": 259
+  },
+  {
+    "name": "M.k.R Complex",
+    "kind": "amenity=restaurant",
+    "metres": 334,
+    "east": -209,
+    "north": 261
+  },
+  {
+    "name": "Chicken Shop",
+    "kind": "amenity=fixme",
+    "metres": 355,
+    "east": -79,
+    "north": 346
+  },
+  {
+    "name": "tata motors genuine Oil",
+    "kind": "amenity=fixme",
+    "metres": 382,
+    "east": -332,
+    "north": -189
+  },
+  {
+    "name": "Mech and Gear Industry",
+    "kind": "amenity=fixme",
+    "metres": 395,
+    "east": -356,
+    "north": -172
+  },
+  {
+    "name": "Indian Oil",
+    "kind": "man_made=petroleum_well",
+    "metres": 395,
+    "east": -312,
+    "north": 243
+  },
+  {
+    "name": "Nakshara",
+    "kind": "amenity=fixme",
+    "metres": 402,
+    "east": 66,
+    "north": 397
+  },
+  {
+    "name": "SDTL Lorry Transport",
+    "kind": "amenity=fixme",
+    "metres": 410,
+    "east": -364,
+    "north": -189
+  },
+  {
+    "name": "Raavi Chettu",
+    "kind": "natural=tree",
+    "metres": 414,
+    "east": -363,
+    "north": -199
+  },
+  {
+    "name": "George Oakes Ltd.",
+    "kind": "amenity=fixme",
+    "metres": 420,
+    "east": -350,
+    "north": -232
+  },
+  {
+    "name": "Sri Avinash Lodge",
+    "kind": "tourism=hotel",
+    "metres": 422,
+    "east": -335,
+    "north": -256
+  },
+  {
+    "name": "Sri Kota Durga Amma Mess",
+    "kind": "amenity=fast_food",
+    "metres": 422,
+    "east": -335,
+    "north": -256
+  },
+  {
+    "name": "Machineni Gadience",
+    "kind": "amenity=fixme",
+    "metres": 426,
+    "east": -113,
+    "north": 411
+  },
+  {
+    "name": "Sri Sai Ram Transport",
+    "kind": "amenity=fixme",
+    "metres": 434,
+    "east": -310,
+    "north": -304
+  },
+  {
+    "name": "Halal Food",
+    "kind": "amenity=restaurant",
+    "metres": 447,
+    "east": -364,
+    "north": -260
+  },
+  {
+    "name": "Grow Well Hydraulics",
+    "kind": "amenity=fixme",
+    "metres": 452,
+    "east": -365,
+    "north": -266
+  },
+  {
+    "name": "Modern Chai",
+    "kind": "amenity=cafe",
+    "metres": 453,
+    "east": -176,
+    "north": -417
+  },
+  {
+    "name": "Rajadhani Foods , Veg And Non Veg",
+    "kind": "amenity=fast_food",
+    "metres": 462,
+    "east": -317,
+    "north": -336
+  },
+  {
+    "name": "Sri Krishna Lodge",
+    "kind": "tourism=hotel",
+    "metres": 462,
+    "east": -370,
+    "north": -276
+  },
+  {
+    "name": "Sri Durga Bhavani",
+    "kind": "man_made=works",
+    "metres": 464,
+    "east": -345,
+    "north": 310
+  },
+  {
+    "name": "Murali Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 466,
+    "east": 349,
+    "north": 309
+  },
+  {
+    "name": "Anvitha A1 Dormitery",
+    "kind": "tourism=hostel",
+    "metres": 468,
+    "east": -365,
+    "north": -293
+  },
+  {
+    "name": "Aruna Transfers",
+    "kind": "amenity=fixme",
+    "metres": 472,
+    "east": -375,
+    "north": -287
+  },
+  {
+    "name": "Kichidi Point",
+    "kind": "amenity=restaurant",
+    "metres": 474,
+    "east": -373,
+    "north": -293
+  },
+  {
+    "name": "Rajarajeswari Tea& tiffen Centre",
+    "kind": "amenity=fast_food",
+    "metres": 477,
+    "east": -378,
+    "north": -291
+  },
+  {
+    "name": "Pet Bottles",
+    "kind": "amenity=fixme",
+    "metres": 478,
+    "east": -348,
+    "north": -327
+  },
+  {
+    "name": "S.A.enterprises",
+    "kind": "amenity=fixme",
+    "metres": 484,
+    "east": -339,
+    "north": -346
+  },
+  {
+    "name": "Charminar",
+    "kind": "amenity=restaurant",
+    "metres": 497,
+    "east": -388,
+    "north": -310
+  },
+  {
+    "name": "Masjid-e-raheemiya",
+    "kind": "amenity=place_of_worship",
+    "metres": 499,
+    "east": -225,
+    "north": -445
+  },
+  {
+    "name": "Savithas luxury hotel",
+    "kind": "tourism=hostel",
+    "metres": 501,
+    "east": -347,
+    "north": 361
+  },
+  {
+    "name": "Shaik Khaleel Automobile Engineering Works",
+    "kind": "amenity=fixme",
+    "metres": 506,
+    "east": -354,
+    "north": -361
+  },
+  {
+    "name": "Srinivas",
+    "kind": "amenity=fixme",
+    "metres": 512,
+    "east": -351,
+    "north": -373
+  },
+  {
+    "name": "Kalavari Mobile Shop",
+    "kind": "amenity=fixme",
+    "metres": 513,
+    "east": -398,
+    "north": -323
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Sri Vijaya Manikanta Tiles and Sanitary",
+    "kind": "amenity=shower",
+    "metres": 41,
+    "east": -40,
+    "north": 8
+  },
+  {
+    "name": "Central Bank of india",
+    "kind": "amenity=bank",
+    "metres": 56,
+    "east": -49,
+    "north": -27
+  },
+  {
+    "name": "Chilakaluripeta Bus Stop",
+    "kind": "amenity=bus_station",
+    "metres": 158,
+    "east": 58,
+    "north": -147
+  },
+  {
+    "name": "Mohan durga bar",
+    "kind": "amenity=bar",
+    "metres": 170,
+    "east": 84,
+    "north": -148
+  },
+  {
+    "name": "venkateswara nursing home",
+    "kind": "amenity=hospital",
+    "metres": 189,
+    "east": -31,
+    "north": -186
+  },
+  {
+    "name": "Sevenhells bar&restuarent",
+    "kind": "amenity=bar",
+    "metres": 191,
+    "east": 43,
+    "north": -186
+  },
+  {
+    "name": "Vinkonda Bus Stop",
+    "kind": "amenity=bus_station",
+    "metres": 209,
+    "east": 47,
+    "north": -204
+  },
+  {
+    "name": "Varavakatta",
+    "kind": "place=neighbourhood",
+    "metres": 226,
+    "east": -141,
+    "north": 177
+  },
+  {
+    "name": "Sri Krishna Chitralaya",
+    "kind": "amenity=cinema",
+    "metres": 232,
+    "east": 161,
+    "north": -167
+  },
+  {
+    "name": "Chithralaya theatre",
+    "kind": "amenity=cinema",
+    "metres": 241,
+    "east": 176,
+    "north": -164
+  },
+  {
+    "name": "Apollo pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 245,
+    "east": 113,
+    "north": 217
+  },
+  {
+    "name": "Sri Hospital",
+    "kind": "amenity=hospital",
+    "metres": 288,
+    "east": -222,
+    "north": -183
+  },
+  {
+    "name": "Harinadh thalli pillala hospital",
+    "kind": "amenity=hospital",
+    "metres": 290,
+    "east": -275,
+    "north": 92
+  },
+  {
+    "name": "Statue",
+    "kind": "tourism=attraction",
+    "metres": 303,
+    "east": -109,
+    "north": 283
+  },
+  {
+    "name": "Saradhaba",
+    "kind": "amenity=cinema",
+    "metres": 314,
+    "east": -33,
+    "north": -312
+  },
+  {
+    "name": "Ravi Kalamandir",
+    "kind": "amenity=cinema",
+    "metres": 318,
+    "east": 278,
+    "north": -154
+  },
+  {
+    "name": "Kidney Care Hospital",
+    "kind": "amenity=hospital",
+    "metres": 318,
+    "east": 290,
+    "north": 130
+  },
+  {
+    "name": "Venkat Reddy Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 328,
+    "east": 207,
+    "north": -255
+  },
+  {
+    "name": "Ravikalamadir movie theatre",
+    "kind": "amenity=theatre",
+    "metres": 363,
+    "east": 329,
+    "north": -154
+  },
+  {
+    "name": "Sivudi bomma",
+    "kind": "amenity=place_of_worship",
+    "metres": 372,
+    "east": -59,
+    "north": 367
+  },
+  {
+    "name": "Vijetha Theater",
+    "kind": "amenity=cinema",
+    "metres": 372,
+    "east": 339,
+    "north": -154
+  },
+  {
+    "name": "Susmitha Ortho Trauma Hospital",
+    "kind": "amenity=hospital",
+    "metres": 373,
+    "east": 320,
+    "north": 192
+  },
+  {
+    "name": "Ravikalamandir theatre",
+    "kind": "amenity=cinema",
+    "metres": 377,
+    "east": 342,
+    "north": -159
+  },
+  {
+    "name": "Guntur Road",
+    "kind": "tourism=information",
+    "metres": 377,
+    "east": 307,
+    "north": 219
+  },
+  {
+    "name": "Kondavedu Hospital",
+    "kind": "amenity=hospital",
+    "metres": 393,
+    "east": 321,
+    "north": 226
+  },
+  {
+    "name": "Ramu Hospitals",
+    "kind": "amenity=hospital",
+    "metres": 398,
+    "east": -321,
+    "north": 235
+  },
+  {
+    "name": "Paturu",
+    "kind": "place=neighbourhood",
+    "metres": 414,
+    "east": -19,
+    "north": 414
+  },
+  {
+    "name": "Venus wines and restaurant",
+    "kind": "amenity=bar",
+    "metres": 417,
+    "east": 14,
+    "north": -417
+  },
+  {
+    "name": "Union Bank of India",
+    "kind": "amenity=bank",
+    "metres": 417,
+    "east": -376,
+    "north": -180
+  },
+  {
+    "name": "Bhavya Sports",
+    "kind": "leisure=sports_centre",
+    "metres": 421,
+    "east": -317,
+    "north": -277
+  },
+  {
+    "name": "Vijetha deluxe",
+    "kind": "amenity=cinema",
+    "metres": 427,
+    "east": 399,
+    "north": -153
+  },
+  {
+    "name": "Vijetha deluxe movie theatre",
+    "kind": "amenity=theatre",
+    "metres": 433,
+    "east": 403,
+    "north": -159
+  },
+  {
+    "name": "Mahathma Gandhi Hospitals",
+    "kind": "amenity=hospital",
+    "metres": 440,
+    "east": 433,
+    "north": 78
+  },
+  {
+    "name": "MAR Hospitals",
+    "kind": "amenity=hospital",
+    "metres": 442,
+    "east": 347,
+    "north": 273
+  },
+  {
+    "name": "State Bank of India - Kota Centre Branch",
+    "kind": "amenity=bank",
+    "metres": 444,
+    "east": 188,
+    "north": 402
+  },
+  {
+    "name": "GDC",
+    "kind": "amenity=bank",
+    "metres": 456,
+    "east": -367,
+    "north": -271
+  },
+  {
+    "name": "Eswer theatre",
+    "kind": "amenity=cinema",
+    "metres": 458,
+    "east": 431,
+    "north": -155
+  },
+  {
+    "name": "Jamindar function plaza",
+    "kind": "amenity=restaurant",
+    "metres": 471,
+    "east": 44,
+    "north": 469
+  },
+  {
+    "name": "Eswar Mahal",
+    "kind": "amenity=cinema",
+    "metres": 471,
+    "east": 445,
+    "north": -153
+  },
+  {
+    "name": "Narasaraopet public school",
+    "kind": "amenity=school",
+    "metres": 473,
+    "east": 43,
+    "north": 471
+  },
+  {
+    "name": "Eswar movie theatre",
+    "kind": "amenity=theatre",
+    "metres": 475,
+    "east": 448,
+    "north": -157
+  },
+  {
+    "name": "MD Super Speciality dental clinic",
+    "kind": "amenity=hospital",
+    "metres": 478,
+    "east": 182,
+    "north": 442
+  },
+  {
+    "name": "State Bank Of India (SBI)",
+    "kind": "amenity=bank",
+    "metres": 480,
+    "east": -95,
+    "north": 470
+  },
+  {
+    "name": "Area Hospital, Narasarao Peta",
+    "kind": "amenity=hospital",
+    "metres": 485,
+    "east": -441,
+    "north": 203
+  },
+  {
+    "name": "Marri Peddiah Hospital",
+    "kind": "amenity=hospital",
+    "metres": 495,
+    "east": 134,
+    "north": 476
+  },
+  {
+    "name": "Dr.Kodela Sivaprasadarao Hospital",
+    "kind": "amenity=hospital",
+    "metres": 501,
+    "east": 166,
+    "north": 473
+  },
+  {
+    "name": "Hird Girls High School",
+    "kind": "amenity=school",
+    "metres": 504,
+    "east": -24,
+    "north": -503
+  },
+  {
+    "name": "Likitha Super Speciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 508,
+    "east": 191,
+    "north": 471
+  },
+  {
+    "name": "Javahar Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 541,
+    "east": 476,
+    "north": 257
+  },
+  {
+    "name": "jevana jyothi bar and restaurant",
+    "kind": "amenity=bar",
+    "metres": 542,
+    "east": 39,
+    "north": -541
+  },
+  {
+    "name": "Palanadu Hospitals",
+    "kind": "amenity=hospital",
+    "metres": 543,
+    "east": 383,
+    "north": 385
+  },
+  {
+    "name": "John Valli Hospital",
+    "kind": "amenity=hospital",
+    "metres": 552,
+    "east": 455,
+    "north": 312
+  },
+  {
+    "name": "Amulya Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 555,
+    "east": 437,
+    "north": 342
+  },
+  {
+    "name": "Chilakaluripet Road",
+    "kind": "tourism=information",
+    "metres": 563,
+    "east": 109,
+    "north": -552
+  },
+  {
+    "name": "Sri Chaitanya",
+    "kind": "amenity=school",
+    "metres": 578,
+    "east": 224,
+    "north": 533
+  },
+  {
+    "name": "Shankar tiffin center",
+    "kind": "tourism=hotel",
+    "metres": 578,
+    "east": -559,
+    "north": 146
+  },
+  {
+    "name": "Sri Krishna Hospital",
+    "kind": "amenity=hospital",
+    "metres": 582,
+    "east": -573,
+    "north": 101
+  },
+  {
+    "name": "Cbilakaluripet Flyover",
+    "kind": "tourism=information",
+    "metres": 586,
+    "east": 583,
+    "north": 57
+  },
+  {
+    "name": "Prakash Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 591,
+    "east": -460,
+    "north": -371
+  },
+  {
+    "name": "Islampet mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 602,
+    "east": 577,
+    "north": -170
+  },
+  {
+    "name": "Sai Ramya Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 605,
+    "east": -603,
+    "north": 49
+  },
+  {
+    "name": "Rekha E.N.T. Hospital",
+    "kind": "amenity=hospital",
+    "metres": 617,
+    "east": -510,
+    "north": 348
+  },
+  {
+    "name": "Sri Vishnu Dantha Hospital",
+    "kind": "amenity=hospital",
+    "metres": 619,
+    "east": -522,
+    "north": 332
+  },
+  {
+    "name": "SAI TIRUMALA SUPER SPECIALITY HOSPATAL",
+    "kind": "amenity=hospital",
+    "metres": 621,
+    "east": -600,
+    "north": 159
+  },
+  {
+    "name": "St. Anns High School",
+    "kind": "amenity=school",
+    "metres": 626,
+    "east": -394,
+    "north": -487
+  },
+  {
+    "name": "Dr. Anne's Hospital",
+    "kind": "amenity=hospital",
+    "metres": 635,
+    "east": 634,
+    "north": 30
+  },
+  {
+    "name": "Pujita Hospitals",
+    "kind": "amenity=hospital",
+    "metres": 646,
+    "east": -632,
+    "north": 132
+  },
+  {
+    "name": "Pujita hospatal",
+    "kind": "amenity=hospital",
+    "metres": 649,
+    "east": -632,
+    "north": 148
+  },
+  {
+    "name": "Mother Theresa Multispeciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 651,
+    "east": -562,
+    "north": 329
+  },
+  {
+    "name": "Tea stall",
+    "kind": "amenity=cafe",
+    "metres": 654,
+    "east": -636,
+    "north": 154
+  },
+  {
+    "name": "AXIS bank",
+    "kind": "amenity=bank",
+    "metres": 669,
+    "east": -667,
+    "north": 57
+  },
+  {
+    "name": "Hani restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 671,
+    "east": -656,
+    "north": 141
+  },
+  {
+    "name": "Venkateshwara Mother And Child Hospital",
+    "kind": "amenity=hospital",
+    "metres": 671,
+    "east": -554,
+    "north": 378
+  },
+  {
+    "name": "Fruit juice",
+    "kind": "amenity=cafe",
+    "metres": 673,
+    "east": -659,
+    "north": 139
+  },
+  {
+    "name": "Angel talkies",
+    "kind": "amenity=cinema",
+    "metres": 674,
+    "east": -669,
+    "north": -84
+  },
+  {
+    "name": "Union Bank",
+    "kind": "amenity=bank",
+    "metres": 677,
+    "east": -676,
+    "north": 44
+  },
+  {
+    "name": "Indian bank",
+    "kind": "amenity=bank",
+    "metres": 677,
+    "east": -677,
+    "north": -4
+  },
+  {
+    "name": "Babapet",
+    "kind": "place=neighbourhood",
+    "metres": 679,
+    "east": 648,
+    "north": -202
+  },
+  {
+    "name": "Gaddam Haribabu Hospital",
+    "kind": "amenity=hospital",
+    "metres": 688,
+    "east": -577,
+    "north": 374
+  },
+  {
+    "name": "Sri Karthik Hospitals",
+    "kind": "amenity=hospital",
+    "metres": 691,
+    "east": -625,
+    "north": 294
+  },
+  {
+    "name": "IDBI",
+    "kind": "amenity=bank",
+    "metres": 699,
+    "east": -689,
+    "north": 120
+  },
+  {
+    "name": "Teja Nursing Home - Guntur",
+    "kind": "amenity=hospital",
+    "metres": 702,
+    "east": -591,
+    "north": 379
+  },
+  {
+    "name": "Arunachal internet",
+    "kind": "amenity=internet_cafe",
+    "metres": 704,
+    "east": -694,
+    "north": 116
+  },
+  {
+    "name": "Insurance",
+    "kind": "amenity=bank",
+    "metres": 705,
+    "east": -704,
+    "north": 44
+  },
+  {
+    "name": "Sai Nethralayam",
+    "kind": "amenity=hospital",
+    "metres": 710,
+    "east": -651,
+    "north": 284
+  },
+  {
+    "name": "Surya 9  Tea stall",
+    "kind": "amenity=cafe",
+    "metres": 713,
+    "east": -704,
+    "north": 112
+  },
+  {
+    "name": "99wings",
+    "kind": "amenity=restaurant",
+    "metres": 716,
+    "east": -716,
+    "north": 25
+  },
+  {
+    "name": "Bharathi Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 723,
+    "east": -713,
+    "north": 117
+  },
+  {
+    "name": "Swaasthya Ayurveda Hospital",
+    "kind": "amenity=hospital",
+    "metres": 723,
+    "east": -707,
+    "north": 152
+  },
+  {
+    "name": "Ravi Shankar restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 724,
+    "east": 253,
+    "north": 678
+  }
+]

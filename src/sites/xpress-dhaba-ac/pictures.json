@@ -1,0 +1,47 @@
+{
+  "dam": {
+    "title": "Mallavaram Dam",
+    "creator": "Andhra Sodarudu",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Mallavaram_Dam.jpg",
+    "width": 1600,
+    "height": 847
+  },
+  "river": {
+    "title": "Gundlakamma river near Chandavaram",
+    "creator": "Saiphani02",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gundlakamma_river_near_Chandavaram.jpg",
+    "width": 1600,
+    "height": 900
+  },
+  "upstream": {
+    "title": "Gundlakamma river near Vinukonda",
+    "creator": "Saiphani02",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gundlakamma_river_near_Vinukonda.jpg",
+    "width": 1600,
+    "height": 900
+  },
+  "cot": {
+    "title": "Cot-rope,traditional -Tamil Nadu51",
+    "creator": "த*உழவன்",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Cot-rope,traditional_-Tamil_Nadu51.JPG",
+    "width": 1600,
+    "height": 1260
+  },
+  "cattle-market": {
+    "title": "KITLV A560 - Veemarkt in Onggole, KITLV 50941",
+    "creator": "Anonymous Unknown author",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:KITLV_A560_-_Veemarkt_in_Onggole,_KITLV_50941.tiff",
+    "width": 960,
+    "height": 713
+  }
+}
