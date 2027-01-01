@@ -101,7 +101,7 @@ export async function visit<Result>(
 const scrollTo = (page: Page, top: number) =>
   page.evaluate((y) => window.scrollTo({ top: y, behavior: "instant" }), top);
 
-/** Waits for the camera to catch up with the scroll, however busy the computer is. */
+/** Waits for the camera and the words on the screen to catch up, however busy the computer is. */
 async function settle(page: Page): Promise<void> {
   await page.waitForTimeout(SETTLE_MS);
   await page.evaluate(async () => {
@@ -110,12 +110,19 @@ async function settle(page: Page): Promise<void> {
       [...document.querySelectorAll<HTMLElement>("[data-layer]")]
         .map(({ style }) => style.scale)
         .join();
+    // As in reveal.ts: words come in once they are a tenth of the screen above its edge.
+    const wordsToCome = () =>
+      [...document.querySelectorAll(".is-waiting")].some(
+        (words) =>
+          words.checkVisibility() &&
+          words.getBoundingClientRect().top < window.innerHeight * 0.9 - 1,
+      );
     let before: string;
     do {
       before = camera();
       await frame();
       await frame();
-    } while (camera() !== before);
+    } while (wordsToCome() || camera() !== before);
   });
   await endFades(page);
 }
