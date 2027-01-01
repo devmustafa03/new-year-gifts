@@ -1,0 +1,268 @@
+[
+  {
+    "name": "Panje Ke Uttar",
+    "kind": "place=village",
+    "metres": 98,
+    "east": 65,
+    "north": 74
+  },
+  {
+    "name": "Civil Hospital",
+    "kind": "amenity=hospital",
+    "metres": 288,
+    "east": 287,
+    "north": -17
+  },
+  {
+    "name": "Rakhna Bodla",
+    "kind": "place=village",
+    "metres": 891,
+    "east": 62,
+    "north": -889
+  },
+  {
+    "name": "Jiwa Arain",
+    "kind": "railway=station",
+    "metres": 6329,
+    "east": 2901,
+    "north": -5625
+  },
+  {
+    "name": "Guruhar Sahai",
+    "kind": "railway=station",
+    "metres": 8751,
+    "east": 8704,
+    "north": 908
+  },
+  {
+    "name": "Guru Har Sahai",
+    "kind": "place=town",
+    "metres": 8991,
+    "east": 8989,
+    "north": 203
+  },
+  {
+    "name": "Jalalabad",
+    "kind": "railway=station",
+    "metres": 11739,
+    "east": -3865,
+    "north": -11085
+  },
+  {
+    "name": "Jalalabad (town)",
+    "kind": "place=town",
+    "metres": 12217,
+    "east": -4924,
+    "north": -11181
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 12410,
+    "east": -5279,
+    "north": -11231
+  },
+  {
+    "name": "Kohar Singh Wala",
+    "kind": "railway=station",
+    "metres": 14303,
+    "east": 13024,
+    "north": 5912
+  },
+  {
+    "name": "ٹانگریاں",
+    "kind": "place=village",
+    "metres": 15909,
+    "east": -11923,
+    "north": 10532
+  },
+  {
+    "name": "کل موکل",
+    "kind": "railway=abandoned",
+    "metres": 16247,
+    "east": -10306,
+    "north": 12560
+  },
+  {
+    "name": "بستی قطب",
+    "kind": "railway=station",
+    "metres": 16647,
+    "east": -14157,
+    "north": 8758
+  },
+  {
+    "name": "Pindi Balochan",
+    "kind": "place=village",
+    "metres": 18468,
+    "east": 18344,
+    "north": -2139
+  },
+  {
+    "name": "کنگنپور",
+    "kind": "railway=station",
+    "metres": 18843,
+    "east": -17953,
+    "north": 5723
+  },
+  {
+    "name": "کنگن پور",
+    "kind": "place=town",
+    "metres": 18976,
+    "east": -17671,
+    "north": 6916
+  },
+  {
+    "name": "Jhok Tahal Singh",
+    "kind": "railway=station",
+    "metres": 19888,
+    "east": 16947,
+    "north": 10409
+  },
+  {
+    "name": "عثمان والا",
+    "kind": "railway=station",
+    "metres": 22212,
+    "east": -6832,
+    "north": 21135
+  },
+  {
+    "name": "حاجی چاند",
+    "kind": "railway=station",
+    "metres": 23007,
+    "east": -22988,
+    "north": -935
+  },
+  {
+    "name": "Jhok Sarkari",
+    "kind": "place=village",
+    "metres": 23285,
+    "east": 22328,
+    "north": 6608
+  },
+  {
+    "name": "Bahmni Wala",
+    "kind": "railway=station",
+    "metres": 23604,
+    "east": -13471,
+    "north": -19382
+  },
+  {
+    "name": "بھیلا گلاب سنگھ",
+    "kind": "place=village",
+    "metres": 23779,
+    "east": -23776,
+    "north": 377
+  },
+  {
+    "name": "پیال کلاں",
+    "kind": "place=village",
+    "metres": 23975,
+    "east": -6793,
+    "north": 22993
+  },
+  {
+    "name": "Dodh",
+    "kind": "railway=station",
+    "metres": 25721,
+    "east": 20549,
+    "north": 15469
+  },
+  {
+    "name": "ڈھنگ شاہ",
+    "kind": "place=village",
+    "metres": 27053,
+    "east": -9214,
+    "north": 25436
+  },
+  {
+    "name": "ڈھولن",
+    "kind": "railway=station",
+    "metres": 27408,
+    "east": -4400,
+    "north": 27053
+  },
+  {
+    "name": "منڈی احمد آباد",
+    "kind": "railway=station",
+    "metres": 27653,
+    "east": -27037,
+    "north": -5802
+  },
+  {
+    "name": "Lakhewali",
+    "kind": "railway=station",
+    "metres": 28974,
+    "east": 3156,
+    "north": -28802
+  },
+  {
+    "name": "Ladhuka",
+    "kind": "railway=station",
+    "metres": 29095,
+    "east": -17873,
+    "north": -22958
+  },
+  {
+    "name": "Bhagsar",
+    "kind": "railway=station",
+    "metres": 29722,
+    "east": 8822,
+    "north": -28383
+  },
+  {
+    "name": "Roranwala",
+    "kind": "railway=station",
+    "metres": 29770,
+    "east": -4980,
+    "north": -29351
+  },
+  {
+    "name": "تحصیل چونیاں",
+    "kind": "place=subdistrict",
+    "metres": 33261,
+    "east": -26677,
+    "north": 19865
+  },
+  {
+    "name": "ضلع قصور",
+    "kind": "place=district",
+    "metres": 35499,
+    "east": -12259,
+    "north": 33315
+  },
+  {
+    "name": "تحصیل قصور",
+    "kind": "place=subdistrict",
+    "metres": 41593,
+    "east": 9839,
+    "north": 40413
+  },
+  {
+    "name": "تحصیل دیپالپور",
+    "kind": "place=subdistrict",
+    "metres": 49386,
+    "east": -47060,
+    "north": -14979
+  },
+  {
+    "name": "ضلع اوکاڑہ",
+    "kind": "place=district",
+    "metres": 56640,
+    "east": -56626,
+    "north": -1244
+  },
+  {
+    "name": "Ganga Canal",
+    "kind": "waterway=canal",
+    "metres": 78708,
+    "east": -36409,
+    "north": -69781
+  },
+  {
+    "name": "ਸਤਲੁਜ ਦਰਿਆ / دریاۓ ستلج",
+    "kind": "waterway=river",
+    "metres": 169226,
+    "east": 168790,
+    "north": -12146
+  }
+]

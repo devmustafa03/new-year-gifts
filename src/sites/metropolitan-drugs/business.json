@@ -1,0 +1,54 @@
+{
+  "osm": "node/6206710771",
+  "name": "Metropolitan Drugs",
+  "country": "US",
+  "kind": "amenity=pharmacy",
+  "phone": "+1-212-423-1110",
+  "street": "1873 2nd Avenue",
+  "city": "New York",
+  "state": "New York",
+  "postcode": "10029",
+  "lat": 40.7847265,
+  "lon": -73.9469659,
+  "social": "",
+  "timeZone": "America/New_York",
+  "week": [
+    [],
+    [
+      [
+        "10:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "15:00"
+      ]
+    ]
+  ]
+}

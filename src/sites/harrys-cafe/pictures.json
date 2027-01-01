@@ -1,0 +1,65 @@
+{
+  "coffee-tree": {
+    "title": "Coffee Tree, in Olfert Dapper Wellcome L0011012",
+    "creator": "",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Coffee_Tree,_in_Olfert_Dapper_Wellcome_L0011012.jpg",
+    "width": 1280,
+    "height": 1071
+  },
+  "mocha-boats": {
+    "title": "Moca 1987 03",
+    "creator": "LBM1948",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Moca_1987_03.jpg",
+    "width": 960,
+    "height": 631
+  },
+  "estate": {
+    "title": "Chikmagalur Coffee Estate (8322311510)",
+    "creator": "Ashwin Kumar from Bangalore, India",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chikmagalur_Coffee_Estate_(8322311510).jpg",
+    "width": 1600,
+    "height": 2179
+  },
+  "coffee-plate": {
+    "title": "Coffea arabica - Köhler–s Medizinal-Pflanzen-189",
+    "creator": "Franz Eugen Köhler",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Coffea_arabica_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-189.jpg",
+    "width": 1280,
+    "height": 1765
+  },
+  "monsooned": {
+    "title": "2015 0117 Monsooned Malabar beans unroosted",
+    "creator": "Takeaway",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2015_0117_Monsooned_Malabar_beans_unroosted.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "beach": {
+    "title": "Arambol 2022-01-04-2",
+    "creator": "Alexey Komarov",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arambol_2022-01-04-2.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "sunset-nets": {
+    "title": "People netting fish in Arambol, North Goa, India-1",
+    "creator": "Alexey Komarov",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:People_netting_fish_in_Arambol,_North_Goa,_India-1.jpg",
+    "width": 1600,
+    "height": 1067
+  }
+}

@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Metropolitan Drugs",
+    "kind": "amenity=pharmacy",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Dunkin'",
+    "kind": "amenity=fast_food",
+    "metres": 4,
+    "east": -2,
+    "north": -4
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 13,
+    "east": -13,
+    "north": -3
+  },
+  {
+    "name": "Perk Kafe",
+    "kind": "amenity=cafe",
+    "metres": 26,
+    "east": -16,
+    "north": -21
+  },
+  {
+    "name": "96th Street",
+    "kind": "railway=station",
+    "metres": 48,
+    "east": -16,
+    "north": -45
+  },
+  {
+    "name": "96th Street & 2nd Avenue at Southwest Corner",
+    "kind": "railway=subway_entrance",
+    "metres": 73,
+    "east": -38,
+    "north": -62
+  },
+  {
+    "name": "Marx Brothers Playground",
+    "kind": "leisure=park",
+    "metres": 98,
+    "east": 82,
+    "north": -53
+  },
+  {
+    "name": "95th Street & 2nd Avenue at Northwest Corner",
+    "kind": "railway=subway_entrance",
+    "metres": 104,
+    "east": -53,
+    "north": -90
+  },
+  {
+    "name": "Merrion Square Pub",
+    "kind": "amenity=bar",
+    "metres": 132,
+    "east": -23,
+    "north": -130
+  },
+  {
+    "name": "Enterprise CarShare",
+    "kind": "amenity=car_sharing",
+    "metres": 143,
+    "east": -125,
+    "north": -69
+  },
+  {
+    "name": "Judith S. Kaye High School",
+    "kind": "amenity=school",
+    "metres": 150,
+    "east": 126,
+    "north": -82
+  },
+  {
+    "name": "96th Street (Q)",
+    "kind": "railway=facility",
+    "metres": 150,
+    "east": -65,
+    "north": -135
+  },
+  {
+    "name": "Go Cups",
+    "kind": "amenity=cafe",
+    "metres": 156,
+    "east": -41,
+    "north": -151
+  },
+  {
+    "name": "Islamic Cultural Center of New York",
+    "kind": "amenity=place_of_worship",
+    "metres": 158,
+    "east": -135,
+    "north": 83
+  },
+  {
+    "name": "The UPS Store",
+    "kind": "amenity=post_office",
+    "metres": 159,
+    "east": -27,
+    "north": -157
+  },
+  {
+    "name": "Enzo Bruni La Pizza Gourmet",
+    "kind": "amenity=restaurant",
+    "metres": 167,
+    "east": -82,
+    "north": -145
+  },
+  {
+    "name": "Madame Bonté Café",
+    "kind": "amenity=cafe",
+    "metres": 171,
+    "east": -50,
+    "north": -164
+  },
+  {
+    "name": "Soledad",
+    "kind": "amenity=restaurant",
+    "metres": 173,
+    "east": -85,
+    "north": -151
+  },
+  {
+    "name": "NYC Health + Hospitals/Metropolitan",
+    "kind": "amenity=hospital",
+    "metres": 174,
+    "east": 170,
+    "north": 37
+  },
+  {
+    "name": "High School for Climate Justice",
+    "kind": "amenity=school",
+    "metres": 182,
+    "east": 87,
+    "north": -160
+  },
+  {
+    "name": "Yorkville Bagel & Cafe",
+    "kind": "amenity=fast_food",
+    "metres": 185,
+    "east": -90,
+    "north": -162
+  },
+  {
+    "name": "TD Bank",
+    "kind": "amenity=bank",
+    "metres": 193,
+    "east": -192,
+    "north": 20
+  },
+  {
+    "name": "94th Street & 2nd Avenue at Northeast Corner",
+    "kind": "railway=subway_entrance",
+    "metres": 195,
+    "east": -65,
+    "north": -184
+  },
+  {
+    "name": "Trevor Day School",
+    "kind": "amenity=school",
+    "metres": 196,
+    "east": 16,
+    "north": -195
+  },
+  {
+    "name": "A-Jiao Sichuan Cuisine",
+    "kind": "amenity=restaurant",
+    "metres": 205,
+    "east": -99,
+    "north": -180
+  },
+  {
+    "name": "Dunkin' Donuts / Baskin Robbins",
+    "kind": "amenity=fast_food",
+    "metres": 209,
+    "east": -209,
+    "north": -10
+  },
+  {
+    "name": "School of Cooperative Technical Education",
+    "kind": "amenity=school",
+    "metres": 214,
+    "east": 182,
+    "north": -113
+  },
+  {
+    "name": "Biscuits & Bath",
+    "kind": "amenity=animal_boarding",
+    "metres": 229,
+    "east": -116,
+    "north": -198
+  },
+  {
+    "name": "Nick's",
+    "kind": "amenity=restaurant",
+    "metres": 233,
+    "east": -81,
+    "north": -218
+  },
+  {
+    "name": "Burp Bowl Cafe",
+    "kind": "amenity=fast_food",
+    "metres": 239,
+    "east": -85,
+    "north": -223
+  },
+  {
+    "name": "94th Street & 2nd Avenue at Southwest Corner",
+    "kind": "railway=subway_entrance",
+    "metres": 246,
+    "east": -118,
+    "north": -216
+  },
+  {
+    "name": "El Barrio’s Artspace PS109",
+    "kind": "amenity=arts_centre",
+    "metres": 255,
+    "east": 27,
+    "north": 254
+  },
+  {
+    "name": "P.S. 198M - Isidor & Ida Straus School",
+    "kind": "amenity=school",
+    "metres": 257,
+    "east": -252,
+    "north": 48
+  },
+  {
+    "name": "Starbucks",
+    "kind": "amenity=cafe",
+    "metres": 257,
+    "east": -125,
+    "north": -224
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 261,
+    "east": 140,
+    "north": -220
+  },
+  {
+    "name": "Health Mart",
+    "kind": "amenity=pharmacy",
+    "metres": 265,
+    "east": 157,
+    "north": 213
+  },
+  {
+    "name": "P.S. 77 - The Lower Lab School",
+    "kind": "amenity=school",
+    "metres": 266,
+    "east": -266,
+    "north": 12
+  },
+  {
+    "name": "5 Iron Golf",
+    "kind": "leisure=sports_centre",
+    "metres": 268,
+    "east": -255,
+    "north": -83
+  },
+  {
+    "name": "The District Bar & Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 274,
+    "east": -258,
+    "north": -92
+  },
+  {
+    "name": "Garbage museum",
+    "kind": "tourism=museum",
+    "metres": 276,
+    "east": 256,
+    "north": 104
+  },
+  {
+    "name": "Stanley Isaacs Courts",
+    "kind": "leisure=park",
+    "metres": 279,
+    "east": 241,
+    "north": -140
+  },
+  {
+    "name": "Cherry Tree Park",
+    "kind": "leisure=park",
+    "metres": 281,
+    "east": -19,
+    "north": 280
+  },
+  {
+    "name": "Monterey Public Garden",
+    "kind": "leisure=park",
+    "metres": 281,
+    "east": -255,
+    "north": 118
+  },
+  {
+    "name": "Tacos Mi Mexico",
+    "kind": "amenity=fast_food",
+    "metres": 282,
+    "east": -133,
+    "north": -249
+  },
+  {
+    "name": "IND Second Avenue Line",
+    "kind": "railway=subway",
+    "metres": 292,
+    "east": -133,
+    "north": -260
+  },
+  {
+    "name": "Barking Dog",
+    "kind": "amenity=restaurant",
+    "metres": 297,
+    "east": -288,
+    "north": -73
+  },
+  {
+    "name": "Stanley Isaacs Playground",
+    "kind": "leisure=playground",
+    "metres": 298,
+    "east": 196,
+    "north": -225
+  },
+  {
+    "name": "Next Evolution Martial Arts",
+    "kind": "amenity=dojo",
+    "metres": 300,
+    "east": -89,
+    "north": 287
+  },
+  {
+    "name": "NY Kids Club",
+    "kind": "amenity=school",
+    "metres": 304,
+    "east": 98,
+    "north": -288
+  },
+  {
+    "name": "House ZAZA",
+    "kind": "tourism=guest_house",
+    "metres": 305,
+    "east": 263,
+    "north": 155
+  },
+  {
+    "name": "Synergy Fitness Clubs",
+    "kind": "leisure=fitness_centre",
+    "metres": 314,
+    "east": -163,
+    "north": -268
+  },
+  {
+    "name": "Mrs. An Thai",
+    "kind": "amenity=restaurant",
+    "metres": 316,
+    "east": -111,
+    "north": 296
+  },
+  {
+    "name": "Chochin",
+    "kind": "amenity=restaurant",
+    "metres": 320,
+    "east": -72,
+    "north": -312
+  },
+  {
+    "name": "East End Bar & Grill",
+    "kind": "amenity=bar",
+    "metres": 328,
+    "east": -309,
+    "north": -110
+  },
+  {
+    "name": "FDR Drive",
+    "kind": "bridge=yes",
+    "metres": 330,
+    "east": 257,
+    "north": -207
+  },
+  {
+    "name": "Samuel Seabury Playground",
+    "kind": "leisure=playground",
+    "metres": 331,
+    "east": -324,
+    "north": 70
+  },
+  {
+    "name": "La Vita Pizza",
+    "kind": "amenity=restaurant",
+    "metres": 333,
+    "east": -312,
+    "north": -117
+  },
+  {
+    "name": "Fillmore Delicatessen",
+    "kind": "amenity=restaurant",
+    "metres": 339,
+    "east": -316,
+    "north": -124
+  },
+  {
+    "name": "Preschool of America",
+    "kind": "amenity=kindergarten",
+    "metres": 340,
+    "east": -288,
+    "north": 180
+  },
+  {
+    "name": "East 96th Street & Lexington Avenue at Northeast Corner",
+    "kind": "railway=subway_entrance",
+    "metres": 341,
+    "east": -314,
+    "north": 132
+  },
+  {
+    "name": "Calle 100 Iglesia De Dios",
+    "kind": "amenity=place_of_worship",
+    "metres": 341,
+    "east": -62,
+    "north": 335
+  },
+  {
+    "name": "Field of Dreams",
+    "kind": "leisure=pitch",
+    "metres": 344,
+    "east": 269,
+    "north": 214
+  },
+  {
+    "name": "Taco Bell",
+    "kind": "amenity=fast_food",
+    "metres": 345,
+    "east": -275,
+    "north": 208
+  },
+  {
+    "name": "Bardolino Pizza",
+    "kind": "amenity=fast_food",
+    "metres": 346,
+    "east": -273,
+    "north": 212
+  },
+  {
+    "name": "Isohama",
+    "kind": "amenity=restaurant",
+    "metres": 346,
+    "east": -320,
+    "north": -131
+  },
+  {
+    "name": "El Tepeyac Taqueria",
+    "kind": "amenity=restaurant",
+    "metres": 347,
+    "east": -271,
+    "north": 216
+  },
+  {
+    "name": "Bamboo House",
+    "kind": "amenity=fast_food",
+    "metres": 348,
+    "east": -265,
+    "north": 226
+  },
+  {
+    "name": "East 96th Street & Lexington Avenue at Southeast Corner",
+    "kind": "railway=subway_entrance",
+    "metres": 350,
+    "east": -334,
+    "north": 103
+  },
+  {
+    "name": "Sushi W",
+    "kind": "amenity=restaurant",
+    "metres": 350,
+    "east": -256,
+    "north": 239
+  },
+  {
+    "name": "Sheridan Fencing Academy",
+    "kind": "amenity=dojo",
+    "metres": 351,
+    "east": 70,
+    "north": -344
+  },
+  {
+    "name": "Olde City",
+    "kind": "amenity=bar",
+    "metres": 351,
+    "east": -323,
+    "north": -137
+  },
+  {
+    "name": "Korali Estiatorio",
+    "kind": "amenity=restaurant",
+    "metres": 357,
+    "east": -327,
+    "north": -144
+  },
+  {
+    "name": "Miracle Pentacostal Church of thr Lord Jesus",
+    "kind": "amenity=place_of_worship",
+    "metres": 359,
+    "east": -50,
+    "north": 356
+  },
+  {
+    "name": "Bagel Shop",
+    "kind": "amenity=cafe",
+    "metres": 360,
+    "east": -306,
+    "north": -190
+  },
+  {
+    "name": "96th Street (6,<6>)",
+    "kind": "railway=facility",
+    "metres": 362,
+    "east": -346,
+    "north": 108
+  },
+  {
+    "name": "New York Eastside Aikikai",
+    "kind": "amenity=dojo",
+    "metres": 363,
+    "east": -108,
+    "north": -347
+  },
+  {
+    "name": "Lexington Publick",
+    "kind": "amenity=pub",
+    "metres": 370,
+    "east": -298,
+    "north": 220
+  },
+  {
+    "name": "VITAL Climbing Gym",
+    "kind": "leisure=sports_centre",
+    "metres": 373,
+    "east": -294,
+    "north": 230
+  },
+  {
+    "name": "USPS",
+    "kind": "amenity=post_box",
+    "metres": 373,
+    "east": -353,
+    "north": 122
+  },
+  {
+    "name": "CVS Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 375,
+    "east": -321,
+    "north": 194
+  },
+  {
+    "name": "East 96th Street & Lexington Avenue at Northwest Corner",
+    "kind": "railway=subway_entrance",
+    "metres": 376,
+    "east": -345,
+    "north": 149
+  },
+  {
+    "name": "M.S. 224 - Manhattan East School for Arts & Academics",
+    "kind": "amenity=school",
+    "metres": 378,
+    "east": 375,
+    "north": 45
+  },
+  {
+    "name": "East 96th Street & Lexington Avenue at Southwest Corner",
+    "kind": "railway=subway_entrance",
+    "metres": 384,
+    "east": -362,
+    "north": 128
+  },
+  {
+    "name": "Halal Munchies",
+    "kind": "amenity=restaurant",
+    "metres": 385,
+    "east": -36,
+    "north": 383
+  },
+  {
+    "name": "Delicious Chinese Food Inc",
+    "kind": "amenity=restaurant",
+    "metres": 389,
+    "east": 217,
+    "north": 323
+  },
+  {
+    "name": "Ballet Academy East",
+    "kind": "leisure=dance",
+    "metres": 389,
+    "east": -315,
+    "north": -229
+  },
+  {
+    "name": "Arc En Ciel",
+    "kind": "amenity=kindergarten",
+    "metres": 390,
+    "east": -346,
+    "north": -180
+  },
+  {
+    "name": "Tex's Chicken & Burgers",
+    "kind": "amenity=fast_food",
+    "metres": 392,
+    "east": 218,
+    "north": 326
+  },
+  {
+    "name": "Delizia 92",
+    "kind": "amenity=restaurant",
+    "metres": 392,
+    "east": -159,
+    "north": -358
+  },
+  {
+    "name": "Nucare Pharmacy & Surgical",
+    "kind": "amenity=pharmacy",
+    "metres": 392,
+    "east": 39,
+    "north": -390
+  }
+]

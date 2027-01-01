@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Shyam Singh Hospital",
+    "kind": "amenity=hospital",
+    "metres": 348,
+    "east": 152,
+    "north": 313
+  },
+  {
+    "name": "Kaushal Hospital",
+    "kind": "amenity=hospital",
+    "metres": 352,
+    "east": 347,
+    "north": -59
+  },
+  {
+    "name": "Dhamauli",
+    "kind": "place=village",
+    "metres": 471,
+    "east": -289,
+    "north": 372
+  },
+  {
+    "name": "Dinesh Children and Neonatal Hospital",
+    "kind": "amenity=hospital",
+    "metres": 482,
+    "east": 459,
+    "north": 147
+  },
+  {
+    "name": "Rajpura Civil Hospital Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 500,
+    "east": 330,
+    "north": 376
+  },
+  {
+    "name": "Garg Maternity and Nursing Home, Patiala",
+    "kind": "amenity=hospital",
+    "metres": 515,
+    "east": 503,
+    "north": 112
+  },
+  {
+    "name": "AP Jain Hospital",
+    "kind": "amenity=hospital",
+    "metres": 632,
+    "east": 349,
+    "north": 527
+  },
+  {
+    "name": "Nilpur",
+    "kind": "place=village",
+    "metres": 641,
+    "east": -172,
+    "north": -618
+  },
+  {
+    "name": "Neelam Hospital",
+    "kind": "amenity=hospital",
+    "metres": 697,
+    "east": 618,
+    "north": 323
+  },
+  {
+    "name": "Civil Hospital",
+    "kind": "amenity=hospital",
+    "metres": 742,
+    "east": 473,
+    "north": 572
+  },
+  {
+    "name": "Gursagar Homoeopathic Hospital",
+    "kind": "amenity=hospital",
+    "metres": 806,
+    "east": -697,
+    "north": 404
+  },
+  {
+    "name": "Shiv Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 810,
+    "east": 810,
+    "north": 25
+  },
+  {
+    "name": "Dhawan Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 821,
+    "east": 718,
+    "north": 398
+  },
+  {
+    "name": "Banwari",
+    "kind": "place=village",
+    "metres": 867,
+    "east": 851,
+    "north": -167
+  }
+]

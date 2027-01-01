@@ -1,0 +1,29 @@
+{
+  "fern-print": {
+    "title": "Anna Atkins, Ferns. Specimen of Cyanotype, 1840s, NGA 136477",
+    "creator": "Anna Atkins",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Anna_Atkins,_Ferns._Specimen_of_Cyanotype,_1840s,_NGA_136477.jpg",
+    "width": 1600,
+    "height": 2064
+  },
+  "niepce-camera": {
+    "title": "Nicéphore Niépce camera, c. 1820-1830 - Musée Nicéphore Niépce - DSC06018",
+    "creator": "Daderot",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Nic%C3%A9phore_Ni%C3%A9pce_camera,_c._1820-1830_-_Mus%C3%A9e_Nic%C3%A9phore_Ni%C3%A9pce_-_DSC06018.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "pavana": {
+    "title": "Pavana River at Ravet",
+    "creator": "Rsrikanth05",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pavana-River-at-Ravet.jpg",
+    "width": 1600,
+    "height": 976
+  }
+}

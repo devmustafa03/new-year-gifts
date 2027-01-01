@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Variety traders",
+    "kind": "tourism=gallery",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Flyover",
+    "kind": "bridge=yes",
+    "metres": 509,
+    "east": -91,
+    "north": -501
+  },
+  {
+    "name": "Shree Krupa Hospital, Thane",
+    "kind": "amenity=hospital",
+    "metres": 668,
+    "east": 35,
+    "north": -667
+  },
+  {
+    "name": "Bhiwandi",
+    "kind": "place=city",
+    "metres": 1987,
+    "east": -1283,
+    "north": 1517
+  },
+  {
+    "name": "Line-5: Thane - Bhiwandi - Kalyan",
+    "kind": "bridge=viaduct",
+    "metres": 3675,
+    "east": -1561,
+    "north": -3327
+  },
+  {
+    "name": "Bhivandi Road",
+    "kind": "railway=station",
+    "metres": 3591,
+    "east": -2906,
+    "north": -2109
+  },
+  {
+    "name": "Dapode",
+    "kind": "place=village",
+    "metres": 4569,
+    "east": -2853,
+    "north": -3569
+  },
+  {
+    "name": "Val",
+    "kind": "place=village",
+    "metres": 5106,
+    "east": -3756,
+    "north": -3459
+  },
+  {
+    "name": "Kon",
+    "kind": "place=suburb",
+    "metres": 5454,
+    "east": 3237,
+    "north": -4390
+  },
+  {
+    "name": "Mankoli",
+    "kind": "place=village",
+    "metres": 6299,
+    "east": -3261,
+    "north": -5389
+  },
+  {
+    "name": "Thakurli",
+    "kind": "railway=station",
+    "metres": 7301,
+    "east": 2527,
+    "north": -6850
+  },
+  {
+    "name": "Dombivli",
+    "kind": "railway=station",
+    "metres": 7871,
+    "east": 1278,
+    "north": -7767
+  },
+  {
+    "name": "Kalyan-Dombivli",
+    "kind": "place=city",
+    "metres": 7948,
+    "east": 5816,
+    "north": -5417
+  },
+  {
+    "name": "Kalyan Junction",
+    "kind": "railway=station",
+    "metres": 8317,
+    "east": 5972,
+    "north": -5788
+  },
+  {
+    "name": "Dombivli (borough)",
+    "kind": "place=borough",
+    "metres": 8317,
+    "east": 1792,
+    "north": -8122
+  },
+  {
+    "name": "Kopar",
+    "kind": "railway=station",
+    "metres": 8409,
+    "east": 514,
+    "north": -8393
+  },
+  {
+    "name": "Kalyan",
+    "kind": "place=borough",
+    "metres": 8491,
+    "east": 6586,
+    "north": -5359
+  },
+  {
+    "name": "Kharbhav",
+    "kind": "railway=station",
+    "metres": 9476,
+    "east": -9404,
+    "north": 1169
+  },
+  {
+    "name": "Waghbil",
+    "kind": "place=suburb",
+    "metres": 9683,
+    "east": -9372,
+    "north": -2433
+  },
+  {
+    "name": "Shahad",
+    "kind": "place=suburb",
+    "metres": 9931,
+    "east": 8765,
+    "north": -4669
+  },
+  {
+    "name": "Vithalwadi",
+    "kind": "railway=station",
+    "metres": 10298,
+    "east": 7895,
+    "north": -6612
+  },
+  {
+    "name": "Hiranandani Estate",
+    "kind": "place=suburb",
+    "metres": 10327,
+    "east": -9656,
+    "north": -3661
+  },
+  {
+    "name": "Ambivli",
+    "kind": "railway=station",
+    "metres": 10552,
+    "east": 10326,
+    "north": -2174
+  },
+  {
+    "name": "Ambivali",
+    "kind": "place=town",
+    "metres": 10557,
+    "east": 10256,
+    "north": -2503
+  },
+  {
+    "name": "Patlipada",
+    "kind": "place=neighbourhood",
+    "metres": 11143,
+    "east": -10287,
+    "north": -4282
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 11295,
+    "east": -10496,
+    "north": -4173
+  },
+  {
+    "name": "Dativali",
+    "kind": "railway=station",
+    "metres": 11318,
+    "east": -1554,
+    "north": -11211
+  },
+  {
+    "name": "Anand Nagar",
+    "kind": "place=suburb",
+    "metres": 11378,
+    "east": -11126,
+    "north": -2379
+  },
+  {
+    "name": "Diva Junction",
+    "kind": "railway=station",
+    "metres": 11546,
+    "east": -3420,
+    "north": -11028
+  },
+  {
+    "name": "Ulhasnagar",
+    "kind": "place=city",
+    "metres": 12121,
+    "east": 9791,
+    "north": -7145
+  },
+  {
+    "name": "Mumbra",
+    "kind": "railway=station",
+    "metres": 12138,
+    "east": -5348,
+    "north": -10896
+  },
+  {
+    "name": "Ulhasnagar (station)",
+    "kind": "railway=station",
+    "metres": 12177,
+    "east": 9363,
+    "north": -7786
+  },
+  {
+    "name": "Manpada",
+    "kind": "place=suburb",
+    "metres": 12254,
+    "east": -10523,
+    "north": -6279
+  },
+  {
+    "name": "Majiwada",
+    "kind": "place=suburb",
+    "metres": 13038,
+    "east": -10033,
+    "north": -8326
+  },
+  {
+    "name": "Kalva",
+    "kind": "railway=station",
+    "metres": 13145,
+    "east": -8157,
+    "north": -10308
+  },
+  {
+    "name": "Titwala",
+    "kind": "railway=station",
+    "metres": 13597,
+    "east": 13564,
+    "north": 953
+  },
+  {
+    "name": "Vartak Nagar",
+    "kind": "place=suburb",
+    "metres": 14191,
+    "east": -11690,
+    "north": -8046
+  },
+  {
+    "name": "Ambarnath",
+    "kind": "railway=station",
+    "metres": 14500,
+    "east": 11633,
+    "north": -8656
+  },
+  {
+    "name": "Yeoor",
+    "kind": "place=suburb",
+    "metres": 14756,
+    "east": -13492,
+    "north": -5976
+  },
+  {
+    "name": "Nilaje",
+    "kind": "railway=station",
+    "metres": 14864,
+    "east": 671,
+    "north": -14849
+  },
+  {
+    "name": "Thane",
+    "kind": "place=city",
+    "metres": 15075,
+    "east": -10906,
+    "north": -10407
+  },
+  {
+    "name": "Thane (station)",
+    "kind": "railway=station",
+    "metres": 15288,
+    "east": -10318,
+    "north": -11281
+  },
+  {
+    "name": "Panchpakhadi",
+    "kind": "place=locality",
+    "metres": 15420,
+    "east": -11482,
+    "north": -10293
+  },
+  {
+    "name": "Wagle Industrial Estate",
+    "kind": "place=suburb",
+    "metres": 16304,
+    "east": -12923,
+    "north": -9941
+  },
+  {
+    "name": "Ambernath",
+    "kind": "place=town",
+    "metres": 16397,
+    "east": 13292,
+    "north": -9602
+  },
+  {
+    "name": "Khadavli",
+    "kind": "railway=station",
+    "metres": 17063,
+    "east": 15242,
+    "north": 7671
+  },
+  {
+    "name": "Kaman Road",
+    "kind": "railway=station",
+    "metres": 17158,
+    "east": -16274,
+    "north": 5437
+  },
+  {
+    "name": "Mulund",
+    "kind": "railway=station",
+    "metres": 17823,
+    "east": -12322,
+    "north": -12878
+  },
+  {
+    "name": "Nahur",
+    "kind": "place=suburb",
+    "metres": 19616,
+    "east": -13400,
+    "north": -14326
+  },
+  {
+    "name": "Nahur (station)",
+    "kind": "railway=station",
+    "metres": 19969,
+    "east": -13378,
+    "north": -14825
+  },
+  {
+    "name": "Bhandup",
+    "kind": "railway=station",
+    "metres": 21585,
+    "east": -14323,
+    "north": -16148
+  },
+  {
+    "name": "Kulgaon Badlapur",
+    "kind": "place=city",
+    "metres": 21960,
+    "east": 17186,
+    "north": -13670
+  },
+  {
+    "name": "Badlapur",
+    "kind": "railway=station",
+    "metres": 21962,
+    "east": 17330,
+    "north": -13491
+  },
+  {
+    "name": "Dahisar East",
+    "kind": "place=suburb",
+    "metres": 22482,
+    "east": -22056,
+    "north": -4356
+  },
+  {
+    "name": "Thakur Village",
+    "kind": "place=suburb",
+    "metres": 22552,
+    "east": -20809,
+    "north": -8694
+  },
+  {
+    "name": "Mira-Bhayander",
+    "kind": "place=city",
+    "metres": 22643,
+    "east": -22620,
+    "north": 1026
+  },
+  {
+    "name": "Juichandra",
+    "kind": "railway=station",
+    "metres": 22679,
+    "east": -21188,
+    "north": 8087
+  },
+  {
+    "name": "Vajreshwari",
+    "kind": "place=village",
+    "metres": 22695,
+    "east": -4854,
+    "north": 22170
+  },
+  {
+    "name": "Mira Road",
+    "kind": "railway=station",
+    "metres": 22905,
+    "east": -22895,
+    "north": -681
+  },
+  {
+    "name": "Dahisar",
+    "kind": "railway=station",
+    "metres": 22924,
+    "east": -22521,
+    "north": -4282
+  },
+  {
+    "name": "Rashtriya Udyan",
+    "kind": "railway=station",
+    "metres": 22931,
+    "east": -22153,
+    "north": -5923
+  },
+  {
+    "name": "Devipada",
+    "kind": "place=neighbourhood",
+    "metres": 23020,
+    "east": -21942,
+    "north": -6963
+  },
+  {
+    "name": "Taloje Panchanand",
+    "kind": "railway=station",
+    "metres": 23275,
+    "east": 1459,
+    "north": -23229
+  },
+  {
+    "name": "Borivali East",
+    "kind": "place=suburb",
+    "metres": 23294,
+    "east": -22279,
+    "north": -6801
+  },
+  {
+    "name": "Bhayandar",
+    "kind": "railway=station",
+    "metres": 23382,
+    "east": -23249,
+    "north": 2490
+  },
+  {
+    "name": "Kanjur Marg",
+    "kind": "railway=station",
+    "metres": 23431,
+    "east": -15333,
+    "north": -17718
+  },
+  {
+    "name": "Dahisar West",
+    "kind": "place=suburb",
+    "metres": 23623,
+    "east": -23222,
+    "north": -4335
+  },
+  {
+    "name": "Borivali",
+    "kind": "railway=station",
+    "metres": 23680,
+    "east": -22759,
+    "north": -6540
+  },
+  {
+    "name": "Taloja",
+    "kind": "place=suburb",
+    "metres": 23714,
+    "east": 1914,
+    "north": -23637
+  },
+  {
+    "name": "Kandivali East",
+    "kind": "place=suburb",
+    "metres": 24037,
+    "east": -22207,
+    "north": -9198
+  },
+  {
+    "name": "I C Colony",
+    "kind": "place=neighbourhood",
+    "metres": 24084,
+    "east": -23647,
+    "north": -4569
+  },
+  {
+    "name": "Vasind",
+    "kind": "place=village",
+    "metres": 24146,
+    "east": 20002,
+    "north": 13526
+  },
+  {
+    "name": "Vasind (station)",
+    "kind": "railway=station",
+    "metres": 24247,
+    "east": 20331,
+    "north": 13213
+  },
+  {
+    "name": "Ajmera Global School",
+    "kind": "amenity=school",
+    "metres": 24638,
+    "east": -23874,
+    "north": -6087
+  },
+  {
+    "name": "Borivali West",
+    "kind": "amenity=hospital",
+    "metres": 24693,
+    "east": -23834,
+    "north": -6457
+  },
+  {
+    "name": "Eksar",
+    "kind": "railway=station",
+    "metres": 24791,
+    "east": -24222,
+    "north": -5281
+  },
+  {
+    "name": "Shimpoli",
+    "kind": "place=quarter",
+    "metres": 24818,
+    "east": -23776,
+    "north": -7117
+  },
+  {
+    "name": "Vikhroli",
+    "kind": "railway=station",
+    "metres": 24910,
+    "east": -15335,
+    "north": -19630
+  },
+  {
+    "name": "Naigaon",
+    "kind": "railway=station",
+    "metres": 24915,
+    "east": -23898,
+    "north": 7044
+  },
+  {
+    "name": "Dindoshi",
+    "kind": "place=suburb",
+    "metres": 24939,
+    "east": -21482,
+    "north": -12668
+  },
+  {
+    "name": "Vashi",
+    "kind": "place=suburb",
+    "metres": 25012,
+    "east": -8273,
+    "north": -23604
+  },
+  {
+    "name": "Kandivali",
+    "kind": "railway=station",
+    "metres": 25141,
+    "east": -23350,
+    "north": -9318
+  },
+  {
+    "name": "Gokuldham",
+    "kind": "place=neighbourhood",
+    "metres": 25169,
+    "east": -21737,
+    "north": -12687
+  },
+  {
+    "name": "Borivali (West)",
+    "kind": "railway=station",
+    "metres": 25286,
+    "east": -24493,
+    "north": -6281
+  },
+  {
+    "name": "Poisar",
+    "kind": "place=quarter",
+    "metres": 25311,
+    "east": -23860,
+    "north": -8448
+  },
+  {
+    "name": "Hiranandani Gardens",
+    "kind": "place=neighbourhood",
+    "metres": 25442,
+    "east": -17075,
+    "north": -18861
+  },
+  {
+    "name": "Powai",
+    "kind": "place=suburb",
+    "metres": 25707,
+    "east": -17507,
+    "north": -18824
+  },
+  {
+    "name": "Aarey Milk Colony",
+    "kind": "place=suburb",
+    "metres": 25904,
+    "east": -21356,
+    "north": -14660
+  },
+  {
+    "name": "Aarey",
+    "kind": "railway=station",
+    "metres": 26176,
+    "east": -22609,
+    "north": -13191
+  },
+  {
+    "name": "Kharghar",
+    "kind": "place=suburb",
+    "metres": 26192,
+    "east": -48,
+    "north": -26192
+  }
+]

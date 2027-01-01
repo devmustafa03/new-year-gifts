@@ -1,0 +1,464 @@
+[
+  {
+    "name": "दत्त देऊळ",
+    "kind": "amenity=place_of_worship",
+    "metres": 44,
+    "east": -36,
+    "north": 25
+  },
+  {
+    "name": "गणपती मंदिर",
+    "kind": "amenity=place_of_worship",
+    "metres": 67,
+    "east": -67,
+    "north": -3
+  },
+  {
+    "name": "जायका चाय",
+    "kind": "amenity=cafe",
+    "metres": 83,
+    "east": -80,
+    "north": 21
+  },
+  {
+    "name": "Thergaav High School",
+    "kind": "amenity=school",
+    "metres": 93,
+    "east": 74,
+    "north": 57
+  },
+  {
+    "name": "समर्थ वडेवाले",
+    "kind": "amenity=fast_food",
+    "metres": 94,
+    "east": -92,
+    "north": 21
+  },
+  {
+    "name": "शिवाजी महाराज",
+    "kind": "tourism=artwork",
+    "metres": 120,
+    "east": 116,
+    "north": 30
+  },
+  {
+    "name": "शिवमुद्रा",
+    "kind": "tourism=artwork",
+    "metres": 123,
+    "east": 119,
+    "north": 31
+  },
+  {
+    "name": "Krushna Amruttulya",
+    "kind": "amenity=cafe",
+    "metres": 130,
+    "east": -128,
+    "north": 23
+  },
+  {
+    "name": "open gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 149,
+    "east": 147,
+    "north": 22
+  },
+  {
+    "name": "Dilip Vengsarkar Cricket Academy",
+    "kind": "leisure=sports_centre",
+    "metres": 151,
+    "east": 37,
+    "north": -146
+  },
+  {
+    "name": "Varroc vengsarkar cricket ground",
+    "kind": "leisure=sports_centre",
+    "metres": 153,
+    "east": 118,
+    "north": -98
+  },
+  {
+    "name": "Dagadupatil nagar",
+    "kind": "place=neighbourhood",
+    "metres": 172,
+    "east": -58,
+    "north": -162
+  },
+  {
+    "name": "श्री विठ्ठल रुखमिणी देऊळ",
+    "kind": "amenity=place_of_worship",
+    "metres": 174,
+    "east": 163,
+    "north": 60
+  },
+  {
+    "name": "BapujiBuwa Udyan",
+    "kind": "leisure=park",
+    "metres": 181,
+    "east": 176,
+    "north": 43
+  },
+  {
+    "name": "श्री बापुजीबुवा देऊळ",
+    "kind": "amenity=place_of_worship",
+    "metres": 185,
+    "east": 183,
+    "north": 26
+  },
+  {
+    "name": "Thergaav Fire Station",
+    "kind": "amenity=fire_station",
+    "metres": 220,
+    "east": 37,
+    "north": -217
+  },
+  {
+    "name": "Hatti",
+    "kind": "tourism=artwork",
+    "metres": 230,
+    "east": 225,
+    "north": 46
+  },
+  {
+    "name": "Swimming Pool",
+    "kind": "natural=water",
+    "metres": 246,
+    "east": 24,
+    "north": 245
+  },
+  {
+    "name": "विर देवस्थान",
+    "kind": "amenity=place_of_worship",
+    "metres": 255,
+    "east": 239,
+    "north": 88
+  },
+  {
+    "name": "दगडू पाटील नगर",
+    "kind": "tourism=information",
+    "metres": 261,
+    "east": -47,
+    "north": -257
+  },
+  {
+    "name": "थेरगाव रुग्णालय",
+    "kind": "amenity=hospital",
+    "metres": 327,
+    "east": 319,
+    "north": -70
+  },
+  {
+    "name": "Cafe Durga",
+    "kind": "amenity=fast_food",
+    "metres": 331,
+    "east": -325,
+    "north": 63
+  },
+  {
+    "name": "पवनेश्वर कॉलनी",
+    "kind": "place=neighbourhood",
+    "metres": 333,
+    "east": 233,
+    "north": 238
+  },
+  {
+    "name": "Laxmi Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 333,
+    "east": -329,
+    "north": 51
+  },
+  {
+    "name": "Thergaon Hospital",
+    "kind": "amenity=hospital",
+    "metres": 344,
+    "east": 332,
+    "north": -89
+  },
+  {
+    "name": "जगतापनगर",
+    "kind": "place=neighbourhood",
+    "metres": 350,
+    "east": 330,
+    "north": 116
+  },
+  {
+    "name": "Atithi",
+    "kind": "amenity=restaurant",
+    "metres": 371,
+    "east": -326,
+    "north": 178
+  },
+  {
+    "name": "Ashok society",
+    "kind": "place=neighbourhood",
+    "metres": 407,
+    "east": -84,
+    "north": -398
+  },
+  {
+    "name": "Anand housing colony",
+    "kind": "place=neighbourhood",
+    "metres": 440,
+    "east": -135,
+    "north": -419
+  },
+  {
+    "name": "Hanuman & Shani Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 482,
+    "east": 466,
+    "north": -124
+  },
+  {
+    "name": "Shivtirth Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 516,
+    "east": -197,
+    "north": -477
+  },
+  {
+    "name": "श्रीशक्ती गणपती मंदिर",
+    "kind": "amenity=place_of_worship",
+    "metres": 562,
+    "east": -279,
+    "north": -488
+  },
+  {
+    "name": "MM School",
+    "kind": "amenity=school",
+    "metres": 583,
+    "east": 583,
+    "north": -14
+  },
+  {
+    "name": "Shiv Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 587,
+    "east": -274,
+    "north": -519
+  },
+  {
+    "name": "MM college playground",
+    "kind": "leisure=playground",
+    "metres": 587,
+    "east": 587,
+    "north": 21
+  },
+  {
+    "name": "तांबडा पांढरा",
+    "kind": "amenity=restaurant",
+    "metres": 602,
+    "east": 540,
+    "north": -267
+  },
+  {
+    "name": "Care lifeline hospital",
+    "kind": "amenity=hospital",
+    "metres": 608,
+    "east": 552,
+    "north": -256
+  },
+  {
+    "name": "धंगरबाबा देऊळ",
+    "kind": "amenity=place_of_worship",
+    "metres": 613,
+    "east": 400,
+    "north": -464
+  },
+  {
+    "name": "साईकृपा रुग्णालय",
+    "kind": "amenity=hospital",
+    "metres": 613,
+    "east": 564,
+    "north": -241
+  },
+  {
+    "name": "MedPlus",
+    "kind": "amenity=pharmacy",
+    "metres": 623,
+    "east": 582,
+    "north": -222
+  },
+  {
+    "name": "Kunal Hotel",
+    "kind": "tourism=hotel",
+    "metres": 650,
+    "east": 547,
+    "north": -351
+  },
+  {
+    "name": "Kunal",
+    "kind": "amenity=restaurant",
+    "metres": 656,
+    "east": 545,
+    "north": -366
+  },
+  {
+    "name": "हॉटेल धनगरवाडा",
+    "kind": "amenity=restaurant",
+    "metres": 690,
+    "east": -244,
+    "north": 645
+  },
+  {
+    "name": "MM Polytechnic College",
+    "kind": "amenity=college",
+    "metres": 695,
+    "east": 680,
+    "north": 145
+  },
+  {
+    "name": "Union Bank ATM",
+    "kind": "amenity=bank",
+    "metres": 700,
+    "east": 693,
+    "north": -101
+  },
+  {
+    "name": "Chittarao Ganesh Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 707,
+    "east": 420,
+    "north": 569
+  },
+  {
+    "name": "M M School",
+    "kind": "amenity=bus_station",
+    "metres": 709,
+    "east": 709,
+    "north": 7
+  },
+  {
+    "name": "सूर्यमुखी गणपती देऊळ",
+    "kind": "amenity=place_of_worship",
+    "metres": 710,
+    "east": -416,
+    "north": -575
+  },
+  {
+    "name": "7 Scooters",
+    "kind": "amenity=motorcycle_rental",
+    "metres": 722,
+    "east": 482,
+    "north": 538
+  },
+  {
+    "name": "Hedgewar Pul",
+    "kind": "bridge=yes",
+    "metres": 740,
+    "east": 670,
+    "north": 313
+  },
+  {
+    "name": "Oam Ganesh Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 741,
+    "east": 445,
+    "north": 592
+  },
+  {
+    "name": "Ingale Hospital",
+    "kind": "amenity=hospital",
+    "metres": 749,
+    "east": 748,
+    "north": 45
+  },
+  {
+    "name": "Suvarnayug Sahakari Bank",
+    "kind": "amenity=bank",
+    "metres": 750,
+    "east": 749,
+    "north": 39
+  },
+  {
+    "name": "Ganeshnagar Maidan",
+    "kind": "leisure=sports_centre",
+    "metres": 757,
+    "east": -754,
+    "north": 65
+  },
+  {
+    "name": "New Life Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 761,
+    "east": 759,
+    "north": 55
+  },
+  {
+    "name": "समर्थ मिसळ",
+    "kind": "amenity=fast_food",
+    "metres": 766,
+    "east": -201,
+    "north": 739
+  },
+  {
+    "name": "Jai Malhar Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 778,
+    "east": 67,
+    "north": -775
+  },
+  {
+    "name": "श्री देव कुल्फी",
+    "kind": "amenity=ice_cream",
+    "metres": 782,
+    "east": -200,
+    "north": 756
+  },
+  {
+    "name": "Thergaon",
+    "kind": "place=suburb",
+    "metres": 795,
+    "east": -582,
+    "north": -542
+  },
+  {
+    "name": "Nagnath Rasvanti",
+    "kind": "amenity=fast_food",
+    "metres": 796,
+    "east": -223,
+    "north": 764
+  },
+  {
+    "name": "Shivneri",
+    "kind": "amenity=restaurant",
+    "metres": 807,
+    "east": -234,
+    "north": 772
+  },
+  {
+    "name": "Open Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 824,
+    "east": -814,
+    "north": 127
+  },
+  {
+    "name": "Shree Anand Memorial Hospital",
+    "kind": "amenity=hospital",
+    "metres": 876,
+    "east": -855,
+    "north": 189
+  },
+  {
+    "name": "वनदेवनगर",
+    "kind": "place=neighbourhood",
+    "metres": 877,
+    "east": -852,
+    "north": 210
+  },
+  {
+    "name": "Pavana River",
+    "kind": "waterway=river",
+    "metres": 1333,
+    "east": 1325,
+    "north": 144
+  },
+  {
+    "name": "Pavana",
+    "kind": "waterway=river",
+    "metres": 12434,
+    "east": -12134,
+    "north": 2715
+  }
+]
