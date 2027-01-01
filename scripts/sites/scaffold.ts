@@ -7,7 +7,7 @@
  * photos and old map in public/<folder name>/place/. Private, in data/private/work/<folder name>/: a
  * brief, and two sheets to look at, one of the aerial photos and maps and one of nearby pictures.
  */
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import timeZoneAt from "@photostructure/tz-lookup";
 import { parseOpeningHours } from "../../src/lib/opening-hours.ts";
@@ -29,6 +29,8 @@ import { GROUND_METRES } from "../../src/components/descent/camera.ts";
 const PICTURES_WITHIN_METRES = 6_000;
 const MOST_PICTURES = 48;
 const MOST_LANDMARKS = 90;
+/** What this script writes itself, so that a run that broke off can be repeated. */
+const ITS_OWN = new Set(["business.json", "street-map.json", "landmarks.json", "old-map.json"]);
 
 const [leadId, slug] = process.argv.slice(2);
 if (!leadId || !slug || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug)) {
@@ -41,6 +43,13 @@ if (!shop) throw new Error(`No shop with id ${leadId}`);
 
 const site = join("src/sites", slug);
 const work = join("data/private/work", slug);
+const there = await readdir(site).catch((): string[] => []);
+const isAnothers =
+  there.includes("business.json") &&
+  !(await readFile(join(site, "business.json"), "utf8")).includes(`"osm": "${shop.id}"`);
+if (isAnothers || there.some((file) => !ITS_OWN.has(file))) {
+  throw new Error(`${site} is another shop's, or its story is begun: choose another folder name`);
+}
 await Promise.all([mkdir(site, { recursive: true }), mkdir(work, { recursive: true })]);
 
 const json = (value: unknown) => `${JSON.stringify(value, null, 2)}\n`;
