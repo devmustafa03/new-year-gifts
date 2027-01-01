@@ -15,6 +15,21 @@ import { serveBuild } from "./serve.ts";
 const BASE = "/new-year-gifts";
 const AT_ONCE = 4;
 const SETTLE_MS = 600;
+/**
+ * Nothing goes by in one long picture: what waits on the screen for the words beside it would be
+ * there twice, a sentence that lights up as it is read would stay half dark, and a row that walks
+ * past would be cut wherever it happened to be.
+ */
+const ALL_AT_ONCE = `
+  .year, .ledger > .side, [class~="lg:sticky"] { position: static !important }
+  .spread > .view { position: relative !important; height: 100% !important }
+  .statement span { animation: none !important }
+  .strip, .strip > .window { height: auto !important }
+  .strip > .window { position: static !important; display: block !important; padding-block: var(--spacing-section) !important }
+  .strip .track { display: grid !important; gap: 4.5rem var(--spacing-gutter) !important; width: auto !important; animation: none !important }
+  .strip .frame { width: auto !important }
+  .strip .words { animation: none !important }
+`;
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
@@ -57,7 +72,10 @@ try {
       url,
       business,
       phone ? "phone" : "desktop",
-      (page) => photograph(page, "png"),
+      async (page) => {
+        await page.addStyleTag({ content: ALL_AT_ONCE });
+        return photograph(page, "png");
+      },
     );
     if (!phone) await visit(browser, url, business, "preview", (page) => savePreview(page, slug));
     await stitch(screens)
