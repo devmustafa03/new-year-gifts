@@ -1,0 +1,310 @@
+[
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 19,
+    "east": 19,
+    "north": 1
+  },
+  {
+    "name": "Empire Stores Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 23,
+    "east": 23,
+    "north": 1
+  },
+  {
+    "name": "Binge-ish",
+    "kind": "amenity=restaurant",
+    "metres": 34,
+    "east": 34,
+    "north": 1
+  },
+  {
+    "name": "Bala Ji Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 53,
+    "east": -28,
+    "north": 45
+  },
+  {
+    "name": "Blue Dart",
+    "kind": "amenity=post_office",
+    "metres": 68,
+    "east": -68,
+    "north": 2
+  },
+  {
+    "name": "Gopinath Bazar",
+    "kind": "place=neighbourhood",
+    "metres": 79,
+    "east": -73,
+    "north": 29
+  },
+  {
+    "name": "Shastri Bazar Pump House",
+    "kind": "man_made=pumping_station",
+    "metres": 88,
+    "east": 3,
+    "north": -88
+  },
+  {
+    "name": "Shri Parshvanath Digambar Jain Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 93,
+    "east": 40,
+    "north": 84
+  },
+  {
+    "name": "Sindhi Namkeen And Dry Fruits",
+    "kind": "amenity=fast_food",
+    "metres": 97,
+    "east": -97,
+    "north": 1
+  },
+  {
+    "name": "Pink Booth",
+    "kind": "amenity=police",
+    "metres": 119,
+    "east": -116,
+    "north": 28
+  },
+  {
+    "name": "Hanuman Aur Shiv Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 131,
+    "east": -127,
+    "north": 31
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 150,
+    "east": -150,
+    "north": -7
+  },
+  {
+    "name": "Chitrakoot Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 169,
+    "east": 14,
+    "north": -168
+  },
+  {
+    "name": "Green Chick Chop",
+    "kind": "amenity=fast_food",
+    "metres": 179,
+    "east": -170,
+    "north": 56
+  },
+  {
+    "name": "Capital Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 188,
+    "east": -179,
+    "north": 58
+  },
+  {
+    "name": "Baskin-Robbins",
+    "kind": "amenity=ice_cream",
+    "metres": 188,
+    "east": -179,
+    "north": 56
+  },
+  {
+    "name": "Gurudwara Sadh Sangat",
+    "kind": "amenity=place_of_worship",
+    "metres": 192,
+    "east": -177,
+    "north": 75
+  },
+  {
+    "name": "Turning Point Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 193,
+    "east": -184,
+    "north": 57
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 196,
+    "east": -188,
+    "north": 57
+  },
+  {
+    "name": "Goldy Tummy Junction",
+    "kind": "amenity=fast_food",
+    "metres": 210,
+    "east": -199,
+    "north": 68
+  },
+  {
+    "name": "Cafe Coffee Day",
+    "kind": "amenity=cafe",
+    "metres": 211,
+    "east": -196,
+    "north": 79
+  },
+  {
+    "name": "The Naan Corner",
+    "kind": "amenity=restaurant",
+    "metres": 212,
+    "east": -200,
+    "north": 71
+  },
+  {
+    "name": "Albert Ekka Institute",
+    "kind": "amenity=cinema",
+    "metres": 215,
+    "east": -160,
+    "north": -144
+  },
+  {
+    "name": "Chaat Corner",
+    "kind": "amenity=fast_food",
+    "metres": 216,
+    "east": -202,
+    "north": 77
+  },
+  {
+    "name": "Delhi Cantonment Sub Post Office",
+    "kind": "amenity=post_office",
+    "metres": 228,
+    "east": 221,
+    "north": -58
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 277,
+    "east": -230,
+    "north": 154
+  },
+  {
+    "name": "Ashoka Barat Ghar",
+    "kind": "amenity=community_centre",
+    "metres": 306,
+    "east": -238,
+    "north": 192
+  },
+  {
+    "name": "Doctor Avul Pakir Jainulabdeen Abdul Kalam Senior Secondary School",
+    "kind": "amenity=school",
+    "metres": 331,
+    "east": -281,
+    "north": -174
+  },
+  {
+    "name": "Pusarla Venkata Sindhu Indoor Stadium",
+    "kind": "leisure=stadium",
+    "metres": 386,
+    "east": -309,
+    "north": -232
+  },
+  {
+    "name": "Harbaksh Stadium",
+    "kind": "leisure=stadium",
+    "metres": 492,
+    "east": -115,
+    "north": -478
+  },
+  {
+    "name": "Delhi Cantt Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 517,
+    "east": 517,
+    "north": -11
+  },
+  {
+    "name": "Sabre Officers Mess",
+    "kind": "amenity=restaurant",
+    "metres": 561,
+    "east": 293,
+    "north": 478
+  },
+  {
+    "name": "Pump House Number 5",
+    "kind": "man_made=pumping_station",
+    "metres": 592,
+    "east": 578,
+    "north": 129
+  },
+  {
+    "name": "Indo-Korean Friendship Park",
+    "kind": "leisure=park",
+    "metres": 596,
+    "east": -137,
+    "north": 580
+  },
+  {
+    "name": "Hazrat Sayyed Gayasuddin Chishta Rahemtullah Alleh",
+    "kind": "amenity=place_of_worship",
+    "metres": 618,
+    "east": 604,
+    "north": 131
+  },
+  {
+    "name": "Mother Dairy Milk Parlour",
+    "kind": "amenity=vending_machine",
+    "metres": 635,
+    "east": -633,
+    "north": -45
+  },
+  {
+    "name": "Srinagesh Garden",
+    "kind": "leisure=park",
+    "metres": 648,
+    "east": 633,
+    "north": 140
+  },
+  {
+    "name": "Anuj Nayyar Vihar",
+    "kind": "place=neighbourhood",
+    "metres": 670,
+    "east": -456,
+    "north": 491
+  },
+  {
+    "name": "Herbal Vatika",
+    "kind": "leisure=garden",
+    "metres": 726,
+    "east": 707,
+    "north": 163
+  },
+  {
+    "name": "105 Rajputana Terriers",
+    "kind": "tourism=artwork",
+    "metres": 882,
+    "east": 828,
+    "north": 303
+  },
+  {
+    "name": "Trident Officers' Mess",
+    "kind": "leisure=mess",
+    "metres": 913,
+    "east": -285,
+    "north": 867
+  },
+  {
+    "name": "Delhi Cantonment Children Park 1",
+    "kind": "leisure=park",
+    "metres": 926,
+    "east": -863,
+    "north": -335
+  },
+  {
+    "name": "Taurus Army Pre-Primary School",
+    "kind": "amenity=school",
+    "metres": 946,
+    "east": -817,
+    "north": -477
+  },
+  {
+    "name": "Army College of Medical Sciences Hostel Complex",
+    "kind": "tourism=hostel",
+    "metres": 1073,
+    "east": 155,
+    "north": 1062
+  }
+]

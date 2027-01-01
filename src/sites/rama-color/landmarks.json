@@ -1,0 +1,632 @@
+[
+  {
+    "name": "RBL Bank",
+    "kind": "amenity=bank",
+    "metres": 17,
+    "east": -14,
+    "north": 10
+  },
+  {
+    "name": "Kori's Korean Dining",
+    "kind": "amenity=restaurant",
+    "metres": 21,
+    "east": 18,
+    "north": -11
+  },
+  {
+    "name": "GrubSoul Seafood Bistro",
+    "kind": "amenity=restaurant",
+    "metres": 26,
+    "east": 22,
+    "north": -13
+  },
+  {
+    "name": "H Palate",
+    "kind": "amenity=restaurant",
+    "metres": 32,
+    "east": 27,
+    "north": -18
+  },
+  {
+    "name": "Be Sweet",
+    "kind": "amenity=fast_food",
+    "metres": 38,
+    "east": -30,
+    "north": -24
+  },
+  {
+    "name": "Berco's",
+    "kind": "amenity=restaurant",
+    "metres": 41,
+    "east": 35,
+    "north": -22
+  },
+  {
+    "name": "Gastronomica",
+    "kind": "amenity=restaurant",
+    "metres": 42,
+    "east": 36,
+    "north": -21
+  },
+  {
+    "name": "Minar Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 47,
+    "east": -36,
+    "north": 30
+  },
+  {
+    "name": "Binch",
+    "kind": "amenity=bar",
+    "metres": 51,
+    "east": 2,
+    "north": -51
+  },
+  {
+    "name": "Central Bank of India",
+    "kind": "amenity=bank",
+    "metres": 60,
+    "east": -46,
+    "north": 38
+  },
+  {
+    "name": "The Highbrooks Cafe",
+    "kind": "amenity=cafe",
+    "metres": 60,
+    "east": -53,
+    "north": 29
+  },
+  {
+    "name": "Yes Bank",
+    "kind": "amenity=bank",
+    "metres": 66,
+    "east": 21,
+    "north": -63
+  },
+  {
+    "name": "Ammy's Coffee",
+    "kind": "amenity=cafe",
+    "metres": 66,
+    "east": -65,
+    "north": 13
+  },
+  {
+    "name": "Doner Daddy",
+    "kind": "amenity=fast_food",
+    "metres": 68,
+    "east": -56,
+    "north": 39
+  },
+  {
+    "name": "Hunger Strike",
+    "kind": "amenity=fast_food",
+    "metres": 73,
+    "east": -60,
+    "north": 42
+  },
+  {
+    "name": "Veer Forex Tour & Travels",
+    "kind": "amenity=bureau_de_change",
+    "metres": 76,
+    "east": 67,
+    "north": -36
+  },
+  {
+    "name": "Fat Tiger",
+    "kind": "amenity=fast_food",
+    "metres": 77,
+    "east": -73,
+    "north": 25
+  },
+  {
+    "name": "Wafflesome",
+    "kind": "amenity=fast_food",
+    "metres": 78,
+    "east": -75,
+    "north": 23
+  },
+  {
+    "name": "WAB Coffee Co.",
+    "kind": "amenity=cafe",
+    "metres": 78,
+    "east": -78,
+    "north": 0
+  },
+  {
+    "name": "Big B's",
+    "kind": "amenity=fast_food",
+    "metres": 80,
+    "east": -80,
+    "north": -2
+  },
+  {
+    "name": "Pop Seoul",
+    "kind": "amenity=restaurant",
+    "metres": 82,
+    "east": 34,
+    "north": -75
+  },
+  {
+    "name": "The Waffle Company Cafe",
+    "kind": "amenity=fast_food",
+    "metres": 84,
+    "east": -82,
+    "north": 19
+  },
+  {
+    "name": "Brown Sugar",
+    "kind": "amenity=fast_food",
+    "metres": 88,
+    "east": -87,
+    "north": 11
+  },
+  {
+    "name": "Hungry Dai Food Corner",
+    "kind": "amenity=fast_food",
+    "metres": 99,
+    "east": -99,
+    "north": 2
+  },
+  {
+    "name": "SK-27 Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 108,
+    "east": 94,
+    "north": -54
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 110,
+    "east": 93,
+    "north": -58
+  },
+  {
+    "name": "SCI International Hospital",
+    "kind": "amenity=hospital",
+    "metres": 113,
+    "east": -74,
+    "north": -86
+  },
+  {
+    "name": "Roadhouse Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 115,
+    "east": 68,
+    "north": -93
+  },
+  {
+    "name": "Singh Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 119,
+    "east": -73,
+    "north": -94
+  },
+  {
+    "name": "GK Corner",
+    "kind": "amenity=fast_food",
+    "metres": 123,
+    "east": -101,
+    "north": -71
+  },
+  {
+    "name": "Super Chai",
+    "kind": "amenity=cafe",
+    "metres": 124,
+    "east": -96,
+    "north": -79
+  },
+  {
+    "name": "Tibb's Frankie",
+    "kind": "amenity=fast_food",
+    "metres": 128,
+    "east": -104,
+    "north": -74
+  },
+  {
+    "name": "The Mountain Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 135,
+    "east": 87,
+    "north": -103
+  },
+  {
+    "name": "Greater Kailash I",
+    "kind": "place=neighbourhood",
+    "metres": 138,
+    "east": 121,
+    "north": 67
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 156,
+    "east": -154,
+    "north": -24
+  },
+  {
+    "name": "Chicago Pizza",
+    "kind": "amenity=fast_food",
+    "metres": 160,
+    "east": -102,
+    "north": -123
+  },
+  {
+    "name": "SCI Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 160,
+    "east": -100,
+    "north": -125
+  },
+  {
+    "name": "SCI IVF Hospital",
+    "kind": "amenity=hospital",
+    "metres": 160,
+    "east": -98,
+    "north": -127
+  },
+  {
+    "name": "Preet Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 166,
+    "east": -137,
+    "north": -93
+  },
+  {
+    "name": "CocoBerry",
+    "kind": "amenity=ice_cream",
+    "metres": 168,
+    "east": -142,
+    "north": -89
+  },
+  {
+    "name": "Theme Music Institute",
+    "kind": "amenity=music_school",
+    "metres": 185,
+    "east": -23,
+    "north": -184
+  },
+  {
+    "name": "Keventers",
+    "kind": "amenity=ice_cream",
+    "metres": 189,
+    "east": 135,
+    "north": -132
+  },
+  {
+    "name": "Starbucks",
+    "kind": "amenity=cafe",
+    "metres": 192,
+    "east": 158,
+    "north": -109
+  },
+  {
+    "name": "Moti Mahal Delux",
+    "kind": "amenity=restaurant",
+    "metres": 201,
+    "east": 161,
+    "north": -120
+  },
+  {
+    "name": "Culture Café",
+    "kind": "amenity=restaurant",
+    "metres": 206,
+    "east": 167,
+    "north": -120
+  },
+  {
+    "name": "Elation",
+    "kind": "amenity=bar",
+    "metres": 219,
+    "east": 174,
+    "north": -133
+  },
+  {
+    "name": "The Neem",
+    "kind": "tourism=guest_house",
+    "metres": 225,
+    "east": -201,
+    "north": -102
+  },
+  {
+    "name": "Private Affair",
+    "kind": "tourism=hotel",
+    "metres": 276,
+    "east": 172,
+    "north": -216
+  },
+  {
+    "name": "Baskin-Robbins",
+    "kind": "amenity=ice_cream",
+    "metres": 315,
+    "east": 208,
+    "north": -237
+  },
+  {
+    "name": "Hotel Solo Victoria",
+    "kind": "tourism=hotel",
+    "metres": 320,
+    "east": 214,
+    "north": -238
+  },
+  {
+    "name": "Mata Gujri Public School",
+    "kind": "amenity=school",
+    "metres": 321,
+    "east": 307,
+    "north": 94
+  },
+  {
+    "name": "Standard Chartered",
+    "kind": "amenity=bank",
+    "metres": 328,
+    "east": -317,
+    "north": 84
+  },
+  {
+    "name": "Eco Park",
+    "kind": "leisure=park",
+    "metres": 335,
+    "east": -46,
+    "north": -332
+  },
+  {
+    "name": "Shree Atal Park",
+    "kind": "leisure=park",
+    "metres": 361,
+    "east": 0,
+    "north": 361
+  },
+  {
+    "name": "Gurudwara Pahariwala",
+    "kind": "amenity=place_of_worship",
+    "metres": 387,
+    "east": 353,
+    "north": 159
+  },
+  {
+    "name": "Zamrudpur Tomb",
+    "kind": "historic=archaeological_site",
+    "metres": 421,
+    "east": -84,
+    "north": 413
+  },
+  {
+    "name": "Ikhaya Hotel",
+    "kind": "tourism=hotel",
+    "metres": 441,
+    "east": -338,
+    "north": -284
+  },
+  {
+    "name": "Police Station Greater Kailash - 1",
+    "kind": "amenity=police",
+    "metres": 476,
+    "east": -244,
+    "north": 409
+  },
+  {
+    "name": "Sir Mahavir Mandir (Pahadi Wala Mandir)",
+    "kind": "amenity=place_of_worship",
+    "metres": 476,
+    "east": 26,
+    "north": 475
+  },
+  {
+    "name": "NDTV",
+    "kind": "amenity=studio",
+    "metres": 506,
+    "east": -357,
+    "north": 358
+  },
+  {
+    "name": "Raman Munjal Park",
+    "kind": "leisure=park",
+    "metres": 560,
+    "east": -489,
+    "north": 272
+  },
+  {
+    "name": "FabHotel Cabana",
+    "kind": "tourism=hotel",
+    "metres": 579,
+    "east": 491,
+    "north": -307
+  },
+  {
+    "name": "Delhi Common Wealth Women Association",
+    "kind": "amenity=hospital",
+    "metres": 597,
+    "east": 212,
+    "north": 558
+  },
+  {
+    "name": "Punjab & Sind Bank",
+    "kind": "amenity=bank",
+    "metres": 643,
+    "east": 586,
+    "north": 265
+  },
+  {
+    "name": "Getafix",
+    "kind": "amenity=restaurant",
+    "metres": 645,
+    "east": 591,
+    "north": 258
+  },
+  {
+    "name": "Juggernaut",
+    "kind": "amenity=restaurant",
+    "metres": 646,
+    "east": 596,
+    "north": 249
+  },
+  {
+    "name": "Apollo Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 646,
+    "east": 579,
+    "north": 286
+  },
+  {
+    "name": "Josip Broz Tito Marg",
+    "kind": "bridge=yes",
+    "metres": 648,
+    "east": -556,
+    "north": -332
+  },
+  {
+    "name": "Relax Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 650,
+    "east": 577,
+    "north": 300
+  },
+  {
+    "name": "Cafe Turtle",
+    "kind": "amenity=cafe",
+    "metres": 656,
+    "east": -174,
+    "north": 632
+  },
+  {
+    "name": "Shiv Shakti Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 657,
+    "east": 597,
+    "north": 275
+  },
+  {
+    "name": "E block Basket Ball park",
+    "kind": "leisure=park",
+    "metres": 657,
+    "east": 657,
+    "north": 4
+  },
+  {
+    "name": "Call Chotu",
+    "kind": "amenity=restaurant",
+    "metres": 659,
+    "east": 576,
+    "north": 320
+  },
+  {
+    "name": "Shree Nameshwaram",
+    "kind": "amenity=restaurant",
+    "metres": 662,
+    "east": 623,
+    "north": 223
+  },
+  {
+    "name": "Rati's",
+    "kind": "leisure=fitness_centre",
+    "metres": 662,
+    "east": 578,
+    "north": 322
+  },
+  {
+    "name": "Anupama Sweets",
+    "kind": "amenity=fast_food",
+    "metres": 665,
+    "east": 628,
+    "north": 220
+  },
+  {
+    "name": "Kailash Colony Market Integrated Facilitation Booth",
+    "kind": "amenity=police",
+    "metres": 667,
+    "east": 622,
+    "north": 242
+  },
+  {
+    "name": "Saleem's",
+    "kind": "amenity=restaurant",
+    "metres": 668,
+    "east": 582,
+    "north": 327
+  },
+  {
+    "name": "The Old Delhi",
+    "kind": "amenity=restaurant",
+    "metres": 671,
+    "east": 636,
+    "north": 215
+  },
+  {
+    "name": "N Block Market",
+    "kind": "amenity=marketplace",
+    "metres": 672,
+    "east": -148,
+    "north": 655
+  },
+  {
+    "name": "The Snook House",
+    "kind": "amenity=cafe",
+    "metres": 674,
+    "east": 587,
+    "north": 331
+  },
+  {
+    "name": "Gulbano",
+    "kind": "amenity=cafe",
+    "metres": 676,
+    "east": 587,
+    "north": 335
+  },
+  {
+    "name": "Cafe 27 Rooftop Bar",
+    "kind": "amenity=restaurant",
+    "metres": 677,
+    "east": 587,
+    "north": 338
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 679,
+    "east": 591,
+    "north": 334
+  },
+  {
+    "name": "Cafe Diva",
+    "kind": "amenity=cafe",
+    "metres": 681,
+    "east": -147,
+    "north": 665
+  },
+  {
+    "name": "Uncultured Cafe Sky Culture",
+    "kind": "amenity=restaurant",
+    "metres": 682,
+    "east": 649,
+    "north": 211
+  },
+  {
+    "name": "Cecilia's Pizza",
+    "kind": "amenity=restaurant",
+    "metres": 689,
+    "east": 656,
+    "north": 210
+  },
+  {
+    "name": "Gatsby",
+    "kind": "amenity=restaurant",
+    "metres": 699,
+    "east": -161,
+    "north": 680
+  },
+  {
+    "name": "Chaar Sahibzaade Gurudwara",
+    "kind": "amenity=place_of_worship",
+    "metres": 699,
+    "east": 415,
+    "north": 563
+  },
+  {
+    "name": "Bikaner Namkeen Bhandar",
+    "kind": "amenity=fast_food",
+    "metres": 700,
+    "east": 668,
+    "north": 209
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "library": {
+    "title": "Library building, JNU",
+    "creator": "Jai Pandya from New Delhi, India",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Library_building,_JNU.jpg",
+    "width": 1024,
+    "height": 768
+  },
+  "coffee": {
+    "title": "Coffee plant (Coffea arabica); flowering and fruiting stem w Wellcome V0044270",
+    "creator": "",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Coffee_plant_(Coffea_arabica);_flowering_and_fruiting_stem_w_Wellcome_V0044270.jpg",
+    "width": 1600,
+    "height": 1957
+  },
+  "rose": {
+    "title": "JNU Red Rose",
+    "creator": "Pallav.journo",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:JNU_Red_Rose.jpg",
+    "width": 1348,
+    "height": 1887
+  },
+  "baoli": {
+    "title": "Boali Munirka",
+    "creator": "Ramesh lalwani",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Boali_Munirka.JPG",
+    "width": 1024,
+    "height": 683
+  }
+}

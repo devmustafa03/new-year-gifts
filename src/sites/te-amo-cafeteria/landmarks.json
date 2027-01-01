@@ -1,0 +1,450 @@
+[
+  {
+    "name": "Te Amo Cafeteria",
+    "kind": "amenity=cafe",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Budh Vihar, Munirka",
+    "kind": "amenity=place_of_worship",
+    "metres": 41,
+    "east": 40,
+    "north": 10
+  },
+  {
+    "name": "momo shop",
+    "kind": "amenity=fast_food",
+    "metres": 103,
+    "east": -94,
+    "north": 43
+  },
+  {
+    "name": "Sarvodaya Co-ed. Senior Secondary School",
+    "kind": "amenity=school",
+    "metres": 136,
+    "east": -27,
+    "north": 133
+  },
+  {
+    "name": "Life Care Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 197,
+    "east": -105,
+    "north": 167
+  },
+  {
+    "name": "Ganga Hostel (Women's)",
+    "kind": "tourism=hostel",
+    "metres": 260,
+    "east": -144,
+    "north": -217
+  },
+  {
+    "name": "Ram Singh's Dhaba",
+    "kind": "amenity=cafe",
+    "metres": 285,
+    "east": -237,
+    "north": -158
+  },
+  {
+    "name": "Ganga Dhaba",
+    "kind": "amenity=cafe",
+    "metres": 308,
+    "east": -256,
+    "north": -171
+  },
+  {
+    "name": "Jhelum Lawn",
+    "kind": "amenity=events_venue",
+    "metres": 319,
+    "east": -184,
+    "north": -261
+  },
+  {
+    "name": "JNU Health Centre",
+    "kind": "amenity=hospital",
+    "metres": 340,
+    "east": -285,
+    "north": -185
+  },
+  {
+    "name": "Jhelum Hostel (Men's)",
+    "kind": "tourism=hostel",
+    "metres": 340,
+    "east": -106,
+    "north": -323
+  },
+  {
+    "name": "Sutlej Hostel (Men's)",
+    "kind": "tourism=hostel",
+    "metres": 379,
+    "east": -212,
+    "north": -314
+  },
+  {
+    "name": "Gurudwara",
+    "kind": "amenity=place_of_worship",
+    "metres": 385,
+    "east": 258,
+    "north": 286
+  },
+  {
+    "name": "Munirka",
+    "kind": "place=locality",
+    "metres": 418,
+    "east": 55,
+    "north": 414
+  },
+  {
+    "name": "Tibetan Food Stop",
+    "kind": "amenity=cafe",
+    "metres": 433,
+    "east": -323,
+    "north": -289
+  },
+  {
+    "name": "Apollo Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 436,
+    "east": -337,
+    "north": -277
+  },
+  {
+    "name": "Yamuna Hostel (Women's)",
+    "kind": "tourism=hostel",
+    "metres": 443,
+    "east": -44,
+    "north": -441
+  },
+  {
+    "name": "KC Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 446,
+    "east": -343,
+    "north": -285
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 473,
+    "east": -352,
+    "north": -316
+  },
+  {
+    "name": "Kwality Wall's",
+    "kind": "amenity=cafe",
+    "metres": 474,
+    "east": -356,
+    "north": -313
+  },
+  {
+    "name": "Amul",
+    "kind": "amenity=cafe",
+    "metres": 476,
+    "east": -363,
+    "north": -308
+  },
+  {
+    "name": "Sarathi South Indian Family restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 481,
+    "east": 268,
+    "north": 400
+  },
+  {
+    "name": "KC Open Air Theater",
+    "kind": "amenity=theatre",
+    "metres": 485,
+    "east": -401,
+    "north": -272
+  },
+  {
+    "name": "DDA",
+    "kind": "amenity=public_building",
+    "metres": 490,
+    "east": 340,
+    "north": 353
+  },
+  {
+    "name": "Babu Lal Chowk",
+    "kind": "leisure=park",
+    "metres": 500,
+    "east": 99,
+    "north": 490
+  },
+  {
+    "name": "BC-BD Block Community Park",
+    "kind": "leisure=park",
+    "metres": 508,
+    "east": 456,
+    "north": 224
+  },
+  {
+    "name": "B Block Community Park",
+    "kind": "leisure=park",
+    "metres": 591,
+    "east": 513,
+    "north": 293
+  },
+  {
+    "name": "India Coffee House",
+    "kind": "amenity=cafe",
+    "metres": 617,
+    "east": -123,
+    "north": -605
+  },
+  {
+    "name": "JNU Sports Complex",
+    "kind": "leisure=pitch",
+    "metres": 617,
+    "east": 225,
+    "north": -575
+  },
+  {
+    "name": "Aravalli International Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 619,
+    "east": -119,
+    "north": -607
+  },
+  {
+    "name": "BA-BB Block Community Park",
+    "kind": "leisure=park",
+    "metres": 679,
+    "east": 584,
+    "north": 347
+  },
+  {
+    "name": "Munirka Metro Gate No. 3",
+    "kind": "railway=subway_entrance",
+    "metres": 708,
+    "east": 369,
+    "north": 604
+  },
+  {
+    "name": "Munir khan tomb",
+    "kind": "amenity=place_of_worship",
+    "metres": 711,
+    "east": -18,
+    "north": 711
+  },
+  {
+    "name": "SOS Cafe",
+    "kind": "amenity=cafe",
+    "metres": 712,
+    "east": 471,
+    "north": 534
+  },
+  {
+    "name": "Periyar Hostel",
+    "kind": "tourism=hostel",
+    "metres": 716,
+    "east": -420,
+    "north": -580
+  },
+  {
+    "name": "Munirka Flyover",
+    "kind": "bridge=yes",
+    "metres": 735,
+    "east": 382,
+    "north": 628
+  },
+  {
+    "name": "Narmada Hostel",
+    "kind": "tourism=hostel",
+    "metres": 737,
+    "east": -541,
+    "north": -500
+  },
+  {
+    "name": "Munirka Metro Gate No. 2",
+    "kind": "railway=subway_entrance",
+    "metres": 759,
+    "east": 468,
+    "north": 598
+  },
+  {
+    "name": "juice and fast food shop",
+    "kind": "amenity=fast_food",
+    "metres": 760,
+    "east": -492,
+    "north": -579
+  },
+  {
+    "name": "Kaveri Hostel",
+    "kind": "tourism=hostel",
+    "metres": 761,
+    "east": -358,
+    "north": -672
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 769,
+    "east": 518,
+    "north": 569
+  },
+  {
+    "name": "Amphitheatre Gulzar",
+    "kind": "tourism=information",
+    "metres": 773,
+    "east": -380,
+    "north": 673
+  },
+  {
+    "name": "Munirka (stop)",
+    "kind": "railway=stop",
+    "metres": 775,
+    "east": 442,
+    "north": 636
+  },
+  {
+    "name": "Deputy Commissioner of Police Station South West District",
+    "kind": "amenity=police",
+    "metres": 777,
+    "east": -149,
+    "north": 763
+  },
+  {
+    "name": "Godavari Cafe",
+    "kind": "amenity=cafe",
+    "metres": 782,
+    "east": -388,
+    "north": -679
+  },
+  {
+    "name": "Kendriya Vidhyalaya JNU",
+    "kind": "amenity=school",
+    "metres": 785,
+    "east": 612,
+    "north": -492
+  },
+  {
+    "name": "Munirka Metro Gate No. 1",
+    "kind": "railway=subway_entrance",
+    "metres": 794,
+    "east": 320,
+    "north": 727
+  },
+  {
+    "name": "Maharaja Surajmal Park",
+    "kind": "leisure=park",
+    "metres": 799,
+    "east": 125,
+    "north": 789
+  },
+  {
+    "name": "Naubagh",
+    "kind": "tourism=information",
+    "metres": 826,
+    "east": -395,
+    "north": 725
+  },
+  {
+    "name": "Vasant Vihar District Park",
+    "kind": "leisure=park",
+    "metres": 829,
+    "east": -413,
+    "north": 719
+  },
+  {
+    "name": "Munirka Village Park",
+    "kind": "leisure=park",
+    "metres": 841,
+    "east": 162,
+    "north": 825
+  },
+  {
+    "name": "Godawari Hostel",
+    "kind": "tourism=hostel",
+    "metres": 842,
+    "east": -453,
+    "north": -710
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 847,
+    "east": 29,
+    "north": 847
+  },
+  {
+    "name": "Sabarmati Hostel (Co-Ed)",
+    "kind": "tourism=hostel",
+    "metres": 851,
+    "east": -624,
+    "north": -579
+  },
+  {
+    "name": "Water Tank",
+    "kind": "man_made=water_tower",
+    "metres": 858,
+    "east": -258,
+    "north": -818
+  },
+  {
+    "name": "Jaypee Vasant Continental Hotel",
+    "kind": "tourism=hotel",
+    "metres": 862,
+    "east": -630,
+    "north": 589
+  },
+  {
+    "name": "J&K Bank",
+    "kind": "amenity=bank",
+    "metres": 875,
+    "east": -558,
+    "north": 674
+  },
+  {
+    "name": "Aggarwal Sweets",
+    "kind": "amenity=restaurant",
+    "metres": 877,
+    "east": 43,
+    "north": 876
+  },
+  {
+    "name": "Barista",
+    "kind": "amenity=cafe",
+    "metres": 900,
+    "east": -622,
+    "north": 651
+  },
+  {
+    "name": "Jawaharlal Nehru University",
+    "kind": "amenity=university",
+    "metres": 1282,
+    "east": -309,
+    "north": -1244
+  },
+  {
+    "name": "Aravali Biodiversity Park",
+    "kind": "leisure=nature_reserve",
+    "metres": 1725,
+    "east": -1724,
+    "north": -48
+  },
+  {
+    "name": "Aravalli Biodiversity Park",
+    "kind": "natural=wood",
+    "metres": 1805,
+    "east": -1699,
+    "north": 608
+  },
+  {
+    "name": "Delhi Metro Magenta Line",
+    "kind": "railway=subway",
+    "metres": 2983,
+    "east": 2981,
+    "north": -102
+  },
+  {
+    "name": "Delhi–Alwar RRTS",
+    "kind": "railway=construction",
+    "metres": 37487,
+    "east": -27615,
+    "north": -25352
+  }
+]

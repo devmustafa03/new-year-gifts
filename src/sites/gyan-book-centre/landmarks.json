@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Café Hameen Asto",
+    "kind": "amenity=cafe",
+    "metres": 6,
+    "east": -3,
+    "north": -5
+  },
+  {
+    "name": "Chatori Gali",
+    "kind": "amenity=fast_food",
+    "metres": 23,
+    "east": 17,
+    "north": 15
+  },
+  {
+    "name": "Brown Sugar",
+    "kind": "amenity=cafe",
+    "metres": 39,
+    "east": -15,
+    "north": -36
+  },
+  {
+    "name": "Ssongchee - Korea Bings Cafe",
+    "kind": "amenity=cafe",
+    "metres": 47,
+    "east": -13,
+    "north": -45
+  },
+  {
+    "name": "Altogether Experimental",
+    "kind": "amenity=coworking_space",
+    "metres": 57,
+    "east": -56,
+    "north": 12
+  },
+  {
+    "name": "Taste of Nation",
+    "kind": "amenity=cafe",
+    "metres": 62,
+    "east": 62,
+    "north": 3
+  },
+  {
+    "name": "Foresta Bistro & Cafe",
+    "kind": "amenity=cafe",
+    "metres": 67,
+    "east": 65,
+    "north": 17
+  },
+  {
+    "name": "Mahabelly Canteen",
+    "kind": "amenity=restaurant",
+    "metres": 78,
+    "east": -62,
+    "north": -47
+  },
+  {
+    "name": "Orange Chopsticks",
+    "kind": "amenity=cafe",
+    "metres": 84,
+    "east": 59,
+    "north": 60
+  },
+  {
+    "name": "Bean Sahab Cafe",
+    "kind": "amenity=cafe",
+    "metres": 133,
+    "east": 132,
+    "north": -12
+  },
+  {
+    "name": "Peeja",
+    "kind": "amenity=restaurant",
+    "metres": 141,
+    "east": 140,
+    "north": -16
+  },
+  {
+    "name": "JugMug Thela",
+    "kind": "amenity=cafe",
+    "metres": 150,
+    "east": 135,
+    "north": -65
+  },
+  {
+    "name": "The Green View Bistro and Café",
+    "kind": "amenity=restaurant",
+    "metres": 154,
+    "east": 148,
+    "north": -44
+  },
+  {
+    "name": "Four Directions",
+    "kind": "amenity=restaurant",
+    "metres": 155,
+    "east": 146,
+    "north": -52
+  },
+  {
+    "name": "Cafe Dosti",
+    "kind": "amenity=cafe",
+    "metres": 157,
+    "east": 144,
+    "north": -63
+  },
+  {
+    "name": "Wall of Qila Rai Pithora",
+    "kind": "historic=yes",
+    "metres": 160,
+    "east": -137,
+    "north": 82
+  },
+  {
+    "name": "Red Bricks Cafe",
+    "kind": "amenity=cafe",
+    "metres": 161,
+    "east": 160,
+    "north": -21
+  },
+  {
+    "name": "Morellos",
+    "kind": "amenity=fast_food",
+    "metres": 167,
+    "east": 153,
+    "north": -66
+  },
+  {
+    "name": "End Of The Day",
+    "kind": "amenity=restaurant",
+    "metres": 169,
+    "east": 165,
+    "north": -36
+  },
+  {
+    "name": "Theatre Complex",
+    "kind": "amenity=theatre",
+    "metres": 169,
+    "east": 144,
+    "north": 88
+  },
+  {
+    "name": "Bella Vie",
+    "kind": "amenity=cafe",
+    "metres": 171,
+    "east": 161,
+    "north": -58
+  },
+  {
+    "name": "Liberty Village",
+    "kind": "amenity=cafe;coworking_space",
+    "metres": 172,
+    "east": 158,
+    "north": -68
+  },
+  {
+    "name": "Majnu Ka Thela",
+    "kind": "amenity=restaurant",
+    "metres": 174,
+    "east": 169,
+    "north": -41
+  },
+  {
+    "name": "Ecom Express",
+    "kind": "amenity=post_depot",
+    "metres": 235,
+    "east": 154,
+    "north": -177
+  },
+  {
+    "name": "Odisha Hotel",
+    "kind": "tourism=hotel",
+    "metres": 242,
+    "east": 180,
+    "north": 162
+  },
+  {
+    "name": "La Vie En Rose",
+    "kind": "amenity=arts_centre",
+    "metres": 260,
+    "east": -115,
+    "north": -233
+  },
+  {
+    "name": "Kehar Palace",
+    "kind": "tourism=hotel",
+    "metres": 262,
+    "east": 188,
+    "north": 183
+  },
+  {
+    "name": "South Delhi Muncipal Corporation Nigam Pratibha Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 276,
+    "east": 9,
+    "north": -276
+  },
+  {
+    "name": "OYO Flagship Shri Ram Residency",
+    "kind": "tourism=hotel",
+    "metres": 284,
+    "east": 158,
+    "north": -236
+  },
+  {
+    "name": "TechStack",
+    "kind": "amenity=training",
+    "metres": 286,
+    "east": 227,
+    "north": 174
+  },
+  {
+    "name": "Rural Medical Centre",
+    "kind": "amenity=hospital",
+    "metres": 296,
+    "east": -201,
+    "north": -217
+  },
+  {
+    "name": "Village Saidulajaib Welfare Association",
+    "kind": "amenity=community_centre",
+    "metres": 348,
+    "east": 347,
+    "north": 30
+  },
+  {
+    "name": "Bethak Snooker And Cafe",
+    "kind": "amenity=cafe",
+    "metres": 364,
+    "east": 275,
+    "north": 238
+  },
+  {
+    "name": "Butterfly Park",
+    "kind": "leisure=park",
+    "metres": 378,
+    "east": 10,
+    "north": 378
+  },
+  {
+    "name": "Vaw Cafe",
+    "kind": "amenity=cafe",
+    "metres": 394,
+    "east": 318,
+    "north": 233
+  },
+  {
+    "name": "Said-ul-Ajaib",
+    "kind": "place=neighbourhood",
+    "metres": 396,
+    "east": 392,
+    "north": -56
+  },
+  {
+    "name": "Saidulajaib Samudayik Park",
+    "kind": "leisure=park",
+    "metres": 405,
+    "east": 132,
+    "north": -383
+  },
+  {
+    "name": "Saket Metro Station Gate No 2",
+    "kind": "railway=subway_entrance",
+    "metres": 409,
+    "east": 280,
+    "north": 298
+  },
+  {
+    "name": "Qila Rai Pithora",
+    "kind": "historic=fort",
+    "metres": 417,
+    "east": -378,
+    "north": 177
+  },
+  {
+    "name": "The Garden of Five Senses",
+    "kind": "leisure=park",
+    "metres": 452,
+    "east": 21,
+    "north": -452
+  },
+  {
+    "name": "The B.Tech Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 461,
+    "east": 365,
+    "north": 281
+  },
+  {
+    "name": "Arora di Hatti",
+    "kind": "amenity=restaurant",
+    "metres": 462,
+    "east": 362,
+    "north": 287
+  },
+  {
+    "name": "Saket",
+    "kind": "railway=stop",
+    "metres": 467,
+    "east": 324,
+    "north": 337
+  },
+  {
+    "name": "Friends Digital Print Solutions",
+    "kind": "amenity=internet_cafe",
+    "metres": 475,
+    "east": 391,
+    "north": 269
+  },
+  {
+    "name": "Yana Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 482,
+    "east": 482,
+    "north": 17
+  },
+  {
+    "name": "Little Ones Public School",
+    "kind": "amenity=school",
+    "metres": 519,
+    "east": 483,
+    "north": 190
+  },
+  {
+    "name": "Pizza 96",
+    "kind": "amenity=fast_food",
+    "metres": 521,
+    "east": 451,
+    "north": 260
+  },
+  {
+    "name": "Saket Metro Station Gate No 1",
+    "kind": "railway=subway_entrance",
+    "metres": 545,
+    "east": 447,
+    "north": 312
+  },
+  {
+    "name": "Planet Ultrafit",
+    "kind": "leisure=fitness_centre",
+    "metres": 546,
+    "east": 488,
+    "north": 246
+  },
+  {
+    "name": "Vidya Niketan Senior Secondary School",
+    "kind": "amenity=school",
+    "metres": 570,
+    "east": 458,
+    "north": 339
+  },
+  {
+    "name": "Saidulajaib Extension",
+    "kind": "place=hamlet",
+    "metres": 571,
+    "east": -267,
+    "north": -505
+  },
+  {
+    "name": "Children's Park",
+    "kind": "leisure=park",
+    "metres": 605,
+    "east": -76,
+    "north": 600
+  },
+  {
+    "name": "DDA Park",
+    "kind": "leisure=park",
+    "metres": 637,
+    "east": 506,
+    "north": 387
+  },
+  {
+    "name": "Saket Metro Station Gate No 3",
+    "kind": "railway=subway_entrance",
+    "metres": 648,
+    "east": 441,
+    "north": 475
+  },
+  {
+    "name": "Shri Ram Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 713,
+    "east": 596,
+    "north": -391
+  },
+  {
+    "name": "Fiza",
+    "kind": "amenity=fast_food",
+    "metres": 715,
+    "east": 683,
+    "north": -212
+  },
+  {
+    "name": "Lala's Tandoor",
+    "kind": "amenity=fast_food",
+    "metres": 718,
+    "east": 669,
+    "north": -261
+  },
+  {
+    "name": "Alfonso",
+    "kind": "amenity=fast_food",
+    "metres": 729,
+    "east": 632,
+    "north": -363
+  },
+  {
+    "name": "Bikaner Choice",
+    "kind": "amenity=restaurant",
+    "metres": 732,
+    "east": 628,
+    "north": -376
+  },
+  {
+    "name": "Robotics Training and Workshop",
+    "kind": "amenity=training",
+    "metres": 737,
+    "east": 689,
+    "north": -261
+  },
+  {
+    "name": "Anupam Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 738,
+    "east": 721,
+    "north": -158
+  },
+  {
+    "name": "Henry Cafe",
+    "kind": "amenity=cafe",
+    "metres": 740,
+    "east": 686,
+    "north": -278
+  },
+  {
+    "name": "Steel Muscle",
+    "kind": "leisure=fitness_centre",
+    "metres": 740,
+    "east": 740,
+    "north": -2
+  },
+  {
+    "name": "Hanuman Dharm Kanta",
+    "kind": "amenity=weighbridge",
+    "metres": 741,
+    "east": 715,
+    "north": -195
+  },
+  {
+    "name": "The Kulchas!",
+    "kind": "amenity=fast_food",
+    "metres": 742,
+    "east": 606,
+    "north": -428
+  },
+  {
+    "name": "Shri Krishna Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 745,
+    "east": 667,
+    "north": -331
+  },
+  {
+    "name": "VS Chemist and Cosmetics",
+    "kind": "amenity=pharmacy",
+    "metres": 748,
+    "east": 658,
+    "north": -355
+  },
+  {
+    "name": "Khopcha Cafe",
+    "kind": "amenity=cafe",
+    "metres": 748,
+    "east": 722,
+    "north": 196
+  },
+  {
+    "name": "Freedom Fighter Pandit Sheel Bhadra Yajee Park",
+    "kind": "leisure=playground",
+    "metres": 750,
+    "east": 322,
+    "north": -677
+  },
+  {
+    "name": "Little Millennium",
+    "kind": "amenity=kindergarten",
+    "metres": 751,
+    "east": 530,
+    "north": -532
+  },
+  {
+    "name": "Ritu Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 753,
+    "east": 643,
+    "north": -392
+  },
+  {
+    "name": "Yo China Table",
+    "kind": "amenity=fast_food",
+    "metres": 753,
+    "east": 514,
+    "north": -550
+  },
+  {
+    "name": "Royal Chicken Biryani",
+    "kind": "amenity=fast_food",
+    "metres": 756,
+    "east": 537,
+    "north": -532
+  },
+  {
+    "name": "New Green Field School",
+    "kind": "amenity=school",
+    "metres": 762,
+    "east": 727,
+    "north": -229
+  },
+  {
+    "name": "Jai Shri Krishna",
+    "kind": "amenity=restaurant",
+    "metres": 771,
+    "east": 757,
+    "north": 144
+  },
+  {
+    "name": "Bethel Marthoma Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 776,
+    "east": 682,
+    "north": -370
+  },
+  {
+    "name": "Azad Chicken Biryani Corner",
+    "kind": "amenity=fast_food",
+    "metres": 782,
+    "east": 763,
+    "north": 173
+  },
+  {
+    "name": "भारतीय स्टेट बैंक (साकेत)",
+    "kind": "amenity=bank",
+    "metres": 784,
+    "east": 721,
+    "north": 307
+  },
+  {
+    "name": "Chick 'n' Salsa",
+    "kind": "amenity=fast_food",
+    "metres": 788,
+    "east": 778,
+    "north": 126
+  },
+  {
+    "name": "OYO Aakash Residency",
+    "kind": "tourism=hotel",
+    "metres": 788,
+    "east": 562,
+    "north": -553
+  },
+  {
+    "name": "Gore ka Dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 789,
+    "east": 768,
+    "north": 182
+  },
+  {
+    "name": "Neb Sarai",
+    "kind": "railway=station",
+    "metres": 795,
+    "east": 414,
+    "north": -679
+  },
+  {
+    "name": "Saint Mary's Junior School",
+    "kind": "amenity=school",
+    "metres": 799,
+    "east": 520,
+    "north": -606
+  },
+  {
+    "name": "Royal's Cafe",
+    "kind": "amenity=fast_food",
+    "metres": 800,
+    "east": 403,
+    "north": -691
+  },
+  {
+    "name": "OYO Shri Krishna Palace",
+    "kind": "tourism=guest_house",
+    "metres": 803,
+    "east": 688,
+    "north": -414
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "kind": "amenity=bank",
+    "metres": 804,
+    "east": 729,
+    "north": 338
+  },
+  {
+    "name": "Kaushik Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 804,
+    "east": 795,
+    "north": 122
+  },
+  {
+    "name": "Balak Ram Hospital",
+    "kind": "amenity=hospital",
+    "metres": 804,
+    "east": 382,
+    "north": -708
+  },
+  {
+    "name": "Saint Mary's Malankara Syrian Catholic Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 804,
+    "east": 508,
+    "north": -623
+  },
+  {
+    "name": "Shri Chamatkari Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 805,
+    "east": 592,
+    "north": -546
+  }
+]

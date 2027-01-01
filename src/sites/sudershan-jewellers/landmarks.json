@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Corn & Momos",
+    "kind": "amenity=fast_food",
+    "metres": 43,
+    "east": -38,
+    "north": -21
+  },
+  {
+    "name": "Amul Ice Cream",
+    "kind": "amenity=ice_cream",
+    "metres": 55,
+    "east": -48,
+    "north": -26
+  },
+  {
+    "name": "Biiyii Dondurma Turkish Ice Cream",
+    "kind": "amenity=ice_cream",
+    "metres": 61,
+    "east": -57,
+    "north": -21
+  },
+  {
+    "name": "Park behind V3S Mall",
+    "kind": "leisure=park",
+    "metres": 79,
+    "east": -63,
+    "north": 48
+  },
+  {
+    "name": "Wow Zone",
+    "kind": "amenity=cinema",
+    "metres": 82,
+    "east": -74,
+    "north": -35
+  },
+  {
+    "name": "Hell's House",
+    "kind": "leisure=escape_game",
+    "metres": 82,
+    "east": -76,
+    "north": -32
+  },
+  {
+    "name": "Toonz",
+    "kind": "leisure=indoor_play",
+    "metres": 88,
+    "east": -55,
+    "north": -69
+  },
+  {
+    "name": "Haldiram's",
+    "kind": "amenity=fast_food",
+    "metres": 93,
+    "east": -30,
+    "north": -88
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 93,
+    "east": -71,
+    "north": -60
+  },
+  {
+    "name": "Eatree",
+    "kind": "amenity=food_court",
+    "metres": 96,
+    "east": -59,
+    "north": -76
+  },
+  {
+    "name": "The Belgian Fries Company",
+    "kind": "amenity=fast_food",
+    "metres": 98,
+    "east": -70,
+    "north": -68
+  },
+  {
+    "name": "Koolchas",
+    "kind": "amenity=fast_food",
+    "metres": 98,
+    "east": -36,
+    "north": -91
+  },
+  {
+    "name": "Berry Brothers",
+    "kind": "amenity=ice_cream",
+    "metres": 99,
+    "east": -67,
+    "north": -73
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 99,
+    "east": -68,
+    "north": -72
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 100,
+    "east": -45,
+    "north": -89
+  },
+  {
+    "name": "Toniq",
+    "kind": "amenity=fast_food",
+    "metres": 101,
+    "east": -65,
+    "north": -77
+  },
+  {
+    "name": "Havmor",
+    "kind": "amenity=ice_cream",
+    "metres": 101,
+    "east": -45,
+    "north": -90
+  },
+  {
+    "name": "Vaango!",
+    "kind": "amenity=fast_food",
+    "metres": 102,
+    "east": -63,
+    "north": -80
+  },
+  {
+    "name": "Keventers",
+    "kind": "amenity=fast_food",
+    "metres": 103,
+    "east": -44,
+    "north": -93
+  },
+  {
+    "name": "Chinese Wok",
+    "kind": "amenity=fast_food",
+    "metres": 104,
+    "east": -61,
+    "north": -84
+  },
+  {
+    "name": "Burger Singh",
+    "kind": "amenity=fast_food",
+    "metres": 106,
+    "east": -60,
+    "north": -87
+  },
+  {
+    "name": "Kai Wok Express",
+    "kind": "amenity=fast_food",
+    "metres": 106,
+    "east": -58,
+    "north": -89
+  },
+  {
+    "name": "Little Caesars",
+    "kind": "amenity=fast_food",
+    "metres": 107,
+    "east": -52,
+    "north": -93
+  },
+  {
+    "name": "Andaaz-E-Lucknow",
+    "kind": "amenity=fast_food",
+    "metres": 108,
+    "east": -57,
+    "north": -92
+  },
+  {
+    "name": "Chicago Pizza",
+    "kind": "amenity=fast_food",
+    "metres": 110,
+    "east": -55,
+    "north": -95
+  },
+  {
+    "name": "Amritsari Express",
+    "kind": "amenity=fast_food",
+    "metres": 111,
+    "east": -53,
+    "north": -98
+  },
+  {
+    "name": "Zafran Kulfi Falooda",
+    "kind": "amenity=ice_cream",
+    "metres": 111,
+    "east": -44,
+    "north": -102
+  },
+  {
+    "name": "Bite N Sip",
+    "kind": "amenity=fast_food",
+    "metres": 113,
+    "east": -76,
+    "north": -84
+  },
+  {
+    "name": "Indii",
+    "kind": "amenity=fast_food",
+    "metres": 114,
+    "east": -51,
+    "north": -102
+  },
+  {
+    "name": "Original Ice Creams",
+    "kind": "amenity=ice_cream",
+    "metres": 115,
+    "east": -50,
+    "north": -104
+  },
+  {
+    "name": "Rocking Rolls",
+    "kind": "amenity=fast_food",
+    "metres": 116,
+    "east": -50,
+    "north": -105
+  },
+  {
+    "name": "Bite ‘N’ Sip",
+    "kind": "amenity=fast_food",
+    "metres": 117,
+    "east": -77,
+    "north": -88
+  },
+  {
+    "name": "Burger King",
+    "kind": "amenity=fast_food",
+    "metres": 118,
+    "east": -76,
+    "north": -90
+  },
+  {
+    "name": "Chinese Bowl Momo & Rolls",
+    "kind": "amenity=fast_food",
+    "metres": 130,
+    "east": -76,
+    "north": -106
+  },
+  {
+    "name": "Chinese Bowl",
+    "kind": "amenity=restaurant",
+    "metres": 135,
+    "east": -76,
+    "north": -112
+  },
+  {
+    "name": "Belgian Waffle",
+    "kind": "amenity=fast_food",
+    "metres": 139,
+    "east": -76,
+    "north": -116
+  },
+  {
+    "name": "Cinepolis Multiplex",
+    "kind": "amenity=cinema",
+    "metres": 139,
+    "east": -95,
+    "north": -101
+  },
+  {
+    "name": "Nirula's Icecream",
+    "kind": "amenity=ice_cream",
+    "metres": 140,
+    "east": -76,
+    "north": -117
+  },
+  {
+    "name": "Nirula's Ice Cream",
+    "kind": "amenity=ice_cream",
+    "metres": 145,
+    "east": -78,
+    "north": -122
+  },
+  {
+    "name": "Nirman Vihar",
+    "kind": "railway=stop",
+    "metres": 146,
+    "east": -18,
+    "north": -145
+  },
+  {
+    "name": "Shawarma Wala",
+    "kind": "amenity=fast_food",
+    "metres": 146,
+    "east": -81,
+    "north": -122
+  },
+  {
+    "name": "Blue Line",
+    "kind": "bridge=yes",
+    "metres": 148,
+    "east": -21,
+    "north": -146
+  },
+  {
+    "name": "Lord of the Drinks",
+    "kind": "amenity=pub",
+    "metres": 151,
+    "east": 53,
+    "north": -141
+  },
+  {
+    "name": "Wendy's",
+    "kind": "amenity=fast_food",
+    "metres": 151,
+    "east": -87,
+    "north": -123
+  },
+  {
+    "name": "Delhi Metro Blue Line",
+    "kind": "bridge=yes",
+    "metres": 152,
+    "east": -18,
+    "north": -151
+  },
+  {
+    "name": "Nazeer Foods",
+    "kind": "amenity=restaurant",
+    "metres": 153,
+    "east": -89,
+    "north": -124
+  },
+  {
+    "name": "East Inn",
+    "kind": "tourism=hotel",
+    "metres": 156,
+    "east": 66,
+    "north": -141
+  },
+  {
+    "name": "Kuttys",
+    "kind": "amenity=fast_food",
+    "metres": 156,
+    "east": -93,
+    "north": -125
+  },
+  {
+    "name": "The Yellow Chili",
+    "kind": "amenity=restaurant",
+    "metres": 157,
+    "east": -97,
+    "north": -124
+  },
+  {
+    "name": "Taco Bell",
+    "kind": "amenity=fast_food",
+    "metres": 158,
+    "east": 21,
+    "north": -157
+  },
+  {
+    "name": "Express Shawarma & Kathi Rolls",
+    "kind": "amenity=fast_food",
+    "metres": 164,
+    "east": -106,
+    "north": -125
+  },
+  {
+    "name": "Maharaja Residency ",
+    "kind": "tourism=hotel",
+    "metres": 207,
+    "east": -181,
+    "north": -100
+  },
+  {
+    "name": "Bharti Public School",
+    "kind": "amenity=school",
+    "metres": 210,
+    "east": 99,
+    "north": 185
+  },
+  {
+    "name": "Barbeque Nation",
+    "kind": "amenity=restaurant",
+    "metres": 218,
+    "east": -198,
+    "north": -92
+  },
+  {
+    "name": "Bikaner Mithai Wala",
+    "kind": "amenity=fast_food",
+    "metres": 233,
+    "east": -134,
+    "north": -191
+  },
+  {
+    "name": "Qd's",
+    "kind": "amenity=cafe",
+    "metres": 236,
+    "east": -136,
+    "north": -193
+  },
+  {
+    "name": "Dance Academy, Swasthya Vihar",
+    "kind": "amenity=dancing_school",
+    "metres": 263,
+    "east": 110,
+    "north": 239
+  },
+  {
+    "name": "Swasthya Vihar Neighbourhood Park",
+    "kind": "leisure=park",
+    "metres": 278,
+    "east": 27,
+    "north": 277
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "kind": "amenity=bank",
+    "metres": 282,
+    "east": 282,
+    "north": -5
+  },
+  {
+    "name": "Malik Radix",
+    "kind": "amenity=hospital",
+    "metres": 306,
+    "east": 118,
+    "north": -282
+  },
+  {
+    "name": "Riv You",
+    "kind": "amenity=cafe",
+    "metres": 340,
+    "east": -185,
+    "north": -285
+  },
+  {
+    "name": "Nirman Vihar Post Office",
+    "kind": "amenity=post_office",
+    "metres": 350,
+    "east": 136,
+    "north": -322
+  },
+  {
+    "name": "Haldiram's Express",
+    "kind": "amenity=fast_food",
+    "metres": 352,
+    "east": -231,
+    "north": -266
+  },
+  {
+    "name": "Bharti Artist Colony",
+    "kind": "place=neighbourhood",
+    "metres": 365,
+    "east": 365,
+    "north": -16
+  },
+  {
+    "name": "Nirman Vihar Park",
+    "kind": "leisure=park",
+    "metres": 366,
+    "east": 53,
+    "north": -362
+  },
+  {
+    "name": "PBY Studios",
+    "kind": "amenity=studio",
+    "metres": 370,
+    "east": -370,
+    "north": -16
+  },
+  {
+    "name": "Swasthya Vihar Park",
+    "kind": "leisure=park",
+    "metres": 388,
+    "east": 335,
+    "north": 195
+  },
+  {
+    "name": "Aarogya Hospital",
+    "kind": "amenity=hospital",
+    "metres": 396,
+    "east": -58,
+    "north": 392
+  },
+  {
+    "name": "Preet Vihar",
+    "kind": "place=suburb",
+    "metres": 402,
+    "east": 293,
+    "north": -275
+  },
+  {
+    "name": "Tikona Park",
+    "kind": "leisure=park",
+    "metres": 417,
+    "east": -350,
+    "north": -226
+  },
+  {
+    "name": "Lovely Vista School",
+    "kind": "amenity=school",
+    "metres": 426,
+    "east": -63,
+    "north": -421
+  },
+  {
+    "name": "Divine Fitness",
+    "kind": "leisure=fitness_centre",
+    "metres": 431,
+    "east": -431,
+    "north": 5
+  },
+  {
+    "name": "Mother Teresa School Park",
+    "kind": "leisure=park",
+    "metres": 445,
+    "east": 439,
+    "north": -72
+  },
+  {
+    "name": "Swasth Vihar Park 2",
+    "kind": "leisure=park",
+    "metres": 449,
+    "east": 176,
+    "north": 413
+  },
+  {
+    "name": "RSBV No. 2",
+    "kind": "amenity=school",
+    "metres": 458,
+    "east": -171,
+    "north": -425
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 460,
+    "east": 432,
+    "north": 158
+  },
+  {
+    "name": "C-Block Park, Preet Vihar",
+    "kind": "leisure=park",
+    "metres": 461,
+    "east": 416,
+    "north": -198
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 468,
+    "east": 458,
+    "north": 97
+  },
+  {
+    "name": "Shree 1008 Mahavira Swami Digambar Jain Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 488,
+    "east": -65,
+    "north": -484
+  },
+  {
+    "name": "GBSSS, No. 1",
+    "kind": "amenity=school",
+    "metres": 504,
+    "east": -245,
+    "north": -440
+  },
+  {
+    "name": "Shree Sanatam Dharam Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 510,
+    "east": -65,
+    "north": -506
+  },
+  {
+    "name": "Mother's Global School",
+    "kind": "amenity=school",
+    "metres": 512,
+    "east": 494,
+    "north": -134
+  },
+  {
+    "name": "The Salt Cafe Kitchen & Bar",
+    "kind": "amenity=restaurant",
+    "metres": 518,
+    "east": 309,
+    "north": -416
+  },
+  {
+    "name": "Jagdamba chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 528,
+    "east": -371,
+    "north": -376
+  },
+  {
+    "name": "Berco's",
+    "kind": "amenity=restaurant",
+    "metres": 529,
+    "east": 398,
+    "north": -348
+  },
+  {
+    "name": "Jan Aushadhi",
+    "kind": "amenity=pharmacy",
+    "metres": 530,
+    "east": 388,
+    "north": -361
+  },
+  {
+    "name": "Sanatam Dharam Mandir park",
+    "kind": "leisure=park",
+    "metres": 540,
+    "east": -45,
+    "north": -538
+  },
+  {
+    "name": "Flomode Fitness",
+    "kind": "leisure=fitness_centre",
+    "metres": 548,
+    "east": 529,
+    "north": 143
+  },
+  {
+    "name": "Anytime Fitness",
+    "kind": "leisure=fitness_centre",
+    "metres": 561,
+    "east": 541,
+    "north": 148
+  },
+  {
+    "name": "Makkar Multispeciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 569,
+    "east": -442,
+    "north": 358
+  }
+]

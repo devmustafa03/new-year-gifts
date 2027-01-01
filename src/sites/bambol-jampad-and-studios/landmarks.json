@@ -1,0 +1,345 @@
+[
+  {
+    "name": "Bambol Jampad & Studios",
+    "kind": "amenity=studio",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "City Union Bank",
+    "kind": "amenity=bank",
+    "metres": 43,
+    "east": 21,
+    "north": -38
+  },
+  {
+    "name": "Uncle Tea Stall",
+    "kind": "amenity=cafe",
+    "metres": 71,
+    "east": -68,
+    "north": -22
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 72,
+    "east": 31,
+    "north": -65
+  },
+  {
+    "name": "Cafe Coffee Day",
+    "kind": "amenity=cafe",
+    "metres": 104,
+    "east": 78,
+    "north": -69
+  },
+  {
+    "name": "Ganesh Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 193,
+    "east": -149,
+    "north": 123
+  },
+  {
+    "name": "Block B1",
+    "kind": "place=locality",
+    "metres": 231,
+    "east": -72,
+    "north": -219
+  },
+  {
+    "name": "DDA Park",
+    "kind": "leisure=park",
+    "metres": 263,
+    "east": -84,
+    "north": -249
+  },
+  {
+    "name": "Janakpuri East",
+    "kind": "railway=station",
+    "metres": 297,
+    "east": -278,
+    "north": -105
+  },
+  {
+    "name": "Hira Sweets",
+    "kind": "amenity=restaurant",
+    "metres": 311,
+    "east": -284,
+    "north": -126
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 356,
+    "east": 147,
+    "north": -324
+  },
+  {
+    "name": "Nangli Jalib",
+    "kind": "place=locality",
+    "metres": 389,
+    "east": -296,
+    "north": -252
+  },
+  {
+    "name": "Happy Model School",
+    "kind": "amenity=school",
+    "metres": 417,
+    "east": 246,
+    "north": -337
+  },
+  {
+    "name": "Shiv Shakti Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 427,
+    "east": -410,
+    "north": -121
+  },
+  {
+    "name": "B-1",
+    "kind": "amenity=studio",
+    "metres": 481,
+    "east": -279,
+    "north": -392
+  },
+  {
+    "name": "New Mahavir Nagar",
+    "kind": "place=locality",
+    "metres": 495,
+    "east": -442,
+    "north": 223
+  },
+  {
+    "name": "Shivaji Marg Flyover",
+    "kind": "bridge=yes",
+    "metres": 506,
+    "east": 451,
+    "north": 230
+  },
+  {
+    "name": "Prachin Shiv Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 517,
+    "east": -12,
+    "north": -517
+  },
+  {
+    "name": "Lord Shiva",
+    "kind": "tourism=artwork",
+    "metres": 518,
+    "east": -14,
+    "north": -518
+  },
+  {
+    "name": "Raju Chur Chur Naan",
+    "kind": "amenity=restaurant",
+    "metres": 524,
+    "east": 179,
+    "north": -492
+  },
+  {
+    "name": "Central Park B1",
+    "kind": "leisure=park",
+    "metres": 545,
+    "east": 14,
+    "north": -545
+  },
+  {
+    "name": "Sumermal Jain Public School",
+    "kind": "amenity=school",
+    "metres": 610,
+    "east": 431,
+    "north": -431
+  },
+  {
+    "name": "Prem Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 625,
+    "east": 605,
+    "north": 157
+  },
+  {
+    "name": "Shree Krishan Sanatan Dharam Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 644,
+    "east": 225,
+    "north": -603
+  },
+  {
+    "name": "Rajyogi Kulfi Bhandar",
+    "kind": "amenity=ice_cream",
+    "metres": 654,
+    "east": 149,
+    "north": -637
+  },
+  {
+    "name": "Arya Samaj Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 672,
+    "east": 227,
+    "north": -632
+  },
+  {
+    "name": "Dwarkamai Sai Baba Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 678,
+    "east": 150,
+    "north": -661
+  },
+  {
+    "name": "Aggarwal Sweets Centre",
+    "kind": "amenity=fast_food",
+    "metres": 679,
+    "east": 198,
+    "north": -650
+  },
+  {
+    "name": "Sri Guru Singh Sabha Gurudwara",
+    "kind": "amenity=place_of_worship",
+    "metres": 686,
+    "east": 232,
+    "north": -646
+  },
+  {
+    "name": "Sukho Khalsa Senior Secondary School",
+    "kind": "amenity=school",
+    "metres": 690,
+    "east": 690,
+    "north": 13
+  },
+  {
+    "name": "Tilak Nagar Metro Station Gate Number 4",
+    "kind": "railway=subway_entrance",
+    "metres": 696,
+    "east": 656,
+    "north": 232
+  },
+  {
+    "name": "Giani Ice cream",
+    "kind": "amenity=ice_cream",
+    "metres": 698,
+    "east": 203,
+    "north": -668
+  },
+  {
+    "name": "Sant Nirankari Satsang Bhawan",
+    "kind": "amenity=place_of_worship",
+    "metres": 700,
+    "east": 233,
+    "north": -660
+  },
+  {
+    "name": "ITI",
+    "kind": "amenity=college",
+    "metres": 715,
+    "east": 514,
+    "north": 497
+  },
+  {
+    "name": "Mar Gregorios Orthodox",
+    "kind": "amenity=place_of_worship",
+    "metres": 721,
+    "east": 234,
+    "north": -682
+  },
+  {
+    "name": "Tilak Nagar",
+    "kind": "railway=stop",
+    "metres": 730,
+    "east": 672,
+    "north": 285
+  },
+  {
+    "name": "Tilak Nagar (suburb)",
+    "kind": "place=suburb",
+    "metres": 752,
+    "east": 218,
+    "north": 720
+  },
+  {
+    "name": "Janak Vatika",
+    "kind": "amenity=community functions",
+    "metres": 755,
+    "east": -149,
+    "north": -740
+  },
+  {
+    "name": "Government Sarvodaya Bal Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 808,
+    "east": 8,
+    "north": 808
+  },
+  {
+    "name": "Westend Hospital",
+    "kind": "amenity=hospital",
+    "metres": 819,
+    "east": 619,
+    "north": 536
+  },
+  {
+    "name": "Krishna Park Extension",
+    "kind": "place=neighbourhood",
+    "metres": 822,
+    "east": -655,
+    "north": 497
+  },
+  {
+    "name": "Block B3",
+    "kind": "place=locality",
+    "metres": 833,
+    "east": 66,
+    "north": -830
+  },
+  {
+    "name": "B3A Park",
+    "kind": "leisure=park",
+    "metres": 835,
+    "east": 38,
+    "north": -834
+  },
+  {
+    "name": "Sarvodaya Bal Vidyalaya Number 2",
+    "kind": "amenity=school",
+    "metres": 851,
+    "east": 114,
+    "north": 843
+  },
+  {
+    "name": "Talli Station Janakpuri",
+    "kind": "amenity=restaurant",
+    "metres": 852,
+    "east": -673,
+    "north": -522
+  },
+  {
+    "name": "Krishna Puri",
+    "kind": "place=locality",
+    "metres": 855,
+    "east": -547,
+    "north": 657
+  },
+  {
+    "name": "B1B Park",
+    "kind": "leisure=park",
+    "metres": 877,
+    "east": -239,
+    "north": -844
+  },
+  {
+    "name": "Satyam",
+    "kind": "amenity=cinema",
+    "metres": 888,
+    "east": -753,
+    "north": -471
+  },
+  {
+    "name": "Blue Line",
+    "kind": "bridge=yes",
+    "metres": 2897,
+    "east": 2739,
+    "north": -945
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "ribbon": {
+    "title": "Tartan Ribbon",
+    "creator": "James Clerk Maxwell",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Tartan_Ribbon.jpg",
+    "width": 1100,
+    "height": 900
+  },
+  "emerald": {
+    "title": "(Muzo) Emerald crystal in its matrix",
+    "creator": "Didier Descouens",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:(Muzo)_Emerald_crystal_in_its_matrix.jpg",
+    "width": 1600,
+    "height": 1213
+  },
+  "spectrum": {
+    "title": "Refraction at a prism. Wellcome M0010894",
+    "creator": "",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Refraction_at_a_prism._Wellcome_M0010894.jpg",
+    "width": 1600,
+    "height": 758
+  },
+  "lab": {
+    "title": "Kodak Lab 1",
+    "creator": "",
+    "licence": "CC BY 1.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kodak_Lab_1.jpg",
+    "width": 1600,
+    "height": 914
+  }
+}

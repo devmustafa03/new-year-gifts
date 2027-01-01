@@ -1,0 +1,38 @@
+{
+  "champa": {
+    "title": "Magnolia champaca flower",
+    "creator": "Vinayaraj",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Magnolia_champaca_flower.jpg",
+    "width": 1600,
+    "height": 1216
+  },
+  "sanjay-van": {
+    "title": "Sun set at Sanjay Van, New Delhi 03",
+    "creator": "Ramanujam Meganathan",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Sun_set_at_Sanjay_Van,_New_Delhi_03.jpg",
+    "width": 1280,
+    "height": 576
+  },
+  "neelgai": {
+    "title": "Neelgai at Sanjay Van, New Delhi 05",
+    "creator": "Ramanujam Meganathan",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Neelgai_at_Sanjay_Van,_New_Delhi_05.jpg",
+    "width": 1600,
+    "height": 720
+  },
+  "wall": {
+    "title": "Wall of Rai Pithora",
+    "creator": "Mychel21",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wall_of_Rai_Pithora.JPG",
+    "width": 1600,
+    "height": 1063
+  }
+}
