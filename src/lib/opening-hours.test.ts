@@ -53,6 +53,7 @@ describe("parseOpeningHours", () => {
     "by appointment",
     "Mo-Sa 10:00-16:00; Su",
     "Th-Sa 11:00-16:00, Th[1] 09:00-17:00",
+    "Su off",
   ])("gives up on %j instead of guessing", (text) => {
     expect(parseOpeningHours(text)).toBeNull();
   });

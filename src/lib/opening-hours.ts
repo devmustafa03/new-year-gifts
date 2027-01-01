@@ -52,14 +52,16 @@ export function parseOpeningHours(text: string): Week | null {
     .filter((rule) => rule && !HOLIDAY_RULE.test(rule))
     .map((rule) => RULE.exec(rule));
   if (rules.length === 0 || rules.includes(null)) return null;
-  return rules.reduce<Week>(
-    (week, rule) => {
+  const week = rules.reduce<Week>(
+    (before, rule) => {
       const days = daysIn(rule?.[1]);
       const shifts = shiftsIn(rule?.[2] ?? "");
-      return week.map((before, day) => (days.includes(day) ? shifts : before));
+      return before.map((earlier, day) => (days.includes(day) ? shifts : earlier));
     },
     DAYS.map(() => []),
   );
+  // "Su off" alone says when it is shut, not when it is open.
+  return week.some((shifts) => shifts.length > 0) ? week : null;
 }
 
 /** Whether a shop is open day and night, all week. */
