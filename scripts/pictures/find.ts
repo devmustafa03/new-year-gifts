@@ -45,9 +45,14 @@ function search(folder: string, words: string): Promise<Picture[]> {
 }
 
 // One at a time: Commons turns away visitors who ask several things at once.
-const found = await mapPool(searches, 1, async (words) =>
-  (await search(slug, words)).slice(0, PER_SEARCH),
-);
+const found = await mapPool(searches, 1, async (words) => {
+  try {
+    return (await search(slug, words)).slice(0, PER_SEARCH);
+  } catch (error) {
+    process.stdout.write(`! "${words}" found nothing: ${(error as Error).message}\n`);
+    return [];
+  }
+});
 const pictures = [...new Map(found.flat().map((picture) => [picture.id, picture])).values()];
 const shown = pictures.slice(0, MOST);
 const folder = join("data/private/work", slug);

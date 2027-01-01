@@ -109,7 +109,7 @@ export const creditFor = ({ title, creator, licence, licenceUrl, page }: Credit)
 });
 
 /** Commons asks visitors to slow down when it is busy, so wait longer before each new try. */
-async function ask(url: URL, waits: readonly number[] = [3_000, 8_000, 15_000]) {
+async function ask(url: URL, waits: readonly number[] = [3_000, 8_000, 15_000, 25_000]) {
   const reply = await fetch(url, {
     headers: { "user-agent": USER_AGENT },
     signal: AbortSignal.timeout(25_000),

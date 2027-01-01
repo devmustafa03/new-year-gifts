@@ -12,13 +12,20 @@ const TYPES: Readonly<Record<string, string>> = {
   ".woff2": "font/woff2",
 };
 
-/** Serves the built sites under the same path they have online, on a free local port. */
-export async function serveBuild(folder: string, base: string) {
+/** The first of these files that exists. */
+const readFirst = ([file = "", ...others]: readonly string[]): Promise<Buffer> =>
+  readFile(file).catch((error: unknown) => {
+    if (others.length === 0) throw error;
+    return readFirst(others);
+  });
+
+/** Serves built sites under the same path they have online, on a free local port. */
+export async function serveBuild(folders: readonly string[], base: string) {
   const server = createServer((request, response) => {
     const path = decodeURIComponent(new URL(request.url ?? "/", "http://localhost").pathname);
     const inside = normalize(path.startsWith(base) ? path.slice(base.length) : path);
-    const file = join(folder, inside.endsWith("/") ? `${inside}index.html` : inside);
-    readFile(file).then(
+    const file = inside.endsWith("/") ? `${inside}index.html` : inside;
+    readFirst(folders.map((folder) => join(folder, file))).then(
       (body) => {
         response.writeHead(200, {
           "content-type": TYPES[extname(file)] ?? "application/octet-stream",
