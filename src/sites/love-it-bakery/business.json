@@ -1,0 +1,59 @@
+{
+  "osm": "node/8482987262",
+  "name": "Love It Bakery",
+  "country": "IN",
+  "kind": "shop=bakery",
+  "phone": "+917000833547",
+  "street": "B 96 Rajat Jayanti Complex, Vijay Nagar",
+  "city": "Indore",
+  "state": "Madhya Pradesh",
+  "postcode": "452010",
+  "lat": 22.7562757,
+  "lon": 75.8878034,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ]
+  ]
+}

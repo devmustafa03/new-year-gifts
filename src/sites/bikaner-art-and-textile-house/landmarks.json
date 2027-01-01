@@ -1,0 +1,212 @@
+[
+  {
+    "name": "MN Hospital and Research Centre",
+    "kind": "amenity=hospital",
+    "metres": 134,
+    "east": 108,
+    "north": -80
+  },
+  {
+    "name": "Miniature Spire",
+    "kind": "historic=memorial",
+    "metres": 212,
+    "east": -185,
+    "north": 104
+  },
+  {
+    "name": "Dr. Karni Singh Stadium",
+    "kind": "leisure=stadium",
+    "metres": 215,
+    "east": 128,
+    "north": 173
+  },
+  {
+    "name": "Transport Nagar",
+    "kind": "place=locality",
+    "metres": 252,
+    "east": -140,
+    "north": -210
+  },
+  {
+    "name": "Nets",
+    "kind": "leisure=pitch",
+    "metres": 295,
+    "east": 82,
+    "north": 283
+  },
+  {
+    "name": "The Crown Hostel (real address)",
+    "kind": "tourism=guest_house",
+    "metres": 372,
+    "east": -312,
+    "north": -203
+  },
+  {
+    "name": "Ford View Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 414,
+    "east": -343,
+    "north": -232
+  },
+  {
+    "name": "Mehron Ka Bas",
+    "kind": "place=locality",
+    "metres": 439,
+    "east": -439,
+    "north": -1
+  },
+  {
+    "name": "Gabbar",
+    "kind": "amenity=restaurant",
+    "metres": 511,
+    "east": 501,
+    "north": 99
+  },
+  {
+    "name": "Choudhary Bhimsen Circle",
+    "kind": "historic=memorial",
+    "metres": 553,
+    "east": -92,
+    "north": 545
+  },
+  {
+    "name": "Sur Sagar",
+    "kind": "natural=water",
+    "metres": 597,
+    "east": -380,
+    "north": -460
+  },
+  {
+    "name": "Goal Park",
+    "kind": "leisure=park",
+    "metres": 630,
+    "east": -488,
+    "north": -398
+  },
+  {
+    "name": "Purani Ginani",
+    "kind": "place=locality",
+    "metres": 631,
+    "east": -551,
+    "north": -308
+  },
+  {
+    "name": "Vinayak Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 634,
+    "east": -634,
+    "north": -24
+  },
+  {
+    "name": "State Bank of India Bikaner",
+    "kind": "amenity=bank",
+    "metres": 647,
+    "east": -146,
+    "north": -630
+  },
+  {
+    "name": "Karni Mata Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 648,
+    "east": 362,
+    "north": 538
+  },
+  {
+    "name": "Bikaner District Court",
+    "kind": "amenity=courthouse",
+    "metres": 687,
+    "east": -60,
+    "north": -684
+  },
+  {
+    "name": "Maharaja Dungara Singh Smarak",
+    "kind": "historic=monument",
+    "metres": 702,
+    "east": -347,
+    "north": -610
+  },
+  {
+    "name": "Dayananda Public School",
+    "kind": "amenity=school",
+    "metres": 724,
+    "east": 373,
+    "north": -620
+  },
+  {
+    "name": "Rajasthan University of Veterinary and Animal Sciences, Bikaner",
+    "kind": "amenity=school",
+    "metres": 748,
+    "east": 462,
+    "north": 588
+  },
+  {
+    "name": "High Court",
+    "kind": "amenity=conference_centre",
+    "metres": 801,
+    "east": -235,
+    "north": -766
+  },
+  {
+    "name": "Gallops",
+    "kind": "amenity=restaurant",
+    "metres": 802,
+    "east": -403,
+    "north": -693
+  },
+  {
+    "name": "Kuchilpura",
+    "kind": "place=locality",
+    "metres": 802,
+    "east": -802,
+    "north": 5
+  },
+  {
+    "name": "Prachina Cafe",
+    "kind": "amenity=cafe",
+    "metres": 829,
+    "east": -586,
+    "north": -586
+  },
+  {
+    "name": "General Maharaja Sir Ganga Singh",
+    "kind": "tourism=artwork",
+    "metres": 866,
+    "east": -318,
+    "north": -806
+  },
+  {
+    "name": "Ganga Theater",
+    "kind": "amenity=theatre",
+    "metres": 880,
+    "east": -175,
+    "north": -862
+  },
+  {
+    "name": "Saraswati Mata Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 891,
+    "east": -400,
+    "north": -796
+  },
+  {
+    "name": "Junagarh Fort",
+    "kind": "historic=castle",
+    "metres": 894,
+    "east": -609,
+    "north": -654
+  },
+  {
+    "name": "ICICI BANK",
+    "kind": "amenity=bank",
+    "metres": 904,
+    "east": 653,
+    "north": 625
+  },
+  {
+    "name": "Veterinary Hospital",
+    "kind": "amenity=hospital",
+    "metres": 996,
+    "east": 680,
+    "north": 728
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "langur": {
+    "title": "Gray langur with baby",
+    "creator": "ACKSEN",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gray_langur_with_baby.jpg",
+    "width": 1280,
+    "height": 1920
+  },
+  "elephants": {
+    "title": "Motherly Love",
+    "creator": "Lonav Bharali",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Motherly_Love.jpg",
+    "width": 1600,
+    "height": 1164
+  },
+  "rhino": {
+    "title": "Baby Rhino following its mother",
+    "creator": "Steffi Cherian",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Baby_Rhino_following_its_mother.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

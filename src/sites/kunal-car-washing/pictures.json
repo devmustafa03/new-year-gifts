@@ -1,0 +1,47 @@
+{
+  "lake-hill": {
+    "title": "Gaib Sagar Lake Dungarpur 8",
+    "creator": "Nizil Shah",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gaib_Sagar_Lake_Dungarpur_8.jpg",
+    "width": 1600,
+    "height": 1205
+  },
+  "lake-boat": {
+    "title": "Gaib Sagar Lake Dungarpur 10",
+    "creator": "Nizil Shah",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gaib_Sagar_Lake_Dungarpur_10.jpg",
+    "width": 1600,
+    "height": 1205
+  },
+  "lake-shore": {
+    "title": "Gaib Sagar Lake Dungarpur",
+    "creator": "Nizil Shah",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gaib_Sagar_Lake_Dungarpur.jpg",
+    "width": 1600,
+    "height": 1205
+  },
+  "town": {
+    "title": "Dungarpur II 018",
+    "creator": "Andreas- leemann",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dungarpur_II_018.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "museum": {
+    "title": "Dungarpur Mews Vintage Car Museum",
+    "creator": "Nizil Shah",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dungarpur_Mews_Vintage_Car_Museum.jpg",
+    "width": 1600,
+    "height": 1205
+  }
+}

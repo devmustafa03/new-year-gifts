@@ -1,0 +1,366 @@
+[
+  {
+    "name": "Ashi Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Dyavati Hospital",
+    "kind": "amenity=hospital",
+    "metres": 4,
+    "east": -2,
+    "north": -4
+  },
+  {
+    "name": "Sumeru Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 10,
+    "east": 9,
+    "north": -4
+  },
+  {
+    "name": "Dayavati Hospital",
+    "kind": "amenity=hospital",
+    "metres": 11,
+    "east": 1,
+    "north": -11
+  },
+  {
+    "name": "Samar Maternity Home",
+    "kind": "amenity=hospital",
+    "metres": 248,
+    "east": 155,
+    "north": -194
+  },
+  {
+    "name": "Govind malo",
+    "kind": "tourism=apartment",
+    "metres": 286,
+    "east": 223,
+    "north": 179
+  },
+  {
+    "name": "Samir Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 294,
+    "east": -283,
+    "north": 80
+  },
+  {
+    "name": "Mumtaj Bag Colony Station - 1",
+    "kind": "railway=construction",
+    "metres": 364,
+    "east": 146,
+    "north": 333
+  },
+  {
+    "name": "Shree Vardhman Vidyasagar Vatika",
+    "kind": "leisure=park",
+    "metres": 411,
+    "east": -346,
+    "north": -222
+  },
+  {
+    "name": "Government Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 456,
+    "east": 49,
+    "north": -453
+  },
+  {
+    "name": "khajrana moya road",
+    "kind": "amenity=place_of_worship",
+    "metres": 457,
+    "east": 316,
+    "north": -330
+  },
+  {
+    "name": "Robot Signal",
+    "kind": "place=locality",
+    "metres": 476,
+    "east": 163,
+    "north": 447
+  },
+  {
+    "name": "Kabir Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 485,
+    "east": 283,
+    "north": 394
+  },
+  {
+    "name": "Kuldeep Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 489,
+    "east": -78,
+    "north": 483
+  },
+  {
+    "name": "Agrawal Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 492,
+    "east": -482,
+    "north": 97
+  },
+  {
+    "name": "Khajrana Lake",
+    "kind": "natural=water",
+    "metres": 520,
+    "east": 261,
+    "north": -450
+  },
+  {
+    "name": "Lucky Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 526,
+    "east": -366,
+    "north": 378
+  },
+  {
+    "name": "Aditya Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 528,
+    "east": -358,
+    "north": 388
+  },
+  {
+    "name": "Shree Mahavir Garden",
+    "kind": "leisure=park",
+    "metres": 539,
+    "east": -474,
+    "north": -257
+  },
+  {
+    "name": "Pratibha Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 573,
+    "east": -365,
+    "north": 442
+  },
+  {
+    "name": "M.R.S Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 573,
+    "east": -560,
+    "north": -122
+  },
+  {
+    "name": "Shri Barfani Academy",
+    "kind": "amenity=school",
+    "metres": 603,
+    "east": -363,
+    "north": 481
+  },
+  {
+    "name": "Nimish Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 615,
+    "east": -251,
+    "north": 561
+  },
+  {
+    "name": "Active Life",
+    "kind": "amenity=hospital",
+    "metres": 626,
+    "east": 43,
+    "north": -625
+  },
+  {
+    "name": "Yashvi Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 627,
+    "east": -280,
+    "north": 561
+  },
+  {
+    "name": "Khajrana Square",
+    "kind": "place=square",
+    "metres": 628,
+    "east": 146,
+    "north": -611
+  },
+  {
+    "name": "Government Girls Secondary School",
+    "kind": "amenity=school",
+    "metres": 634,
+    "east": 214,
+    "north": -597
+  },
+  {
+    "name": "Ring Road",
+    "kind": "bridge=yes",
+    "metres": 636,
+    "east": 166,
+    "north": -614
+  },
+  {
+    "name": "Children's Park",
+    "kind": "leisure=park",
+    "metres": 643,
+    "east": -643,
+    "north": 20
+  },
+  {
+    "name": "Khajarana Ganesh Mandir gate",
+    "kind": "amenity=place_of_worship",
+    "metres": 661,
+    "east": 225,
+    "north": -622
+  },
+  {
+    "name": "Pratyush Homeo Pharmacy & Clinic",
+    "kind": "amenity=hospital",
+    "metres": 705,
+    "east": -119,
+    "north": -695
+  },
+  {
+    "name": "Ambika Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 714,
+    "east": -233,
+    "north": 675
+  },
+  {
+    "name": "Sunshine Hospital",
+    "kind": "amenity=hospital",
+    "metres": 724,
+    "east": 568,
+    "north": -449
+  },
+  {
+    "name": "Shree Nagar Extension Garden",
+    "kind": "leisure=park",
+    "metres": 726,
+    "east": -449,
+    "north": -571
+  },
+  {
+    "name": "Life Care Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 754,
+    "east": -521,
+    "north": 545
+  },
+  {
+    "name": "Suniket Garden",
+    "kind": "leisure=park",
+    "metres": 760,
+    "east": -273,
+    "north": -709
+  },
+  {
+    "name": "Sankalp Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 769,
+    "east": -265,
+    "north": 722
+  },
+  {
+    "name": "Balaji Mandir Garden",
+    "kind": "leisure=park",
+    "metres": 788,
+    "east": 235,
+    "north": -752
+  },
+  {
+    "name": "N.M.S Malviya Nagar",
+    "kind": "amenity=school",
+    "metres": 808,
+    "east": -707,
+    "north": 392
+  },
+  {
+    "name": "Yellow Line",
+    "kind": "bridge=viaduct",
+    "metres": 831,
+    "east": 201,
+    "north": 806
+  },
+  {
+    "name": "Rehan Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 837,
+    "east": -671,
+    "north": -500
+  },
+  {
+    "name": "Vivek Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 843,
+    "east": -506,
+    "north": 674
+  },
+  {
+    "name": "Shivam Garden",
+    "kind": "leisure=park",
+    "metres": 845,
+    "east": -651,
+    "north": 539
+  },
+  {
+    "name": "Matushree Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 847,
+    "east": -614,
+    "north": 584
+  },
+  {
+    "name": "Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 853,
+    "east": -420,
+    "north": -742
+  },
+  {
+    "name": "Agrawal Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 855,
+    "east": -518,
+    "north": 680
+  },
+  {
+    "name": "Vinayaka Hospital",
+    "kind": "amenity=hospital",
+    "metres": 855,
+    "east": 285,
+    "north": -806
+  },
+  {
+    "name": "Hotel Shreemaya Residency",
+    "kind": "tourism=hotel",
+    "metres": 878,
+    "east": -833,
+    "north": 276
+  },
+  {
+    "name": "Mumtaj Bag Colony Station - 2",
+    "kind": "railway=construction",
+    "metres": 894,
+    "east": 256,
+    "north": -857
+  },
+  {
+    "name": "Divyani Medical Shopee",
+    "kind": "amenity=pharmacy",
+    "metres": 900,
+    "east": -352,
+    "north": -828
+  },
+  {
+    "name": "Sheetal Nagar Udyaan",
+    "kind": "leisure=park",
+    "metres": 914,
+    "east": 26,
+    "north": -914
+  },
+  {
+    "name": "Line-3: Ring Line (31.53 km)",
+    "kind": "bridge=viaduct",
+    "metres": 1779,
+    "east": -1638,
+    "north": -693
+  }
+]

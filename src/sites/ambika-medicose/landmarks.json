@@ -1,0 +1,205 @@
+[
+  {
+    "name": "Ambika Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Shri Hari Medical Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 87,
+    "east": -26,
+    "north": 83
+  },
+  {
+    "name": "common park",
+    "kind": "leisure=park",
+    "metres": 180,
+    "east": -24,
+    "north": -178
+  },
+  {
+    "name": "Katyayani's Homeopathy Clinic",
+    "kind": "amenity=hospital",
+    "metres": 183,
+    "east": 151,
+    "north": 103
+  },
+  {
+    "name": "Sai Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 190,
+    "east": 161,
+    "north": 100
+  },
+  {
+    "name": "Dr Jay Jain",
+    "kind": "amenity=hospital",
+    "metres": 194,
+    "east": 166,
+    "north": 101
+  },
+  {
+    "name": "Samarth Park Mandir Udyaan",
+    "kind": "leisure=park",
+    "metres": 225,
+    "east": 224,
+    "north": -18
+  },
+  {
+    "name": "Rameshwar Dham Colony Park",
+    "kind": "leisure=park",
+    "metres": 284,
+    "east": -222,
+    "north": -177
+  },
+  {
+    "name": "coomon pool",
+    "kind": "leisure=swimming_pool",
+    "metres": 286,
+    "east": 93,
+    "north": -270
+  },
+  {
+    "name": "Maa Vaishnav Medical Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 322,
+    "east": -164,
+    "north": 277
+  },
+  {
+    "name": "Kalpanil Medical And General Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 364,
+    "east": 364,
+    "north": 18
+  },
+  {
+    "name": "Sanjeevani Homeo Clinic",
+    "kind": "amenity=hospital",
+    "metres": 415,
+    "east": 415,
+    "north": 1
+  },
+  {
+    "name": "Atharva Yog Meditation And Aayurvedic Clinic",
+    "kind": "amenity=hospital",
+    "metres": 494,
+    "east": 494,
+    "north": 18
+  },
+  {
+    "name": "24/7 Turf",
+    "kind": "leisure=park",
+    "metres": 516,
+    "east": -401,
+    "north": 325
+  },
+  {
+    "name": "Mahalakshmi Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 553,
+    "east": 552,
+    "north": -36
+  },
+  {
+    "name": "Homeo Clinic And Research Centre",
+    "kind": "amenity=hospital",
+    "metres": 557,
+    "east": 556,
+    "north": -34
+  },
+  {
+    "name": "Amrit Palace Garden",
+    "kind": "leisure=park",
+    "metres": 595,
+    "east": 587,
+    "north": 95
+  },
+  {
+    "name": "CHANU (AMLA) FROM",
+    "kind": "leisure=park",
+    "metres": 602,
+    "east": 532,
+    "north": -282
+  },
+  {
+    "name": "Bombay Public School",
+    "kind": "amenity=school",
+    "metres": 612,
+    "east": -220,
+    "north": -571
+  },
+  {
+    "name": "Goyal Avenue Park",
+    "kind": "leisure=park",
+    "metres": 746,
+    "east": 672,
+    "north": 324
+  },
+  {
+    "name": "Christian Eminent Academy",
+    "kind": "amenity=college",
+    "metres": 799,
+    "east": -679,
+    "north": 422
+  },
+  {
+    "name": "Prime Launchpad Garden",
+    "kind": "leisure=park",
+    "metres": 809,
+    "east": -804,
+    "north": -87
+  },
+  {
+    "name": "Jogging Park",
+    "kind": "leisure=park",
+    "metres": 816,
+    "east": -806,
+    "north": 128
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 821,
+    "east": 804,
+    "north": -168
+  },
+  {
+    "name": "Goyal Avenue Park 2",
+    "kind": "leisure=park",
+    "metres": 838,
+    "east": 753,
+    "north": 368
+  },
+  {
+    "name": "Bhavans Prominent School",
+    "kind": "amenity=school",
+    "metres": 940,
+    "east": -670,
+    "north": 660
+  },
+  {
+    "name": "Pioneer Convent",
+    "kind": "amenity=school",
+    "metres": 985,
+    "east": -779,
+    "north": -602
+  },
+  {
+    "name": "Sun City",
+    "kind": "place=locality",
+    "metres": 1009,
+    "east": -561,
+    "north": -839
+  },
+  {
+    "name": "Delhi Public School Indore",
+    "kind": "amenity=school",
+    "metres": 1101,
+    "east": 1101,
+    "north": 6
+  }
+]

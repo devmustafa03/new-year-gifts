@@ -1,0 +1,471 @@
+[
+  {
+    "name": "Jindal Hospital",
+    "kind": "amenity=hospital",
+    "metres": 121,
+    "east": 31,
+    "north": -117
+  },
+  {
+    "name": "Kesar Cricket Ground",
+    "kind": "leisure=pitch",
+    "metres": 564,
+    "east": 79,
+    "north": -558
+  },
+  {
+    "name": "Shree Adinath Hospital",
+    "kind": "amenity=hospital",
+    "metres": 607,
+    "east": -212,
+    "north": -569
+  },
+  {
+    "name": "Elvina's Cuisine Hub",
+    "kind": "amenity=restaurant",
+    "metres": 718,
+    "east": 695,
+    "north": 182
+  },
+  {
+    "name": "Radhika Palace",
+    "kind": "amenity=events_venue",
+    "metres": 811,
+    "east": 262,
+    "north": 768
+  },
+  {
+    "name": "Barmohanpura",
+    "kind": "place=neighbourhood",
+    "metres": 884,
+    "east": 879,
+    "north": -90
+  },
+  {
+    "name": "Hyatt Regency Jaipur",
+    "kind": "tourism=hotel",
+    "metres": 888,
+    "east": 324,
+    "north": 827
+  },
+  {
+    "name": "Sanganer",
+    "kind": "railway=station",
+    "metres": 2452,
+    "east": 2266,
+    "north": -938
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 2897,
+    "east": 2002,
+    "north": 2094
+  },
+  {
+    "name": "Durgapura",
+    "kind": "railway=station",
+    "metres": 5096,
+    "east": 3640,
+    "north": 3567
+  },
+  {
+    "name": "Jawahar Circle",
+    "kind": "leisure=park",
+    "metres": 5354,
+    "east": 5020,
+    "north": 1862
+  },
+  {
+    "name": "Manasarovar",
+    "kind": "railway=station",
+    "metres": 6278,
+    "east": -14,
+    "north": 6278
+  },
+  {
+    "name": "New Aatish Market",
+    "kind": "railway=station",
+    "metres": 6509,
+    "east": 1399,
+    "north": 6357
+  },
+  {
+    "name": "Neota Dam",
+    "kind": "tourism=attraction",
+    "metres": 7198,
+    "east": -6877,
+    "north": -2124
+  },
+  {
+    "name": "Gandhi Nagar Jaipur",
+    "kind": "railway=station",
+    "metres": 7364,
+    "east": 4852,
+    "north": 5539
+  },
+  {
+    "name": "Vivek Vihar",
+    "kind": "railway=station",
+    "metres": 7498,
+    "east": 1791,
+    "north": 7281
+  },
+  {
+    "name": "Getor Jagatpura",
+    "kind": "railway=station",
+    "metres": 8258,
+    "east": 8111,
+    "north": 1553
+  },
+  {
+    "name": "Shyam Nagar",
+    "kind": "railway=station",
+    "metres": 8418,
+    "east": 2011,
+    "north": 8174
+  },
+  {
+    "name": "University Commerce College",
+    "kind": "amenity=college",
+    "metres": 8553,
+    "east": 6082,
+    "north": 6014
+  },
+  {
+    "name": "Ram Nagar",
+    "kind": "railway=station",
+    "metres": 9089,
+    "east": 2411,
+    "north": 8763
+  },
+  {
+    "name": "Sawai Mansingh Stadium",
+    "kind": "leisure=stadium",
+    "metres": 9485,
+    "east": 5250,
+    "north": 7900
+  },
+  {
+    "name": "Bais Godam",
+    "kind": "railway=station",
+    "metres": 9589,
+    "east": 3887,
+    "north": 8766
+  },
+  {
+    "name": "Subodh Public School",
+    "kind": "amenity=school",
+    "metres": 9993,
+    "east": 6114,
+    "north": 7904
+  },
+  {
+    "name": "Birla Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 10052,
+    "east": 6468,
+    "north": 7694
+  },
+  {
+    "name": "Civil Lines",
+    "kind": "railway=station",
+    "metres": 10120,
+    "east": 3067,
+    "north": 9644
+  },
+  {
+    "name": "National Sorting Hub Jaipur",
+    "kind": "amenity=post_depot",
+    "metres": 10934,
+    "east": 3382,
+    "north": 10398
+  },
+  {
+    "name": "Railway Station",
+    "kind": "railway=station",
+    "metres": 11296,
+    "east": 3949,
+    "north": 10583
+  },
+  {
+    "name": "Jaipur Junction",
+    "kind": "railway=station",
+    "metres": 11462,
+    "east": 3604,
+    "north": 10881
+  },
+  {
+    "name": "एल्बर्ट हॉल",
+    "kind": "tourism=museum",
+    "metres": 12022,
+    "east": 6866,
+    "north": 9869
+  },
+  {
+    "name": "Ram Niwas Public Gardens",
+    "kind": "leisure=park",
+    "metres": 12064,
+    "east": 6885,
+    "north": 9906
+  },
+  {
+    "name": "Sindhi Camp",
+    "kind": "railway=station",
+    "metres": 12101,
+    "east": 4893,
+    "north": 11068
+  },
+  {
+    "name": "Jaipur",
+    "kind": "place=city",
+    "metres": 12340,
+    "east": 6815,
+    "north": 10287
+  },
+  {
+    "name": "Kanakpura",
+    "kind": "railway=station",
+    "metres": 12710,
+    "east": -4679,
+    "north": 11817
+  },
+  {
+    "name": "Chandpole",
+    "kind": "railway=station",
+    "metres": 12866,
+    "east": 5713,
+    "north": 11528
+  },
+  {
+    "name": "Choti Chaupar",
+    "kind": "railway=station",
+    "metres": 13186,
+    "east": 6763,
+    "north": 11320
+  },
+  {
+    "name": "Bissau Palace Hotel",
+    "kind": "tourism=hotel",
+    "metres": 13219,
+    "east": 5779,
+    "north": 11889
+  },
+  {
+    "name": "Badi Chaupar",
+    "kind": "railway=station",
+    "metres": 13467,
+    "east": 7594,
+    "north": 11122
+  },
+  {
+    "name": "Jantar Mantar",
+    "kind": "historic=archaeological_site",
+    "metres": 13504,
+    "east": 7364,
+    "north": 11319
+  },
+  {
+    "name": "Hawa Mahal",
+    "kind": "historic=monument",
+    "metres": 13560,
+    "east": 7598,
+    "north": 11231
+  },
+  {
+    "name": "City Palace",
+    "kind": "historic=castle",
+    "metres": 13608,
+    "east": 7295,
+    "north": 11487
+  },
+  {
+    "name": "Dahar-Ka-Balaji",
+    "kind": "railway=station",
+    "metres": 13612,
+    "east": 1563,
+    "north": 13522
+  },
+  {
+    "name": "Sisodiya Rani Bagh",
+    "kind": "historic=castle",
+    "metres": 13713,
+    "east": 10765,
+    "north": 8494
+  },
+  {
+    "name": "Khatipura",
+    "kind": "railway=station",
+    "metres": 14053,
+    "east": 13977,
+    "north": 1455
+  },
+  {
+    "name": "Bindayaka",
+    "kind": "railway=station",
+    "metres": 14888,
+    "east": -9814,
+    "north": 11195
+  },
+  {
+    "name": "Royal Gaitor",
+    "kind": "historic=monument",
+    "metres": 15248,
+    "east": 7379,
+    "north": 13344
+  },
+  {
+    "name": "Jal Mahal",
+    "kind": "historic=castle",
+    "metres": 17354,
+    "east": 9514,
+    "north": 14514
+  },
+  {
+    "name": "Dhanakya",
+    "kind": "railway=station",
+    "metres": 17888,
+    "east": -14396,
+    "north": 10618
+  },
+  {
+    "name": "Sheodaspura Padampura",
+    "kind": "railway=station",
+    "metres": 18351,
+    "east": 13342,
+    "north": -12599
+  },
+  {
+    "name": "Manipal University Jaipur",
+    "kind": "amenity=university",
+    "metres": 18527,
+    "east": -18394,
+    "north": 2212
+  },
+  {
+    "name": "Jaivan Canon",
+    "kind": "historic=cannon",
+    "metres": 19783,
+    "east": 9282,
+    "north": 17470
+  },
+  {
+    "name": "Nindhar Benar",
+    "kind": "railway=station",
+    "metres": 20262,
+    "east": -2068,
+    "north": 20156
+  },
+  {
+    "name": "Jaighar Fort",
+    "kind": "historic=castle",
+    "metres": 20319,
+    "east": 9439,
+    "north": 17994
+  },
+  {
+    "name": "Kanauta",
+    "kind": "railway=station",
+    "metres": 20481,
+    "east": 20369,
+    "north": 2141
+  },
+  {
+    "name": "Maota Lake",
+    "kind": "natural=water",
+    "metres": 20502,
+    "east": 10127,
+    "north": 17826
+  },
+  {
+    "name": "Kesar Kyari",
+    "kind": "leisure=garden",
+    "metres": 20669,
+    "east": 10145,
+    "north": 18008
+  },
+  {
+    "name": "Amber Fort",
+    "kind": "historic=castle",
+    "metres": 20690,
+    "east": 9936,
+    "north": 18148
+  },
+  {
+    "name": "Bagru",
+    "kind": "place=town",
+    "metres": 20731,
+    "east": -20670,
+    "north": -1586
+  },
+  {
+    "name": "Sheo Singh Pura",
+    "kind": "railway=station",
+    "metres": 20761,
+    "east": -18150,
+    "north": 10080
+  },
+  {
+    "name": "Nahargarh WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 20897,
+    "east": 8090,
+    "north": 19268
+  },
+  {
+    "name": "Amber",
+    "kind": "place=village",
+    "metres": 21224,
+    "east": 10482,
+    "north": 18455
+  },
+  {
+    "name": "Stepwell Panna Meena",
+    "kind": "historic=monument",
+    "metres": 21232,
+    "east": 10018,
+    "north": 18720
+  },
+  {
+    "name": "Shitala Road",
+    "kind": "railway=station",
+    "metres": 24406,
+    "east": 14631,
+    "north": -19534
+  },
+  {
+    "name": "Bobas",
+    "kind": "railway=station",
+    "metres": 26673,
+    "east": -25023,
+    "north": 9235
+  },
+  {
+    "name": "Jaipur Engineering College",
+    "kind": "amenity=college",
+    "metres": 26999,
+    "east": 14342,
+    "north": 22875
+  },
+  {
+    "name": "Arya College of Engineering and Information Technology",
+    "kind": "amenity=college",
+    "metres": 27007,
+    "east": 14213,
+    "north": 22964
+  },
+  {
+    "name": "Bassi",
+    "kind": "railway=station",
+    "metres": 29608,
+    "east": 29540,
+    "north": 2011
+  },
+  {
+    "name": "Jamwa Ramgarh Wildlife Sanctuary",
+    "kind": "leisure=nature_reserve",
+    "metres": 47424,
+    "east": 38144,
+    "north": 28179
+  }
+]

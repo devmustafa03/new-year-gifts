@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Amba",
+    "kind": "place=village",
+    "metres": 748,
+    "east": 542,
+    "north": -516
+  },
+  {
+    "name": "Santrampur",
+    "kind": "place=town",
+    "metres": 25687,
+    "east": -17963,
+    "north": -18362
+  },
+  {
+    "name": "Kadana Dam",
+    "kind": "waterway=dam",
+    "metres": 25878,
+    "east": -25220,
+    "north": -5800
+  },
+  {
+    "name": "Partapur",
+    "kind": "place=town",
+    "metres": 28262,
+    "east": 10580,
+    "north": 26207
+  },
+  {
+    "name": "Jhalod",
+    "kind": "place=town",
+    "metres": 29889,
+    "east": 8616,
+    "north": -28620
+  },
+  {
+    "name": "Mahi River",
+    "kind": "waterway=river",
+    "metres": 36851,
+    "east": -17979,
+    "north": -32168
+  }
+]

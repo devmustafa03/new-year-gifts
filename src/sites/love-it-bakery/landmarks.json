@@ -1,0 +1,632 @@
+[
+  {
+    "name": "ridhi sidhi",
+    "kind": "amenity=restaurant",
+    "metres": 56,
+    "east": -34,
+    "north": 44
+  },
+  {
+    "name": "Malwa Medical Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 74,
+    "east": 56,
+    "north": 48
+  },
+  {
+    "name": "Rhythmic Power Yoga",
+    "kind": "amenity=hospital",
+    "metres": 75,
+    "east": -59,
+    "north": -47
+  },
+  {
+    "name": "Tinku sandhwhich",
+    "kind": "amenity=fast_food",
+    "metres": 93,
+    "east": -77,
+    "north": 53
+  },
+  {
+    "name": "vijayshree sandwhcih",
+    "kind": "amenity=restaurant",
+    "metres": 119,
+    "east": -103,
+    "north": 59
+  },
+  {
+    "name": "Tithi Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 142,
+    "east": 48,
+    "north": -134
+  },
+  {
+    "name": "Perfect Bakery",
+    "kind": "amenity=fast_food",
+    "metres": 164,
+    "east": 36,
+    "north": -160
+  },
+  {
+    "name": "Vaishnav Dham Mandir Garden",
+    "kind": "leisure=park",
+    "metres": 164,
+    "east": -10,
+    "north": -164
+  },
+  {
+    "name": "The Groundbraking Co.",
+    "kind": "amenity=fast_food",
+    "metres": 166,
+    "east": 154,
+    "north": 63
+  },
+  {
+    "name": "Emkay Distributors",
+    "kind": "amenity=pharmacy",
+    "metres": 189,
+    "east": -163,
+    "north": -95
+  },
+  {
+    "name": "Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 194,
+    "east": 11,
+    "north": -194
+  },
+  {
+    "name": "jay ambe sweets",
+    "kind": "amenity=restaurant",
+    "metres": 201,
+    "east": -187,
+    "north": 75
+  },
+  {
+    "name": "FH sector garden",
+    "kind": "leisure=garden",
+    "metres": 214,
+    "east": -214,
+    "north": -2
+  },
+  {
+    "name": "Hotel RM INN & Restaurant",
+    "kind": "tourism=hotel",
+    "metres": 219,
+    "east": -204,
+    "north": 81
+  },
+  {
+    "name": "Rahwasi Sangh Udyaan",
+    "kind": "leisure=park",
+    "metres": 226,
+    "east": -226,
+    "north": -9
+  },
+  {
+    "name": "DZire paying guest and mess",
+    "kind": "amenity=restaurant",
+    "metres": 230,
+    "east": -214,
+    "north": 83
+  },
+  {
+    "name": "Dindayal Upadhyay Garden",
+    "kind": "leisure=park",
+    "metres": 232,
+    "east": 200,
+    "north": -118
+  },
+  {
+    "name": "Nagar Nigam Park",
+    "kind": "leisure=park",
+    "metres": 233,
+    "east": 202,
+    "north": -116
+  },
+  {
+    "name": "Medisurve Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 252,
+    "east": 241,
+    "north": -73
+  },
+  {
+    "name": "Chandra Shekhar Azaad Udyaan",
+    "kind": "leisure=park",
+    "metres": 256,
+    "east": 225,
+    "north": 122
+  },
+  {
+    "name": "Synergy Hospital And Research Centre",
+    "kind": "amenity=hospital",
+    "metres": 279,
+    "east": 132,
+    "north": 246
+  },
+  {
+    "name": "Care Ayurveda Clinic",
+    "kind": "amenity=hospital",
+    "metres": 283,
+    "east": -9,
+    "north": -283
+  },
+  {
+    "name": "Apollo Hospital Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 292,
+    "east": -256,
+    "north": 141
+  },
+  {
+    "name": "Arogya Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 295,
+    "east": -11,
+    "north": -295
+  },
+  {
+    "name": "Softvision College",
+    "kind": "amenity=college",
+    "metres": 305,
+    "east": -227,
+    "north": -204
+  },
+  {
+    "name": "mother care hospital",
+    "kind": "amenity=hospital",
+    "metres": 308,
+    "east": -239,
+    "north": 195
+  },
+  {
+    "name": "Apollo Hospital",
+    "kind": "amenity=hospital",
+    "metres": 308,
+    "east": -270,
+    "north": 148
+  },
+  {
+    "name": "Karnawat hotel",
+    "kind": "amenity=restaurant",
+    "metres": 310,
+    "east": -293,
+    "north": 102
+  },
+  {
+    "name": "SICA School",
+    "kind": "amenity=school",
+    "metres": 311,
+    "east": 302,
+    "north": -75
+  },
+  {
+    "name": "Mother Care Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 315,
+    "east": -193,
+    "north": 249
+  },
+  {
+    "name": "Chhatpuja Maidaan",
+    "kind": "leisure=park",
+    "metres": 319,
+    "east": 97,
+    "north": -304
+  },
+  {
+    "name": "Banadas Homeopathic Clinic",
+    "kind": "amenity=hospital",
+    "metres": 327,
+    "east": 8,
+    "north": -327
+  },
+  {
+    "name": "rohini ke namkeen",
+    "kind": "amenity=fast_food",
+    "metres": 329,
+    "east": -311,
+    "north": 107
+  },
+  {
+    "name": "Sankara Eye Centre Indore",
+    "kind": "amenity=hospital",
+    "metres": 335,
+    "east": 132,
+    "north": 308
+  },
+  {
+    "name": "Revti Medical Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 346,
+    "east": -188,
+    "north": -290
+  },
+  {
+    "name": "Arogyam Homeopathic Clinic- Dr. Rajesh Bhordiya & Dr. Tanuja Bhordiya",
+    "kind": "amenity=hospital",
+    "metres": 348,
+    "east": -199,
+    "north": -285
+  },
+  {
+    "name": "Vijaynagar Post Office",
+    "kind": "amenity=post_office",
+    "metres": 350,
+    "east": -186,
+    "north": 297
+  },
+  {
+    "name": "Bank of India",
+    "kind": "amenity=bank",
+    "metres": 354,
+    "east": -334,
+    "north": 118
+  },
+  {
+    "name": "Shiv Care Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 361,
+    "east": 21,
+    "north": -360
+  },
+  {
+    "name": "Hotel Solitaire",
+    "kind": "tourism=hotel",
+    "metres": 362,
+    "east": 14,
+    "north": -362
+  },
+  {
+    "name": "Residents Welfare Association",
+    "kind": "leisure=park",
+    "metres": 370,
+    "east": -56,
+    "north": 366
+  },
+  {
+    "name": "bhandandi hospitals",
+    "kind": "amenity=hospital",
+    "metres": 377,
+    "east": 81,
+    "north": -368
+  },
+  {
+    "name": "Jyoti Hospital",
+    "kind": "amenity=hospital",
+    "metres": 385,
+    "east": 94,
+    "north": -373
+  },
+  {
+    "name": "Rohan Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 394,
+    "east": 122,
+    "north": -375
+  },
+  {
+    "name": "Kanyakubj Nursing College",
+    "kind": "amenity=school",
+    "metres": 402,
+    "east": -401,
+    "north": -24
+  },
+  {
+    "name": "sica school temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 402,
+    "east": 396,
+    "north": -69
+  },
+  {
+    "name": "RX Tele Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 405,
+    "east": 132,
+    "north": -383
+  },
+  {
+    "name": "Bhandari Hospital and Research Center",
+    "kind": "amenity=hospital",
+    "metres": 405,
+    "east": 121,
+    "north": -387
+  },
+  {
+    "name": "Meghdhoot Garden",
+    "kind": "railway=stop",
+    "metres": 409,
+    "east": 70,
+    "north": -403
+  },
+  {
+    "name": "Yellow Line",
+    "kind": "bridge=viaduct",
+    "metres": 409,
+    "east": 70,
+    "north": -403
+  },
+  {
+    "name": "Meghdoot Garden",
+    "kind": "railway=station",
+    "metres": 411,
+    "east": 70,
+    "north": -405
+  },
+  {
+    "name": "Colony Park",
+    "kind": "leisure=park",
+    "metres": 412,
+    "east": -245,
+    "north": 331
+  },
+  {
+    "name": "sun food restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 414,
+    "east": -311,
+    "north": -274
+  },
+  {
+    "name": "Shubh shree hotel",
+    "kind": "tourism=hotel",
+    "metres": 418,
+    "east": -380,
+    "north": 174
+  },
+  {
+    "name": "Belgian Waffle shop",
+    "kind": "amenity=cafe",
+    "metres": 420,
+    "east": -389,
+    "north": 159
+  },
+  {
+    "name": "Medidost Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 431,
+    "east": 162,
+    "north": -399
+  },
+  {
+    "name": "Aashirwad Homeo Clinic",
+    "kind": "amenity=hospital",
+    "metres": 436,
+    "east": 174,
+    "north": -400
+  },
+  {
+    "name": "Hangout cafe",
+    "kind": "amenity=cafe",
+    "metres": 460,
+    "east": -439,
+    "north": 137
+  },
+  {
+    "name": "Aarogya Medical Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 462,
+    "east": 210,
+    "north": -411
+  },
+  {
+    "name": "Anand Park",
+    "kind": "leisure=park",
+    "metres": 464,
+    "east": -439,
+    "north": -149
+  },
+  {
+    "name": "Gurunanak Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 466,
+    "east": 223,
+    "north": -409
+  },
+  {
+    "name": "golden gate",
+    "kind": "tourism=hotel",
+    "metres": 497,
+    "east": 497,
+    "north": 3
+  },
+  {
+    "name": "Anand Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 501,
+    "east": 501,
+    "north": 14
+  },
+  {
+    "name": "Pathak Udyaan",
+    "kind": "leisure=park",
+    "metres": 501,
+    "east": -349,
+    "north": 359
+  },
+  {
+    "name": "Aarogya Jivan Homeopathy Clinic",
+    "kind": "amenity=hospital",
+    "metres": 502,
+    "east": 286,
+    "north": -413
+  },
+  {
+    "name": "Siddh Herbal Shop",
+    "kind": "amenity=pharmacy",
+    "metres": 514,
+    "east": 274,
+    "north": -435
+  },
+  {
+    "name": "Ekta Mandal Park",
+    "kind": "leisure=park",
+    "metres": 520,
+    "east": -520,
+    "north": -14
+  },
+  {
+    "name": "Prestige Institute of Engineering and Science",
+    "kind": "amenity=college",
+    "metres": 537,
+    "east": -228,
+    "north": 486
+  },
+  {
+    "name": "vanyas dance class",
+    "kind": "amenity=dancing_school",
+    "metres": 538,
+    "east": 538,
+    "north": -7
+  },
+  {
+    "name": "Mediterra",
+    "kind": "amenity=restaurant",
+    "metres": 540,
+    "east": 133,
+    "north": -523
+  },
+  {
+    "name": "Radha Krishna Vatika",
+    "kind": "leisure=park",
+    "metres": 545,
+    "east": 499,
+    "north": -218
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 546,
+    "east": 337,
+    "north": -430
+  },
+  {
+    "name": "Sanchi",
+    "kind": "amenity=restaurant",
+    "metres": 565,
+    "east": 149,
+    "north": -545
+  },
+  {
+    "name": "NAMAH HOSPITAL AND LAPAROSCOPIC CENTRE",
+    "kind": "amenity=hospital",
+    "metres": 573,
+    "east": 443,
+    "north": -363
+  },
+  {
+    "name": "The Taj Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 574,
+    "east": 320,
+    "north": 477
+  },
+  {
+    "name": "Meghdhoot Upwan",
+    "kind": "leisure=park",
+    "metres": 581,
+    "east": -147,
+    "north": -562
+  },
+  {
+    "name": "Chopstick City",
+    "kind": "amenity=restaurant",
+    "metres": 583,
+    "east": 159,
+    "north": -561
+  },
+  {
+    "name": "Om Nagpal Garden",
+    "kind": "leisure=park",
+    "metres": 583,
+    "east": 571,
+    "north": -118
+  },
+  {
+    "name": "Gokul Udhyan",
+    "kind": "leisure=park",
+    "metres": 591,
+    "east": -578,
+    "north": -125
+  },
+  {
+    "name": "इन्दोर मारिओट",
+    "kind": "tourism=hotel",
+    "metres": 594,
+    "east": -435,
+    "north": -404
+  },
+  {
+    "name": "Sayaji Hotel",
+    "kind": "tourism=hotel",
+    "metres": 599,
+    "east": 165,
+    "north": -576
+  },
+  {
+    "name": "Gurunanak Udyaan",
+    "kind": "leisure=park",
+    "metres": 599,
+    "east": -462,
+    "north": 382
+  },
+  {
+    "name": "Blue Lagoon",
+    "kind": "amenity=restaurant",
+    "metres": 606,
+    "east": 119,
+    "north": -594
+  },
+  {
+    "name": "Sarada Ramakrishna Vidya Mandir",
+    "kind": "amenity=school",
+    "metres": 607,
+    "east": -504,
+    "north": -338
+  },
+  {
+    "name": "Allied Pathology Laboratory and Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 610,
+    "east": -573,
+    "north": -210
+  },
+  {
+    "name": "Vrindavan Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 612,
+    "east": -149,
+    "north": 594
+  },
+  {
+    "name": "podar international school",
+    "kind": "amenity=school",
+    "metres": 616,
+    "east": 599,
+    "north": 142
+  },
+  {
+    "name": "Kebabsville",
+    "kind": "amenity=restaurant",
+    "metres": 624,
+    "east": 163,
+    "north": -602
+  },
+  {
+    "name": "Shree Krishna Vatika",
+    "kind": "leisure=park",
+    "metres": 634,
+    "east": -622,
+    "north": 122
+  },
+  {
+    "name": "Pind balluchi",
+    "kind": "amenity=restaurant",
+    "metres": 651,
+    "east": 650,
+    "north": -36
+  }
+]

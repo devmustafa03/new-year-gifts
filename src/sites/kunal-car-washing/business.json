@@ -1,0 +1,59 @@
+{
+  "osm": "node/9376906558",
+  "name": "Kunal car washing",
+  "country": "IN",
+  "kind": "amenity=car_wash",
+  "phone": "",
+  "street": "bildi near government school",
+  "city": "dungarpur",
+  "state": "Rajasthan",
+  "postcode": "314001",
+  "lat": 23.8436616,
+  "lon": 73.7401373,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ]
+  ]
+}

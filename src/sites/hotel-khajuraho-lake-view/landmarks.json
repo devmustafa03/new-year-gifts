@@ -1,0 +1,555 @@
+[
+  {
+    "name": "Hotel Khajuraho Lake view",
+    "kind": "tourism=hotel",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Badri Seth Marwadi Bhoj",
+    "kind": "amenity=restaurant",
+    "metres": 15,
+    "east": -8,
+    "north": -13
+  },
+  {
+    "name": "Lake view",
+    "kind": "amenity=restaurant",
+    "metres": 37,
+    "east": -7,
+    "north": 36
+  },
+  {
+    "name": "Gagan Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 56,
+    "east": -7,
+    "north": 56
+  },
+  {
+    "name": "Paradise Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 74,
+    "east": -3,
+    "north": 74
+  },
+  {
+    "name": "Ganesh",
+    "kind": "amenity=restaurant",
+    "metres": 90,
+    "east": -2,
+    "north": 90
+  },
+  {
+    "name": "Pahil Vatika",
+    "kind": "leisure=park",
+    "metres": 103,
+    "east": -3,
+    "north": -103
+  },
+  {
+    "name": "Goa Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 148,
+    "east": 0,
+    "north": 148
+  },
+  {
+    "name": "Shiv Sagar Lake",
+    "kind": "natural=water",
+    "metres": 206,
+    "east": -181,
+    "north": 99
+  },
+  {
+    "name": "Archaeological Museum",
+    "kind": "tourism=museum",
+    "metres": 217,
+    "east": 33,
+    "north": 214
+  },
+  {
+    "name": "A S Hotel",
+    "kind": "tourism=hotel",
+    "metres": 219,
+    "east": -194,
+    "north": -101
+  },
+  {
+    "name": "Hotel Green House",
+    "kind": "tourism=guest_house",
+    "metres": 231,
+    "east": 210,
+    "north": -97
+  },
+  {
+    "name": "Pinch of Salt",
+    "kind": "amenity=restaurant",
+    "metres": 235,
+    "east": -132,
+    "north": -195
+  },
+  {
+    "name": "Khajuraho palace",
+    "kind": "historic=yes",
+    "metres": 247,
+    "east": -59,
+    "north": 240
+  },
+  {
+    "name": "Bella Italia",
+    "kind": "amenity=restaurant",
+    "metres": 251,
+    "east": 69,
+    "north": 241
+  },
+  {
+    "name": "Hotel Pramad Palace",
+    "kind": "tourism=hotel",
+    "metres": 265,
+    "east": 97,
+    "north": 247
+  },
+  {
+    "name": "Indiana",
+    "kind": "amenity=restaurant",
+    "metres": 266,
+    "east": 104,
+    "north": 245
+  },
+  {
+    "name": "Safari Canteen",
+    "kind": "amenity=restaurant",
+    "metres": 272,
+    "east": 35,
+    "north": 270
+  },
+  {
+    "name": "Indiana Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 272,
+    "east": 144,
+    "north": 231
+  },
+  {
+    "name": "Lassi Corner",
+    "kind": "amenity=restaurant",
+    "metres": 273,
+    "east": 67,
+    "north": 265
+  },
+  {
+    "name": "Madras Coffee House",
+    "kind": "amenity=restaurant",
+    "metres": 286,
+    "east": 5,
+    "north": 286
+  },
+  {
+    "name": "Safari Canteen 2",
+    "kind": "amenity=restaurant",
+    "metres": 287,
+    "east": 115,
+    "north": 263
+  },
+  {
+    "name": "Hotel Jain",
+    "kind": "tourism=hotel",
+    "metres": 293,
+    "east": 229,
+    "north": 183
+  },
+  {
+    "name": "Taxi Stand",
+    "kind": "amenity=taxi",
+    "metres": 303,
+    "east": 179,
+    "north": 245
+  },
+  {
+    "name": "Hotel Surya",
+    "kind": "tourism=hotel",
+    "metres": 306,
+    "east": 248,
+    "north": 179
+  },
+  {
+    "name": "Jordine Museum",
+    "kind": "tourism=museum",
+    "metres": 310,
+    "east": -182,
+    "north": 251
+  },
+  {
+    "name": "Maqbara",
+    "kind": "amenity=place_of_worship",
+    "metres": 312,
+    "east": 34,
+    "north": 310
+  },
+  {
+    "name": "Fusion Guest House",
+    "kind": "tourism=hotel",
+    "metres": 313,
+    "east": 128,
+    "north": 286
+  },
+  {
+    "name": "Hotel Gem Palace",
+    "kind": "tourism=hotel",
+    "metres": 315,
+    "east": 263,
+    "north": 174
+  },
+  {
+    "name": "Mediterraneo Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 322,
+    "east": 246,
+    "north": 208
+  },
+  {
+    "name": "Hotel Harmony",
+    "kind": "tourism=hotel",
+    "metres": 322,
+    "east": 273,
+    "north": 171
+  },
+  {
+    "name": "Varaha shrine",
+    "kind": "tourism=attraction",
+    "metres": 324,
+    "east": -113,
+    "north": 304
+  },
+  {
+    "name": "gurú kripa",
+    "kind": "amenity=restaurant",
+    "metres": 325,
+    "east": 269,
+    "north": 183
+  },
+  {
+    "name": "Hanuman Statue",
+    "kind": "historic=monument",
+    "metres": 327,
+    "east": -63,
+    "north": 321
+  },
+  {
+    "name": "Agrasen",
+    "kind": "amenity=restaurant",
+    "metres": 328,
+    "east": 263,
+    "north": 196
+  },
+  {
+    "name": "Grace Hotel",
+    "kind": "tourism=hotel",
+    "metres": 328,
+    "east": 280,
+    "north": 170
+  },
+  {
+    "name": "Maharaja Cafe & Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 328,
+    "east": 8,
+    "north": 328
+  },
+  {
+    "name": "Marble Palace",
+    "kind": "tourism=hotel",
+    "metres": 333,
+    "east": 198,
+    "north": 268
+  },
+  {
+    "name": "Lakshmi shrine",
+    "kind": "tourism=attraction",
+    "metres": 333,
+    "east": -111,
+    "north": 314
+  },
+  {
+    "name": "Matangeshwar Temple",
+    "kind": "historic=monument",
+    "metres": 343,
+    "east": -174,
+    "north": 296
+  },
+  {
+    "name": "Hotel Zen",
+    "kind": "tourism=hotel",
+    "metres": 350,
+    "east": 311,
+    "north": 160
+  },
+  {
+    "name": "Raja Yashovarman Bus stand",
+    "kind": "amenity=bus_station",
+    "metres": 356,
+    "east": 149,
+    "north": -323
+  },
+  {
+    "name": "Flower Valley Guest House",
+    "kind": "tourism=hotel",
+    "metres": 358,
+    "east": 305,
+    "north": 187
+  },
+  {
+    "name": "Khajuraho",
+    "kind": "place=village",
+    "metres": 359,
+    "east": 267,
+    "north": 240
+  },
+  {
+    "name": "लक्षमन मंदिर",
+    "kind": "historic=monument",
+    "metres": 359,
+    "east": -165,
+    "north": 319
+  },
+  {
+    "name": "Le Rose Café",
+    "kind": "amenity=cafe",
+    "metres": 366,
+    "east": 18,
+    "north": 366
+  },
+  {
+    "name": "Saffron restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 375,
+    "east": -4,
+    "north": 375
+  },
+  {
+    "name": "Raja's Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 391,
+    "east": -35,
+    "north": 389
+  },
+  {
+    "name": "Pratapeshwara Temple",
+    "kind": "historic=monument",
+    "metres": 407,
+    "east": -103,
+    "north": 394
+  },
+  {
+    "name": "Police Station",
+    "kind": "amenity=police",
+    "metres": 421,
+    "east": 298,
+    "north": -297
+  },
+  {
+    "name": "Yogi Lodge",
+    "kind": "tourism=hotel",
+    "metres": 429,
+    "east": 54,
+    "north": 426
+  },
+  {
+    "name": "Blue Sky restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 438,
+    "east": -34,
+    "north": 437
+  },
+  {
+    "name": "Nandi Temple",
+    "kind": "historic=monument",
+    "metres": 449,
+    "east": -63,
+    "north": 445
+  },
+  {
+    "name": "Parvati Temple",
+    "kind": "historic=monument",
+    "metres": 454,
+    "east": -138,
+    "north": 432
+  },
+  {
+    "name": "Vishwanatha Temple",
+    "kind": "historic=monument",
+    "metres": 461,
+    "east": -98,
+    "north": 450
+  },
+  {
+    "name": "Post Office Khajuraho",
+    "kind": "amenity=post_office",
+    "metres": 495,
+    "east": 265,
+    "north": -418
+  },
+  {
+    "name": "खजुराहो पश्चिमी मंदिर समूह",
+    "kind": "historic=archaeological_site",
+    "metres": 508,
+    "east": -260,
+    "north": 436
+  },
+  {
+    "name": "चौसठ योगिनी मंदिर",
+    "kind": "historic=archaeological_site",
+    "metres": 527,
+    "east": -525,
+    "north": 43
+  },
+  {
+    "name": "हनुमान मंदिर",
+    "kind": "amenity=place_of_worship",
+    "metres": 537,
+    "east": 532,
+    "north": 76
+  },
+  {
+    "name": "Jhanka",
+    "kind": "tourism=hotel",
+    "metres": 538,
+    "east": -50,
+    "north": -536
+  },
+  {
+    "name": "Osaka Guest House",
+    "kind": "tourism=hotel",
+    "metres": 550,
+    "east": 454,
+    "north": 310
+  },
+  {
+    "name": "Kandariya Mahadev Temple",
+    "kind": "historic=monument",
+    "metres": 554,
+    "east": -374,
+    "north": 409
+  },
+  {
+    "name": "Prem sagar lake",
+    "kind": "natural=water",
+    "metres": 564,
+    "east": 24,
+    "north": 563
+  },
+  {
+    "name": "Mahadeva Temple",
+    "kind": "historic=monument",
+    "metres": 565,
+    "east": -367,
+    "north": 429
+  },
+  {
+    "name": "Jagadambi Temple",
+    "kind": "historic=monument",
+    "metres": 579,
+    "east": -365,
+    "north": 450
+  },
+  {
+    "name": "Government Hospital Khajuraho",
+    "kind": "amenity=hospital",
+    "metres": 583,
+    "east": 446,
+    "north": -375
+  },
+  {
+    "name": "Casa De Mono",
+    "kind": "tourism=guest_house",
+    "metres": 601,
+    "east": 239,
+    "north": 551
+  },
+  {
+    "name": "Karma Home Stay",
+    "kind": "tourism=guest_house",
+    "metres": 610,
+    "east": 519,
+    "north": 320
+  },
+  {
+    "name": "Chitragupta Temple",
+    "kind": "historic=monument",
+    "metres": 648,
+    "east": -327,
+    "north": 560
+  },
+  {
+    "name": "Radisson Jass",
+    "kind": "tourism=hotel",
+    "metres": 745,
+    "east": 24,
+    "north": -745
+  },
+  {
+    "name": "Mahatma Gandhi statue",
+    "kind": "historic=memorial",
+    "metres": 762,
+    "east": 677,
+    "north": -349
+  },
+  {
+    "name": "Sunrise bed & Breakfast",
+    "kind": "tourism=hotel",
+    "metres": 788,
+    "east": -633,
+    "north": 469
+  },
+  {
+    "name": "Sunrise Bed & Breakfast",
+    "kind": "tourism=hotel",
+    "metres": 792,
+    "east": -638,
+    "north": 470
+  },
+  {
+    "name": "aadivart folk and tribal state museum",
+    "kind": "tourism=museum",
+    "metres": 811,
+    "east": 35,
+    "north": 810
+  },
+  {
+    "name": "Rishabh Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 824,
+    "east": 719,
+    "north": -402
+  },
+  {
+    "name": "Chopra",
+    "kind": "historic=archaeological_site",
+    "metres": 839,
+    "east": -386,
+    "north": 745
+  },
+  {
+    "name": "Chandela",
+    "kind": "tourism=hotel",
+    "metres": 854,
+    "east": -74,
+    "north": -851
+  },
+  {
+    "name": "Government of India tourist office",
+    "kind": "tourism=information",
+    "metres": 860,
+    "east": -72,
+    "north": 857
+  },
+  {
+    "name": "Tribal Museum",
+    "kind": "tourism=museum",
+    "metres": 863,
+    "east": 102,
+    "north": 857
+  }
+]

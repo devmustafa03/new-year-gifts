@@ -1,0 +1,38 @@
+{
+  "village": {
+    "title": "Village of banswara",
+    "creator": "Roshan bhagora",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Village_of_banswara.jpg",
+    "width": 1600,
+    "height": 900
+  },
+  "dam": {
+    "title": "Mahi Bajaj Sagar Dam",
+    "creator": "Anupmehra",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mahi_Bajaj_Sagar_Dam.jpg",
+    "width": 1280,
+    "height": 717
+  },
+  "palash": {
+    "title": "Butea monosperma against the blue sky AJTJ P1090577",
+    "creator": "A. J. T. Johnsingh, WWF-India and NCF",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Butea_monosperma_against_the_blue_sky_AJTJ_P1090577.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "sparrow": {
+    "title": "Cute House Sparrow",
+    "creator": "Tarang.derashri",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cute_House_Sparrow.jpg",
+    "width": 1600,
+    "height": 1067
+  }
+}

@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Gaib Sagar LAke",
+    "kind": "natural=water",
+    "metres": 1698,
+    "east": -1656,
+    "north": -376
+  },
+  {
+    "name": "Dungarpur Mews Vintage Car Museum",
+    "kind": "tourism=museum",
+    "metres": 1861,
+    "east": -1700,
+    "north": -758
+  },
+  {
+    "name": "Udai Bilas Palace",
+    "kind": "historic=castle",
+    "metres": 1887,
+    "east": -1764,
+    "north": -671
+  },
+  {
+    "name": "Badal Palace",
+    "kind": "historic=castle",
+    "metres": 2131,
+    "east": -2107,
+    "north": -319
+  },
+  {
+    "name": "Juna Mahal",
+    "kind": "historic=castle",
+    "metres": 3012,
+    "east": -2488,
+    "north": -1698
+  },
+  {
+    "name": "Dungarpur",
+    "kind": "place=town",
+    "metres": 3396,
+    "east": -3199,
+    "north": 1139
+  },
+  {
+    "name": "Dungarpur (station)",
+    "kind": "railway=station",
+    "metres": 5056,
+    "east": -4409,
+    "north": 2475
+  },
+  {
+    "name": "Kotana",
+    "kind": "railway=station",
+    "metres": 8289,
+    "east": -1370,
+    "north": 8175
+  },
+  {
+    "name": "Shalashah Thana",
+    "kind": "railway=station",
+    "metres": 8987,
+    "east": -8950,
+    "north": -814
+  },
+  {
+    "name": "Shri Bhavnath",
+    "kind": "railway=station",
+    "metres": 16098,
+    "east": -15765,
+    "north": -3259
+  },
+  {
+    "name": "Rikhabdev Road",
+    "kind": "railway=station",
+    "metres": 17100,
+    "east": 789,
+    "north": 17082
+  },
+  {
+    "name": "Som",
+    "kind": "waterway=river",
+    "metres": 20669,
+    "east": -10213,
+    "north": 17970
+  },
+  {
+    "name": "Kundalgarh",
+    "kind": "railway=station",
+    "metres": 21748,
+    "east": 7158,
+    "north": 20536
+  },
+  {
+    "name": "Bechhiwara",
+    "kind": "railway=station",
+    "metres": 21773,
+    "east": -20868,
+    "north": -6211
+  },
+  {
+    "name": "Rishabdeo",
+    "kind": "place=town",
+    "metres": 26395,
+    "east": -4951,
+    "north": 25926
+  },
+  {
+    "name": "Semari",
+    "kind": "railway=station",
+    "metres": 27248,
+    "east": 10355,
+    "north": 25204
+  },
+  {
+    "name": "Meshwa",
+    "kind": "waterway=river",
+    "metres": 91869,
+    "east": -69369,
+    "north": -60231
+  }
+]
