@@ -1,0 +1,90 @@
+---
+/** Every shop's name, lit while that shop is open. */
+import { Font } from "astro:assets";
+import { MAKER } from "@/config";
+import type { Week } from "@/lib/opening-hours";
+import "./_index.css";
+
+interface Business {
+  name: string;
+  city?: string;
+  timeZone: string;
+  week: Week | null;
+}
+
+const shops = Object.entries(
+  import.meta.glob<Business>("../sites/*/business.json", { eager: true, import: "default" }),
+)
+  .map(([path, shop]) => ({ ...shop, slug: path.split("/").at(-2) }))
+  .toSorted((a, b) => a.name.localeCompare(b.name));
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>New Year gifts for shops without a website</title>
+    <meta
+      name="description"
+      content="Unofficial websites made as New Year gifts for small shops that had none."
+    />
+    <Font cssVariable="--font-newsreader-display" preload />
+    <Font cssVariable="--font-newsreader-text" preload />
+  </head>
+  <body>
+    <main class="px-margin py-16">
+      <h1 class="font-display text-[clamp(3.5rem,13vw,13rem)] leading-[0.9] tracking-[-0.05em]">
+        Happy New Year
+      </h1>
+      <p class="mt-10 max-w-[38ch] text-lead">
+        These are websites for small shops that had none, made as gifts. A name lights up while that
+        shop is open.
+      </p>
+      <ul class="mt-20 flex flex-wrap gap-x-[0.6em] font-display text-head">
+        {shops.map(({ name, city, slug, week, timeZone }) => <li
+          data-week={JSON.stringify(week)}
+          data-time-zone={timeZone}
+        >
+          <a
+            class="text-chalk-muted hover:text-chalk"
+            href={`${import.meta.env.BASE_URL}/${slug}/`}
+          >
+            {name}
+            {city && <span class="sr-only">, {city}</span>}
+          </a>
+        </li>)}
+      </ul>
+      <p class="mt-24 max-w-[60ch]">
+        <a class="link" href={MAKER.profileUrl}>{MAKER.name}</a> made these from public information.
+        None is the shop's official website. If one is yours, reply to the email that brought you
+        here and it's yours to keep, correct or take down.
+      </p>
+    </main>
+    <script>
+      import { shopStatus, type Week } from "@/lib/opening-hours";
+
+      function refresh(): void {
+        for (const item of document.querySelectorAll<HTMLElement>("[data-week]")) {
+          const week = JSON.parse(item.dataset["week"] ?? "null") as Week | null;
+          const status = week && shopStatus(week, new Date(), item.dataset["timeZone"] ?? "UTC");
+          item.toggleAttribute("data-open", status?.open ?? false);
+        }
+      }
+
+      refresh();
+      setInterval(refresh, 60_000);
+    </script>
+  </body>
+</html>
+
+<style>
+  a {
+    transition: color 400ms ease;
+  }
+
+  [data-open] a {
+    color: var(--color-lamp);
+  }
+</style>

@@ -1,0 +1,5 @@
+.astro/
+.taste-skill/
+data/
+dist/
+pnpm-lock.yaml

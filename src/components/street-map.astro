@@ -1,0 +1,102 @@
+---
+/** The streets around the shop, drawn from OpenStreetMap, with the shop's own building lit. */
+import type { StreetMap } from "../../scripts/place/street-map";
+
+interface Props {
+  map: StreetMap;
+  /** Described for people who can't see it. */
+  label: string;
+  class?: string;
+}
+
+/** Half the width shown, in decimetres. The rest is there for wide screens to spill into. */
+const SHOWN = 4_000;
+
+const { map, label, class: className } = Astro.props;
+---
+
+<svg
+  class:list={["street-map", className]}
+  viewBox={`${-SHOWN} ${-SHOWN} ${SHOWN * 2} ${SHOWN * 2}`}
+  preserveAspectRatio="xMidYMid slice"
+  role="img"
+  aria-label={label}
+>
+  <path class="park" d={map.parks}></path>
+  <path class="water" d={map.water}></path>
+  <path class="river" d={map.rivers}></path>
+  <path class="road path" d={map.roads.path}></path>
+  <path class="road minor" d={map.roads.minor}></path>
+  <path class="road major" d={map.roads.major}></path>
+  <path class="buildings" d={map.buildings}></path>
+  {map.roof && <path class="roof" d={map.roof} />}
+  {map.labels.map(({ name, x, y, angle }) => <text
+    transform={`translate(${x} ${y}) rotate(${angle})`}
+    dy="0.34em"
+  >
+    {name}
+  </text>)}
+</svg>
+
+<style>
+  .street-map {
+    display: block;
+    background: var(--map-ground);
+  }
+
+  .park {
+    fill: var(--map-park);
+  }
+
+  .water {
+    fill: var(--map-water);
+  }
+
+  .river {
+    fill: none;
+    stroke: var(--map-water);
+    stroke-width: 200;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .road {
+    fill: none;
+    stroke: var(--map-road);
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .path {
+    stroke-width: 22;
+  }
+
+  .minor {
+    stroke-width: 80;
+  }
+
+  .major {
+    stroke-width: 130;
+  }
+
+  .buildings {
+    fill: var(--map-building);
+  }
+
+  .roof {
+    fill: var(--color-lamp);
+  }
+
+  :global([data-shop="closed"]) .roof {
+    fill: var(--lamp-off, #8d8a84);
+  }
+
+  text {
+    fill: var(--map-label);
+    font-size: 165px;
+    text-anchor: middle;
+    stroke: var(--map-ground);
+    stroke-width: 50;
+    paint-order: stroke;
+  }
+</style>

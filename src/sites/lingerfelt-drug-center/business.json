@@ -1,0 +1,24 @@
+{
+  "osm": "node/5000631258",
+  "name": "Lingerfelt Drug Center",
+  "country": "US",
+  "kind": "amenity=pharmacy",
+  "phone": "+1-423-542-2138",
+  "street": "609 East Elk Avenue",
+  "city": "Elizabethton",
+  "state": "TN",
+  "postcode": "37643",
+  "lat": 36.3482558,
+  "lon": -82.2141905,
+  "timeZone": "America/New_York",
+  "week": [
+    [],
+    [["09:00", "17:30"]],
+    [["09:00", "17:30"]],
+    [["09:00", "17:30"]],
+    [["09:00", "17:30"]],
+    [["09:00", "17:30"]],
+    [["09:00", "12:00"]]
+  ],
+  "social": "https://www.facebook.com/LingerfeltDrugCenter/"
+}

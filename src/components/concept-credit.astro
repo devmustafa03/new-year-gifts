@@ -1,0 +1,35 @@
+---
+import { MAKER } from "@/config";
+
+interface Props {
+  business: string;
+}
+
+const { business } = Astro.props;
+---
+
+<section
+  class="grid gap-x-gutter gap-y-8 bg-night px-margin py-16 text-chalk lg:grid-cols-2"
+  id="about-this-website"
+  aria-labelledby="about-this-website-title"
+>
+  <div>
+    <h2 class="mb-5 text-lead" id="about-this-website-title">About this website</h2>
+    <div class="max-w-[60ch] space-y-4">
+      <p>
+        <a class="link" href={MAKER.profileUrl}>{MAKER.name}</a>, a web developer, made this as a
+        New Year gift for {business}, using public information. It isn't the official website, and
+        details such as opening hours may have changed.
+      </p>
+      <p>
+        Is this your business? Reply to the email that brought you here and it's yours. {MAKER.name}
+        will also correct it or take it down if you ask.
+      </p>
+      <p>
+        If you like it, you can <a class="link" href={MAKER.coffeeUrl}>buy {MAKER.name} a coffee</a
+        >.
+      </p>
+    </div>
+  </div>
+  <slot />
+</section>

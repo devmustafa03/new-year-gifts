@@ -1,0 +1,24 @@
+---
+import { hoursRows, type Week } from "@/lib/opening-hours";
+
+interface Props {
+  week: Week;
+  caption: string;
+}
+
+const { week, caption } = Astro.props;
+---
+
+<table class="border-separate border-spacing-y-2 text-left tabular-nums">
+  <caption class="sr-only">
+    {caption}
+  </caption>
+  <tbody>
+    {hoursRows(week, "en-US").map(({ days, hours }) => <tr>
+      <th scope="row" class="pr-[2.5em] font-normal">
+        {days}
+      </th>
+      <td>{hours}</td>
+    </tr>)}
+  </tbody>
+</table>

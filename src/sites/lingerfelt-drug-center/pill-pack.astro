@@ -1,0 +1,71 @@
+---
+/** A week from one of the pharmacy's pill packs, drawn flat, with today's column lit. */
+const DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+const DOSES = ["Morning", "Noon", "Evening", "Bedtime"];
+const CELL = 112;
+const LEFT = 128;
+const TOP = 52;
+---
+
+<svg
+  class="w-full"
+  viewBox={`0 0 ${LEFT + DAYS.length * CELL} ${TOP + DOSES.length * CELL}`}
+  role="img"
+  aria-label="A week of pills sorted into pockets by day and by time of day"
+  data-pill-pack
+>
+  {DOSES.map((dose, row) => <text x="0" y={TOP + row * CELL + 62} font-size="25">
+    {dose}
+  </text>)}
+  {DAYS.map((day, column) => <g
+    class="day"
+    data-day={column}
+    transform={`translate(${LEFT + column * CELL} 0)`}
+  >
+    <text x="50" y="26" font-size="25" text-anchor="middle">
+      {day}
+    </text>
+    {DOSES.map((_, row) => <g transform={`translate(0 ${TOP + row * CELL})`}>
+      <rect class="pocket" width="100" height="100" rx="50" />
+      {row !== 3 && (
+        <circle class="pill" cx={row === 1 ? 50 : 35} cy={row === 1 ? 50 : 42} r="13" />
+      )}
+      {row !== 1 && <g transform="rotate(-32 58 58)">
+        <rect class="pill" x="36" y="49" width="46" height="19" rx="9.5" />
+        {row !== 2 && <rect class="pill-end" x="59" y="49" width="23" height="19" rx="9.5" />}
+      </g>}
+    </g>)}
+  </g>)}
+</svg>
+
+<script>
+  const today = new Date().getDay();
+  document.querySelector(`[data-pill-pack] [data-day="${today}"]`)?.setAttribute("data-today", "");
+</script>
+
+<style>
+  text {
+    fill: var(--color-ink);
+  }
+
+  .pocket {
+    fill: var(--color-paper-deep);
+    transition: fill 600ms ease;
+  }
+
+  .pill {
+    fill: var(--color-ink);
+  }
+
+  .pill-end {
+    fill: #8b867d;
+  }
+
+  .day[data-today] .pocket {
+    fill: var(--color-lamp);
+  }
+
+  .day[data-today] text {
+    font-weight: 500;
+  }
+</style>

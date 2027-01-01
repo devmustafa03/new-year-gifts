@@ -1,0 +1,45 @@
+---
+/**
+ * Says whether the shop is open right now, in the shop's own time zone and the site's own words.
+ * It also marks the page, so the shop's roof can be lit or dark. Without a script it lists the week.
+ */
+import { hoursRows, type Week } from "@/lib/opening-hours";
+
+interface Props {
+  week: Week;
+  timeZone: string;
+  words: { open: string; closed: string };
+  class?: string;
+}
+
+const { week, timeZone, words, class: className } = Astro.props;
+const fallback = hoursRows(week, "en-US")
+  .filter(({ hours }) => hours !== "Closed")
+  .map(({ days, hours }) => `${days}, ${hours}`)
+  .join(". ");
+---
+
+<p class={className} data-open-light={JSON.stringify({ week, timeZone, words })}>{fallback}.</p>
+
+<script>
+  import { describeStatus, shopStatus, type Week } from "@/lib/opening-hours";
+
+  interface Shop {
+    week: Week;
+    timeZone: string;
+    words: { open: string; closed: string };
+  }
+
+  function refresh(): void {
+    for (const line of document.querySelectorAll<HTMLElement>("[data-open-light]")) {
+      const shop = JSON.parse(line.dataset["openLight"] ?? "{}") as Shop;
+      const status = shopStatus(shop.week, new Date(), shop.timeZone);
+      if (!status) continue;
+      line.textContent = describeStatus(status, shop.words, "en-US");
+      document.documentElement.dataset["shop"] = status.open ? "open" : "closed";
+    }
+  }
+
+  refresh();
+  setInterval(refresh, 30_000);
+</script>

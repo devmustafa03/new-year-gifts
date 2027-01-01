@@ -1,0 +1,32 @@
+---
+/** One saved picture in two sizes. `files` is the page's own glob of its pictures folder. */
+import type { ImageMetadata } from "astro";
+
+interface Props {
+  files: Record<string, ImageMetadata>;
+  name: string;
+  alt: string;
+  sizes: string;
+  class?: string;
+}
+
+const { files, name, alt, sizes, class: className } = Astro.props;
+const at = (width: number) => {
+  const picture = files[`./pictures/${name}-${width}.avif`];
+  if (!picture) throw new Error(`No picture called ${name} at ${width} px`);
+  return picture;
+};
+const [large, small] = [at(1600), at(800)];
+---
+
+<img
+  class={className}
+  src={large.src}
+  srcset={`${small.src} ${small.width}w, ${large.src} ${large.width}w`}
+  sizes={sizes}
+  width={large.width}
+  height={large.height}
+  alt={alt}
+  loading="lazy"
+  decoding="async"
+/>

@@ -1,0 +1,262 @@
+---
+/**
+ * The camera falls from the whole valley to one roof, and the roof is lit while the shop is open.
+ * The photos share one centre, and each shows a quarter of the width of ground of the one before.
+ * With reduced motion or no script it is two still pictures: the valley, then the roof.
+ */
+import type { ImageMetadata } from "astro";
+import { GROUND_METRES } from "./camera";
+
+interface Props {
+  aerials: readonly ImageMetadata[];
+  /** SVG path of the shop's building, in decimetres from the centre of the photos. */
+  roof: string | null;
+  /** What each photo shows, widest first. Read out as captions on the way down. */
+  places: readonly string[];
+}
+
+const { aerials, roof, places } = Astro.props;
+const closest = aerials.length - 1;
+// The roof is drawn on the same square of ground as the closest photo.
+const reach = (GROUND_METRES.at(-1) ?? 0) * 5;
+---
+
+<section class="descent" data-descent>
+  <div class="stage">
+    <div class="ground">
+      {aerials.map((photo, index) => (
+        <img
+          class:list={["layer", { "is-first": index === 0, "is-last": index === closest }]}
+          data-layer
+          src={photo.src}
+          width={photo.width}
+          height={photo.height}
+          alt={`Aerial photograph of ${places[index] ?? "the street"}`}
+          fetchpriority={index === 0 ? "high" : "low"}
+          decoding="async"
+        />
+      ))}
+      {roof && <svg
+        class="roof"
+        data-roof
+        viewBox={`${-reach} ${-reach} ${reach * 2} ${reach * 2}`}
+        preserveAspectRatio="xMidYMid slice"
+        aria-hidden="true"
+      >
+        <path d={roof} />
+      </svg>}
+    </div>
+    <span class="lamp" data-lamp aria-hidden="true"></span>
+    <ol class="places">
+      {places.map((place) => <li data-place>{place}</li>)}
+    </ol>
+  </div>
+  <div class="over">
+    <slot />
+  </div>
+</section>
+
+<script>
+  import "./descent";
+</script>
+
+<style>
+  .descent {
+    --focus: 64%;
+    position: relative;
+  }
+
+  .stage {
+    position: relative;
+    overflow: clip;
+    background: var(--color-night);
+  }
+
+  .ground {
+    display: grid;
+  }
+
+  .layer {
+    filter: var(--aerial-filter, none);
+  }
+
+  .layer,
+  .roof {
+    width: 100%;
+    height: 100svh;
+    object-fit: cover;
+  }
+
+  .layer:not(.is-first, .is-last) {
+    display: none;
+  }
+
+  .is-last,
+  .roof {
+    grid-area: 2 / 1;
+  }
+
+  .roof {
+    position: relative;
+  }
+
+  .roof path {
+    fill: var(--color-lamp);
+    transition: fill 600ms ease;
+  }
+
+  /* Closed: the light is off, but the shop is still there to find. */
+  :global([data-shop="closed"]) .roof path {
+    fill: var(--lamp-off, #8d8a84);
+  }
+
+  .lamp {
+    position: absolute;
+    top: 50svh;
+    left: 50%;
+    width: 0.875rem;
+    aspect-ratio: 1;
+    margin: -0.4375rem;
+    border-radius: 50%;
+    background: var(--color-lamp);
+  }
+
+  :global([data-shop="closed"]) .lamp {
+    background: var(--lamp-off, #8d8a84);
+  }
+
+  /* Keeps the first screen's words readable over the valley. */
+  .stage::after {
+    position: absolute;
+    inset: 0 0 auto;
+    height: 100svh;
+    background: rgb(from var(--color-night) r g b / 0.32);
+    content: "";
+  }
+
+  /* A layer of its own, so a page can float its title between the ground and these words. */
+  .over {
+    position: absolute;
+    inset: 0 0 auto;
+    z-index: 11;
+    height: 100svh;
+  }
+
+  .lamp,
+  .places {
+    z-index: 1;
+  }
+
+  .places {
+    position: absolute;
+    /* The notice above pushes the first screen down by about this much. */
+    bottom: calc(var(--spacing-margin) + 2.75rem);
+    inset-inline: var(--spacing-margin);
+    display: grid;
+    margin: 0;
+    padding: 0;
+    font-size: var(--text-lead);
+    line-height: var(--text-lead--line-height);
+    list-style: none;
+  }
+
+  .places li {
+    grid-area: 1 / 1;
+  }
+
+  .places li:not(:last-child) {
+    display: none;
+  }
+
+  @media (width >= 64rem) {
+    /* Across from the words, which reach this low on a short laptop screen. */
+    .places {
+      text-align: right;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    :global(.js) .descent {
+      height: 400svh;
+    }
+
+    :global(.js) .stage {
+      position: sticky;
+      top: 0;
+      height: 100svh;
+    }
+
+    :global(.js) .ground {
+      --side: max(100vw, calc(2 * var(--focus) / 100% * 100svh), 128svh);
+      position: absolute;
+      top: var(--focus);
+      left: 50%;
+      display: block;
+      width: var(--side);
+      height: var(--side);
+      translate: -50% -50%;
+    }
+
+    :global(.js) .layer,
+    :global(.js) .roof {
+      position: absolute;
+      inset: 0;
+      display: block;
+      height: 100%;
+    }
+
+    :global(.js) .layer:not(.is-first) {
+      visibility: hidden;
+      /* Soft edges, so each closer photo melts into the one around it. */
+      mask-image:
+        linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent),
+        linear-gradient(transparent, #000 14%, #000 86%, transparent);
+      mask-composite: intersect;
+    }
+
+    :global(.js) .lamp {
+      top: var(--focus);
+      animation: lamp 3.2s ease-in-out infinite;
+    }
+
+    :global(.js) .over {
+      position: sticky;
+      top: 0;
+      margin-top: -100svh;
+    }
+
+    :global(.js) .stage::after,
+    :global(.js) .over {
+      transition:
+        opacity 500ms var(--ease-settle),
+        visibility 500ms;
+    }
+
+    :global(.js) .descent[data-falling] .stage::after,
+    :global(.js) .descent[data-falling] .over {
+      visibility: hidden;
+      opacity: 0;
+    }
+
+    :global(.js) .places li {
+      display: block;
+      visibility: hidden;
+      opacity: 0;
+      transition:
+        opacity 400ms ease,
+        visibility 400ms;
+    }
+
+    :global(.js) .places li:first-child:not([data-past]),
+    :global(.js) .places li[data-here] {
+      visibility: visible;
+      opacity: 1;
+    }
+  }
+
+  @keyframes lamp {
+    50% {
+      scale: 1.45;
+    }
+  }
+</style>

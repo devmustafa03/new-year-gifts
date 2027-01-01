@@ -1,0 +1,32 @@
+@import "../styles/base.css";
+@source "./";
+
+@theme static {
+  --color-paper: #dedad3;
+  --color-paper-deep: #cfcac1;
+  --color-ink: #0a0a0a;
+  --color-ink-muted: #55514b;
+  --color-night: #0a0a0a;
+  --color-chalk: #dedad3;
+  --color-chalk-muted: #8f8b84;
+  --color-lamp: #ffc23d;
+  --color-lamp-strong: #ffd373;
+  --color-lamp-ink: #0a0a0a;
+  --font-display: var(--font-newsreader-display);
+  --font-text: var(--font-newsreader-text);
+  --text-small: clamp(0.875rem, 0.85rem + 0.1vw, 0.9375rem);
+  --text-body: clamp(1.125rem, 1.05rem + 0.3vw, 1.3125rem);
+  --text-lead: clamp(1.3125rem, 1.15rem + 0.75vw, 1.75rem);
+  --text-lead--line-height: 1.3;
+  --text-head: clamp(1.75rem, 1.2rem + 2.4vw, 3.5rem);
+  --text-head--line-height: 1.12;
+  --text-head--letter-spacing: -0.03em;
+}
+
+body {
+  background: var(--color-night);
+  color: var(--color-chalk);
+  font-family: var(--font-text);
+  font-size: var(--text-body);
+  line-height: 1.5;
+}

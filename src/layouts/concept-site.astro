@@ -1,0 +1,44 @@
+---
+import ConceptCredit from "@/components/concept-credit.astro";
+import ConceptNotice from "@/components/concept-notice.astro";
+
+interface Props {
+  business: string;
+  title: string;
+  description: string;
+  lang?: string;
+}
+
+const { business, title, description, lang = "en" } = Astro.props;
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {/* Unofficial until the owner accepts it, so search engines must not list it. */}
+    <meta name="robots" content="noindex, nofollow" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <script is:inline>
+      document.documentElement.classList.add("js");
+    </script>
+    <slot name="head" />
+  </head>
+  <body>
+    <ConceptNotice business={business} />
+    <main>
+      <slot />
+    </main>
+    <slot name="footer" />
+    <ConceptCredit business={business}>
+      <slot name="picture-credits" />
+    </ConceptCredit>
+    <script>
+      import "@/components/reveal";
+    </script>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.astro/
+.DS_Store
+.env
+.env.*
+# The list of shops: owners' emails and phone numbers never leave this machine.
+data/private/
+# Design working files: screenshots and notes.
+.taste-skill/

@@ -1,0 +1,147 @@
+@import "../../styles/base.css";
+@source "./";
+
+@theme static {
+  --color-paper: #dedad3;
+  --color-paper-deep: #cfcac1;
+  --color-ink: #0a0a0a;
+  --color-ink-muted: #55514b;
+  --color-night: #0a0a0a;
+  --color-chalk: #dedad3;
+  --color-chalk-muted: #a9a59d;
+  /* The one colour on the site: the light that is on while the store is open. */
+  --color-lamp: #ffc23d;
+  --color-lamp-strong: #ffd373;
+  --color-lamp-ink: #0a0a0a;
+
+  --font-display: var(--font-newsreader-display);
+  --font-text: var(--font-newsreader-text);
+
+  --text-small: clamp(0.875rem, 0.85rem + 0.1vw, 0.9375rem);
+  --text-small--line-height: 1.5;
+  --text-body: clamp(1.125rem, 1.05rem + 0.3vw, 1.3125rem);
+  --text-body--line-height: 1.5;
+  --text-lead: clamp(1.3125rem, 1.15rem + 0.75vw, 1.75rem);
+  --text-lead--line-height: 1.3;
+  --text-head: clamp(2.25rem, 1.5rem + 2.4vw, 3.75rem);
+  --text-head--line-height: 1;
+  --text-head--letter-spacing: -0.035em;
+
+  --aerial-filter: grayscale(1) contrast(1.12) brightness(0.62);
+  --map-ground: #191918;
+  --map-park: #22231f;
+  --map-water: #000;
+  --map-road: #33322f;
+  --map-building: #67635b;
+  --map-label: #dedad3;
+}
+
+body {
+  background: var(--color-night);
+  color: var(--color-chalk);
+  font-family: var(--font-text);
+  font-size: var(--text-body);
+  line-height: var(--text-body--line-height);
+}
+
+/* The name fills the first screen. As the camera lands "felt" goes, and "Linger" stays through the
+   story while the pictures pass behind it. */
+[data-lingering] {
+  /* "Lingerfelt" is 3.61 times as wide as its type size, so this runs it from margin to margin. */
+  --name: min(calc((100vw - 2 * var(--spacing-margin)) / 3.63), 50svh);
+  /* On the first screen only, the room the menu takes. */
+  --name-drop: 2.5rem;
+  --name-top: calc(1.75rem + var(--name) * 0.08);
+  --name-box: calc(var(--name-top) + var(--name) * 0.95 * var(--shrink, 1));
+  display: flow-root;
+  /* The next section slides over the word instead of passing beneath it. */
+  overflow: clip;
+}
+
+.name {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: var(--name-box);
+  margin: var(--name-drop) 0 calc(-1 * var(--name-box) - var(--name-drop));
+  padding: var(--name-top) var(--spacing-margin) 0;
+  font-family: var(--font-display);
+  font-size: var(--name);
+  font-weight: 300;
+  line-height: 0.8;
+  letter-spacing: -0.05em;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.name > span {
+  display: inline-block;
+  margin-left: -0.03em;
+  transform-origin: 0 0;
+}
+
+.name .felt {
+  margin-left: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .js [data-gone] .felt {
+    visibility: hidden;
+  }
+
+  .js .name .felt {
+    opacity: calc(1 - var(--gone, 0));
+    translate: calc(var(--gone, 0) * 0.12em) 0;
+  }
+}
+
+.photo {
+  filter: grayscale(1) contrast(1.06);
+}
+
+@media (width < 48rem) {
+  /* No room beside the word on a small screen, so the story slides under a band behind it. */
+  .name::before {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--color-night);
+    content: "";
+    opacity: var(--settle, 0);
+  }
+}
+
+@media (width >= 48rem) and (prefers-reduced-motion: no-preference) {
+  .js [data-lingering] {
+    --shrink: calc(1 - 0.46 * var(--settle, 0));
+  }
+
+  .js .name > span:first-child {
+    scale: var(--shrink);
+  }
+
+  @supports (animation-timeline: view()) {
+    /* Each picture darkens as it slips behind the word, so the letters always read. */
+    .passing::after {
+      pointer-events: none;
+      position: absolute;
+      inset: 0;
+      background: var(--color-night);
+      content: "";
+      opacity: 0;
+      animation: pass-behind linear both;
+      animation-timeline: view();
+      animation-range: cover 24% cover 80%;
+    }
+  }
+
+  @keyframes pass-behind {
+    50% {
+      opacity: 0.58;
+    }
+
+    to {
+      opacity: 0.8;
+    }
+  }
+}
