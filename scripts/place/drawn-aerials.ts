@@ -15,6 +15,8 @@ const SHADOW_METRES = 3.2;
 const STREET_METRES = { major: 12, minor: 6, path: 3 } as const;
 /** Satellite photos are sharp enough to show as they are down to this width of ground. */
 const SHARP_METRES = 2_000;
+/** How bright a town is in most of the photos, out of 255. */
+const USUAL_BRIGHTNESS = 105;
 
 const isNear = (roof: Outline, metres: number) =>
   roof.some(([east, north]) => Math.max(Math.abs(east), Math.abs(north)) < metres / 2);
@@ -46,6 +48,22 @@ function drawing(roofs: readonly Outline[], map: StreetMap, metres: number): Buf
 }
 
 /**
+ * Woods in winter light come out nearly black and dry fields nearly white. This gives every photo its
+ * full contrast and the same brightness, so that one way of printing suits them all.
+ */
+export async function evenlyExposed(photo: Buffer): Promise<Buffer> {
+  const stretched = await sharp(photo).normalise({ lower: 0.5, upper: 99.5 }).png().toBuffer();
+  const { channels } = await sharp(stretched).stats();
+  const mean = channels.reduce((sum, channel) => sum + channel.mean, 0) / channels.length;
+  const brighter = Math.log(mean / 255) / Math.log(USUAL_BRIGHTNESS / 255);
+  const darker = 1 / brighter;
+  return sharp(stretched)
+    .gamma(Math.min(Math.max(darker, 1), 3), Math.min(Math.max(brighter, 1), 3))
+    .png()
+    .toBuffer();
+}
+
+/**
  * The same four views as `saveAerials`, for countries whose close aerial photos aren't free to use:
  * satellite photos from high up, and lower down every roof drawn from its outline.
  */
@@ -57,7 +75,7 @@ export async function saveDrawnAerials(
 ): Promise<void> {
   await mkdir(folder, { recursive: true });
   const widest = GROUND_METRES[0];
-  const photo = await satellite.png().toBuffer();
+  const photo = await evenlyExposed(await satellite.png().toBuffer());
   const { width: across } = await sharp(photo).metadata();
   for (const [index, metres] of GROUND_METRES.entries()) {
     const size = Math.round((across * metres) / widest);
