@@ -1,0 +1,212 @@
+[
+  {
+    "name": "mata mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 351,
+    "east": -62,
+    "north": 345
+  },
+  {
+    "name": "Sangat Garden",
+    "kind": "leisure=park",
+    "metres": 532,
+    "east": 69,
+    "north": 528
+  },
+  {
+    "name": "Barat Ghar",
+    "kind": "amenity=events_venue",
+    "metres": 584,
+    "east": 576,
+    "north": 96
+  },
+  {
+    "name": "DND-KMP Expressway",
+    "kind": "bridge=yes",
+    "metres": 586,
+    "east": -235,
+    "north": 537
+  },
+  {
+    "name": "Sangeet Vidyalaya",
+    "kind": "amenity=music_school",
+    "metres": 601,
+    "east": -26,
+    "north": 600
+  },
+  {
+    "name": "Holy Angel Public School",
+    "kind": "amenity=school",
+    "metres": 611,
+    "east": -29,
+    "north": 610
+  },
+  {
+    "name": "Shiv Mandir Mithapur Village",
+    "kind": "amenity=place_of_worship",
+    "metres": 627,
+    "east": -179,
+    "north": 601
+  },
+  {
+    "name": "Shiv Mandir Meethapur Gujjar village",
+    "kind": "amenity=place_of_worship",
+    "metres": 630,
+    "east": -177,
+    "north": 605
+  },
+  {
+    "name": "Bank of Baroda Kiosk",
+    "kind": "amenity=bank",
+    "metres": 661,
+    "east": 570,
+    "north": 334
+  },
+  {
+    "name": "Prachin Shiv Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 672,
+    "east": 672,
+    "north": 9
+  },
+  {
+    "name": "Food tree",
+    "kind": "amenity=fast_food",
+    "metres": 676,
+    "east": 211,
+    "north": 642
+  },
+  {
+    "name": "Indian Bank Kiosk",
+    "kind": "amenity=bank",
+    "metres": 684,
+    "east": 611,
+    "north": 308
+  },
+  {
+    "name": "Dom's pizza",
+    "kind": "amenity=fast_food",
+    "metres": 689,
+    "east": 645,
+    "north": 243
+  },
+  {
+    "name": "P3 pizza pastry pasta",
+    "kind": "amenity=fast_food",
+    "metres": 709,
+    "east": 614,
+    "north": 355
+  },
+  {
+    "name": "Ambedkar Park",
+    "kind": "leisure=park",
+    "metres": 710,
+    "east": 649,
+    "north": 289
+  },
+  {
+    "name": "Agra Canal",
+    "kind": "waterway=canal",
+    "metres": 710,
+    "east": -218,
+    "north": -676
+  },
+  {
+    "name": "Lovekush sweets",
+    "kind": "amenity=restaurant",
+    "metres": 715,
+    "east": 622,
+    "north": 352
+  },
+  {
+    "name": "Binni medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 719,
+    "east": 600,
+    "north": 396
+  },
+  {
+    "name": "Temple - Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 726,
+    "east": 678,
+    "north": 260
+  },
+  {
+    "name": "New bal vaishali public school",
+    "kind": "amenity=school",
+    "metres": 736,
+    "east": 729,
+    "north": 101
+  },
+  {
+    "name": "Govt girls senior secondary school no . 3",
+    "kind": "amenity=school",
+    "metres": 739,
+    "east": 684,
+    "north": 279
+  },
+  {
+    "name": "Sarvodaya bal vidyalaya no. 1",
+    "kind": "amenity=school",
+    "metres": 739,
+    "east": 687,
+    "north": 272
+  },
+  {
+    "name": "local park",
+    "kind": "leisure=park",
+    "metres": 749,
+    "east": 6,
+    "north": 749
+  },
+  {
+    "name": "Aggarwal sweets",
+    "kind": "amenity=restaurant",
+    "metres": 753,
+    "east": 658,
+    "north": 366
+  },
+  {
+    "name": "Molarband school",
+    "kind": "amenity=school",
+    "metres": 770,
+    "east": 722,
+    "north": 268
+  },
+  {
+    "name": "Sambandh Vatika",
+    "kind": "leisure=park",
+    "metres": 810,
+    "east": -132,
+    "north": 799
+  },
+  {
+    "name": "Saras Hospital",
+    "kind": "amenity=hospital",
+    "metres": 815,
+    "east": -604,
+    "north": -547
+  },
+  {
+    "name": "Park 2",
+    "kind": "leisure=park",
+    "metres": 843,
+    "east": -48,
+    "north": 842
+  },
+  {
+    "name": "Chhawri park",
+    "kind": "leisure=park",
+    "metres": 851,
+    "east": -204,
+    "north": 826
+  },
+  {
+    "name": "Gurgaon Canal",
+    "kind": "waterway=canal",
+    "metres": 7895,
+    "east": -1068,
+    "north": -7822
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "betel-garden": {
+    "title": "Betel Plant",
+    "creator": "Balaji",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Betel_Plant.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "banaras-river": {
+    "title": "Ganges river at Varanasi 2008",
+    "creator": "JM Suarez",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ganges_river_at_Varanasi_2008.jpeg",
+    "width": 1600,
+    "height": 1200
+  },
+  "bidri-box": {
+    "title": "Betel Box LACMA M.81.278.4a-b",
+    "creator": "",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Betel_Box_LACMA_M.81.278.4a-b.jpg",
+    "width": 1600,
+    "height": 1124
+  },
+  "canal-1875": {
+    "title": "Entrance, Agra Canal",
+    "creator": "Unknown author",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Entrance,_Agra_Canal.jpg",
+    "width": 1600,
+    "height": 1237
+  }
+}

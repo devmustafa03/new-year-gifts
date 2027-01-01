@@ -1,0 +1,16 @@
+{
+  "osm": "node/14481284640",
+  "name": "AKJ Rent A Cab Private Limited",
+  "country": "IN",
+  "kind": "amenity=car_rental",
+  "phone": "+91 11 2619 0211;+91 11 2619 0212",
+  "street": "Africa Avenue",
+  "city": "Delhi",
+  "state": "Delhi",
+  "postcode": "110066",
+  "lat": 28.5685363,
+  "lon": 77.1889878,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": null
+}

@@ -1,0 +1,38 @@
+{
+  "papermaker": {
+    "title": "Paper production",
+    "creator": "Jost Amman",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Paper_production.jpg",
+    "width": 1434,
+    "height": 1876
+  },
+  "vat": {
+    "title": "Five Steps of Papermaking - Step 3 - Casting the Paper Pulp - As described by Cai Lun in 105 CE",
+    "creator": "Unknown author from the time of Ming dynasty",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Five_Steps_of_Papermaking_-_Step_3_-_Casting_the_Paper_Pulp_-_As_described_by_Cai_Lun_in_105_CE.jpg",
+    "width": 1087,
+    "height": 1479
+  },
+  "press": {
+    "title": "Five Steps of Papermaking - Step 4 - Pressing the Paper - As described by Cai Lun in 105 CE",
+    "creator": "Unknown author from the time of Ming dynasty",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Five_Steps_of_Papermaking_-_Step_4_-_Pressing_the_Paper_-_As_described_by_Cai_Lun_in_105_CE.jpg",
+    "width": 1136,
+    "height": 1539
+  },
+  "wall": {
+    "title": "Five Steps of Papermaking - Step 5 - Drying the Sheets of Paper on a Wall - As described by Cai Lun in 105 CE",
+    "creator": "Unknown author from the time of Ming dynasty",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Five_Steps_of_Papermaking_-_Step_5_-_Drying_the_Sheets_of_Paper_on_a_Wall_-_As_described_by_Cai_Lun_in_105_CE.jpg",
+    "width": 1102,
+    "height": 1492
+  }
+}

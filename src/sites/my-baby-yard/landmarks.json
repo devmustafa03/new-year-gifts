@@ -1,0 +1,583 @@
+[
+  {
+    "name": "Shiv Shakti Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 125,
+    "east": 114,
+    "north": -52
+  },
+  {
+    "name": "Gittaratan Jindal School",
+    "kind": "amenity=school",
+    "metres": 171,
+    "east": -147,
+    "north": 88
+  },
+  {
+    "name": "Amritsari Kulcha Factory",
+    "kind": "amenity=fast_food",
+    "metres": 175,
+    "east": 160,
+    "north": -70
+  },
+  {
+    "name": "D10 Park",
+    "kind": "leisure=park",
+    "metres": 191,
+    "east": 152,
+    "north": -115
+  },
+  {
+    "name": "Nirula's",
+    "kind": "amenity=ice_cream",
+    "metres": 195,
+    "east": 176,
+    "north": -83
+  },
+  {
+    "name": "D10 PARK",
+    "kind": "leisure=park",
+    "metres": 197,
+    "east": 118,
+    "north": -158
+  },
+  {
+    "name": "King's",
+    "kind": "amenity=ice_cream",
+    "metres": 198,
+    "east": 179,
+    "north": -85
+  },
+  {
+    "name": "MCD Maternity Government Hospital",
+    "kind": "amenity=hospital",
+    "metres": 267,
+    "east": -256,
+    "north": 76
+  },
+  {
+    "name": "Dwarkadish Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 273,
+    "east": -248,
+    "north": 114
+  },
+  {
+    "name": "Snowberry",
+    "kind": "amenity=cafe",
+    "metres": 274,
+    "east": 241,
+    "north": -131
+  },
+  {
+    "name": "Chinese Wok",
+    "kind": "amenity=fast_food",
+    "metres": 281,
+    "east": 247,
+    "north": -135
+  },
+  {
+    "name": "Naturals",
+    "kind": "amenity=ice_cream",
+    "metres": 288,
+    "east": 252,
+    "north": -140
+  },
+  {
+    "name": "Giani's",
+    "kind": "amenity=ice_cream",
+    "metres": 292,
+    "east": 255,
+    "north": -142
+  },
+  {
+    "name": "Delhi International Public School",
+    "kind": "amenity=school",
+    "metres": 323,
+    "east": 316,
+    "north": 67
+  },
+  {
+    "name": "Xero degrees",
+    "kind": "amenity=restaurant",
+    "metres": 403,
+    "east": 342,
+    "north": -213
+  },
+  {
+    "name": "Bistro 57",
+    "kind": "amenity=fast_food",
+    "metres": 413,
+    "east": 350,
+    "north": -219
+  },
+  {
+    "name": "The Burger Club",
+    "kind": "amenity=fast_food",
+    "metres": 419,
+    "east": 355,
+    "north": -223
+  },
+  {
+    "name": "Jai Shri Ram Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 428,
+    "east": 417,
+    "north": 96
+  },
+  {
+    "name": "Chaayos",
+    "kind": "amenity=cafe",
+    "metres": 433,
+    "east": 366,
+    "north": -232
+  },
+  {
+    "name": "Glorious Public School",
+    "kind": "amenity=school",
+    "metres": 461,
+    "east": -65,
+    "north": 456
+  },
+  {
+    "name": "State Bank of India (e-Lobby)",
+    "kind": "amenity=bank",
+    "metres": 475,
+    "east": 361,
+    "north": -308
+  },
+  {
+    "name": "N. K. Bagrodia Public School",
+    "kind": "amenity=school",
+    "metres": 479,
+    "east": 429,
+    "north": 213
+  },
+  {
+    "name": "Bikaner",
+    "kind": "amenity=fast_food",
+    "metres": 480,
+    "east": 405,
+    "north": -258
+  },
+  {
+    "name": "Patel Nagar ki Special",
+    "kind": "amenity=fast_food",
+    "metres": 488,
+    "east": 310,
+    "north": -377
+  },
+  {
+    "name": "Civil Lines ki Mashhoor",
+    "kind": "amenity=fast_food",
+    "metres": 488,
+    "east": 307,
+    "north": -379
+  },
+  {
+    "name": "KISSAN bus service",
+    "kind": "amenity=car_rental",
+    "metres": 489,
+    "east": 293,
+    "north": -391
+  },
+  {
+    "name": "Sheesh Mahal tea corner",
+    "kind": "amenity=cafe",
+    "metres": 492,
+    "east": 296,
+    "north": -393
+  },
+  {
+    "name": "Wong Kitchen",
+    "kind": "amenity=fast_food",
+    "metres": 498,
+    "east": -120,
+    "north": 483
+  },
+  {
+    "name": "Narula Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 500,
+    "east": 284,
+    "north": -411
+  },
+  {
+    "name": "Vishnh Ande Wala",
+    "kind": "amenity=fast_food",
+    "metres": 503,
+    "east": 415,
+    "north": 284
+  },
+  {
+    "name": "Royal Occasion",
+    "kind": "amenity=events_venue",
+    "metres": 506,
+    "east": 413,
+    "north": -293
+  },
+  {
+    "name": "Unique Fitness Forever",
+    "kind": "leisure=fitness_centre",
+    "metres": 528,
+    "east": 233,
+    "north": -474
+  },
+  {
+    "name": "Cafe Madox",
+    "kind": "amenity=cafe",
+    "metres": 529,
+    "east": 306,
+    "north": -432
+  },
+  {
+    "name": "Baskin-Robbins",
+    "kind": "amenity=ice_cream",
+    "metres": 529,
+    "east": 306,
+    "north": -432
+  },
+  {
+    "name": "Kubana Cafe",
+    "kind": "amenity=cafe",
+    "metres": 532,
+    "east": 310,
+    "north": -432
+  },
+  {
+    "name": "Standard Ice Cream",
+    "kind": "amenity=ice_cream",
+    "metres": 538,
+    "east": 222,
+    "north": -490
+  },
+  {
+    "name": "Little Kingdom",
+    "kind": "amenity=school",
+    "metres": 581,
+    "east": 252,
+    "north": -524
+  },
+  {
+    "name": "Delhi Metro Red Line",
+    "kind": "bridge=yes",
+    "metres": 585,
+    "east": -409,
+    "north": 418
+  },
+  {
+    "name": "DAV Public School",
+    "kind": "amenity=school",
+    "metres": 585,
+    "east": -154,
+    "north": -564
+  },
+  {
+    "name": "Bikanervala",
+    "kind": "amenity=fast_food",
+    "metres": 590,
+    "east": -389,
+    "north": 444
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 591,
+    "east": -379,
+    "north": 454
+  },
+  {
+    "name": "Hitaishi Hospital",
+    "kind": "amenity=hospital",
+    "metres": 598,
+    "east": 221,
+    "north": -556
+  },
+  {
+    "name": "Roslyn Coffee",
+    "kind": "amenity=cafe",
+    "metres": 602,
+    "east": -399,
+    "north": 451
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 616,
+    "east": -409,
+    "north": 460
+  },
+  {
+    "name": "Keventers",
+    "kind": "amenity=restaurant",
+    "metres": 616,
+    "east": -373,
+    "north": 490
+  },
+  {
+    "name": "Jhakas Pav Bhaji",
+    "kind": "amenity=fast_food",
+    "metres": 620,
+    "east": 184,
+    "north": -592
+  },
+  {
+    "name": "Barbecue Nation",
+    "kind": "amenity=restaurant",
+    "metres": 623,
+    "east": -380,
+    "north": 494
+  },
+  {
+    "name": "Taco Bell",
+    "kind": "amenity=fast_food",
+    "metres": 630,
+    "east": -384,
+    "north": 499
+  },
+  {
+    "name": "Cinepolis",
+    "kind": "amenity=cinema",
+    "metres": 641,
+    "east": -413,
+    "north": 490
+  },
+  {
+    "name": "Rohini East",
+    "kind": "railway=station",
+    "metres": 655,
+    "east": 556,
+    "north": -347
+  },
+  {
+    "name": "Rohini East Metro Station Gate Number 3",
+    "kind": "railway=subway_entrance",
+    "metres": 660,
+    "east": 575,
+    "north": -323
+  },
+  {
+    "name": "Rohini East Community Park",
+    "kind": "leisure=park",
+    "metres": 665,
+    "east": 500,
+    "north": -439
+  },
+  {
+    "name": "Rohini West",
+    "kind": "railway=station",
+    "metres": 675,
+    "east": -480,
+    "north": 474
+  },
+  {
+    "name": "Rohini East Metro Station Lift Number 4",
+    "kind": "railway=subway_entrance",
+    "metres": 675,
+    "east": 557,
+    "north": -382
+  },
+  {
+    "name": "Rohini East Metro Station Gate Number 2",
+    "kind": "railway=subway_entrance",
+    "metres": 679,
+    "east": 559,
+    "north": -385
+  },
+  {
+    "name": "Kadai Dhudh",
+    "kind": "amenity=restaurant",
+    "metres": 687,
+    "east": -686,
+    "north": -33
+  },
+  {
+    "name": "Rohini East Metro Station Gate Number 1",
+    "kind": "railway=subway_entrance",
+    "metres": 687,
+    "east": 565,
+    "north": -390
+  },
+  {
+    "name": "Rohini East Metro Station Lift Number 3",
+    "kind": "railway=subway_entrance",
+    "metres": 689,
+    "east": 600,
+    "north": -338
+  },
+  {
+    "name": "Rohini",
+    "kind": "place=suburb",
+    "metres": 690,
+    "east": -315,
+    "north": 614
+  },
+  {
+    "name": "Bansi Vala",
+    "kind": "amenity=restaurant",
+    "metres": 702,
+    "east": -701,
+    "north": -29
+  },
+  {
+    "name": "Sukhlal Market",
+    "kind": "amenity=marketplace",
+    "metres": 718,
+    "east": -174,
+    "north": -697
+  },
+  {
+    "name": "District Park",
+    "kind": "leisure=park",
+    "metres": 740,
+    "east": 726,
+    "north": -144
+  },
+  {
+    "name": "Doctor Baba Saheb Ambedkar Hospital",
+    "kind": "amenity=hospital",
+    "metres": 740,
+    "east": -642,
+    "north": 369
+  },
+  {
+    "name": "AU SMALL FINANCE BANK LIMITED",
+    "kind": "amenity=bank",
+    "metres": 742,
+    "east": -728,
+    "north": -143
+  },
+  {
+    "name": "Sports Park",
+    "kind": "leisure=park",
+    "metres": 768,
+    "east": 464,
+    "north": -612
+  },
+  {
+    "name": "Razapur",
+    "kind": "place=neighbourhood",
+    "metres": 773,
+    "east": 511,
+    "north": 580
+  },
+  {
+    "name": "Canteen",
+    "kind": "amenity=restaurant",
+    "metres": 778,
+    "east": 771,
+    "north": 106
+  },
+  {
+    "name": "Keshav Shakari Bank Limited",
+    "kind": "amenity=bank",
+    "metres": 783,
+    "east": 643,
+    "north": -447
+  },
+  {
+    "name": "Dr. Baba Sahab Ambedkar Hospital Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 813,
+    "east": -670,
+    "north": 461
+  },
+  {
+    "name": "Manohar Bikkaneri",
+    "kind": "amenity=restaurant",
+    "metres": 816,
+    "east": 666,
+    "north": -472
+  },
+  {
+    "name": "Kendriya Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 825,
+    "east": 331,
+    "north": -756
+  },
+  {
+    "name": "Haldiram's",
+    "kind": "amenity=fast_food",
+    "metres": 830,
+    "east": -577,
+    "north": 597
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 843,
+    "east": -587,
+    "north": 605
+  },
+  {
+    "name": "Swad Wala Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 844,
+    "east": 455,
+    "north": -711
+  },
+  {
+    "name": "Pizza Hut",
+    "kind": "amenity=restaurant",
+    "metres": 851,
+    "east": -593,
+    "north": 611
+  },
+  {
+    "name": "Burger Singh",
+    "kind": "amenity=fast_food",
+    "metres": 855,
+    "east": -597,
+    "north": 612
+  },
+  {
+    "name": "My Shop",
+    "kind": "amenity=fast_food",
+    "metres": 875,
+    "east": -847,
+    "north": -221
+  },
+  {
+    "name": "Cafe Coffee Day",
+    "kind": "amenity=cafe",
+    "metres": 899,
+    "east": -585,
+    "north": 683
+  },
+  {
+    "name": "Burger King",
+    "kind": "amenity=fast_food",
+    "metres": 901,
+    "east": -634,
+    "north": 640
+  },
+  {
+    "name": "Fire Safety Management Academy",
+    "kind": "amenity=fire_station",
+    "metres": 908,
+    "east": 803,
+    "north": -423
+  },
+  {
+    "name": "Duck Lake",
+    "kind": "natural=water",
+    "metres": 921,
+    "east": -140,
+    "north": 910
+  },
+  {
+    "name": "Rohini Sports Complex",
+    "kind": "leisure=sports_centre",
+    "metres": 923,
+    "east": 919,
+    "north": 91
+  },
+  {
+    "name": "Swarn Jayanti Park",
+    "kind": "leisure=park",
+    "metres": 1382,
+    "east": -141,
+    "north": 1375
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "osm": "node/13673885101",
+  "name": "My Baby Yard",
+  "country": "IN",
+  "kind": "shop=clothes",
+  "phone": "8076769694",
+  "street": "D-12/222 Bhagwan mahavir marg",
+  "city": "Delhi",
+  "state": "Delhi",
+  "postcode": "110085",
+  "lat": 28.7106975,
+  "lon": 77.1203008,
+  "social": "mybabyyard",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "11:00",
+        "21:00"
+      ]
+    ],
+    [],
+    [
+      [
+        "11:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "21:00"
+      ]
+    ]
+  ]
+}

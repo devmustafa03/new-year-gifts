@@ -1,0 +1,65 @@
+{
+  "bootees-a": {
+    "title": "Bootees MET 69.108.448a-b CP4",
+    "creator": "",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Bootees_MET_69.108.448a-b_CP4.jpg",
+    "width": 1600,
+    "height": 1576
+  },
+  "bootees-b": {
+    "title": "Bootees MET 41.734a-b CP1",
+    "creator": "",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Bootees_MET_41.734a-b_CP1.jpg",
+    "width": 1600,
+    "height": 982
+  },
+  "bootees-c": {
+    "title": "Bootees MET 65.80.7a-b CP1",
+    "creator": "",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Bootees_MET_65.80.7a-b_CP1.jpg",
+    "width": 1600,
+    "height": 1655
+  },
+  "bonnet": {
+    "title": "Bonnet, baby (AM 7145-2)",
+    "creator": "Unknown author",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bonnet,_baby_(AM_7145-2).jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "bodice": {
+    "title": "Brassière d'enfant en indienne-Musée de la Compagnie des Indes",
+    "creator": "Ji-Elle",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brassi%C3%A8re_d%27enfant_en_indienne-Mus%C3%A9e_de_la_Compagnie_des_Indes.jpg",
+    "width": 1600,
+    "height": 1212
+  },
+  "tape-measure": {
+    "title": "Metre couturiere",
+    "creator": "KoS",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Metre_couturiere.jpg",
+    "width": 1035,
+    "height": 810
+  },
+  "matinee-jacket": {
+    "title": "Matinee jacket, c.1950s",
+    "creator": "Mabalu",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Matinee_jacket,_c.1950s.jpg",
+    "width": 1361,
+    "height": 908
+  }
+}

@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Genius Cyber Cafe",
+    "kind": "amenity=internet_cafe",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Shiv Shakti Sai Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 17,
+    "east": 15,
+    "north": -9
+  },
+  {
+    "name": "Geniyes Cyber Caffe",
+    "kind": "amenity=internet_cafe",
+    "metres": 17,
+    "east": 15,
+    "north": -9
+  },
+  {
+    "name": "Sunrise Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 19,
+    "east": -14,
+    "north": 13
+  },
+  {
+    "name": "Mathews Music Academy",
+    "kind": "amenity=music_school",
+    "metres": 29,
+    "east": -24,
+    "north": -16
+  },
+  {
+    "name": "Saint Model Public School",
+    "kind": "amenity=school",
+    "metres": 55,
+    "east": -28,
+    "north": 47
+  },
+  {
+    "name": "Navjeevan Model School",
+    "kind": "amenity=school",
+    "metres": 98,
+    "east": 48,
+    "north": -85
+  },
+  {
+    "name": "H-4 Block",
+    "kind": "place=neighbourhood",
+    "metres": 100,
+    "east": 82,
+    "north": 57
+  },
+  {
+    "name": "Radha Soami Satsang",
+    "kind": "amenity=place_of_worship",
+    "metres": 101,
+    "east": -93,
+    "north": -40
+  },
+  {
+    "name": "Pal Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 127,
+    "east": 83,
+    "north": -96
+  },
+  {
+    "name": "Hello China",
+    "kind": "amenity=fast_food",
+    "metres": 150,
+    "east": -114,
+    "north": -97
+  },
+  {
+    "name": "H-3 Block",
+    "kind": "place=neighbourhood",
+    "metres": 155,
+    "east": 149,
+    "north": -42
+  },
+  {
+    "name": "Sushmita Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 182,
+    "east": -143,
+    "north": -113
+  },
+  {
+    "name": "Native Public School",
+    "kind": "amenity=school",
+    "metres": 185,
+    "east": 168,
+    "north": 78
+  },
+  {
+    "name": "Delhi Government Dispensary (North District)",
+    "kind": "amenity=pharmacy",
+    "metres": 192,
+    "east": 126,
+    "north": -145
+  },
+  {
+    "name": "Shri Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 212,
+    "east": 118,
+    "north": -176
+  },
+  {
+    "name": "Mahendra Park",
+    "kind": "place=quarter",
+    "metres": 215,
+    "east": -98,
+    "north": -191
+  },
+  {
+    "name": "Champion Unisex Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 223,
+    "east": 49,
+    "north": -218
+  },
+  {
+    "name": "Shri bikaner sweet center fast food",
+    "kind": "amenity=restaurant",
+    "metres": 223,
+    "east": -178,
+    "north": -135
+  },
+  {
+    "name": "Gurudwara Shri Guru Singh Sabha",
+    "kind": "amenity=place_of_worship",
+    "metres": 238,
+    "east": -21,
+    "north": -237
+  },
+  {
+    "name": "Shri Balaji Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 245,
+    "east": 79,
+    "north": -232
+  },
+  {
+    "name": "H-4 Jhuggi",
+    "kind": "place=neighbourhood",
+    "metres": 259,
+    "east": 215,
+    "north": -144
+  },
+  {
+    "name": "The New Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 261,
+    "east": -83,
+    "north": -247
+  },
+  {
+    "name": "Ashirwad Ayurvedic Store",
+    "kind": "amenity=pharmacy",
+    "metres": 262,
+    "east": -260,
+    "north": -34
+  },
+  {
+    "name": "Prachin Shiv Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 270,
+    "east": 101,
+    "north": -250
+  },
+  {
+    "name": "Aggarwal Sweet India",
+    "kind": "amenity=fast_food",
+    "metres": 273,
+    "east": 270,
+    "north": -42
+  },
+  {
+    "name": "Chatrapati Shiva ji",
+    "kind": "historic=memorial",
+    "metres": 297,
+    "east": -165,
+    "north": -247
+  },
+  {
+    "name": "Deepika",
+    "kind": "amenity=drinking_water",
+    "metres": 303,
+    "east": 303,
+    "north": -13
+  },
+  {
+    "name": "H-2 Block",
+    "kind": "place=neighbourhood",
+    "metres": 310,
+    "east": 304,
+    "north": 63
+  },
+  {
+    "name": "Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 313,
+    "east": 12,
+    "north": -313
+  },
+  {
+    "name": "DDA Flats D Block",
+    "kind": "place=neighbourhood",
+    "metres": 318,
+    "east": -279,
+    "north": 153
+  },
+  {
+    "name": "Hasija's",
+    "kind": "amenity=restaurant",
+    "metres": 324,
+    "east": -287,
+    "north": -150
+  },
+  {
+    "name": "Sanjay Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 331,
+    "east": 25,
+    "north": -330
+  },
+  {
+    "name": "Punjabi Camp",
+    "kind": "place=neighbourhood",
+    "metres": 337,
+    "east": -307,
+    "north": 138
+  },
+  {
+    "name": "Delhi Metro Yellow Line",
+    "kind": "bridge=yes",
+    "metres": 339,
+    "east": -204,
+    "north": -271
+  },
+  {
+    "name": "skv school ground",
+    "kind": "amenity=school",
+    "metres": 340,
+    "east": -72,
+    "north": 332
+  },
+  {
+    "name": "DDA Flats E Block",
+    "kind": "place=neighbourhood",
+    "metres": 350,
+    "east": -328,
+    "north": 122
+  },
+  {
+    "name": "Saint Vincent De Paul Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 359,
+    "east": 331,
+    "north": 140
+  },
+  {
+    "name": "Sanjay Park",
+    "kind": "leisure=park",
+    "metres": 362,
+    "east": -336,
+    "north": 134
+  },
+  {
+    "name": "Vardayani Charitable Multi-Speciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 363,
+    "east": 304,
+    "north": -199
+  },
+  {
+    "name": "Integrated Police Booth",
+    "kind": "amenity=police",
+    "metres": 376,
+    "east": -346,
+    "north": -147
+  },
+  {
+    "name": "Durga Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 377,
+    "east": -305,
+    "north": 221
+  },
+  {
+    "name": "DDA Flats F Block",
+    "kind": "place=neighbourhood",
+    "metres": 388,
+    "east": -376,
+    "north": 97
+  },
+  {
+    "name": "Madina Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 392,
+    "east": 208,
+    "north": -332
+  },
+  {
+    "name": "Kali Bari Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 394,
+    "east": 270,
+    "north": 287
+  },
+  {
+    "name": "A Block",
+    "kind": "place=quarter",
+    "metres": 396,
+    "east": -237,
+    "north": 317
+  },
+  {
+    "name": "OYO Singh Hotel",
+    "kind": "tourism=hotel",
+    "metres": 400,
+    "east": 11,
+    "north": -400
+  },
+  {
+    "name": "Sharda Public School",
+    "kind": "amenity=school",
+    "metres": 404,
+    "east": -35,
+    "north": -402
+  },
+  {
+    "name": "Kashmiri Chicken Corner",
+    "kind": "amenity=fast_food",
+    "metres": 405,
+    "east": 281,
+    "north": 291
+  },
+  {
+    "name": "Mahadev Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 407,
+    "east": 404,
+    "north": 53
+  },
+  {
+    "name": "Hotel BNB Palace",
+    "kind": "tourism=hotel",
+    "metres": 411,
+    "east": 71,
+    "north": -405
+  },
+  {
+    "name": "Lazeez Zayka",
+    "kind": "amenity=fast_food",
+    "metres": 417,
+    "east": -5,
+    "north": -417
+  },
+  {
+    "name": "MS Residency",
+    "kind": "tourism=hotel",
+    "metres": 420,
+    "east": -60,
+    "north": -416
+  },
+  {
+    "name": "A1 Jhuggi",
+    "kind": "place=quarter",
+    "metres": 447,
+    "east": -129,
+    "north": 428
+  },
+  {
+    "name": "DDA Flats",
+    "kind": "place=quarter",
+    "metres": 459,
+    "east": -395,
+    "north": 233
+  },
+  {
+    "name": "B Block",
+    "kind": "place=neighbourhood",
+    "metres": 462,
+    "east": 41,
+    "north": 460
+  },
+  {
+    "name": "Shirdi Shree Sai Baba Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 463,
+    "east": 444,
+    "north": -130
+  },
+  {
+    "name": "Shri Shani Dev Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 466,
+    "east": 448,
+    "north": -128
+  },
+  {
+    "name": "Kushal Road Mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 472,
+    "east": 334,
+    "north": 334
+  },
+  {
+    "name": "H-1 Block",
+    "kind": "place=quarter",
+    "metres": 478,
+    "east": 450,
+    "north": 161
+  },
+  {
+    "name": "Shri Ram Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 486,
+    "east": 438,
+    "north": 210
+  },
+  {
+    "name": "Lā Mauryā",
+    "kind": "amenity=events_venue",
+    "metres": 498,
+    "east": -496,
+    "north": 41
+  },
+  {
+    "name": "Women Facilitation Booth",
+    "kind": "amenity=police",
+    "metres": 510,
+    "east": 138,
+    "north": 491
+  },
+  {
+    "name": "C Block Jhuggi",
+    "kind": "place=neighbourhood",
+    "metres": 514,
+    "east": 286,
+    "north": 427
+  },
+  {
+    "name": "Kushal Cinema",
+    "kind": "amenity=cinema",
+    "metres": 516,
+    "east": 403,
+    "north": 323
+  },
+  {
+    "name": "Badli ki Sarai",
+    "kind": "historic=building",
+    "metres": 522,
+    "east": -124,
+    "north": -507
+  },
+  {
+    "name": "DDA Flats C Block",
+    "kind": "place=neighbourhood",
+    "metres": 528,
+    "east": -402,
+    "north": 342
+  },
+  {
+    "name": "Astha Medicare",
+    "kind": "amenity=pharmacy",
+    "metres": 534,
+    "east": -377,
+    "north": 378
+  },
+  {
+    "name": "Fish Market",
+    "kind": "amenity=marketplace",
+    "metres": 536,
+    "east": 303,
+    "north": 442
+  },
+  {
+    "name": "Munshi Shiv Charan Sadar Lions Hospital",
+    "kind": "amenity=hospital",
+    "metres": 540,
+    "east": -135,
+    "north": 523
+  },
+  {
+    "name": "DDA Flats B Block",
+    "kind": "place=neighbourhood",
+    "metres": 547,
+    "east": -451,
+    "north": 310
+  },
+  {
+    "name": "Badli Ki Sarai",
+    "kind": "historic=monument",
+    "metres": 548,
+    "east": -83,
+    "north": -542
+  },
+  {
+    "name": "NDPL",
+    "kind": "leisure=park",
+    "metres": 549,
+    "east": -403,
+    "north": 373
+  },
+  {
+    "name": "A Block DDA Market",
+    "kind": "place=quarter",
+    "metres": 560,
+    "east": -193,
+    "north": 526
+  },
+  {
+    "name": "Shiv Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 561,
+    "east": 139,
+    "north": -543
+  },
+  {
+    "name": "Dhobi Ghat",
+    "kind": "place=neighbourhood",
+    "metres": 562,
+    "east": 562,
+    "north": 18
+  },
+  {
+    "name": "Jahangirpuri Metro Gate No 2",
+    "kind": "railway=subway_entrance",
+    "metres": 569,
+    "east": -529,
+    "north": 210
+  },
+  {
+    "name": "Tyagi Hospital",
+    "kind": "amenity=hospital",
+    "metres": 569,
+    "east": -32,
+    "north": -568
+  },
+  {
+    "name": "Shah And Gandhi Travels",
+    "kind": "amenity=car_rental",
+    "metres": 572,
+    "east": 482,
+    "north": 308
+  },
+  {
+    "name": "DDA Flats A Block",
+    "kind": "place=neighbourhood",
+    "metres": 579,
+    "east": -509,
+    "north": 276
+  },
+  {
+    "name": "Shiv Shakti Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 581,
+    "east": 565,
+    "north": 134
+  },
+  {
+    "name": "General Plastic Industries LLP",
+    "kind": "man_made=works",
+    "metres": 586,
+    "east": -581,
+    "north": 77
+  },
+  {
+    "name": "C Block",
+    "kind": "place=neighbourhood",
+    "metres": 586,
+    "east": 194,
+    "north": 553
+  },
+  {
+    "name": "Jahangirpuri Metro Gate No 3",
+    "kind": "railway=subway_entrance",
+    "metres": 595,
+    "east": -565,
+    "north": 187
+  },
+  {
+    "name": "Gurudwara Shri Kalgidhar Singh Sabha",
+    "kind": "amenity=place_of_worship",
+    "metres": 597,
+    "east": -393,
+    "north": 450
+  },
+  {
+    "name": "Baba Mast Malang Didar Ali",
+    "kind": "historic=wayside_shrine",
+    "metres": 598,
+    "east": -567,
+    "north": -190
+  },
+  {
+    "name": "Jyoti Model Senior Secondary School",
+    "kind": "amenity=school",
+    "metres": 608,
+    "east": 444,
+    "north": -415
+  },
+  {
+    "name": "Jahangirpuri",
+    "kind": "railway=station",
+    "metres": 616,
+    "east": -571,
+    "north": 231
+  },
+  {
+    "name": "Food Land",
+    "kind": "amenity=fast_food",
+    "metres": 616,
+    "east": 308,
+    "north": 534
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 630,
+    "east": -180,
+    "north": 604
+  }
+]

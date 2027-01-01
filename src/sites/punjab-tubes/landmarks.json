@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Masjid Mubarak Begum",
+    "kind": "amenity=place_of_worship",
+    "metres": 15,
+    "east": -14,
+    "north": 4
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "kind": "amenity=bank",
+    "metres": 22,
+    "east": 22,
+    "north": 1
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 22,
+    "east": -1,
+    "north": 22
+  },
+  {
+    "name": "Chawri Bazaar Metro Gate Number 2",
+    "kind": "railway=subway_entrance",
+    "metres": 33,
+    "east": 23,
+    "north": -24
+  },
+  {
+    "name": "Police Station Hauz Qazi",
+    "kind": "amenity=police",
+    "metres": 42,
+    "east": -40,
+    "north": 12
+  },
+  {
+    "name": "Delhi Police",
+    "kind": "amenity=police",
+    "metres": 45,
+    "east": 37,
+    "north": -26
+  },
+  {
+    "name": "Chawri Bazaar",
+    "kind": "railway=stop",
+    "metres": 56,
+    "east": 29,
+    "north": -48
+  },
+  {
+    "name": "Police Station Rajiv Chowk Metro",
+    "kind": "amenity=police",
+    "metres": 64,
+    "east": 62,
+    "north": 14
+  },
+  {
+    "name": "Chawri Bazaar Gate Number 3",
+    "kind": "railway=subway_entrance",
+    "metres": 70,
+    "east": 55,
+    "north": -43
+  },
+  {
+    "name": "Ashok Chaat Bhandar",
+    "kind": "amenity=fast_food",
+    "metres": 76,
+    "east": 63,
+    "north": -43
+  },
+  {
+    "name": "Manohar Market",
+    "kind": "amenity=marketplace",
+    "metres": 76,
+    "east": 5,
+    "north": 76
+  },
+  {
+    "name": "Oonchi Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 98,
+    "east": -22,
+    "north": -95
+  },
+  {
+    "name": "Shri Chaumukha Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 103,
+    "east": 95,
+    "north": 39
+  },
+  {
+    "name": "Masjid Badal Beig",
+    "kind": "amenity=place_of_worship",
+    "metres": 106,
+    "east": -81,
+    "north": 69
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 145,
+    "east": -102,
+    "north": 103
+  },
+  {
+    "name": "Chawri Bazaar Gate No 1",
+    "kind": "railway=subway_entrance",
+    "metres": 162,
+    "east": -34,
+    "north": -158
+  },
+  {
+    "name": "kuremal mohanlal kulfiwale",
+    "kind": "amenity=ice_cream",
+    "metres": 239,
+    "east": 70,
+    "north": -229
+  },
+  {
+    "name": "Masjid Ahle Hadees",
+    "kind": "amenity=place_of_worship",
+    "metres": 258,
+    "east": -94,
+    "north": -240
+  },
+  {
+    "name": "Sita Ram Bazaar",
+    "kind": "place=neighbourhood",
+    "metres": 268,
+    "east": 124,
+    "north": -238
+  },
+  {
+    "name": "Jain coffee house",
+    "kind": "amenity=cafe",
+    "metres": 346,
+    "east": 331,
+    "north": 100
+  },
+  {
+    "name": "Chawri Bazaar (neighbourhood)",
+    "kind": "place=neighbourhood",
+    "metres": 352,
+    "east": 351,
+    "north": 25
+  },
+  {
+    "name": "Kermal Mahal Kulfi",
+    "kind": "amenity=ice_cream",
+    "metres": 365,
+    "east": 261,
+    "north": -255
+  },
+  {
+    "name": "Ballimaran",
+    "kind": "place=neighbourhood",
+    "metres": 391,
+    "east": -73,
+    "north": 384
+  },
+  {
+    "name": "Satguru’s tea stall",
+    "kind": "amenity=cafe",
+    "metres": 411,
+    "east": 402,
+    "north": 85
+  },
+  {
+    "name": "Shyam Sweets",
+    "kind": "amenity=fast_food",
+    "metres": 417,
+    "east": 409,
+    "north": 79
+  },
+  {
+    "name": "Blue and yellow mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 420,
+    "east": -183,
+    "north": -378
+  },
+  {
+    "name": "Kathika Cultural Centre And Museum",
+    "kind": "amenity=community_centre",
+    "metres": 421,
+    "east": 109,
+    "north": -407
+  },
+  {
+    "name": "Red lights district of Deli",
+    "kind": "tourism=attraction",
+    "metres": 424,
+    "east": -405,
+    "north": -125
+  },
+  {
+    "name": "Ajmeri Gate",
+    "kind": "historic=city_gate",
+    "metres": 440,
+    "east": -214,
+    "north": -384
+  },
+  {
+    "name": "Mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 504,
+    "east": -496,
+    "north": 89
+  },
+  {
+    "name": "Mughal era mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 506,
+    "east": -318,
+    "north": -394
+  },
+  {
+    "name": "Free Maternity & Child Welfare Centeri",
+    "kind": "amenity=hospital",
+    "metres": 530,
+    "east": 455,
+    "north": -272
+  },
+  {
+    "name": "Raziya Sultana's tomn",
+    "kind": "historic=tomb",
+    "metres": 537,
+    "east": 411,
+    "north": -345
+  },
+  {
+    "name": "GB Road",
+    "kind": "amenity=nightclub",
+    "metres": 546,
+    "east": -540,
+    "north": 83
+  },
+  {
+    "name": "Anglo Arabic Public School",
+    "kind": "tourism=attraction",
+    "metres": 559,
+    "east": -389,
+    "north": -402
+  },
+  {
+    "name": "Lal Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 589,
+    "east": 588,
+    "north": -33
+  },
+  {
+    "name": "Kamala Market",
+    "kind": "amenity=marketplace",
+    "metres": 606,
+    "east": -119,
+    "north": -594
+  },
+  {
+    "name": "Chatta Sheikh Manglo Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 611,
+    "east": 604,
+    "north": -90
+  },
+  {
+    "name": "New Delhi Metro Station Gate 3",
+    "kind": "railway=subway_entrance",
+    "metres": 623,
+    "east": -272,
+    "north": -560
+  },
+  {
+    "name": "The Walled City",
+    "kind": "amenity=cafe",
+    "metres": 643,
+    "east": 640,
+    "north": -62
+  },
+  {
+    "name": "Ya Allah Chala De Hotel",
+    "kind": "amenity=fast_food",
+    "metres": 649,
+    "east": 649,
+    "north": -6
+  },
+  {
+    "name": "Vakilpura",
+    "kind": "place=neighbourhood",
+    "metres": 651,
+    "east": 592,
+    "north": 271
+  },
+  {
+    "name": "IRCTC-Ginger Rail Yatri Niwas",
+    "kind": "tourism=hotel",
+    "metres": 673,
+    "east": -342,
+    "north": -580
+  },
+  {
+    "name": "Shri Harihar Udaseen Ashram",
+    "kind": "amenity=place_of_worship",
+    "metres": 675,
+    "east": 19,
+    "north": -675
+  },
+  {
+    "name": "Kamla Nehru Park",
+    "kind": "leisure=park",
+    "metres": 676,
+    "east": -42,
+    "north": -675
+  },
+  {
+    "name": "Rail Yatri Niwas",
+    "kind": "tourism=hotel",
+    "metres": 677,
+    "east": -346,
+    "north": -582
+  },
+  {
+    "name": "Hauz Wali Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 677,
+    "east": 440,
+    "north": -514
+  },
+  {
+    "name": "Gumbad Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 679,
+    "east": 643,
+    "north": 219
+  },
+  {
+    "name": "Amrood wali Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 687,
+    "east": 506,
+    "north": -464
+  },
+  {
+    "name": "Masjid Beri Wali",
+    "kind": "amenity=place_of_worship",
+    "metres": 687,
+    "east": 376,
+    "north": -575
+  },
+  {
+    "name": "Rajesh Pakaude Wala",
+    "kind": "amenity=fast_food",
+    "metres": 692,
+    "east": 277,
+    "north": 634
+  },
+  {
+    "name": "Sharma Milk Point",
+    "kind": "amenity=cafe",
+    "metres": 706,
+    "east": 291,
+    "north": 643
+  },
+  {
+    "name": "Raziya Begum's Tomb",
+    "kind": "historic=archaeological_site",
+    "metres": 709,
+    "east": 524,
+    "north": -477
+  },
+  {
+    "name": "New Delhi",
+    "kind": "railway=construction",
+    "metres": 711,
+    "east": -57,
+    "north": -709
+  },
+  {
+    "name": "Rewari Mishthan Bhandar",
+    "kind": "amenity=fast_food",
+    "metres": 713,
+    "east": 307,
+    "north": 643
+  },
+  {
+    "name": "Haveli Dharampura",
+    "kind": "tourism=hotel",
+    "metres": 714,
+    "east": 596,
+    "north": 393
+  },
+  {
+    "name": "Jama Masjid",
+    "kind": "tourism=attraction",
+    "metres": 719,
+    "east": 711,
+    "north": 109
+  },
+  {
+    "name": "Dharampura",
+    "kind": "place=neighbourhood",
+    "metres": 721,
+    "east": 549,
+    "north": 467
+  },
+  {
+    "name": "Jalan Market",
+    "kind": "amenity=marketplace",
+    "metres": 721,
+    "east": 296,
+    "north": 657
+  },
+  {
+    "name": "Aljawahir",
+    "kind": "amenity=restaurant",
+    "metres": 723,
+    "east": 723,
+    "north": -19
+  },
+  {
+    "name": "New Delhi Metro Station Gate 4",
+    "kind": "railway=subway_entrance",
+    "metres": 726,
+    "east": -251,
+    "north": -681
+  },
+  {
+    "name": "Mrs. Girdhar Lal Maternity Hospital",
+    "kind": "amenity=hospital",
+    "metres": 730,
+    "east": -165,
+    "north": -711
+  },
+  {
+    "name": "Karim's",
+    "kind": "amenity=restaurant",
+    "metres": 738,
+    "east": 737,
+    "north": -31
+  },
+  {
+    "name": "Anjuman Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 745,
+    "east": 614,
+    "north": -422
+  },
+  {
+    "name": "South Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 746,
+    "east": 39,
+    "north": 745
+  },
+  {
+    "name": "Alslam Chicken",
+    "kind": "amenity=restaurant",
+    "metres": 749,
+    "east": 730,
+    "north": -167
+  },
+  {
+    "name": "Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 749,
+    "east": -43,
+    "north": 748
+  },
+  {
+    "name": "Vedprakash Lemonwale",
+    "kind": "amenity=juice_bar",
+    "metres": 749,
+    "east": 88,
+    "north": 744
+  },
+  {
+    "name": "Narang medical store",
+    "kind": "amenity=pharmacy",
+    "metres": 750,
+    "east": -50,
+    "north": 748
+  },
+  {
+    "name": "Nagori Tea & Faluda",
+    "kind": "amenity=fast_food",
+    "metres": 753,
+    "east": -87,
+    "north": 748
+  },
+  {
+    "name": "Jain Sweitamna Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 757,
+    "east": 461,
+    "north": 601
+  },
+  {
+    "name": "Hotel Adarsh Vegetarian",
+    "kind": "amenity=restaurant",
+    "metres": 760,
+    "east": -192,
+    "north": 735
+  },
+  {
+    "name": "Jung Bahadur Kachori Wala",
+    "kind": "amenity=fast_food",
+    "metres": 762,
+    "east": 371,
+    "north": 666
+  },
+  {
+    "name": "Union bank of India",
+    "kind": "amenity=bank",
+    "metres": 767,
+    "east": -135,
+    "north": 755
+  },
+  {
+    "name": "New Delhi Metro Station",
+    "kind": "railway=subway_entrance",
+    "metres": 770,
+    "east": -288,
+    "north": -714
+  },
+  {
+    "name": "HDFC bank",
+    "kind": "amenity=bank",
+    "metres": 771,
+    "east": -180,
+    "north": 750
+  },
+  {
+    "name": "Shrine of Turkman Bayabani Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 781,
+    "east": 574,
+    "north": -529
+  },
+  {
+    "name": "Katara Asharfi Pyau",
+    "kind": "amenity=drinking_water",
+    "metres": 784,
+    "east": 193,
+    "north": 760
+  },
+  {
+    "name": "Ramrakha Bahl",
+    "kind": "tourism=artwork",
+    "metres": 786,
+    "east": 80,
+    "north": -782
+  },
+  {
+    "name": "Chillax And Relax",
+    "kind": "amenity=cafe",
+    "metres": 787,
+    "east": -54,
+    "north": 785
+  },
+  {
+    "name": "Jama Masjid Police Station",
+    "kind": "amenity=police",
+    "metres": 796,
+    "east": 734,
+    "north": 307
+  },
+  {
+    "name": "Samy Shradhanand Statue",
+    "kind": "tourism=artwork",
+    "metres": 796,
+    "east": 124,
+    "north": 786
+  },
+  {
+    "name": "Masjid Shahi Bagh Wali",
+    "kind": "amenity=place_of_worship",
+    "metres": 796,
+    "east": 62,
+    "north": 794
+  },
+  {
+    "name": "Shiv Pharmaceuticals",
+    "kind": "amenity=pharmacy",
+    "metres": 797,
+    "east": -88,
+    "north": 792
+  },
+  {
+    "name": "Fish Point",
+    "kind": "amenity=restaurant",
+    "metres": 798,
+    "east": 798,
+    "north": 1
+  },
+  {
+    "name": "RBL Bank",
+    "kind": "amenity=bank",
+    "metres": 799,
+    "east": -116,
+    "north": 791
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 802,
+    "east": -102,
+    "north": 795
+  },
+  {
+    "name": "New Delhi Metro Station Gate No 2",
+    "kind": "railway=subway_entrance",
+    "metres": 803,
+    "east": -435,
+    "north": -675
+  },
+  {
+    "name": "The Brijwasi",
+    "kind": "amenity=restaurant",
+    "metres": 810,
+    "east": -193,
+    "north": 787
+  },
+  {
+    "name": "Pandit Gaya Prasad Madan Mohan",
+    "kind": "amenity=fast_food",
+    "metres": 811,
+    "east": 412,
+    "north": 699
+  }
+]

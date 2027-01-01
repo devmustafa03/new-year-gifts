@@ -1,0 +1,38 @@
+{
+  "gita": {
+    "title": "Krishna Arjuna Gita",
+    "creator": "Unknown author",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Krishna_Arjuna_Gita.jpg",
+    "width": 1600,
+    "height": 1999
+  },
+  "horses": {
+    "title": "Horse drawn chariot Darasuram",
+    "creator": "Ravichandar My coffee shop",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Horse_drawn_chariot_Darasuram.jpg",
+    "width": 1600,
+    "height": 1198
+  },
+  "driver": {
+    "title": "Krishna Arjuna Gita",
+    "creator": "Unknown author",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Krishna_Arjuna_Gita.jpg",
+    "width": 960,
+    "height": 1247
+  },
+  "wheel": {
+    "title": "Chariot spoked wheel Darasuram",
+    "creator": "Ravichandar My coffee shop",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chariot_spoked_wheel_Darasuram.jpg",
+    "width": 1600,
+    "height": 1198
+  }
+}

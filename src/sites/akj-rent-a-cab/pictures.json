@@ -1,0 +1,47 @@
+{
+  "india-gate": {
+    "title": "India's Gate - New Delhi",
+    "creator": "Armanbarbuco",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:India%27s_Gate_-_New_Delhi.jpg",
+    "width": 1600,
+    "height": 1072
+  },
+  "hawa": {
+    "title": "Hall Of The Winds (2374765058)",
+    "creator": "wonker from London, United Kingdom",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hall_Of_The_Winds_(2374765058).jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "qutub": {
+    "title": "Qutub minar emage",
+    "creator": "BhuyanBhaskar",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Qutub_minar_emage.jpg",
+    "width": 1600,
+    "height": 900
+  },
+  "taj": {
+    "title": "Taj Mahal (15899915054)",
+    "creator": "Sylvain Kalache from San Francisco, USA",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(15899915054).jpg",
+    "width": 1600,
+    "height": 1063
+  },
+  "neemrana": {
+    "title": "Neemrana fort",
+    "creator": "Archit Ratan",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Neemrana_fort.jpg",
+    "width": 1600,
+    "height": 1084
+  }
+}
