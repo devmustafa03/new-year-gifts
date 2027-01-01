@@ -37,6 +37,26 @@ describe("candidateDomains", () => {
     expect(candidateDomains(shop)).toContain(domain);
   });
 
+  it.each([
+    ["the mail address", { email: "examplemeds@example.com" }, "examplemeds.com"],
+    ["the social page", { social: "https://www.instagram.com/example.meds/" }, "examplemeds.com"],
+    ["a bare handle", { social: "examplemeds" }, "examplemeds.com"],
+    ["the mail address and the state", { email: "examplemeds@example.com" }, "examplemedsal.com"],
+  ])("guesses an address like %s", (_, handles, domain) => {
+    const shop = { ...place, name: "Meds", city: "Oneonta", state: "AL", country: "US" } as const;
+    expect(candidateDomains({ ...shop, ...handles })).toContain(domain);
+  });
+
+  it("guesses the first word with the city", () => {
+    const shop = { name: "D'Angelo's Subs & Salads", phone: "", city: "Venice", state: "FL" };
+    expect(candidateDomains({ ...shop, country: "US" })).toContain("dangelosvenice.com");
+  });
+
+  it("finds no handle in the address of a numbered page", () => {
+    const social = "https://www.facebook.com/profile.php?id=100088236736771";
+    expect(candidateDomains({ ...place, name: "Ali", social })).toEqual([]);
+  });
+
   it("returns nothing for names that cannot be guessed as a domain", () => {
     expect(candidateDomains({ ...place, name: "दवा घर" })).toEqual([]);
     expect(candidateDomains({ ...place, name: "Ali" })).toEqual([]);

@@ -3,7 +3,8 @@ import { BlockList } from "node:net";
 import type { Country, Shop } from "./shop.ts";
 import { mapPool } from "./map-pool.ts";
 
-type NamedPlace = Pick<Shop, "name" | "phone" | "city" | "state" | "country">;
+type NamedPlace = Pick<Shop, "name" | "phone" | "city" | "state" | "country"> &
+  Partial<Pick<Shop, "email" | "social">>;
 
 export interface Page {
   html: string;
@@ -12,8 +13,8 @@ export interface Page {
 }
 
 const ENDINGS: Readonly<Record<Country, { common: readonly string[]; rare: readonly string[] }>> = {
-  IN: { common: [".com", ".in"], rare: [".co.in"] },
-  US: { common: [".com"], rare: [".net"] },
+  IN: { common: [".com", ".in"], rare: [".co.in", ".org", ".net", ".shop", ".store"] },
+  US: { common: [".com"], rare: [".net", ".org", ".co", ".us", ".shop", ".store", ".biz"] },
 };
 const COMPANY_SUFFIXES = new Set([
   "corp",
@@ -30,6 +31,9 @@ const COMPANY_SUFFIXES = new Set([
 const OPTIONAL_ENDINGS = new Set(["center", "centre", "co", "company", "shop", "store", "stores"]);
 const CONNECTORS = new Set(["and", "at", "by"]);
 const MIN_GUESSABLE_LENGTH = 5;
+/** Pages with a name of their own. Numbered and shared ones start with one of the words left out. */
+const SOCIAL_PAGE =
+  /(?:facebook|instagram)\.com\/(?!(?:p|profile\.php|people|share|groups|pages)\b)([\w.-]+)/i;
 const PHONE_DIGITS = 10;
 const PARKED =
   /\b(?:domain|website|site) (?:name )?(?:is|may be) for sale\b|buy this domain|domain (?:is )?parked|parked (?:free|domain)|hugedomains|sedoparking/i;
@@ -90,6 +94,14 @@ function nameStems(name: string): {
   };
 }
 
+/** The names a business goes by online. Many owners use the same one for their web address. */
+function handlesOf({ email = "", social = "" }: NamedPlace): string[] {
+  const page = social.includes("/") ? SOCIAL_PAGE.exec(social)?.[1] : social;
+  return [email.split("@")[0], page].map((handle = "") =>
+    handle.toLowerCase().replace(/[^a-z0-9]/g, ""),
+  );
+}
+
 /** The web addresses a business with this name would most likely have bought. */
 export function candidateDomains(place: NamedPlace): string[] {
   const { whole, hyphenated, main, short } = nameStems(place.name);
@@ -100,7 +112,16 @@ export function candidateDomains(place: NamedPlace): string[] {
   const mainStems = isGuessable(main)
     ? [main, short, `${short}co`, main + state.toLowerCase(), main + city]
     : [];
-  const stems = new Set([whole, hyphenated, ...mainStems].filter(isGuessable));
+  const firstWord = toWords(place.name)[0] ?? "";
+  const handles = handlesOf(place)
+    .filter(isGuessable)
+    .flatMap((handle) => [handle, handle + state.toLowerCase()]);
+  const stems = new Set(
+    [
+      ...[whole, hyphenated, ...mainStems, ...handles],
+      ...(city && isGuessable(firstWord) ? [firstWord + city] : []),
+    ].filter(isGuessable),
+  );
   const { common, rare } = ENDINGS[place.country];
   return [
     ...[...stems].flatMap((stem) => common.map((ending) => stem + ending)),

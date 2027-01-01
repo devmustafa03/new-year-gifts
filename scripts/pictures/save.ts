@@ -3,11 +3,12 @@
  * line needs.
  *
  *   node scripts/pictures/save.ts <folder name> <id>=<file name>[@left,top,width,height] ...
+ *   node scripts/pictures/save.ts <folder name> --remove <file name> ...
  *
  * The optional crop is in percent of the picture. Only crop pictures whose licence allows changes
  * without sharing alike: public domain, CC0 and CC BY.
  */
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import sharp from "sharp";
 import { mapPool } from "../shops/map-pool.ts";
@@ -57,8 +58,11 @@ async function cropped(image: Buffer, crop: Choice["crop"]): Promise<Buffer> {
     .toBuffer();
 }
 
-const [slug, ...choices] = process.argv.slice(2);
-if (!slug || choices.length === 0) {
+const [slug, ...rest] = process.argv.slice(2);
+const isRemoval = rest[0] === "--remove";
+const removed = isRemoval ? rest.slice(1) : [];
+const choices = isRemoval ? [] : rest;
+if (!slug || choices.length + removed.length === 0) {
   throw new Error("Usage: node scripts/pictures/save.ts <folder name> <id>=<file name> ...");
 }
 const folder = join("public", slug, "pictures");
@@ -66,10 +70,8 @@ const creditsFile = join("src/sites", slug, "pictures.json");
 await mkdir(folder, { recursive: true });
 
 const wanted = choices.map(readChoice);
-const found = await picturesById(
-  wanted.map(({ id }) => id),
-  1920,
-);
+const ids = wanted.map(({ id }) => id);
+const found = ids.length > 0 ? await picturesById(ids, 1920) : [];
 
 const credits = await mapPool(wanted, 3, async ({ id, file, crop }) => {
   const picture = found.find((candidate) => candidate.id === id);
@@ -94,7 +96,10 @@ const earlier = await readFile(creditsFile, "utf8").then(
   (text) => JSON.parse(text) as Record<string, SavedPicture>,
   () => ({}),
 );
-await writeFile(
-  creditsFile,
-  `${JSON.stringify({ ...earlier, ...Object.fromEntries(credits) }, null, 2)}\n`,
+await Promise.all(
+  removed.flatMap((file) => SIZES.map(([width]) => rm(join(folder, `${file}-${width}.avif`)))),
 );
+const kept = Object.entries({ ...earlier, ...Object.fromEntries(credits) }).filter(
+  ([file]) => !removed.includes(file),
+);
+await writeFile(creditsFile, `${JSON.stringify(Object.fromEntries(kept), null, 2)}\n`);
