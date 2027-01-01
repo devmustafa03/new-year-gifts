@@ -15,6 +15,9 @@ The page opens on an aerial photograph of the whole valley or city around the sh
 the camera falls to the shop's own roof, which is lit only while the shop is open. What follows is the
 shop's own story.
 
+Close aerial photographs are free to use in the United States, but not in India. There the camera falls
+through a satellite photograph to roofs drawn from open building outlines.
+
 ## Where things are
 
 | Folder                        | What it holds                                                                                    |
@@ -27,7 +30,7 @@ shop's own story.
 
 ## Commands
 
-Needs Node 22.18 or later and pnpm.
+Needs Node 22.18 or later and pnpm. Starting a site in India also needs [uv](https://docs.astral.sh/uv/).
 
 ```sh
 pnpm install

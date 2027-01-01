@@ -109,6 +109,16 @@ describe("problemsIn", () => {
     expect(problemsIn(story, { ...gathered, hasHours: false }).join()).toMatch(/no hours/);
   });
 
+  it("lets a shop that never closes say so, without a closing time", () => {
+    const never = { ...gathered, neverCloses: true };
+    expect(problemsIn({ ...story, light: { open: "Open right now." } }, never).join()).not.toMatch(
+      /light/,
+    );
+    expect(problemsIn({ ...story, light: { open: "Open until {until}." } }, never)).toContain(
+      "the shop never closes, so its light can't say {until}",
+    );
+  });
+
   it("knows what the shop's folder can't show", () => {
     expect(problemsIn(story, { ...gathered, oldMapYear: null }).join()).toMatch(/old map/);
     expect(problemsIn(story, { ...gathered, landmarks: [] }).join()).toMatch(/River/);

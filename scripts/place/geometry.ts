@@ -46,7 +46,8 @@ function edges(outline: Outline): [from: Point, to: Point][] {
   });
 }
 
-function surroundsShop(outline: Outline): boolean {
+/** Whether the place that an outline is measured from lies inside it. */
+export function encloses(outline: Outline): boolean {
   const crossings = edges(outline).filter(
     ([[x1, y1], [x2, y2]]) => y1 > 0 !== y2 > 0 && ((x2 - x1) * -y1) / (y2 - y1) + x1 > 0,
   );
@@ -64,7 +65,7 @@ function metresToWall(outline: Outline): number {
 
 /** The building a shop is in, from outlines measured from the shop, or null if none is close. */
 export function roofAt(buildings: readonly Outline[]): Outline | null {
-  const around = buildings.find(surroundsShop);
+  const around = buildings.find(encloses);
   if (around) return around;
   const [nearest] = buildings
     .map((outline) => ({ outline, distance: metresToWall(outline) }))

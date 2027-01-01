@@ -105,8 +105,8 @@ export interface Story {
   description: string;
   /** One sentence that says plainly what this is. */
   intro: string;
-  /** Left out when the shop's hours aren't known. */
-  light?: { open: string; closed: string };
+  /** Left out when the shop's hours aren't known. A shop that never closes has no `closed`. */
+  light?: { open: string; closed?: string };
   action: Link;
   /** What each aerial photo shows, widest first. */
   places: readonly [string, string, string, string];

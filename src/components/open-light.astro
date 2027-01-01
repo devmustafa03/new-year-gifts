@@ -8,7 +8,7 @@ import { hoursRows, type Week } from "@/lib/opening-hours";
 interface Props {
   week: Week;
   timeZone: string;
-  words: { open: string; closed: string };
+  words: { open: string; closed?: string | undefined };
   class?: string;
 }
 
@@ -27,7 +27,7 @@ const fallback = hoursRows(week, "en-US")
   interface Shop {
     week: Week;
     timeZone: string;
-    words: { open: string; closed: string };
+    words: { open: string; closed?: string };
   }
 
   function refresh(): void {

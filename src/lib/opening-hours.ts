@@ -53,6 +53,10 @@ export function parseOpeningHours(text: string): Week | null {
   );
 }
 
+/** Whether a shop is open day and night, all week. */
+export const neverCloses = (week: Week) =>
+  week.every((shifts) => shifts.some(([open, close]) => open === "00:00" && close === "24:00"));
+
 /** Minutes since midnight. */
 export const minutesAt = (time: string) => {
   const [hours = 0, minutes = 0] = time.split(":").map(Number);
@@ -122,7 +126,7 @@ const counted = (count: number, unit: string) =>
 /** Fills `{until}` and `{left}`, or `{when}` and `{opens}`, in a shop's own wording. */
 export function describeStatus(
   status: ShopStatus,
-  words: { open: string; closed: string },
+  words: { open: string; closed?: string | undefined },
   locale: string,
 ): string {
   if (status.open) {
@@ -133,7 +137,7 @@ export function describeStatus(
     return words.open.replace("{until}", clockTime(status.until)).replace("{left}", left);
   }
   const when = ["today", "tomorrow"][status.daysAway] ?? `on ${dayName(status.day, locale)}`;
-  return words.closed.replace("{when}", when).replace("{opens}", clockTime(status.opens));
+  return (words.closed ?? "").replace("{when}", when).replace("{opens}", clockTime(status.opens));
 }
 
 /** The week as a visitor would say it: neighbouring days with the same hours share a row. */

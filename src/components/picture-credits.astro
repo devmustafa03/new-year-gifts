@@ -3,9 +3,13 @@ import type { Credit } from "../../scripts/pictures/commons";
 
 interface Props {
   credits: Record<string, Credit>;
+  /** The view from above is a satellite photo and drawn roofs, not aerial photos. */
+  drawn?: boolean;
+  /** Building outlines came from Overture, not from OpenStreetMap alone. */
+  overture?: boolean;
 }
 
-const { credits } = Astro.props;
+const { credits, drawn = false, overture = false } = Astro.props;
 ---
 
 <div>
@@ -18,7 +22,14 @@ const { credits } = Astro.props;
       >{creator && ` by ${creator}`}, {licenceUrl ? <a href={licenceUrl}>{licence}</a> : licence}.
     </span>)}
     <slot />
-    Aerial photographs: USGS and USDA, public domain. Map data:
+    {drawn
+      ? "Satellite photographs: contains modified Copernicus Sentinel data."
+      : "Aerial photographs: USGS and USDA, public domain."}
+    {overture && <span>Building outlines:
+      <a class="link" href="https://overturemaps.org">Overture Maps Foundation</a>, with data from
+      OpenStreetMap, Google and Microsoft.
+    </span>}
+    Map data:
     <a class="link" href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.
   </p>
 </div>

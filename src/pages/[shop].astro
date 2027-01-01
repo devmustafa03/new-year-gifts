@@ -5,6 +5,7 @@ import { Font } from "astro:assets";
 import PictureCredits from "@/components/picture-credits.astro";
 import ConceptSite from "@/layouts/concept-site.astro";
 import type { Week } from "@/lib/opening-hours";
+import type { Country } from "../../scripts/shops/shop";
 import { faces } from "@/story/faces";
 import { roofIcon } from "@/story/roof-icon";
 import type { Shop, Story } from "@/story/story";
@@ -70,13 +71,14 @@ const gathered = async <Facts,>(name: string): Promise<Facts> =>
 
 interface Business {
   name: string;
+  country: Country;
   timeZone: string;
   week: Week | null;
   social: string;
 }
 
 const { story } = Astro.props;
-const { name, timeZone, week, social } = await gathered<Business>("business");
+const { name, country, timeZone, week, social } = await gathered<Business>("business");
 const destination = encodeURIComponent([name, ...story.address].join(", "));
 const shop: Shop = {
   story,
@@ -131,7 +133,11 @@ const Ending = endings[story.ending.as];
         >)}.
       </p>
     </div>
-    <PictureCredits credits={shop.pictures}>
+    <PictureCredits
+      credits={shop.pictures}
+      drawn={country !== "US"}
+      overture={shop.map.outlines === "overture"}
+    >
       {shop.oldMap && `Map of ${shop.oldMap.year}: US Geological Survey, public domain.`}
     </PictureCredits>
   </div>

@@ -12,6 +12,7 @@ import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import type { Browser } from "playwright-core";
 import sharp from "sharp";
+import { neverCloses } from "../../src/lib/opening-hours.ts";
 import type { Story } from "../../src/story/story.ts";
 import { blanksIn, measure } from "../screenshots/measure.ts";
 import {
@@ -51,6 +52,7 @@ async function wordsOf(slug: string, business: Business): Promise<string[]> {
     pictures: Object.keys(pictures as object),
     landmarks: landmarks.map(({ name }) => name),
     hasHours: business.week !== null,
+    neverCloses: business.week !== null && neverCloses(business.week),
     oldMapYear: oldMap?.year ?? null,
     notes,
   });

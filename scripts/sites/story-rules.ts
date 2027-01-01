@@ -8,6 +8,7 @@ export interface Gathered {
   pictures: readonly string[];
   landmarks: readonly string[];
   hasHours: boolean;
+  neverCloses?: boolean;
   oldMapYear: number | null;
   /** The research notes. Every number in the story has to be in them. */
   notes: string;
@@ -169,18 +170,26 @@ function layout({ sections, opening, ending, action }: Story): string[] {
   ].filter(Boolean);
 }
 
-function light({ light: words, sections }: Story, hasHours: boolean): string[] {
+const SLOTS = { open: ["{until}", "{left}"], closed: ["{when}", "{opens}"] } as const;
+
+function light({ light: words, sections }: Story, { hasHours, neverCloses }: Gathered): string[] {
   const needsHours = sections.some((section) => section.as === "week");
   if (!hasHours) {
     return words || needsHours ? ["the shop has no hours, so no light and no week"] : [];
   }
   if (!words) return ["the shop has hours, so its light needs words"];
+  const { open, closed = "" } = words;
+  if (neverCloses) {
+    return SLOTS.open
+      .filter((slot) => open.includes(slot))
+      .map((slot) => `the shop never closes, so its light can't say ${slot}`);
+  }
   return [
-    ...["{until}", "{left}"].filter((slot) => !words.open.includes(slot)),
-    ...["{when}", "{opens}"].filter((slot) => !words.closed.includes(slot)),
+    ...SLOTS.open.filter((slot) => !open.includes(slot)),
+    ...SLOTS.closed.filter((slot) => !closed.includes(slot)),
   ]
     .map((slot) => `the light never says ${slot}`)
-    .concat(/\bon \{when\}/i.test(words.closed) ? ['"on {when}" reads "on today"'] : []);
+    .concat(/\bon \{when\}/i.test(closed) ? ['"on {when}" reads "on today"'] : []);
 }
 
 const digits = (text: string) => text.replace(/\D/g, "").replace(/^0+/, "");
@@ -223,7 +232,7 @@ export function problemsIn(story: Story, gathered: Gathered): string[] {
   );
   return [
     ...layout(story),
-    ...light(story, gathered.hasHours),
+    ...light(story, gathered),
     ...facts(story, gathered),
     ...pictures(story, gathered.pictures),
     ...lengths(words),

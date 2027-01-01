@@ -1,4 +1,5 @@
 import { metresFrom, roofAt, type Coordinates, type Outline, type Point } from "./geometry.ts";
+import { fetchRoofs } from "./roofs.ts";
 
 const OVERPASS = "https://overpass-api.de/api/interpreter";
 const USER_AGENT = "new-year-gifts-map-maker/0.1 (node)";
@@ -42,6 +43,8 @@ type RoadClass = "major" | "minor" | "path";
 /** Everything is drawn in decimetres from the shop, south down, ready for an SVG viewBox. */
 export interface StreetMap {
   reach: number;
+  /** Who drew the building outlines, for the credit line. */
+  outlines?: "openstreetmap" | "overture";
   buildings: string;
   roads: Record<RoadClass, string>;
   rivers: string;
@@ -87,7 +90,7 @@ const svgPoint = ([east, north]: Point) =>
   [Math.round(east * 10), Math.round(-north * 10)] as const;
 
 /** Relative moves keep the drawing small: most steps are two or three digits. */
-function pathOf(outline: Outline, closed: boolean): string {
+export function pathOf(outline: Outline, closed: boolean): string {
   const points = outline.map(svgPoint);
   const [first, ...rest] = points;
   if (!first || rest.length === 0) return "";
@@ -120,7 +123,12 @@ function labelsFor(roads: readonly { name: string; outline: Outline }[]): Street
     });
 }
 
-export function drawMap(elements: readonly OverpassElement[], shop: Coordinates): StreetMap {
+/** Uses `roofs`, when there are any, in place of OpenStreetMap's own buildings. */
+export function drawMap(
+  elements: readonly OverpassElement[],
+  shop: Coordinates,
+  roofs: readonly Outline[] = [],
+): StreetMap {
   const ways = elements.flatMap(({ tags = {}, geometry }) =>
     geometry ? [{ tags, outline: geometry.map((point) => metresFrom(shop, point)) }] : [],
   );
@@ -131,10 +139,17 @@ export function drawMap(elements: readonly OverpassElement[], shop: Coordinates)
       .join("");
   const roads = (wanted: RoadClass) =>
     draw((tags) => ROAD_CLASS[tags["highway"] ?? ""] === wanted, false);
-  const buildings = ways.filter(({ tags }) => tags["building"]).map(({ outline }) => outline);
+  const near = roofs.filter((roof) =>
+    roof.some(([east, north]) => Math.max(Math.abs(east), Math.abs(north)) < REACH),
+  );
+  const buildings =
+    near.length > 0
+      ? near
+      : ways.filter(({ tags }) => tags["building"]).map(({ outline }) => outline);
   const roof = roofAt(buildings);
   return {
     reach: REACH * 10,
+    outlines: near.length > 0 ? "overture" : "openstreetmap",
     buildings: buildings.map((outline) => pathOf(outline, true)).join(""),
     roads: { major: roads("major"), minor: roads("minor"), path: roads("path") },
     rivers: draw((tags) => "waterway" in tags, false),
@@ -187,12 +202,16 @@ const knownPlacesAround = ({ lat, lon }: Coordinates) =>
 nwr["name"]["wikidata"][~"^(${LANDMARK_KEYS.join("|")})$"~"."](around:${DRIVE_METRES},${lat},${lon});
 out tags center 120;`;
 
-export async function fetchStreets(shop: Coordinates) {
+/** `roofs` are the outlines already fetched for this shop, if any. */
+export async function fetchStreets(shop: Coordinates, roofs: readonly Outline[] = []) {
   const elements = await askOverpass(queryFor(shop));
   const close = landmarksIn(elements, shop);
   const landmarks =
     close.length >= FEW_LANDMARKS
       ? close
       : [...close, ...landmarksIn(await askOverpass(knownPlacesAround(shop)), shop)];
-  return { map: drawMap(elements, shop), landmarks };
+  const map = drawMap(elements, shop, roofs);
+  // Not every building is on OpenStreetMap, and the page can't light a roof it doesn't have.
+  if (map.roof || roofs.length > 0) return { map, landmarks };
+  return { map: drawMap(elements, shop, await fetchRoofs(shop, REACH)), landmarks };
 }
