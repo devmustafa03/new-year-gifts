@@ -8,10 +8,15 @@ export const DEVICES = {
   laptop: { width: 1280, height: 600 },
   tablet: { width: 768, height: 1024 },
   phone: { width: 390, height: 844 },
+  /** What a browser leaves of the screen of a common Android phone. */
+  handset: { width: 360, height: 640 },
+  /** An iPhone whose owner asked for less motion: no camera, two still pictures. */
+  still: { width: 390, height: 664, reducedMotion: "reduce" },
   /** The picture that a chat app shows beside a link. */
   preview: { width: 1200, height: 630 },
 } as const;
 export type Device = keyof typeof DEVICES;
+const SMALLEST_TABLET = 600;
 
 /** Long enough for the scroll to reach the camera. */
 const SETTLE_MS = 450;
@@ -69,8 +74,12 @@ export async function visit<Result>(
   device: Device,
   look: (page: Page) => Promise<Result>,
 ): Promise<{ result: Result; problems: string[] }> {
-  const phone = device === "phone";
-  const context = await browser.newContext({ viewport: DEVICES[device], isMobile: phone });
+  const { width, height, ...settings } = DEVICES[device];
+  const context = await browser.newContext({
+    viewport: { width, height },
+    isMobile: width < SMALLEST_TABLET,
+    ...settings,
+  });
   try {
     const page = await context.newPage();
     const problems: string[] = [];

@@ -1,5 +1,5 @@
 /**
- * Checks shops before they are published: the words, then the built page on four screens.
+ * Checks shops before they are published: the words, then the built page on six screens.
  *
  *   node scripts/sites/review.ts <folder name>...
  *
@@ -8,12 +8,9 @@
  */
 import { spawn } from "node:child_process";
 import { readFile, rm } from "node:fs/promises";
-import { join, resolve } from "node:path";
-import { pathToFileURL } from "node:url";
+import { join } from "node:path";
 import type { Browser } from "playwright-core";
 import sharp from "sharp";
-import { neverCloses } from "../../src/lib/opening-hours.ts";
-import type { Story } from "../../src/story/story.ts";
 import { blanksIn, measure } from "../screenshots/measure.ts";
 import {
   openChrome,
@@ -25,6 +22,7 @@ import {
 } from "../screenshots/screens.ts";
 import { serveBuild } from "../screenshots/serve.ts";
 import { mapPool } from "../shops/map-pool.ts";
+import { readStory } from "./read-story.ts";
 import { problemsIn } from "./story-rules.ts";
 
 const BASE = "/new-year-gifts";
@@ -33,33 +31,16 @@ const SHEET_WIDTH = 1500;
 const SHEET_GAP = 12;
 const ACROSS = { desktop: 4, phone: 10 } as const;
 
-const readJson = async (...path: string[]) =>
-  JSON.parse(await readFile(join(...path), "utf8")) as unknown;
-
-async function wordsOf(slug: string, business: Business): Promise<string[]> {
-  const folder = join("src/sites", slug);
-  const { default: story } = (await import(pathToFileURL(resolve(folder, "story.ts")).href)) as {
-    default: Story;
-  };
-  const [pictures, landmarks, oldMap, notes] = await Promise.all([
-    readJson(folder, "pictures.json"),
-    readJson(folder, "landmarks.json") as Promise<{ name: string }[]>,
-    readJson(folder, "old-map.json") as Promise<{ year: number } | null>,
+async function wordsOf(slug: string): Promise<string[]> {
+  const [{ story, gathered }, notes] = await Promise.all([
+    readStory(slug),
     readFile(join("data/private/work", slug, "facts.md"), "utf8").catch(() => {
       throw new Error(
         `Write down where the facts come from first: data/private/work/${slug}/facts.md`,
       );
     }),
   ]);
-  return problemsIn(story, {
-    country: business.country,
-    pictures: Object.keys(pictures as object),
-    landmarks: landmarks.map(({ name }) => name),
-    hasHours: business.week !== null,
-    neverCloses: business.week !== null && neverCloses(business.week),
-    oldMapYear: oldMap?.year ?? null,
-    notes,
-  });
+  return problemsIn(story, { ...gathered, notes });
 }
 
 function build(slug: string): Promise<void> {
@@ -115,11 +96,13 @@ async function pageOf(slug: string, business: Business, browser: Browser): Promi
       const found = [...problems, ...result.faults, ...blanks].map((line) => `${device}: ${line}`);
       return { found, screens: result.screens };
     };
-    const [desktop, laptop, tablet, phone] = await Promise.all([
+    const [desktop, laptop, tablet, phone, handset, still] = await Promise.all([
       on("desktop", true),
       on("laptop", false),
       on("tablet", false),
       on("phone", true),
+      on("handset", false),
+      on("still", false),
     ]);
     const sheets = await Promise.all(
       (
@@ -130,7 +113,7 @@ async function pageOf(slug: string, business: Business, browser: Browser): Promi
       ).flatMap(([screens, across]) => (screens ? [sheetOf(screens, across, SHEET_WIDTH)] : [])),
     );
     await stack(sheets, join("data/private/work", slug, "film.jpg"));
-    return [desktop, laptop, tablet, phone].flatMap(({ found }) => found);
+    return [desktop, laptop, tablet, phone, handset, still].flatMap(({ found }) => found);
   } finally {
     site.close();
     await rm(folder, { recursive: true, force: true });
@@ -143,11 +126,10 @@ if (slugs.length === 0) throw new Error("Usage: node scripts/sites/review.ts <fo
 const browser = await openChrome();
 try {
   const reports = await mapPool(slugs, AT_ONCE, async (slug) => {
-    const business = (await readJson("src/sites", slug, "business.json")) as Business;
-    const [words, page] = await Promise.all([
-      wordsOf(slug, business),
-      pageOf(slug, business, browser),
-    ]);
+    const business = JSON.parse(
+      await readFile(join("src/sites", slug, "business.json"), "utf8"),
+    ) as Business;
+    const [words, page] = await Promise.all([wordsOf(slug), pageOf(slug, business, browser)]);
     const problems = [...words, ...page];
     return [`${slug}: ${problems.length || "no"} problems`, ...problems].join("\n  ! ");
   });

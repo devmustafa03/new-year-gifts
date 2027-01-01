@@ -40,7 +40,8 @@
 
 @layer base {
   html {
-    --head: clamp(2.25rem, 1.4rem + 2.9vw, 4.25rem);
+    /* Under 390 px it shrinks with the screen, so that two lines stay two lines. */
+    --head: min(9.23vw, clamp(2.25rem, 1.4rem + 2.9vw, 4.25rem));
     background: var(--color-ground);
   }
 
@@ -218,6 +219,13 @@
 
     .name.is-one-line > span + span {
       margin-left: 0;
+    }
+  }
+
+  /* On a low screen the first place name would lie on the button. It comes once the fall begins. */
+  @media (height < 38rem) {
+    .opening {
+      --places-resting: 0;
     }
   }
 

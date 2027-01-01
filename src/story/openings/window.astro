@@ -29,16 +29,23 @@ const shape = nameShape(shop.story.name, themes[shop.story.theme].faces);
 <style>
   .window {
     --most: 24svh;
-    --frame-top: 64%;
+  }
+
+  /* Set on the fall itself, which measures how far down its words reach. */
+  .window > :global([data-framed]) {
+    --frame-top: max(64%, var(--words-end, 0px) + 1.5rem);
     --frame-right: var(--spacing-margin);
     --frame-bottom: calc(var(--spacing-margin) + var(--notice));
     --frame-left: var(--spacing-margin);
-    --frame-y: 14%;
+    --frame-y: calc((var(--frame-top) + 100% - var(--frame-bottom)) / 2 - 64%);
   }
 
   @media (width >= 64rem) {
     .window {
       --most: min(36svh, 100svh - var(--words));
+    }
+
+    .window > :global([data-framed]) {
       --frame-top: calc(var(--block) + 6.5rem);
       --frame-left: calc(33.3% + var(--spacing-margin));
       --frame-x: 16.6%;

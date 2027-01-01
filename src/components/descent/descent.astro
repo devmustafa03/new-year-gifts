@@ -54,7 +54,7 @@ const reach = (GROUND_METRES.at(-1) ?? 0) * 5;
       {places.map((place) => <li data-place>{place}</li>)}
     </ol>
   </div>
-  <div class="over">
+  <div class="over" data-words>
     <slot />
   </div>
 </section>
@@ -176,7 +176,8 @@ const reach = (GROUND_METRES.at(-1) ?? 0) * 5;
 
   .places {
     position: absolute;
-    top: var(--places-top, auto);
+    /* Without the camera there are two pictures, and this names the second. */
+    top: calc(100svh + var(--places-top));
     bottom: var(--places-bottom, calc(var(--spacing-margin) + var(--notice)));
     inset-inline: var(--spacing-margin);
     display: grid;
@@ -192,6 +193,22 @@ const reach = (GROUND_METRES.at(-1) ?? 0) * 5;
   }
 
   .places li:not(:last-child) {
+    display: none;
+  }
+
+  /* Nor is there a window then: the words stand on the page's own paper, above the pictures. */
+  [data-framed] {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  [data-framed] .over {
+    position: static;
+    height: auto;
+    padding-bottom: 4rem;
+  }
+
+  [data-framed] .stage::after {
     display: none;
   }
 
@@ -268,6 +285,10 @@ const reach = (GROUND_METRES.at(-1) ?? 0) * 5;
       opacity: 0;
     }
 
+    :global(.js) .places {
+      top: var(--places-top, auto);
+    }
+
     :global(.js) .places li {
       display: block;
       visibility: hidden;
@@ -295,7 +316,14 @@ const reach = (GROUND_METRES.at(-1) ?? 0) * 5;
       --shut: calc(1 - var(--open, 0));
       --x: calc(50% + var(--frame-x, 0%) * var(--shut));
       --y: calc(var(--focus, 64%) + var(--frame-y, 0%) * var(--shut));
+      display: block;
       height: 440svh;
+    }
+
+    :global(.js) [data-framed] .over {
+      position: sticky;
+      height: 100svh;
+      padding-bottom: 0;
     }
 
     :global(.js) [data-framed] .stage {
@@ -304,10 +332,6 @@ const reach = (GROUND_METRES.at(-1) ?? 0) * 5;
         calc(var(--frame-top) * var(--shut)) calc(var(--frame-right) * var(--shut))
           calc(var(--frame-bottom) * var(--shut)) calc(var(--frame-left) * var(--shut))
       );
-    }
-
-    :global(.js) [data-framed] .stage::after {
-      display: none;
     }
   }
 

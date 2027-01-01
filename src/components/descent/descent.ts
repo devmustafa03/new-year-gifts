@@ -15,6 +15,7 @@ function startDescent(section: HTMLElement): void {
   const places = all("[data-place]");
   const [lamp] = all("[data-lamp]");
   const roof = section.querySelector<SVGElement>("[data-roof]");
+  const words = section.querySelector("[data-words]");
 
   const start = section.hasAttribute("data-framed") ? OPENED : 0;
 
@@ -68,6 +69,16 @@ function startDescent(section: HTMLElement): void {
     lastFrame = performance.now();
     requestAnimationFrame(frame);
   };
+
+  /** Where the words end, so that a window below them leaves room, however low the screen is. */
+  const measureWords = () => {
+    const end = words?.lastElementChild?.getBoundingClientRect().bottom ?? 0;
+    const top = words?.getBoundingClientRect().top ?? 0;
+    section.style.setProperty("--words-end", `${end - top}px`);
+  };
+  if (start && words?.lastElementChild) {
+    new ResizeObserver(measureWords).observe(words.lastElementChild);
+  }
 
   // Hidden photos are only unpacked when they appear, which is too late for a fast scroller. One that
   // can't be unpacked now is tried again by the browser when it appears.
