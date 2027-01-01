@@ -1,0 +1,29 @@
+{
+  "mangrove-roots": {
+    "title": "Avicennia sp. DSCN9864 (14)",
+    "creator": "Dr. Raju Kasambe",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Avicennia_sp._DSCN9864_(14).jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "mangrove-plate": {
+    "title": "Avicennia officinalis Blanco1.73",
+    "creator": "Francisco Manuel Blanco (O.S.A.)",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Avicennia_officinalis_Blanco1.73.png",
+    "width": 1417,
+    "height": 2015
+  },
+  "spot-billed-ducks": {
+    "title": "Indian Spot-billed Duck Anas poecilorhyncha by Dr. Raju Kasambe DSCN8448 (11)",
+    "creator": "Dr. Raju Kasambe",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Indian_Spot-billed_Duck_Anas_poecilorhyncha_by_Dr._Raju_Kasambe_DSCN8448_(11).jpg",
+    "width": 1600,
+    "height": 1067
+  }
+}

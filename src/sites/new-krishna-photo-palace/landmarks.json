@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Garh Road",
+    "kind": "bridge=yes",
+    "metres": 42,
+    "east": 25,
+    "north": -34
+  },
+  {
+    "name": "Masala Maarke",
+    "kind": "amenity=restaurant",
+    "metres": 48,
+    "east": -1,
+    "north": -48
+  },
+  {
+    "name": "Samrat Residency",
+    "kind": "tourism=hotel",
+    "metres": 49,
+    "east": -31,
+    "north": -38
+  },
+  {
+    "name": "Garh Road",
+    "kind": "bridge=yes",
+    "metres": 49,
+    "east": 23,
+    "north": -43
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 55,
+    "east": -49,
+    "north": 26
+  },
+  {
+    "name": "Red Orchid",
+    "kind": "tourism=hotel",
+    "metres": 61,
+    "east": -56,
+    "north": 25
+  },
+  {
+    "name": "Samrats Sweets & Bakers",
+    "kind": "amenity=restaurant",
+    "metres": 67,
+    "east": -60,
+    "north": 30
+  },
+  {
+    "name": "Pind Balluchi Express",
+    "kind": "amenity=restaurant",
+    "metres": 96,
+    "east": 69,
+    "north": -67
+  },
+  {
+    "name": "Hotel Harmony Inn",
+    "kind": "tourism=hotel",
+    "metres": 101,
+    "east": 99,
+    "north": -18
+  },
+  {
+    "name": "Prakash Eye Hospital and Laser Centre, Meerut",
+    "kind": "amenity=hospital",
+    "metres": 101,
+    "east": 20,
+    "north": -99
+  },
+  {
+    "name": "Madhu Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 104,
+    "east": -78,
+    "north": -69
+  },
+  {
+    "name": "Kanak Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 113,
+    "east": -83,
+    "north": -76
+  },
+  {
+    "name": "Hotel Samrat Heavens",
+    "kind": "amenity=restaurant",
+    "metres": 160,
+    "east": -123,
+    "north": 103
+  },
+  {
+    "name": "Lokpriya Hospital Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 161,
+    "east": -37,
+    "north": 157
+  },
+  {
+    "name": "Lokpriya Hospital",
+    "kind": "amenity=hospital",
+    "metres": 167,
+    "east": -44,
+    "north": 161
+  },
+  {
+    "name": "Raja Rani Mandap",
+    "kind": "amenity=events_venue",
+    "metres": 176,
+    "east": 131,
+    "north": -118
+  },
+  {
+    "name": "Hungries",
+    "kind": "amenity=restaurant",
+    "metres": 189,
+    "east": -170,
+    "north": 82
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 191,
+    "east": 182,
+    "north": -57
+  },
+  {
+    "name": "Pulse Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 192,
+    "east": 185,
+    "north": -51
+  },
+  {
+    "name": "Tirupati Lever and Gastro Care Center",
+    "kind": "amenity=hospital",
+    "metres": 214,
+    "east": -80,
+    "north": 198
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 221,
+    "east": -204,
+    "north": 85
+  },
+  {
+    "name": "Kripa Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 223,
+    "east": -74,
+    "north": 210
+  },
+  {
+    "name": "The Brain Gym",
+    "kind": "amenity=hospital",
+    "metres": 233,
+    "east": -78,
+    "north": 220
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 235,
+    "east": -215,
+    "north": 96
+  },
+  {
+    "name": "Shiv Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 244,
+    "east": -134,
+    "north": -204
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 257,
+    "east": -27,
+    "north": 256
+  },
+  {
+    "name": "Shivaji Hospital",
+    "kind": "amenity=hospital",
+    "metres": 270,
+    "east": 228,
+    "north": -144
+  },
+  {
+    "name": "Vinod Hospital",
+    "kind": "amenity=hospital",
+    "metres": 273,
+    "east": -252,
+    "north": 104
+  },
+  {
+    "name": "Veer Ji Malai Chaap Waale",
+    "kind": "amenity=restaurant",
+    "metres": 295,
+    "east": -151,
+    "north": -253
+  },
+  {
+    "name": "Tulsi Hospital",
+    "kind": "amenity=hospital",
+    "metres": 298,
+    "east": -47,
+    "north": 294
+  },
+  {
+    "name": "Das Hospital",
+    "kind": "amenity=hospital",
+    "metres": 307,
+    "east": -306,
+    "north": 23
+  },
+  {
+    "name": "Raj Rajeshwari",
+    "kind": "amenity=events_venue",
+    "metres": 321,
+    "east": 203,
+    "north": 249
+  },
+  {
+    "name": "Fest of Heaven",
+    "kind": "amenity=restaurant",
+    "metres": 327,
+    "east": 163,
+    "north": 284
+  },
+  {
+    "name": "Garh Road",
+    "kind": "bridge=yes",
+    "metres": 355,
+    "east": 322,
+    "north": -150
+  },
+  {
+    "name": "Garh Road",
+    "kind": "bridge=yes",
+    "metres": 355,
+    "east": 319,
+    "north": -156
+  },
+  {
+    "name": "Toasted",
+    "kind": "amenity=cafe",
+    "metres": 358,
+    "east": 313,
+    "north": 173
+  },
+  {
+    "name": "Lala Ji Ka Zaika",
+    "kind": "amenity=restaurant",
+    "metres": 359,
+    "east": -170,
+    "north": -316
+  },
+  {
+    "name": "Meerut Public Girls' School",
+    "kind": "amenity=school",
+    "metres": 386,
+    "east": 207,
+    "north": -326
+  },
+  {
+    "name": "Shutter's Delight Badminton Academy",
+    "kind": "leisure=sports_centre",
+    "metres": 405,
+    "east": 391,
+    "north": 105
+  },
+  {
+    "name": "Continental",
+    "kind": "amenity=restaurant",
+    "metres": 407,
+    "east": 401,
+    "north": -71
+  },
+  {
+    "name": "Sector 6 park",
+    "kind": "leisure=park",
+    "metres": 413,
+    "east": 114,
+    "north": -397
+  },
+  {
+    "name": "Alpha Hospital",
+    "kind": "amenity=hospital",
+    "metres": 424,
+    "east": 417,
+    "north": 76
+  },
+  {
+    "name": "Delicious Juice",
+    "kind": "amenity=cafe",
+    "metres": 431,
+    "east": -234,
+    "north": -362
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 435,
+    "east": 429,
+    "north": 69
+  },
+  {
+    "name": "Family Health Hospital",
+    "kind": "amenity=hospital",
+    "metres": 453,
+    "east": 451,
+    "north": 46
+  },
+  {
+    "name": "Navjeevan Hospital",
+    "kind": "amenity=hospital",
+    "metres": 458,
+    "east": 419,
+    "north": 186
+  },
+  {
+    "name": "Hong's Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 467,
+    "east": -189,
+    "north": -427
+  },
+  {
+    "name": "Siddh Peeth Panchmukhi Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 468,
+    "east": 32,
+    "north": 467
+  },
+  {
+    "name": "Sumit Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 471,
+    "east": -130,
+    "north": -453
+  },
+  {
+    "name": "Bhagya Shree Hospital and Trauma Centre",
+    "kind": "amenity=hospital",
+    "metres": 471,
+    "east": 454,
+    "north": -127
+  },
+  {
+    "name": "Rajni Tea Stall",
+    "kind": "amenity=cafe",
+    "metres": 472,
+    "east": 443,
+    "north": 163
+  },
+  {
+    "name": "Yes Bank",
+    "kind": "amenity=bank",
+    "metres": 485,
+    "east": -446,
+    "north": 190
+  },
+  {
+    "name": "Meenakshi Public School",
+    "kind": "amenity=school",
+    "metres": 485,
+    "east": -29,
+    "north": -484
+  },
+  {
+    "name": "Maternity Home",
+    "kind": "amenity=hospital",
+    "metres": 494,
+    "east": 72,
+    "north": 489
+  },
+  {
+    "name": "The Yellow Chilli",
+    "kind": "amenity=restaurant",
+    "metres": 495,
+    "east": 495,
+    "north": -9
+  },
+  {
+    "name": "Adiyogi Hospital",
+    "kind": "amenity=hospital",
+    "metres": 500,
+    "east": 401,
+    "north": 298
+  },
+  {
+    "name": "Ironic Fitness",
+    "kind": "leisure=fitness_centre",
+    "metres": 501,
+    "east": 476,
+    "north": 156
+  },
+  {
+    "name": "DTDC",
+    "kind": "amenity=post_office",
+    "metres": 510,
+    "east": 424,
+    "north": 284
+  },
+  {
+    "name": "Mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 513,
+    "east": -369,
+    "north": -356
+  },
+  {
+    "name": "Temple ground, Badminton Court",
+    "kind": "leisure=park",
+    "metres": 521,
+    "east": 214,
+    "north": -475
+  },
+  {
+    "name": "Mimhans Neuro Hospital",
+    "kind": "amenity=hospital",
+    "metres": 521,
+    "east": 519,
+    "north": 51
+  },
+  {
+    "name": "Gol Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 529,
+    "east": -478,
+    "north": -227
+  },
+  {
+    "name": "Maharshi Hospital and Trauma Centre",
+    "kind": "amenity=hospital",
+    "metres": 532,
+    "east": 530,
+    "north": -47
+  },
+  {
+    "name": "Shiv Parvati Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 537,
+    "east": 212,
+    "north": -493
+  },
+  {
+    "name": "Broadway Inn Hotel",
+    "kind": "tourism=hotel",
+    "metres": 539,
+    "east": 522,
+    "north": -135
+  },
+  {
+    "name": "Janpriya Hospital",
+    "kind": "amenity=hospital",
+    "metres": 541,
+    "east": 362,
+    "north": -402
+  },
+  {
+    "name": "Timbuktoo",
+    "kind": "amenity=events_venue",
+    "metres": 543,
+    "east": -521,
+    "north": 154
+  },
+  {
+    "name": "Sudha Hospital",
+    "kind": "amenity=hospital",
+    "metres": 547,
+    "east": 355,
+    "north": -416
+  },
+  {
+    "name": "Royal Banquet",
+    "kind": "amenity=events_venue",
+    "metres": 549,
+    "east": 346,
+    "north": -426
+  },
+  {
+    "name": "Brain Waves Hospital",
+    "kind": "amenity=hospital",
+    "metres": 552,
+    "east": 552,
+    "north": 13
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 554,
+    "east": -530,
+    "north": 161
+  },
+  {
+    "name": "Rangoli Utsav Mandap",
+    "kind": "amenity=events_venue",
+    "metres": 556,
+    "east": 332,
+    "north": -446
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 560,
+    "east": -36,
+    "north": -559
+  },
+  {
+    "name": "Cozy Library",
+    "kind": "amenity=library",
+    "metres": 571,
+    "east": 564,
+    "north": 88
+  },
+  {
+    "name": "Buddha Gardens",
+    "kind": "amenity=events_venue",
+    "metres": 574,
+    "east": 497,
+    "north": -288
+  },
+  {
+    "name": "Chai Sang Tafri",
+    "kind": "amenity=cafe",
+    "metres": 576,
+    "east": 560,
+    "north": 136
+  },
+  {
+    "name": "Deshwal",
+    "kind": "amenity=fast_food",
+    "metres": 583,
+    "east": 221,
+    "north": -539
+  },
+  {
+    "name": "Tezpatta Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 587,
+    "east": 577,
+    "north": 107
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 587,
+    "east": 561,
+    "north": -173
+  },
+  {
+    "name": "Dr. Sanjay Goel, Physician",
+    "kind": "amenity=hospital",
+    "metres": 593,
+    "east": 25,
+    "north": -592
+  },
+  {
+    "name": "IDFC First Bank",
+    "kind": "amenity=bank",
+    "metres": 599,
+    "east": 587,
+    "north": 118
+  },
+  {
+    "name": "Raseela Petha Bhandar",
+    "kind": "amenity=fast_food",
+    "metres": 602,
+    "east": 227,
+    "north": -558
+  },
+  {
+    "name": "Arban Hospital",
+    "kind": "amenity=hospital",
+    "metres": 603,
+    "east": 600,
+    "north": -56
+  },
+  {
+    "name": "Dr. Punjani",
+    "kind": "amenity=hospital",
+    "metres": 611,
+    "east": -50,
+    "north": -609
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 614,
+    "east": 602,
+    "north": -119
+  },
+  {
+    "name": "Karnataka Bank",
+    "kind": "amenity=bank",
+    "metres": 617,
+    "east": 609,
+    "north": 100
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "kind": "amenity=bank",
+    "metres": 634,
+    "east": 629,
+    "north": 78
+  },
+  {
+    "name": "Bandhan Bank",
+    "kind": "amenity=bank",
+    "metres": 637,
+    "east": 596,
+    "north": -225
+  },
+  {
+    "name": "Babu Shyam Food Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 646,
+    "east": 642,
+    "north": -68
+  },
+  {
+    "name": "Ashok Park",
+    "kind": "leisure=park",
+    "metres": 649,
+    "east": -23,
+    "north": 649
+  }
+]

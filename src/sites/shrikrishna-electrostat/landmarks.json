@@ -1,0 +1,303 @@
+[
+  {
+    "name": "Hotel Mayur",
+    "kind": "tourism=hotel",
+    "metres": 96,
+    "east": 80,
+    "north": -53
+  },
+  {
+    "name": "Padaav Pul Flyover",
+    "kind": "bridge=yes",
+    "metres": 230,
+    "east": 226,
+    "north": -42
+  },
+  {
+    "name": "Padaav Pul Flyover",
+    "kind": "bridge=yes",
+    "metres": 236,
+    "east": 231,
+    "north": -46
+  },
+  {
+    "name": "Gandhi road Flyover",
+    "kind": "bridge=yes",
+    "metres": 241,
+    "east": 143,
+    "north": -194
+  },
+  {
+    "name": "Gandhi road Flyover",
+    "kind": "bridge=yes",
+    "metres": 251,
+    "east": 145,
+    "north": -205
+  },
+  {
+    "name": "Government Women's Polytechni College",
+    "kind": "amenity=college",
+    "metres": 334,
+    "east": -230,
+    "north": -242
+  },
+  {
+    "name": "Navjeevan Hospital, Gwalior",
+    "kind": "amenity=hospital",
+    "metres": 351,
+    "east": -66,
+    "north": -345
+  },
+  {
+    "name": "Gandhi road Flyover",
+    "kind": "bridge=yes",
+    "metres": 362,
+    "east": 354,
+    "north": -78
+  },
+  {
+    "name": "Gandhi road Flyover",
+    "kind": "bridge=yes",
+    "metres": 366,
+    "east": 355,
+    "north": -87
+  },
+  {
+    "name": "Maharani Laxmi Bai Marg Park",
+    "kind": "leisure=park",
+    "metres": 366,
+    "east": -339,
+    "north": -139
+  },
+  {
+    "name": "Padaav Pul",
+    "kind": "bridge=yes",
+    "metres": 475,
+    "east": -438,
+    "north": -184
+  },
+  {
+    "name": "Padaav Pul",
+    "kind": "bridge=yes",
+    "metres": 478,
+    "east": -436,
+    "north": -196
+  },
+  {
+    "name": "Ambience",
+    "kind": "tourism=hotel",
+    "metres": 501,
+    "east": 480,
+    "north": 145
+  },
+  {
+    "name": "Gwalior Junction",
+    "kind": "railway=stop",
+    "metres": 511,
+    "east": 448,
+    "north": 245
+  },
+  {
+    "name": "Gwalior Junction",
+    "kind": "railway=stop",
+    "metres": 514,
+    "east": 453,
+    "north": 243
+  },
+  {
+    "name": "Gwalior Junction",
+    "kind": "railway=stop",
+    "metres": 520,
+    "east": 465,
+    "north": 233
+  },
+  {
+    "name": "Gwalior Junction",
+    "kind": "railway=stop",
+    "metres": 527,
+    "east": 477,
+    "north": 224
+  },
+  {
+    "name": "Khushal Smriti Hospital",
+    "kind": "amenity=hospital",
+    "metres": 543,
+    "east": -51,
+    "north": 541
+  },
+  {
+    "name": "N.J. Foods",
+    "kind": "amenity=fast_food",
+    "metres": 557,
+    "east": 504,
+    "north": 236
+  },
+  {
+    "name": "Sahara Hospital, Gwalior",
+    "kind": "amenity=hospital",
+    "metres": 586,
+    "east": 56,
+    "north": -583
+  },
+  {
+    "name": "Hotel Fort View",
+    "kind": "tourism=hotel",
+    "metres": 605,
+    "east": -604,
+    "north": 40
+  },
+  {
+    "name": "Indian coffee house",
+    "kind": "amenity=restaurant",
+    "metres": 615,
+    "east": 582,
+    "north": 198
+  },
+  {
+    "name": "Gwalior Junction",
+    "kind": "railway=station",
+    "metres": 633,
+    "east": 554,
+    "north": 306
+  },
+  {
+    "name": "Platform 1",
+    "kind": "railway=platform",
+    "metres": 635,
+    "east": 552,
+    "north": 313
+  },
+  {
+    "name": "Café Coffee Day",
+    "kind": "amenity=cafe",
+    "metres": 668,
+    "east": -634,
+    "north": 210
+  },
+  {
+    "name": "Paid auto-rickshaw stand",
+    "kind": "amenity=taxi",
+    "metres": 684,
+    "east": 611,
+    "north": 308
+  },
+  {
+    "name": "Nidaan Heart and Maternity Hospital",
+    "kind": "amenity=hospital",
+    "metres": 685,
+    "east": -642,
+    "north": 238
+  },
+  {
+    "name": "Hotel MK Vivanta",
+    "kind": "tourism=hotel",
+    "metres": 695,
+    "east": -692,
+    "north": -69
+  },
+  {
+    "name": "Sanskar hospital",
+    "kind": "amenity=hospital",
+    "metres": 707,
+    "east": 109,
+    "north": -699
+  },
+  {
+    "name": "PhoolBagh Tiraha",
+    "kind": "tourism=artwork",
+    "metres": 716,
+    "east": -697,
+    "north": -163
+  },
+  {
+    "name": "Captain Roop Singh Stadium",
+    "kind": "leisure=stadium",
+    "metres": 729,
+    "east": 655,
+    "north": -320
+  },
+  {
+    "name": "Indian Coffee House",
+    "kind": "amenity=place_of_worship",
+    "metres": 742,
+    "east": -557,
+    "north": -490
+  },
+  {
+    "name": "Shree Bhukkads a food lounge",
+    "kind": "amenity=restaurant",
+    "metres": 761,
+    "east": 510,
+    "north": 565
+  },
+  {
+    "name": "Moti Mahal",
+    "kind": "historic=castle",
+    "metres": 768,
+    "east": -400,
+    "north": -656
+  },
+  {
+    "name": "Statue of Mahatma Gandhi",
+    "kind": "tourism=artwork",
+    "metres": 772,
+    "east": -718,
+    "north": -284
+  },
+  {
+    "name": "Phoolbagh",
+    "kind": "leisure=park",
+    "metres": 777,
+    "east": -734,
+    "north": -254
+  },
+  {
+    "name": "Mahatma Gandhi Park",
+    "kind": "leisure=park",
+    "metres": 778,
+    "east": -732,
+    "north": -265
+  },
+  {
+    "name": "Baija Taal",
+    "kind": "natural=water",
+    "metres": 825,
+    "east": -556,
+    "north": -610
+  },
+  {
+    "name": "Ambedkar Park",
+    "kind": "leisure=park",
+    "metres": 886,
+    "east": -848,
+    "north": -258
+  },
+  {
+    "name": "Ayushman Neuro Cardio Centre and Shubham Hospital",
+    "kind": "amenity=hospital",
+    "metres": 888,
+    "east": 285,
+    "north": -841
+  },
+  {
+    "name": "Gwalior Inter-state Bus Stand",
+    "kind": "amenity=bus_station",
+    "metres": 922,
+    "east": 906,
+    "north": 170
+  },
+  {
+    "name": "Taran Pushkar",
+    "kind": "leisure=sports_centre",
+    "metres": 929,
+    "east": 838,
+    "north": -402
+  },
+  {
+    "name": "Gwalior Zoo",
+    "kind": "tourism=zoo",
+    "metres": 1025,
+    "east": -910,
+    "north": -472
+  }
+]

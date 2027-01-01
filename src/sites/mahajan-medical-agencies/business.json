@@ -1,0 +1,16 @@
+{
+  "osm": "node/8008968437",
+  "name": "Mahajan Medical Agencies",
+  "country": "IN",
+  "kind": "amenity=pharmacy",
+  "phone": "+91 94181 21558;+91 189225614",
+  "street": "Dharamshala Road",
+  "city": "Dharamshala",
+  "state": "Himachal Pradesh",
+  "postcode": "176200",
+  "lat": 32.2136446,
+  "lon": 76.3196141,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": null
+}

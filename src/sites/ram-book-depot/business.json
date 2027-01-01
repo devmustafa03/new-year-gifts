@@ -1,0 +1,59 @@
+{
+  "osm": "node/10129794963",
+  "name": "Ram Book Depot",
+  "country": "IN",
+  "kind": "shop=books",
+  "phone": "7240519505",
+  "street": "ram book depot State school ke sammne, bhagat singh chowk sangaria",
+  "city": "sangaria",
+  "state": "Rajasthan",
+  "postcode": "335063",
+  "lat": 29.7948747,
+  "lon": 74.4653511,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "08:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "22:00"
+      ]
+    ]
+  ]
+}

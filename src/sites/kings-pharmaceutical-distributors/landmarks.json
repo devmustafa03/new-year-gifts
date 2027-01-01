@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Pullepady Salafi Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 51,
+    "east": -35,
+    "north": 37
+  },
+  {
+    "name": "Darul Uloom Vocational Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 63,
+    "east": -13,
+    "north": 62
+  },
+  {
+    "name": "Pulleppady",
+    "kind": "place=quarter",
+    "metres": 184,
+    "east": 51,
+    "north": -177
+  },
+  {
+    "name": "Thammanam - Pulleppady Road",
+    "kind": "bridge=yes",
+    "metres": 208,
+    "east": 110,
+    "north": -177
+  },
+  {
+    "name": "Tharavadu",
+    "kind": "amenity=restaurant",
+    "metres": 283,
+    "east": -92,
+    "north": -268
+  },
+  {
+    "name": "Ernakulam Town Cabin",
+    "kind": "railway=technical_station",
+    "metres": 284,
+    "east": 104,
+    "north": -264
+  },
+  {
+    "name": "oxy restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 294,
+    "east": -82,
+    "north": -282
+  },
+  {
+    "name": "nadan oonum meen ruchiyum",
+    "kind": "amenity=restaurant",
+    "metres": 343,
+    "east": -89,
+    "north": -331
+  },
+  {
+    "name": "Thammanam - Pulleppady Road",
+    "kind": "bridge=yes",
+    "metres": 352,
+    "east": 321,
+    "north": -145
+  },
+  {
+    "name": "City Arcade",
+    "kind": "tourism=apartment",
+    "metres": 358,
+    "east": 147,
+    "north": 326
+  },
+  {
+    "name": "Thammanam - Pulleppady Road",
+    "kind": "bridge=yes",
+    "metres": 358,
+    "east": 328,
+    "north": -144
+  },
+  {
+    "name": "Hotel indian",
+    "kind": "tourism=hotel",
+    "metres": 358,
+    "east": -111,
+    "north": -340
+  },
+  {
+    "name": "Nakshathra Ladies Hostel",
+    "kind": "tourism=hostel",
+    "metres": 359,
+    "east": 95,
+    "north": 346
+  },
+  {
+    "name": "pandari's biriyani",
+    "kind": "amenity=restaurant",
+    "metres": 360,
+    "east": -85,
+    "north": -350
+  },
+  {
+    "name": "Vathakat Orthopaedic Hospital",
+    "kind": "amenity=hospital",
+    "metres": 385,
+    "east": -254,
+    "north": 289
+  },
+  {
+    "name": "VPKY Foodcourt",
+    "kind": "amenity=restaurant",
+    "metres": 394,
+    "east": 155,
+    "north": 362
+  },
+  {
+    "name": "Thammanam - Pulleppady Road",
+    "kind": "bridge=yes",
+    "metres": 405,
+    "east": 379,
+    "north": -142
+  },
+  {
+    "name": "Malabar Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 408,
+    "east": 149,
+    "north": 380
+  },
+  {
+    "name": "St. Francis Xavier's Church Road West",
+    "kind": "bridge=yes",
+    "metres": 416,
+    "east": 406,
+    "north": 91
+  },
+  {
+    "name": "Aruvi Natural Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 423,
+    "east": -350,
+    "north": -237
+  },
+  {
+    "name": "Lisie Hospital",
+    "kind": "amenity=hospital",
+    "metres": 433,
+    "east": 53,
+    "north": 430
+  },
+  {
+    "name": "EMS Memorial Town Hall",
+    "kind": "amenity=townhall",
+    "metres": 433,
+    "east": -152,
+    "north": 405
+  },
+  {
+    "name": "North Regency",
+    "kind": "tourism=hotel",
+    "metres": 441,
+    "east": -206,
+    "north": 390
+  },
+  {
+    "name": "Kochi Metro Rail",
+    "kind": "bridge=yes",
+    "metres": 454,
+    "east": -283,
+    "north": 355
+  },
+  {
+    "name": "Frys",
+    "kind": "amenity=restaurant",
+    "metres": 456,
+    "east": -454,
+    "north": -45
+  },
+  {
+    "name": "PVR Cinemas My Moon (Kokers Complex)",
+    "kind": "amenity=cinema",
+    "metres": 456,
+    "east": -449,
+    "north": -80
+  },
+  {
+    "name": "Kochi Metro Rail",
+    "kind": "bridge=yes",
+    "metres": 458,
+    "east": -287,
+    "north": 357
+  },
+  {
+    "name": "Illam Heritage",
+    "kind": "tourism=hotel",
+    "metres": 469,
+    "east": -432,
+    "north": 182
+  },
+  {
+    "name": "Coffee beanz Traditionz",
+    "kind": "amenity=restaurant",
+    "metres": 479,
+    "east": -351,
+    "north": -326
+  },
+  {
+    "name": "Sui Palace",
+    "kind": "tourism=apartment",
+    "metres": 483,
+    "east": -340,
+    "north": -343
+  },
+  {
+    "name": "Hotel Sani",
+    "kind": "amenity=restaurant",
+    "metres": 483,
+    "east": -251,
+    "north": 413
+  },
+  {
+    "name": "Cochin park",
+    "kind": "tourism=hotel",
+    "metres": 485,
+    "east": -375,
+    "north": -308
+  },
+  {
+    "name": "Oyalo pizza",
+    "kind": "amenity=food_court",
+    "metres": 493,
+    "east": -377,
+    "north": -318
+  },
+  {
+    "name": "Sree Sudheendra Medical Mission Hospital",
+    "kind": "amenity=hospital",
+    "metres": 495,
+    "east": -489,
+    "north": 79
+  },
+  {
+    "name": "Tavern",
+    "kind": "amenity=bar",
+    "metres": 508,
+    "east": -507,
+    "north": -35
+  },
+  {
+    "name": "Lava",
+    "kind": "amenity=restaurant",
+    "metres": 513,
+    "east": -511,
+    "north": -48
+  },
+  {
+    "name": "IDBI Bank",
+    "kind": "amenity=bank",
+    "metres": 514,
+    "east": -477,
+    "north": 192
+  },
+  {
+    "name": "Coq d'Or",
+    "kind": "amenity=restaurant",
+    "metres": 514,
+    "east": -511,
+    "north": -55
+  },
+  {
+    "name": "Rockers Cafe",
+    "kind": "amenity=bar",
+    "metres": 515,
+    "east": -513,
+    "north": -43
+  },
+  {
+    "name": "Nawaras",
+    "kind": "amenity=restaurant",
+    "metres": 520,
+    "east": -337,
+    "north": -396
+  },
+  {
+    "name": "The International",
+    "kind": "tourism=hotel",
+    "metres": 524,
+    "east": -522,
+    "north": -51
+  },
+  {
+    "name": "Shamsu Tourist Home",
+    "kind": "tourism=hotel",
+    "metres": 530,
+    "east": 129,
+    "north": 514
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 534,
+    "east": -440,
+    "north": -303
+  },
+  {
+    "name": "Watson's",
+    "kind": "amenity=bar",
+    "metres": 537,
+    "east": -535,
+    "north": -46
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "kind": "amenity=bank",
+    "metres": 544,
+    "east": -544,
+    "north": -2
+  },
+  {
+    "name": "Medical Emporium English Medicines",
+    "kind": "amenity=pharmacy",
+    "metres": 546,
+    "east": 82,
+    "north": 540
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 553,
+    "east": -546,
+    "north": -90
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 554,
+    "east": -547,
+    "north": -87
+  },
+  {
+    "name": "Meera's Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 559,
+    "east": -536,
+    "north": -159
+  },
+  {
+    "name": "Peters Inn",
+    "kind": "tourism=hostel",
+    "metres": 562,
+    "east": -555,
+    "north": -87
+  },
+  {
+    "name": "Lisie Cancer Center",
+    "kind": "amenity=hospital",
+    "metres": 562,
+    "east": 101,
+    "north": 553
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 564,
+    "east": -518,
+    "north": -223
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 564,
+    "east": -530,
+    "north": -193
+  },
+  {
+    "name": "Malabar Plaza",
+    "kind": "amenity=restaurant",
+    "metres": 569,
+    "east": -481,
+    "north": -304
+  },
+  {
+    "name": "St. Francis Xavier Church Hall",
+    "kind": "amenity=community_centre",
+    "metres": 571,
+    "east": 567,
+    "north": 66
+  },
+  {
+    "name": "Sree Paramara Devi Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 571,
+    "east": -203,
+    "north": 534
+  },
+  {
+    "name": "Vimalalayam",
+    "kind": "tourism=hostel",
+    "metres": 572,
+    "east": -473,
+    "north": 321
+  },
+  {
+    "name": "City Hospital",
+    "kind": "amenity=hospital",
+    "metres": 574,
+    "east": -468,
+    "north": -333
+  },
+  {
+    "name": "Immus",
+    "kind": "amenity=restaurant",
+    "metres": 576,
+    "east": -552,
+    "north": -163
+  },
+  {
+    "name": "Ashir Bhavan",
+    "kind": "amenity=place_of_worship",
+    "metres": 582,
+    "east": -401,
+    "north": 422
+  },
+  {
+    "name": "Dr Ambedkar Stadium",
+    "kind": "leisure=stadium",
+    "metres": 585,
+    "east": 44,
+    "north": -583
+  },
+  {
+    "name": "Kochi Metro Rail",
+    "kind": "bridge=yes",
+    "metres": 587,
+    "east": -561,
+    "north": -174
+  },
+  {
+    "name": "Lisie Cancer Centre",
+    "kind": "amenity=hospital",
+    "metres": 588,
+    "east": 143,
+    "north": 570
+  },
+  {
+    "name": "Amity Global Business School",
+    "kind": "amenity=college",
+    "metres": 590,
+    "east": -81,
+    "north": -584
+  },
+  {
+    "name": "M. G. Road",
+    "kind": "railway=station",
+    "metres": 592,
+    "east": -583,
+    "north": -101
+  },
+  {
+    "name": "Thevara-Perandoor Canal",
+    "kind": "waterway=canal",
+    "metres": 596,
+    "east": 223,
+    "north": 553
+  },
+  {
+    "name": "M. G. Road",
+    "kind": "railway=stop",
+    "metres": 597,
+    "east": -591,
+    "north": -86
+  },
+  {
+    "name": "M. G. Road",
+    "kind": "railway=stop",
+    "metres": 600,
+    "east": -594,
+    "north": -87
+  },
+  {
+    "name": "Oberoi",
+    "kind": "amenity=bar",
+    "metres": 601,
+    "east": -601,
+    "north": -10
+  },
+  {
+    "name": "Coachman's Inn",
+    "kind": "amenity=bar",
+    "metres": 605,
+    "east": -187,
+    "north": -575
+  },
+  {
+    "name": "Hotel Span International",
+    "kind": "tourism=hotel",
+    "metres": 605,
+    "east": -181,
+    "north": -577
+  },
+  {
+    "name": "Street Menu",
+    "kind": "amenity=fast_food",
+    "metres": 606,
+    "east": -566,
+    "north": -216
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 616,
+    "east": -478,
+    "north": -388
+  },
+  {
+    "name": "Ponjikkara Cozinja",
+    "kind": "amenity=restaurant",
+    "metres": 616,
+    "east": -369,
+    "north": -493
+  },
+  {
+    "name": "Dr. Hassan Ayurveda Brain and Spine Super Speciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 620,
+    "east": -117,
+    "north": -609
+  },
+  {
+    "name": "Amul",
+    "kind": "amenity=ice_cream",
+    "metres": 621,
+    "east": -516,
+    "north": 345
+  },
+  {
+    "name": "Auto rickshaw",
+    "kind": "amenity=taxi",
+    "metres": 621,
+    "east": -616,
+    "north": -82
+  },
+  {
+    "name": "Al Shifa Hospital",
+    "kind": "amenity=hospital",
+    "metres": 623,
+    "east": -114,
+    "north": -612
+  },
+  {
+    "name": "cult.fit",
+    "kind": "leisure=fitness_centre",
+    "metres": 623,
+    "east": -604,
+    "north": -152
+  },
+  {
+    "name": "Banerji Road",
+    "kind": "bridge=yes",
+    "metres": 628,
+    "east": -77,
+    "north": 623
+  },
+  {
+    "name": "Hotel Ceylon Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 630,
+    "east": -538,
+    "north": -328
+  },
+  {
+    "name": "Grand Tourist Home",
+    "kind": "tourism=motel",
+    "metres": 632,
+    "east": -160,
+    "north": 611
+  },
+  {
+    "name": "Padma Cinema",
+    "kind": "amenity=cinema",
+    "metres": 634,
+    "east": -572,
+    "north": -274
+  },
+  {
+    "name": "Barbeque Nation",
+    "kind": "amenity=restaurant",
+    "metres": 636,
+    "east": -619,
+    "north": -147
+  },
+  {
+    "name": "By Eight",
+    "kind": "amenity=fast_food",
+    "metres": 636,
+    "east": -402,
+    "north": 493
+  },
+  {
+    "name": "Banerji Road",
+    "kind": "bridge=yes",
+    "metres": 639,
+    "east": -85,
+    "north": 633
+  },
+  {
+    "name": "St. Augustine's High School",
+    "kind": "amenity=school",
+    "metres": 640,
+    "east": 272,
+    "north": 579
+  },
+  {
+    "name": "Citibank",
+    "kind": "amenity=bank",
+    "metres": 641,
+    "east": -499,
+    "north": -403
+  },
+  {
+    "name": "Hotel Imperial Regency",
+    "kind": "tourism=hotel",
+    "metres": 646,
+    "east": -629,
+    "north": -147
+  },
+  {
+    "name": "Ernakulam North",
+    "kind": "place=suburb",
+    "metres": 647,
+    "east": -222,
+    "north": 608
+  }
+]

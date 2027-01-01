@@ -1,0 +1,47 @@
+{
+  "iron-pillar": {
+    "title": "Iron pillar of Delhi",
+    "creator": "Chinnu24",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iron_pillar_of_Delhi.jpg",
+    "width": 1600,
+    "height": 2133
+  },
+  "palace-pillar": {
+    "title": "A decaying pillar inside Zafar Mahal, Mehrauli, Delhi, India (2016)",
+    "creator": "Rohit Agarwal",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_decaying_pillar_inside_Zafar_Mahal,_Mehrauli,_Delhi,_India_(2016).jpg",
+    "width": 1600,
+    "height": 2133
+  },
+  "palace-window": {
+    "title": "Looking out from semi-enclosed room over the Naubat Khana at Zafar Mahal (3703691928)",
+    "creator": "Varun Shiv Kapur from New Delhi, India",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Looking_out_from_semi-enclosed_room_over_the_Naubat_Khana_at_Zafar_Mahal_(3703691928).jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "qutub": {
+    "title": "Qutub Minar. Delhi",
+    "creator": "Sarindam7",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Qutub_Minar._Delhi.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "palace-arches": {
+    "title": "Dalan over Naubat Khana at Zafar Mahal",
+    "creator": "Varun Shiv Kapur from Berkeley, United States",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dalan_over_Naubat_Khana_at_Zafar_Mahal.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

@@ -1,0 +1,366 @@
+[
+  {
+    "name": "Nirmali",
+    "kind": "place=town",
+    "metres": 181,
+    "east": 153,
+    "north": 97
+  },
+  {
+    "name": "Nirmali",
+    "kind": "railway=station",
+    "metres": 304,
+    "east": 299,
+    "north": -54
+  },
+  {
+    "name": "Nirmali",
+    "kind": "place=town",
+    "metres": 181,
+    "east": 153,
+    "north": 97
+  },
+  {
+    "name": "Nirmali",
+    "kind": "railway=station",
+    "metres": 304,
+    "east": 299,
+    "north": -54
+  },
+  {
+    "name": "Ghogardiha",
+    "kind": "railway=station",
+    "metres": 10668,
+    "east": -10341,
+    "north": -2623
+  },
+  {
+    "name": "Tharbitia",
+    "kind": "railway=station",
+    "metres": 12929,
+    "east": 8547,
+    "north": -9701
+  },
+  {
+    "name": "Saraigarh",
+    "kind": "railway=station",
+    "metres": 16559,
+    "east": 16499,
+    "north": -1413
+  },
+  {
+    "name": "बनैनियाँ",
+    "kind": "place=hamlet",
+    "metres": 20346,
+    "east": 10191,
+    "north": 17610
+  },
+  {
+    "name": "झुटाकी",
+    "kind": "place=hamlet",
+    "metres": 20700,
+    "east": 8461,
+    "north": 18892
+  },
+  {
+    "name": "Supaul",
+    "kind": "place=town",
+    "metres": 21071,
+    "east": 2840,
+    "north": -20879
+  },
+  {
+    "name": "Supaul",
+    "kind": "railway=station",
+    "metres": 21219,
+    "east": 3046,
+    "north": -20999
+  },
+  {
+    "name": "फकिरा",
+    "kind": "place=hamlet",
+    "metres": 22102,
+    "east": 12336,
+    "north": 18339
+  },
+  {
+    "name": "औरही",
+    "kind": "place=hamlet",
+    "metres": 22420,
+    "east": 6109,
+    "north": 21572
+  },
+  {
+    "name": "नार्घो",
+    "kind": "place=hamlet",
+    "metres": 22510,
+    "east": 10358,
+    "north": 19985
+  },
+  {
+    "name": "Tamuria",
+    "kind": "railway=station",
+    "metres": 22924,
+    "east": -21912,
+    "north": -6736
+  },
+  {
+    "name": "भुतही",
+    "kind": "place=hamlet",
+    "metres": 23053,
+    "east": 3015,
+    "north": 22855
+  },
+  {
+    "name": "लालपाटी",
+    "kind": "place=hamlet",
+    "metres": 23254,
+    "east": 17209,
+    "north": 15639
+  },
+  {
+    "name": "ताराही",
+    "kind": "place=hamlet",
+    "metres": 23551,
+    "east": 1734,
+    "north": 23487
+  },
+  {
+    "name": "Madhepur",
+    "kind": "place=village",
+    "metres": 23984,
+    "east": -19347,
+    "north": -14174
+  },
+  {
+    "name": "पातो",
+    "kind": "place=hamlet",
+    "metres": 24236,
+    "east": 4084,
+    "north": 23889
+  },
+  {
+    "name": "देउरी",
+    "kind": "place=hamlet",
+    "metres": 24416,
+    "east": -526,
+    "north": 24410
+  },
+  {
+    "name": "गमहरिया परवाहा",
+    "kind": "place=hamlet",
+    "metres": 24933,
+    "east": 7809,
+    "north": 23679
+  },
+  {
+    "name": "कोचबखरी",
+    "kind": "place=hamlet",
+    "metres": 25139,
+    "east": 16393,
+    "north": 19059
+  },
+  {
+    "name": "Balan River",
+    "kind": "waterway=river",
+    "metres": 25330,
+    "east": -8624,
+    "north": 23817
+  },
+  {
+    "name": "Barhara",
+    "kind": "railway=station",
+    "metres": 25567,
+    "east": -20665,
+    "north": 15054
+  },
+  {
+    "name": "Vishnudham Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 25716,
+    "east": 25595,
+    "north": -2489
+  },
+  {
+    "name": "तिलाठी",
+    "kind": "place=suburb",
+    "metres": 26484,
+    "east": 19441,
+    "north": 17984
+  },
+  {
+    "name": "रामनगर",
+    "kind": "place=hamlet",
+    "metres": 26578,
+    "east": -3240,
+    "north": 26380
+  },
+  {
+    "name": "Bhimshankar Mahadev Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 26595,
+    "east": 26147,
+    "north": -4863
+  },
+  {
+    "name": "Vachaspati Nagar",
+    "kind": "railway=station",
+    "metres": 26885,
+    "east": -25225,
+    "north": 9302
+  },
+  {
+    "name": "कविलासा",
+    "kind": "place=hamlet",
+    "metres": 26913,
+    "east": 4282,
+    "north": 26570
+  },
+  {
+    "name": "इटहरी विष्णुपुर",
+    "kind": "place=hamlet",
+    "metres": 26941,
+    "east": 15748,
+    "north": 21859
+  },
+  {
+    "name": "काचन",
+    "kind": "place=hamlet",
+    "metres": 27161,
+    "east": -859,
+    "north": 27147
+  },
+  {
+    "name": "Simrahi",
+    "kind": "place=village",
+    "metres": 27166,
+    "east": 27164,
+    "north": 298
+  },
+  {
+    "name": "Khutauna",
+    "kind": "railway=station",
+    "metres": 27283,
+    "east": -17467,
+    "north": 20959
+  },
+  {
+    "name": "कुनोली",
+    "kind": "place=hamlet",
+    "metres": 27567,
+    "east": 22169,
+    "north": 16385
+  },
+  {
+    "name": "लौनिया",
+    "kind": "place=hamlet",
+    "metres": 28061,
+    "east": 19934,
+    "north": 19750
+  },
+  {
+    "name": "बेलही",
+    "kind": "place=hamlet",
+    "metres": 28319,
+    "east": -7185,
+    "north": 27392
+  },
+  {
+    "name": "मनराजा",
+    "kind": "place=hamlet",
+    "metres": 28337,
+    "east": 1834,
+    "north": 28278
+  },
+  {
+    "name": "Laukaha Bazar",
+    "kind": "railway=station",
+    "metres": 28541,
+    "east": -10951,
+    "north": 26357
+  },
+  {
+    "name": "Laukaha",
+    "kind": "place=town",
+    "metres": 28582,
+    "east": -10129,
+    "north": 26727
+  },
+  {
+    "name": "सकरपुरा",
+    "kind": "place=hamlet",
+    "metres": 28973,
+    "east": 21999,
+    "north": 18854
+  },
+  {
+    "name": "रामपुर मल्हनियाँ",
+    "kind": "place=hamlet",
+    "metres": 29011,
+    "east": 23203,
+    "north": 17415
+  },
+  {
+    "name": "Mahrail",
+    "kind": "railway=station",
+    "metres": 29140,
+    "east": -29062,
+    "north": -2134
+  },
+  {
+    "name": "बनौला",
+    "kind": "place=hamlet",
+    "metres": 29171,
+    "east": 4312,
+    "north": 28851
+  },
+  {
+    "name": "मौवाह",
+    "kind": "place=hamlet",
+    "metres": 29318,
+    "east": -5851,
+    "north": 28728
+  },
+  {
+    "name": "Jhanjharpur",
+    "kind": "place=town",
+    "metres": 29584,
+    "east": -29275,
+    "north": -4268
+  },
+  {
+    "name": "Kapileshwar Mahadev Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 29951,
+    "east": 2988,
+    "north": -29802
+  },
+  {
+    "name": "फुल्कही",
+    "kind": "place=hamlet",
+    "metres": 29974,
+    "east": -1647,
+    "north": 29929
+  },
+  {
+    "name": "विषहरिया",
+    "kind": "place=hamlet",
+    "metres": 29998,
+    "east": 20877,
+    "north": 21541
+  },
+  {
+    "name": "Koshi",
+    "kind": "waterway=river",
+    "metres": 32140,
+    "east": 27575,
+    "north": -16510
+  },
+  {
+    "name": "Kamala River",
+    "kind": "waterway=river",
+    "metres": 49334,
+    "east": -46695,
+    "north": 15919
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Akshay Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Shri Banke Bihari Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 29,
+    "east": 2,
+    "north": -29
+  },
+  {
+    "name": "Sanatan Dharm Radheshyam Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 81,
+    "east": -20,
+    "north": -78
+  },
+  {
+    "name": "Moti Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 115,
+    "east": 50,
+    "north": -104
+  },
+  {
+    "name": "Zafar Mahal",
+    "kind": "historic=castle",
+    "metres": 118,
+    "east": 24,
+    "north": -116
+  },
+  {
+    "name": "Dargah Hazrat Khwaja Qutbuddin Bakhtiyar Kaki",
+    "kind": "historic=tomb",
+    "metres": 120,
+    "east": 63,
+    "north": -102
+  },
+  {
+    "name": "Baba Banda Singh Bahadur Memorial And Gurudwara",
+    "kind": "amenity=place_of_worship",
+    "metres": 140,
+    "east": 108,
+    "north": 89
+  },
+  {
+    "name": "Gandhak Ki Baoli",
+    "kind": "historic=monument",
+    "metres": 209,
+    "east": 193,
+    "north": 81
+  },
+  {
+    "name": "Mehrauli",
+    "kind": "place=suburb",
+    "metres": 232,
+    "east": -133,
+    "north": 190
+  },
+  {
+    "name": "Aman Medical Centre",
+    "kind": "amenity=hospital",
+    "metres": 232,
+    "east": 158,
+    "north": 170
+  },
+  {
+    "name": "Tank",
+    "kind": "natural=water",
+    "metres": 235,
+    "east": -96,
+    "north": 214
+  },
+  {
+    "name": "Saint John's School",
+    "kind": "amenity=school",
+    "metres": 249,
+    "east": 196,
+    "north": 154
+  },
+  {
+    "name": "Qutub Green Appartments",
+    "kind": "tourism=apartment",
+    "metres": 252,
+    "east": 192,
+    "north": -163
+  },
+  {
+    "name": "fountain",
+    "kind": "natural=water",
+    "metres": 264,
+    "east": -243,
+    "north": 104
+  },
+  {
+    "name": "Mehrauli Post Office",
+    "kind": "amenity=post_office",
+    "metres": 267,
+    "east": 249,
+    "north": 95
+  },
+  {
+    "name": "Baba Banda Singh Bahadur Memorial Secondary School",
+    "kind": "amenity=school",
+    "metres": 267,
+    "east": 192,
+    "north": 186
+  },
+  {
+    "name": "Tomb",
+    "kind": "historic=monument",
+    "metres": 284,
+    "east": 281,
+    "north": 44
+  },
+  {
+    "name": "Cafe Twist",
+    "kind": "amenity=restaurant",
+    "metres": 314,
+    "east": 210,
+    "north": 234
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 333,
+    "east": -80,
+    "north": 323
+  },
+  {
+    "name": "Ramanujan Sarvodaya Kanya Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 335,
+    "east": 28,
+    "north": 334
+  },
+  {
+    "name": "fulchan scrap",
+    "kind": "amenity=recycling",
+    "metres": 354,
+    "east": 4,
+    "north": -354
+  },
+  {
+    "name": "Rajon ki Baoli",
+    "kind": "man_made=water_well",
+    "metres": 363,
+    "east": 362,
+    "north": 20
+  },
+  {
+    "name": "Maa Yogmaya Park",
+    "kind": "leisure=park",
+    "metres": 365,
+    "east": 298,
+    "north": 211
+  },
+  {
+    "name": "Tombs",
+    "kind": "historic=monument",
+    "metres": 367,
+    "east": 353,
+    "north": 99
+  },
+  {
+    "name": "Mehrauli Bus Terminal",
+    "kind": "amenity=bus_station",
+    "metres": 373,
+    "east": 262,
+    "north": 265
+  },
+  {
+    "name": "Adham Khan's Tomb",
+    "kind": "historic=monument",
+    "metres": 397,
+    "east": 223,
+    "north": 328
+  },
+  {
+    "name": "Bhagwati Hospital",
+    "kind": "amenity=hospital",
+    "metres": 457,
+    "east": -80,
+    "north": 450
+  },
+  {
+    "name": "Lodi era tombs",
+    "kind": "tourism=attraction",
+    "metres": 479,
+    "east": 460,
+    "north": -134
+  },
+  {
+    "name": "Vikas Hospital",
+    "kind": "amenity=hospital",
+    "metres": 533,
+    "east": -526,
+    "north": -85
+  },
+  {
+    "name": "Jain Mandir Dadabari",
+    "kind": "amenity=place_of_worship",
+    "metres": 612,
+    "east": 385,
+    "north": -476
+  },
+  {
+    "name": "Mehrauli Archaeological Park",
+    "kind": "historic=archaeological_site",
+    "metres": 618,
+    "east": 606,
+    "north": 120
+  },
+  {
+    "name": "Prince Public School",
+    "kind": "amenity=school",
+    "metres": 618,
+    "east": -497,
+    "north": 367
+  },
+  {
+    "name": "Alauddin Khalji's Tomb and Madrassa",
+    "kind": "historic=tomb",
+    "metres": 644,
+    "east": 472,
+    "north": 438
+  },
+  {
+    "name": "Jahaz Mahal",
+    "kind": "historic=monument",
+    "metres": 649,
+    "east": -110,
+    "north": -640
+  },
+  {
+    "name": "Jahaz Mahal",
+    "kind": "historic=monument",
+    "metres": 658,
+    "east": -113,
+    "north": -648
+  },
+  {
+    "name": "Ancient horse stable",
+    "kind": "tourism=attraction",
+    "metres": 666,
+    "east": 648,
+    "north": -154
+  },
+  {
+    "name": "Yogmaya Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 669,
+    "east": 248,
+    "north": 621
+  },
+  {
+    "name": "Lodi gate, wall",
+    "kind": "tourism=attraction",
+    "metres": 686,
+    "east": 656,
+    "north": -201
+  },
+  {
+    "name": "Delhi Police — Mehrauli",
+    "kind": "amenity=police",
+    "metres": 698,
+    "east": -170,
+    "north": 677
+  },
+  {
+    "name": "Rotunda",
+    "kind": "tourism=attraction",
+    "metres": 702,
+    "east": 655,
+    "north": 252
+  },
+  {
+    "name": "Shamshi park",
+    "kind": "leisure=park",
+    "metres": 709,
+    "east": -169,
+    "north": -689
+  },
+  {
+    "name": "Gateway Guest House (Metcalfe's Retreat)",
+    "kind": "historic=monument",
+    "metres": 726,
+    "east": 649,
+    "north": 325
+  },
+  {
+    "name": "Iron Pillar",
+    "kind": "tourism=information",
+    "metres": 726,
+    "east": 540,
+    "north": 486
+  },
+  {
+    "name": "Iron Pillar",
+    "kind": "historic=monument",
+    "metres": 730,
+    "east": 517,
+    "north": 515
+  },
+  {
+    "name": "Jamali Kamali Tomb",
+    "kind": "historic=monument",
+    "metres": 734,
+    "east": 733,
+    "north": -29
+  },
+  {
+    "name": "Tomb of Shamsuddin Iltutmish",
+    "kind": "historic=tomb",
+    "metres": 737,
+    "east": 477,
+    "north": 562
+  },
+  {
+    "name": "Jamali Kamali Mosque",
+    "kind": "historic=monument",
+    "metres": 738,
+    "east": 734,
+    "north": -74
+  },
+  {
+    "name": "Qutb Minar",
+    "kind": "historic=monument",
+    "metres": 739,
+    "east": 564,
+    "north": 478
+  },
+  {
+    "name": "Tomb of Shamsuddin Iltutmish",
+    "kind": "tourism=information",
+    "metres": 740,
+    "east": 493,
+    "north": 552
+  },
+  {
+    "name": "Quwwatul Islam Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 742,
+    "east": 535,
+    "north": 514
+  },
+  {
+    "name": "Jamali Kamali Tomb Precinct",
+    "kind": "historic=monument",
+    "metres": 744,
+    "east": 743,
+    "north": -35
+  },
+  {
+    "name": "Ala'i Darwaza",
+    "kind": "historic=monument",
+    "metres": 744,
+    "east": 587,
+    "north": 457
+  },
+  {
+    "name": "Gharwal Colony",
+    "kind": "place=neighbourhood",
+    "metres": 747,
+    "east": -704,
+    "north": 251
+  },
+  {
+    "name": "Mughal Jharna",
+    "kind": "historic=monument",
+    "metres": 751,
+    "east": -36,
+    "north": -750
+  },
+  {
+    "name": "Qutb Minar",
+    "kind": "tourism=information",
+    "metres": 752,
+    "east": 573,
+    "north": 487
+  },
+  {
+    "name": "Information Board for Jamali Kamali Mosque",
+    "kind": "tourism=information",
+    "metres": 756,
+    "east": 752,
+    "north": -73
+  },
+  {
+    "name": "Shamshi Talab",
+    "kind": "natural=water",
+    "metres": 756,
+    "east": -211,
+    "north": -726
+  },
+  {
+    "name": "Tomb of Imam Zamin",
+    "kind": "historic=tomb",
+    "metres": 758,
+    "east": 607,
+    "north": 454
+  },
+  {
+    "name": "Tomb of Mohammad Quli Khan",
+    "kind": "historic=tomb",
+    "metres": 760,
+    "east": 713,
+    "north": 262
+  },
+  {
+    "name": "This path blocked by a locked gate",
+    "kind": "tourism=information",
+    "metres": 767,
+    "east": 763,
+    "north": -74
+  },
+  {
+    "name": "Madhi Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 771,
+    "east": 498,
+    "north": -589
+  },
+  {
+    "name": "Locked gate blocks this path. One side is in Met",
+    "kind": "tourism=information",
+    "metres": 780,
+    "east": 702,
+    "north": 339
+  },
+  {
+    "name": "Mehrauli Shahi Eidgah",
+    "kind": "amenity=place_of_worship",
+    "metres": 780,
+    "east": -286,
+    "north": 726
+  },
+  {
+    "name": "Information Board for ruins around Balban's Tomb",
+    "kind": "tourism=information",
+    "metres": 781,
+    "east": 778,
+    "north": -71
+  },
+  {
+    "name": "Khan Shahid Tomb",
+    "kind": "historic=tomb",
+    "metres": 784,
+    "east": 756,
+    "north": -208
+  },
+  {
+    "name": "Sanderson’s Sundial",
+    "kind": "tourism=information",
+    "metres": 785,
+    "east": 632,
+    "north": 465
+  },
+  {
+    "name": "Sanderson’s Sundial",
+    "kind": "amenity=clock",
+    "metres": 797,
+    "east": 653,
+    "north": 457
+  },
+  {
+    "name": "Wall of Qila Lal Kot",
+    "kind": "historic=yes",
+    "metres": 798,
+    "east": 149,
+    "north": 784
+  },
+  {
+    "name": "Qutub Minar Complex",
+    "kind": "tourism=attraction",
+    "metres": 798,
+    "east": 607,
+    "north": 518
+  },
+  {
+    "name": "Smith’s Folly",
+    "kind": "tourism=artwork",
+    "metres": 798,
+    "east": 673,
+    "north": 429
+  },
+  {
+    "name": "Braille map of Qutub Minar",
+    "kind": "tourism=information",
+    "metres": 811,
+    "east": 616,
+    "north": 528
+  },
+  {
+    "name": "Shamsi Talab Pavillion",
+    "kind": "historic=monument",
+    "metres": 811,
+    "east": -264,
+    "north": -767
+  },
+  {
+    "name": "Map of Qutub Minar",
+    "kind": "tourism=information",
+    "metres": 816,
+    "east": 622,
+    "north": 528
+  },
+  {
+    "name": "Ruins of 18th C settlement around Balban's Tomb",
+    "kind": "historic=ruins",
+    "metres": 822,
+    "east": 815,
+    "north": -109
+  },
+  {
+    "name": "Gumti",
+    "kind": "historic=monument",
+    "metres": 823,
+    "east": 808,
+    "north": -156
+  },
+  {
+    "name": "Alai Minar",
+    "kind": "tourism=information",
+    "metres": 823,
+    "east": 561,
+    "north": 602
+  },
+  {
+    "name": "Machhli Park , Mehrauli , Ward No 8",
+    "kind": "leisure=park",
+    "metres": 838,
+    "east": -799,
+    "north": -254
+  },
+  {
+    "name": "Alai Minar",
+    "kind": "historic=building",
+    "metres": 840,
+    "east": 554,
+    "north": 632
+  },
+  {
+    "name": "Kishangarh Gaushala",
+    "kind": "amenity=animal_shelter",
+    "metres": 844,
+    "east": -843,
+    "north": 40
+  },
+  {
+    "name": "Chaumukha Darwaza",
+    "kind": "historic=monument",
+    "metres": 846,
+    "east": 759,
+    "north": 373
+  },
+  {
+    "name": "Lal Kot",
+    "kind": "historic=castle",
+    "metres": 854,
+    "east": 164,
+    "north": 838
+  },
+  {
+    "name": "Sadhana Kendra Terapanth",
+    "kind": "tourism=Place of worship/Dharamshala",
+    "metres": 866,
+    "east": 633,
+    "north": -591
+  },
+  {
+    "name": "Anangtal",
+    "kind": "historic=ruins",
+    "metres": 866,
+    "east": 351,
+    "north": 792
+  },
+  {
+    "name": "Graveyard",
+    "kind": "amenity=grave_yard",
+    "metres": 875,
+    "east": -199,
+    "north": -852
+  },
+  {
+    "name": "Mughal Mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 882,
+    "east": 643,
+    "north": 603
+  },
+  {
+    "name": "Tomb Of Balban",
+    "kind": "historic=monument",
+    "metres": 892,
+    "east": 891,
+    "north": -50
+  },
+  {
+    "name": "Rose Garden",
+    "kind": "leisure=park",
+    "metres": 892,
+    "east": 863,
+    "north": 226
+  },
+  {
+    "name": "Step pyramid",
+    "kind": "tourism=attraction",
+    "metres": 893,
+    "east": 723,
+    "north": 524
+  },
+  {
+    "name": "Gaushala Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 916,
+    "east": -916,
+    "north": -17
+  },
+  {
+    "name": "Mughal Garden",
+    "kind": "leisure=garden",
+    "metres": 938,
+    "east": 667,
+    "north": 660
+  }
+]

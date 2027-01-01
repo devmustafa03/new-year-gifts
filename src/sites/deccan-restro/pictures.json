@@ -1,0 +1,47 @@
+{
+  "traps": {
+    "title": "Deccan Traps",
+    "creator": "Shyamal L.",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Deccan_Traps.jpg",
+    "width": 1600,
+    "height": 1125
+  },
+  "daulatabad": {
+    "title": "The Fortress of Dowlatabad in the Deccan",
+    "creator": "Dean & Co., after J.T. Rawlins (active 1830s -1840s)",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Fortress_of_Dowlatabad_in_the_Deccan.png",
+    "width": 1044,
+    "height": 690
+  },
+  "platform": {
+    "title": "Udaipur City railway station (1)",
+    "creator": "Ji-Elle",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Udaipur_City_railway_station_(1).jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "station": {
+    "title": "Beauty of Udaipur Railway Station",
+    "creator": "Suumitsoni",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beauty_of_Udaipur_Railway_Station.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "rajgad": {
+    "title": "Kille Rajgad from Pabe Ghat",
+    "creator": "Kppethe",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kille_Rajgad_from_Pabe_Ghat.jpg",
+    "width": 1600,
+    "height": 1067
+  }
+}

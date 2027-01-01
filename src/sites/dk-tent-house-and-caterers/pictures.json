@@ -1,0 +1,29 @@
+{
+  "encampment": {
+    "title": "A large Mughal encampment",
+    "creator": "Sita Ram",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:A_large_Mughal_encampment.jpg",
+    "width": 1600,
+    "height": 1113
+  },
+  "tent-panel": {
+    "title": "Khalili Collection Islamic Art txt-ind-0017",
+    "creator": "Khalili Collections",
+    "licence": "CC BY-SA 3.0 igo",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Khalili_Collection_Islamic_Art_txt-ind-0017.jpg",
+    "width": 1142,
+    "height": 2200
+  },
+  "birthday": {
+    "title": "Jahangir weighing prince Khurram (later Shah Jahan) against gold and silver in the presence of Mahabat Khan and Khan Jahan.",
+    "creator": "Attributed to Manohar Das",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Jahangir_weighing_prince_Khurram_(later_Shah_Jahan)_against_gold_and_silver_in_the_presence_of_Mahabat_Khan_and_Khan_Jahan..jpg",
+    "width": 1597,
+    "height": 2287
+  }
+}

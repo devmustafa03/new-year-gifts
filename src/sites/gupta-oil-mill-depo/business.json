@@ -1,0 +1,54 @@
+{
+  "osm": "node/9789707103",
+  "name": "Gupta Oil Mill Depo",
+  "country": "IN",
+  "kind": "shop=yes",
+  "phone": "7355998626",
+  "street": "119/47 Bamba Road",
+  "city": "Gumti, Kanpur",
+  "state": "Uttar Pradesh",
+  "postcode": "208012",
+  "lat": 26.4675545,
+  "lon": 80.3162854,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "08:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "20:00"
+      ]
+    ]
+  ]
+}

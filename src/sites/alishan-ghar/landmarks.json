@@ -1,0 +1,611 @@
+[
+  {
+    "name": "Paradise",
+    "kind": "amenity=restaurant",
+    "metres": 16,
+    "east": -14,
+    "north": 7
+  },
+  {
+    "name": "PJ'S FOOD",
+    "kind": "amenity=food_court",
+    "metres": 43,
+    "east": -14,
+    "north": 41
+  },
+  {
+    "name": "PRAGATI MEDICARE",
+    "kind": "amenity=pharmacy",
+    "metres": 71,
+    "east": 66,
+    "north": 26
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 115,
+    "east": 114,
+    "north": 18
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 167,
+    "east": -157,
+    "north": 58
+  },
+  {
+    "name": "Laheke Chai",
+    "kind": "amenity=cafe",
+    "metres": 249,
+    "east": 247,
+    "north": -34
+  },
+  {
+    "name": "Gayatri Mishtana Bhandar",
+    "kind": "amenity=restaurant",
+    "metres": 251,
+    "east": 249,
+    "north": -33
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 268,
+    "east": 265,
+    "north": -41
+  },
+  {
+    "name": "D Mukta Lodge",
+    "kind": "tourism=hotel",
+    "metres": 293,
+    "east": 290,
+    "north": -39
+  },
+  {
+    "name": "Chandmari Colony",
+    "kind": "place=quarter",
+    "metres": 296,
+    "east": 286,
+    "north": 76
+  },
+  {
+    "name": "LUIT GUEST HOUSE",
+    "kind": "tourism=guest_house",
+    "metres": 320,
+    "east": -308,
+    "north": 85
+  },
+  {
+    "name": "GENUINE MEDI SHOP",
+    "kind": "amenity=pharmacy",
+    "metres": 324,
+    "east": 324,
+    "north": -14
+  },
+  {
+    "name": "Silphukuri",
+    "kind": "natural=water",
+    "metres": 332,
+    "east": -332,
+    "north": 15
+  },
+  {
+    "name": "Silpukhuri Park",
+    "kind": "leisure=park",
+    "metres": 333,
+    "east": -332,
+    "north": 22
+  },
+  {
+    "name": "Gandh Basti",
+    "kind": "place=quarter",
+    "metres": 357,
+    "east": 82,
+    "north": -347
+  },
+  {
+    "name": "Silpukhuri",
+    "kind": "place=suburb",
+    "metres": 388,
+    "east": -388,
+    "north": -1
+  },
+  {
+    "name": "Mukta Lodge",
+    "kind": "tourism=hotel",
+    "metres": 431,
+    "east": 426,
+    "north": -66
+  },
+  {
+    "name": "Maa Suswani Food Plaza(cheap and safe food)",
+    "kind": "amenity=restaurant",
+    "metres": 498,
+    "east": -496,
+    "north": 47
+  },
+  {
+    "name": "Pahi's",
+    "kind": "amenity=restaurant",
+    "metres": 505,
+    "east": 500,
+    "north": -70
+  },
+  {
+    "name": "Gandhi Basti",
+    "kind": "place=suburb",
+    "metres": 590,
+    "east": -501,
+    "north": -312
+  },
+  {
+    "name": "P. H. Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 592,
+    "east": -488,
+    "north": -336
+  },
+  {
+    "name": "Tasty Trek",
+    "kind": "amenity=cafe",
+    "metres": 594,
+    "east": -480,
+    "north": -350
+  },
+  {
+    "name": "Wings",
+    "kind": "amenity=fast_food",
+    "metres": 595,
+    "east": 589,
+    "north": -85
+  },
+  {
+    "name": "Street King",
+    "kind": "amenity=fast_food",
+    "metres": 604,
+    "east": 598,
+    "north": -86
+  },
+  {
+    "name": "Magic Food",
+    "kind": "amenity=restaurant",
+    "metres": 615,
+    "east": -529,
+    "north": -313
+  },
+  {
+    "name": "tarka tarka tirtha nivas",
+    "kind": "tourism=apartment",
+    "metres": 626,
+    "east": -511,
+    "north": -361
+  },
+  {
+    "name": "Yadav Mishtana Bhandar",
+    "kind": "amenity=restaurant",
+    "metres": 634,
+    "east": 631,
+    "north": -58
+  },
+  {
+    "name": "sunray boys PG",
+    "kind": "tourism=hostel",
+    "metres": 637,
+    "east": -515,
+    "north": -375
+  },
+  {
+    "name": "NEW SPICY HUT",
+    "kind": "amenity=restaurant",
+    "metres": 670,
+    "east": 667,
+    "north": -65
+  },
+  {
+    "name": "manipur islamic family",
+    "kind": "amenity=community_centre",
+    "metres": 693,
+    "east": -596,
+    "north": -353
+  },
+  {
+    "name": "চান্দমাৰী",
+    "kind": "place=suburb",
+    "metres": 713,
+    "east": 713,
+    "north": -26
+  },
+  {
+    "name": "MAZUNDAR PHARMACY",
+    "kind": "amenity=pharmacy",
+    "metres": 713,
+    "east": 709,
+    "north": -77
+  },
+  {
+    "name": "UCO Bank",
+    "kind": "amenity=bank",
+    "metres": 729,
+    "east": -726,
+    "north": 70
+  },
+  {
+    "name": "RASHID RESIDENCE",
+    "kind": "tourism=hotel",
+    "metres": 746,
+    "east": -610,
+    "north": -429
+  },
+  {
+    "name": "Navagraha Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 752,
+    "east": -165,
+    "north": 734
+  },
+  {
+    "name": "Solace manzil (SN farid's residence)",
+    "kind": "tourism=hotel",
+    "metres": 755,
+    "east": -646,
+    "north": -391
+  },
+  {
+    "name": "green land",
+    "kind": "place=plot",
+    "metres": 758,
+    "east": -661,
+    "north": -371
+  },
+  {
+    "name": "house of thukaa",
+    "kind": "amenity=restaurant",
+    "metres": 770,
+    "east": 768,
+    "north": 56
+  },
+  {
+    "name": "leaf duck cafe",
+    "kind": "amenity=cafe",
+    "metres": 771,
+    "east": 769,
+    "north": 56
+  },
+  {
+    "name": "bordolois cafe19",
+    "kind": "amenity=cafe",
+    "metres": 776,
+    "east": 774,
+    "north": 55
+  },
+  {
+    "name": "Islampur majid,guwahati club",
+    "kind": "amenity=place_of_worship",
+    "metres": 777,
+    "east": -707,
+    "north": -323
+  },
+  {
+    "name": "Gandhi Mandap",
+    "kind": "natural=wood",
+    "metres": 777,
+    "east": 86,
+    "north": -772
+  },
+  {
+    "name": "Gandhi Mandap",
+    "kind": "tourism=attraction",
+    "metres": 784,
+    "east": 115,
+    "north": -776
+  },
+  {
+    "name": "concord apartment",
+    "kind": "tourism=apartment",
+    "metres": 784,
+    "east": -680,
+    "north": -391
+  },
+  {
+    "name": "Khao Bola",
+    "kind": "amenity=fast_food",
+    "metres": 797,
+    "east": 797,
+    "north": 9
+  },
+  {
+    "name": "Snowman",
+    "kind": "amenity=ice_cream",
+    "metres": 797,
+    "east": 797,
+    "north": 16
+  },
+  {
+    "name": "Urban Pizza",
+    "kind": "amenity=restaurant",
+    "metres": 797,
+    "east": 797,
+    "north": 28
+  },
+  {
+    "name": "Ohh! Guwahati",
+    "kind": "amenity=fast_food",
+    "metres": 798,
+    "east": 798,
+    "north": 19
+  },
+  {
+    "name": "Simply South",
+    "kind": "amenity=restaurant",
+    "metres": 798,
+    "east": 797,
+    "north": 30
+  },
+  {
+    "name": "Kesaria Chai Wala",
+    "kind": "amenity=cafe",
+    "metres": 798,
+    "east": 797,
+    "north": 32
+  },
+  {
+    "name": "The Crown Shake & Fresh Juice",
+    "kind": "amenity=fast_food",
+    "metres": 799,
+    "east": 797,
+    "north": 63
+  },
+  {
+    "name": "Union Bank",
+    "kind": "amenity=bank",
+    "metres": 800,
+    "east": 800,
+    "north": -15
+  },
+  {
+    "name": "Lucent IAS Library",
+    "kind": "amenity=library",
+    "metres": 802,
+    "east": 802,
+    "north": 27
+  },
+  {
+    "name": "Aadish Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 803,
+    "east": 802,
+    "north": 48
+  },
+  {
+    "name": "Street-za",
+    "kind": "amenity=fast_food",
+    "metres": 803,
+    "east": 803,
+    "north": 17
+  },
+  {
+    "name": "Zarwo The Bodo Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 804,
+    "east": 803,
+    "north": 36
+  },
+  {
+    "name": "Urban Beats Performing Arts",
+    "kind": "amenity=dancing_school",
+    "metres": 809,
+    "east": 735,
+    "north": -339
+  },
+  {
+    "name": "concord apartment",
+    "kind": "tourism=apartment",
+    "metres": 814,
+    "east": -711,
+    "north": -397
+  },
+  {
+    "name": "orchid Apartment,Block-B,Flat no-07,3rd floor",
+    "kind": "tourism=guest_house",
+    "metres": 815,
+    "east": -722,
+    "north": -377
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 821,
+    "east": 818,
+    "north": 65
+  },
+  {
+    "name": "new apartment",
+    "kind": "tourism=apartment",
+    "metres": 822,
+    "east": -739,
+    "north": -359
+  },
+  {
+    "name": "Maghal Garden",
+    "kind": "leisure=garden",
+    "metres": 826,
+    "east": -689,
+    "north": -455
+  },
+  {
+    "name": "maghal garden",
+    "kind": "leisure=garden",
+    "metres": 830,
+    "east": -695,
+    "north": -453
+  },
+  {
+    "name": "Federal Bank",
+    "kind": "amenity=bank",
+    "metres": 830,
+    "east": -828,
+    "north": 62
+  },
+  {
+    "name": "The Fitness Bar",
+    "kind": "leisure=fitness_centre",
+    "metres": 836,
+    "east": -834,
+    "north": 58
+  },
+  {
+    "name": "safarnama",
+    "kind": "tourism=guest_house",
+    "metres": 841,
+    "east": -743,
+    "north": -395
+  },
+  {
+    "name": "Islumpur",
+    "kind": "place=quarter",
+    "metres": 847,
+    "east": -847,
+    "north": -15
+  },
+  {
+    "name": "Mahmud's PG",
+    "kind": "tourism=guest_house",
+    "metres": 858,
+    "east": -739,
+    "north": -436
+  },
+  {
+    "name": "BLENDED magic",
+    "kind": "amenity=food_court",
+    "metres": 858,
+    "east": -715,
+    "north": -475
+  },
+  {
+    "name": "hasu's dark room",
+    "kind": "leisure=playground",
+    "metres": 859,
+    "east": -781,
+    "north": -358
+  },
+  {
+    "name": "Chandmari Railway Flyover",
+    "kind": "bridge=yes",
+    "metres": 859,
+    "east": 859,
+    "north": -15
+  },
+  {
+    "name": "Chandmari Railway Flyover",
+    "kind": "bridge=yes",
+    "metres": 868,
+    "east": 868,
+    "north": -16
+  },
+  {
+    "name": "Bhuruka",
+    "kind": "amenity=fast_food",
+    "metres": 874,
+    "east": 867,
+    "north": -112
+  },
+  {
+    "name": "islampur masjid and madrassa",
+    "kind": "amenity=place_of_worship",
+    "metres": 874,
+    "east": -775,
+    "north": -405
+  },
+  {
+    "name": "Quick Food",
+    "kind": "amenity=food_court",
+    "metres": 874,
+    "east": -736,
+    "north": -472
+  },
+  {
+    "name": "Jayanta Hazarika Memorial Park",
+    "kind": "historic=memorial",
+    "metres": 876,
+    "east": 874,
+    "north": -62
+  },
+  {
+    "name": "Chandmari Railway Flyover",
+    "kind": "bridge=yes",
+    "metres": 876,
+    "east": 843,
+    "north": -237
+  },
+  {
+    "name": "creams and cakes",
+    "kind": "amenity=food_court",
+    "metres": 883,
+    "east": -727,
+    "north": -501
+  },
+  {
+    "name": "St Mary's School",
+    "kind": "amenity=school",
+    "metres": 885,
+    "east": -864,
+    "north": 190
+  },
+  {
+    "name": "Chandmari Railway Flyover",
+    "kind": "bridge=yes",
+    "metres": 886,
+    "east": 853,
+    "north": -238
+  },
+  {
+    "name": "Mon Jai",
+    "kind": "amenity=restaurant",
+    "metres": 888,
+    "east": 750,
+    "north": -475
+  },
+  {
+    "name": "Hunger End",
+    "kind": "amenity=cafe",
+    "metres": 897,
+    "east": 763,
+    "north": -472
+  },
+  {
+    "name": "DISANG",
+    "kind": "amenity=restaurant",
+    "metres": 898,
+    "east": 717,
+    "north": -541
+  },
+  {
+    "name": "ASSAM ENGINEERING INSTITUTE PLAY GROUND",
+    "kind": "leisure=playground",
+    "metres": 944,
+    "east": 944,
+    "north": -18
+  },
+  {
+    "name": "Assam Engineering Institute",
+    "kind": "amenity=college",
+    "metres": 957,
+    "east": 950,
+    "north": 117
+  },
+  {
+    "name": "Nehru Stadium",
+    "kind": "leisure=stadium",
+    "metres": 997,
+    "east": -898,
+    "north": -434
+  },
+  {
+    "name": "Line-1: Dharapur-Narangi (22.6 km)",
+    "kind": "railway=proposed",
+    "metres": 4698,
+    "east": -3923,
+    "north": -2584
+  }
+]

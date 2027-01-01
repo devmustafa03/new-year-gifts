@@ -1,0 +1,56 @@
+{
+  "mountain-from-siliguri": {
+    "title": "Kanchenjunga Sevoke Road",
+    "creator": "Climate of Siliguri",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kanchenjunga_Sevoke_Road.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "university": {
+    "title": "Edu 2",
+    "creator": "Sourik8",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Edu_2.jpg",
+    "width": 1079,
+    "height": 794
+  },
+  "hill-train": {
+    "title": "Darjeeling Himalayan Railway – Siliguri Jn 2",
+    "creator": "Julian Nyča",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Darjeeling_Himalayan_Railway_%E2%80%93_Siliguri_Jn_2.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "balason": {
+    "title": "Balason River 03",
+    "creator": "Pinakpani",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Balason_River_03.jpg",
+    "width": 1600,
+    "height": 900
+  },
+  "bagdogra": {
+    "title": "Bagdogra International Airport with Himalayas",
+    "creator": "Mahafujalam6131",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bagdogra_International_Airport_with_Himalayas.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "siliguri-junction": {
+    "title": "Darjeeling Himalayan Railway – Siliguri Jn 1",
+    "creator": "Julian Nyča",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Darjeeling_Himalayan_Railway_%E2%80%93_Siliguri_Jn_1.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "dog": {
+    "title": "Dog 00154",
+    "creator": "Biswarup Ganguly",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dog_00154.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "cat": {
+    "title": "20191205 Kot na targu przypraw w Starym Delhi 0707 6758",
+    "creator": "Jakub Hałun",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20191205_Kot_na_targu_przypraw_w_Starym_Delhi_0707_6758.jpg",
+    "width": 1600,
+    "height": 1064
+  },
+  "dog-asleep": {
+    "title": "Indog Pune Stray",
+    "creator": "Pebble101",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Indog_Pune_Stray.jpg",
+    "width": 1280,
+    "height": 852
+  },
+  "colony-road": {
+    "title": "Railway Board Colony, Moti Bagh",
+    "creator": "Shivendujha",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Railway_Board_Colony,_Moti_Bagh.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "toy-engine": {
+    "title": "Locomotive of a toy train at National Rail Museum, New Delhi",
+    "creator": "Slyronit",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Locomotive_of_a_toy_train_at_National_Rail_Museum,_New_Delhi.jpg",
+    "width": 1600,
+    "height": 1119
+  }
+}

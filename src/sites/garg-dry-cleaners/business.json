@@ -1,0 +1,59 @@
+{
+  "osm": "node/14460175614",
+  "name": "Garg Dry Cleaners Dyers & Darner",
+  "country": "IN",
+  "kind": "shop=dry_cleaning",
+  "phone": "+91 73550 91163",
+  "street": "Green City Road, Opposite V4U Hyundai Service Station, Arjunganj",
+  "city": "Lucknow",
+  "state": "Uttar Pradesh",
+  "postcode": "226002",
+  "lat": 26.8074868,
+  "lon": 80.9949245,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "10:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "19:00"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "osm": "node/4983407722",
+  "name": "Deccan Restro",
+  "country": "IN",
+  "kind": "amenity=restaurant",
+  "phone": "+91 97727 78880",
+  "street": "48 City Station Road",
+  "city": "Udaipur",
+  "state": "Rajasthan",
+  "postcode": "313001",
+  "lat": 24.577258,
+  "lon": 73.6991077,
+  "social": "https://www.facebook.com/deccanrestro/",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "09:30",
+        "23:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "23:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "23:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "23:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "23:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "23:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "23:30"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "pond": {
+    "title": "Triplicane Pond",
+    "creator": "Ravik at English Wikipedia",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Triplicane_Pond.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "lily": {
+    "title": "Nenúfar de Sri Lanka (Nymphaea nouchali), Ciudad Ho Chi Minh, Vietnam, 2013-08-14, DD 02",
+    "creator": "Diego Delso",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nen%C3%BAfar_de_Sri_Lanka_(Nymphaea_nouchali),_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_02.jpg",
+    "width": 1600,
+    "height": 2103
+  },
+  "ice-house": {
+    "title": "Vivekanandar Illam 1",
+    "creator": "Bhaarathphotography",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vivekanandar_Illam_1.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "catamaran": {
+    "title": "Chennai catamaran",
+    "creator": "Vengatraman",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Chennai_catamaran.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "lane": {
+    "title": "A typical residential street in the neighbourhood of Triplicane, Chennai.",
+    "creator": "Challengethelimits",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_typical_residential_street_in_the_neighbourhood_of_Triplicane,_Chennai..JPG",
+    "width": 1600,
+    "height": 1200
+  }
+}

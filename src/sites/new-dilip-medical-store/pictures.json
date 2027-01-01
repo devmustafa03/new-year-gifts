@@ -1,0 +1,29 @@
+{
+  "brass-lamp": {
+    "title": "Indian Arati diya",
+    "creator": "Amitbsws",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Indian_Arati_diya.jpg",
+    "width": 1600,
+    "height": 1312
+  },
+  "chhatri-inside": {
+    "title": "Krishnapura Chhatri from inside",
+    "creator": "Abhishek727 Abhishek Mishra",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Krishnapura_Chhatri_from_inside.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "kamadhenu": {
+    "title": "Kamadhenu parijata",
+    "creator": "Unknown artist",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Kamadhenu_parijata.jpg",
+    "width": 1600,
+    "height": 1597
+  }
+}

@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Sangaria",
+    "kind": "railway=station",
+    "metres": 213,
+    "east": 92,
+    "north": -192
+  },
+  {
+    "name": "Sangariya",
+    "kind": "place=town",
+    "metres": 393,
+    "east": -92,
+    "north": -382
+  },
+  {
+    "name": "Gupta Eye Hospital, Hanumangarh",
+    "kind": "amenity=hospital",
+    "metres": 788,
+    "east": -650,
+    "north": -445
+  },
+  {
+    "name": "Sangaria",
+    "kind": "railway=station",
+    "metres": 213,
+    "east": 92,
+    "north": -192
+  },
+  {
+    "name": "Sangariya",
+    "kind": "place=town",
+    "metres": 393,
+    "east": -92,
+    "north": -382
+  },
+  {
+    "name": "Dhaban",
+    "kind": "railway=station",
+    "metres": 10327,
+    "east": 7392,
+    "north": 7211
+  },
+  {
+    "name": "Manaksar",
+    "kind": "railway=station",
+    "metres": 15039,
+    "east": -7890,
+    "north": -12803
+  },
+  {
+    "name": "Nawan",
+    "kind": "railway=halt",
+    "metres": 19432,
+    "east": -11061,
+    "north": -15977
+  },
+  {
+    "name": "Hirnawali",
+    "kind": "railway=halt",
+    "metres": 20902,
+    "east": -18648,
+    "north": -9441
+  },
+  {
+    "name": "Dholipal",
+    "kind": "railway=station",
+    "metres": 20967,
+    "east": -20619,
+    "north": -3803
+  },
+  {
+    "name": "Birang Khera",
+    "kind": "railway=station",
+    "metres": 21006,
+    "east": 16449,
+    "north": 13064
+  },
+  {
+    "name": "Buglanwali",
+    "kind": "railway=halt",
+    "metres": 21919,
+    "east": -21918,
+    "north": -166
+  },
+  {
+    "name": "Jorkian",
+    "kind": "railway=halt",
+    "metres": 22789,
+    "east": -17394,
+    "north": -14723
+  },
+  {
+    "name": "Budh Singhwala",
+    "kind": "railway=halt",
+    "metres": 23844,
+    "east": -23477,
+    "north": 4165
+  },
+  {
+    "name": "Hanumangarh Junction",
+    "kind": "railway=station",
+    "metres": 26288,
+    "east": -16592,
+    "north": -20390
+  },
+  {
+    "name": "Sherekan",
+    "kind": "railway=station",
+    "metres": 26816,
+    "east": -3002,
+    "north": -26647
+  },
+  {
+    "name": "Salemgarhmasani",
+    "kind": "railway=halt",
+    "metres": 27321,
+    "east": 30,
+    "north": -27321
+  },
+  {
+    "name": "Hanumangarh",
+    "kind": "place=town",
+    "metres": 27459,
+    "east": -12668,
+    "north": -24362
+  },
+  {
+    "name": "Hanumangarh Town",
+    "kind": "railway=station",
+    "metres": 27752,
+    "east": -12956,
+    "north": -24542
+  },
+  {
+    "name": "Tibi",
+    "kind": "railway=station",
+    "metres": 28265,
+    "east": 3510,
+    "north": -28046
+  },
+  {
+    "name": "Mandi Dabwali",
+    "kind": "railway=station",
+    "metres": 29687,
+    "east": 22740,
+    "north": 19084
+  },
+  {
+    "name": "Mandi Dabwali",
+    "kind": "place=town",
+    "metres": 29807,
+    "east": 22952,
+    "north": 19018
+  },
+  {
+    "name": "Abohar WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 30106,
+    "east": -13074,
+    "north": 27119
+  },
+  {
+    "name": "Ghaggar",
+    "kind": "waterway=river",
+    "metres": 66606,
+    "east": 64098,
+    "north": 18106
+  },
+  {
+    "name": "Indira Gandhi Canal",
+    "kind": "waterway=canal",
+    "metres": 207683,
+    "east": -178425,
+    "north": -106286
+  }
+]

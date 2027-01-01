@@ -1,0 +1,569 @@
+[
+  {
+    "name": "Basrurkar Maket",
+    "kind": "amenity=marketplace",
+    "metres": 37,
+    "east": 32,
+    "north": 18
+  },
+  {
+    "name": "North Moti Bagh",
+    "kind": "place=neighbourhood",
+    "metres": 155,
+    "east": -144,
+    "north": 56
+  },
+  {
+    "name": "Tikona Park",
+    "kind": "leisure=park",
+    "metres": 293,
+    "east": -190,
+    "north": -223
+  },
+  {
+    "name": "South Campus Police Station",
+    "kind": "amenity=police",
+    "metres": 299,
+    "east": -232,
+    "north": -188
+  },
+  {
+    "name": "Beguz Zaidi Market Moti Bagh south facing",
+    "kind": "amenity=marketplace",
+    "metres": 317,
+    "east": 13,
+    "north": 317
+  },
+  {
+    "name": "Begum Zaidi Market Moti Bagh - North Facing",
+    "kind": "amenity=marketplace",
+    "metres": 324,
+    "east": 34,
+    "north": 322
+  },
+  {
+    "name": "Begum Zaidi Market  Moti Bagh - North Facing",
+    "kind": "amenity=marketplace",
+    "metres": 362,
+    "east": 43,
+    "north": 359
+  },
+  {
+    "name": "Delhi Metro Pink Line",
+    "kind": "bridge=yes",
+    "metres": 370,
+    "east": -365,
+    "north": -62
+  },
+  {
+    "name": "Delhi Metro Pink Line",
+    "kind": "bridge=yes",
+    "metres": 374,
+    "east": -369,
+    "north": -63
+  },
+  {
+    "name": "Sir M Vishweshwaraiah Moti Bagh Metro Station Lift Number 5",
+    "kind": "railway=subway_entrance",
+    "metres": 395,
+    "east": -153,
+    "north": -364
+  },
+  {
+    "name": "Integrated Facilitation Booth",
+    "kind": "amenity=police",
+    "metres": 400,
+    "east": -226,
+    "north": -330
+  },
+  {
+    "name": "Sir M. Vishweshwaraiah Moti Bagh",
+    "kind": "railway=stop",
+    "metres": 404,
+    "east": -259,
+    "north": -310
+  },
+  {
+    "name": "Sir M. Vishweshwaraiah Moti Bagh",
+    "kind": "railway=station",
+    "metres": 405,
+    "east": -260,
+    "north": -311
+  },
+  {
+    "name": "Sir M. Vishweshwaraiah Moti Bagh",
+    "kind": "railway=stop",
+    "metres": 408,
+    "east": -263,
+    "north": -312
+  },
+  {
+    "name": "Sir M Vishweshwaraiah Moti Bagh Metro Station Gate Number 2",
+    "kind": "railway=subway_entrance",
+    "metres": 409,
+    "east": -313,
+    "north": -263
+  },
+  {
+    "name": "Moti Bagh Flyover",
+    "kind": "bridge=yes",
+    "metres": 409,
+    "east": -198,
+    "north": -358
+  },
+  {
+    "name": "Moti Bagh Flyover",
+    "kind": "bridge=yes",
+    "metres": 411,
+    "east": -218,
+    "north": -348
+  },
+  {
+    "name": "Sir M Vishweshwaraiah Moti Bagh Metro Station Lift Number 3",
+    "kind": "railway=subway_entrance",
+    "metres": 412,
+    "east": -297,
+    "north": -285
+  },
+  {
+    "name": "Sir M Vishweshwaraiah Moti Bagh Metro Station Lift Number 4",
+    "kind": "railway=subway_entrance",
+    "metres": 448,
+    "east": -260,
+    "north": -365
+  },
+  {
+    "name": "Safdarjung Hospital",
+    "kind": "amenity=hospital",
+    "metres": 450,
+    "east": -92,
+    "north": -440
+  },
+  {
+    "name": "Rail Museum",
+    "kind": "railway=preserved",
+    "metres": 457,
+    "east": 240,
+    "north": 389
+  },
+  {
+    "name": "Charak Palika Hospital NDMC",
+    "kind": "amenity=hospital",
+    "metres": 464,
+    "east": -135,
+    "north": 444
+  },
+  {
+    "name": "Sir M Vishweshwaraiah Moti Bagh Metro Station Gate Number 1",
+    "kind": "railway=subway_entrance",
+    "metres": 465,
+    "east": -249,
+    "north": -393
+  },
+  {
+    "name": "National Rail Museum Toy Train",
+    "kind": "railway=narrow_gauge",
+    "metres": 465,
+    "east": 121,
+    "north": 449
+  },
+  {
+    "name": "Rail Museum",
+    "kind": "railway=rail",
+    "metres": 467,
+    "east": 259,
+    "north": 388
+  },
+  {
+    "name": "Rail Museum",
+    "kind": "railway=preserved",
+    "metres": 470,
+    "east": 273,
+    "north": 382
+  },
+  {
+    "name": "Rail cafeteria",
+    "kind": "amenity=restaurant",
+    "metres": 491,
+    "east": 236,
+    "north": 430
+  },
+  {
+    "name": "Rail Museum",
+    "kind": "railway=preserved",
+    "metres": 500,
+    "east": 298,
+    "north": 401
+  },
+  {
+    "name": "National Rail Museum Joy Train",
+    "kind": "railway=narrow_gauge",
+    "metres": 502,
+    "east": 293,
+    "north": 408
+  },
+  {
+    "name": "National Rail Museum",
+    "kind": "tourism=museum",
+    "metres": 503,
+    "east": 285,
+    "north": 414
+  },
+  {
+    "name": "National Rail Museum Toy Train",
+    "kind": "railway=narrow_gauge",
+    "metres": 504,
+    "east": 379,
+    "north": 332
+  },
+  {
+    "name": "Rail Museum",
+    "kind": "railway=preserved",
+    "metres": 507,
+    "east": 373,
+    "north": 343
+  },
+  {
+    "name": "Rail Museum",
+    "kind": "railway=preserved",
+    "metres": 511,
+    "east": 372,
+    "north": 350
+  },
+  {
+    "name": "Karnataka Bank",
+    "kind": "amenity=bank",
+    "metres": 512,
+    "east": -325,
+    "north": -395
+  },
+  {
+    "name": "Rail Museum",
+    "kind": "railway=preserved",
+    "metres": 525,
+    "east": 414,
+    "north": 323
+  },
+  {
+    "name": "Steam Locomotive MTR-2",
+    "kind": "historic=locomotive",
+    "metres": 526,
+    "east": 276,
+    "north": 448
+  },
+  {
+    "name": "John Morris Fire engine 1914",
+    "kind": "historic=vehicle",
+    "metres": 535,
+    "east": 158,
+    "north": 511
+  },
+  {
+    "name": "Vishagya's house",
+    "kind": "tourism=guest_house",
+    "metres": 540,
+    "east": -539,
+    "north": -39
+  },
+  {
+    "name": "Rail Museum",
+    "kind": "railway=preserved",
+    "metres": 543,
+    "east": 445,
+    "north": 312
+  },
+  {
+    "name": "Rail Museum",
+    "kind": "railway=preserved",
+    "metres": 546,
+    "east": 421,
+    "north": 348
+  },
+  {
+    "name": "National Rail Museum Toy Train",
+    "kind": "railway=narrow_gauge",
+    "metres": 548,
+    "east": 436,
+    "north": 332
+  },
+  {
+    "name": "Moti Bagh",
+    "kind": "place=suburb",
+    "metres": 552,
+    "east": -548,
+    "north": 66
+  },
+  {
+    "name": "Rail Museum",
+    "kind": "railway=preserved",
+    "metres": 556,
+    "east": 442,
+    "north": 337
+  },
+  {
+    "name": "Shanti Path",
+    "kind": "bridge=yes",
+    "metres": 560,
+    "east": 497,
+    "north": 257
+  },
+  {
+    "name": "Shanti Path",
+    "kind": "bridge=yes",
+    "metres": 566,
+    "east": 507,
+    "north": 252
+  },
+  {
+    "name": "B Block South Motibagh",
+    "kind": "amenity=post_office",
+    "metres": 568,
+    "east": -566,
+    "north": -49
+  },
+  {
+    "name": "Municipal Corporation of Delhi Primary Coeducational School",
+    "kind": "amenity=school",
+    "metres": 583,
+    "east": -550,
+    "north": 192
+  },
+  {
+    "name": "Sheetal Mata Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 591,
+    "east": -544,
+    "north": 230
+  },
+  {
+    "name": "Bank of India",
+    "kind": "amenity=bank",
+    "metres": 594,
+    "east": -401,
+    "north": -438
+  },
+  {
+    "name": "Sri Raghavendra Swamy Math",
+    "kind": "amenity=place_of_worship",
+    "metres": 599,
+    "east": -395,
+    "north": -450
+  },
+  {
+    "name": "Aradhna Enclave",
+    "kind": "place=neighbourhood",
+    "metres": 693,
+    "east": 66,
+    "north": -690
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 699,
+    "east": 14,
+    "north": -699
+  },
+  {
+    "name": "DCAC",
+    "kind": "amenity=college",
+    "metres": 713,
+    "east": 600,
+    "north": -385
+  },
+  {
+    "name": "Auxilium Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 715,
+    "east": -422,
+    "north": -577
+  },
+  {
+    "name": "Smriti Vatika",
+    "kind": "leisure=park",
+    "metres": 742,
+    "east": -469,
+    "north": 575
+  },
+  {
+    "name": "Anupam Sweets",
+    "kind": "amenity=fast_food",
+    "metres": 749,
+    "east": -259,
+    "north": -703
+  },
+  {
+    "name": "Apollo Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 753,
+    "east": -265,
+    "north": -705
+  },
+  {
+    "name": "Green Oak Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 764,
+    "east": -258,
+    "north": -719
+  },
+  {
+    "name": "Delhi Safdarjang",
+    "kind": "railway=station",
+    "metres": 769,
+    "east": 763,
+    "north": 97
+  },
+  {
+    "name": "Shah Dalhi Bhalle",
+    "kind": "amenity=fast_food",
+    "metres": 771,
+    "east": -253,
+    "north": -728
+  },
+  {
+    "name": "New Aggarwal Sweets",
+    "kind": "amenity=fast_food",
+    "metres": 775,
+    "east": -250,
+    "north": -734
+  },
+  {
+    "name": "Indian Overseas Bank",
+    "kind": "amenity=bank",
+    "metres": 779,
+    "east": -239,
+    "north": -741
+  },
+  {
+    "name": "District Park Nanakpura",
+    "kind": "leisure=park",
+    "metres": 793,
+    "east": -743,
+    "north": 278
+  },
+  {
+    "name": "Chaudhary Chemist & Cosmetics",
+    "kind": "amenity=pharmacy",
+    "metres": 802,
+    "east": -223,
+    "north": -770
+  },
+  {
+    "name": "School Amphitheatre",
+    "kind": "amenity=theatre",
+    "metres": 804,
+    "east": -153,
+    "north": 789
+  },
+  {
+    "name": "Singapore Park",
+    "kind": "leisure=park",
+    "metres": 809,
+    "east": 188,
+    "north": 787
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 818,
+    "east": -227,
+    "north": -786
+  },
+  {
+    "name": "Prem Chiktsa Kendra",
+    "kind": "amenity=hospital",
+    "metres": 822,
+    "east": -102,
+    "north": -816
+  },
+  {
+    "name": "School Auditorium",
+    "kind": "amenity=conference_centre",
+    "metres": 823,
+    "east": -111,
+    "north": 815
+  },
+  {
+    "name": "Sector 12",
+    "kind": "place=neighbourhood",
+    "metres": 832,
+    "east": -323,
+    "north": -767
+  },
+  {
+    "name": "Sanskriti School",
+    "kind": "amenity=school",
+    "metres": 844,
+    "east": -117,
+    "north": 836
+  },
+  {
+    "name": "South Moti Bagh",
+    "kind": "place=neighbourhood",
+    "metres": 869,
+    "east": -856,
+    "north": 150
+  },
+  {
+    "name": "Gurudwara Moti Bagh Sahib",
+    "kind": "amenity=place_of_worship",
+    "metres": 874,
+    "east": -701,
+    "north": 522
+  },
+  {
+    "name": "Giani",
+    "kind": "amenity=ice_cream",
+    "metres": 893,
+    "east": 882,
+    "north": -141
+  },
+  {
+    "name": "Northern Railway Eco Park Club",
+    "kind": "leisure=golf_course",
+    "metres": 954,
+    "east": -564,
+    "north": 770
+  },
+  {
+    "name": "Delhi Metro Pink Line",
+    "kind": "railway=subway",
+    "metres": 969,
+    "east": 163,
+    "north": -955
+  },
+  {
+    "name": "Delhi Metro Pink Line",
+    "kind": "railway=subway",
+    "metres": 971,
+    "east": 159,
+    "north": -958
+  },
+  {
+    "name": "India Africa Friendship Rose Garden",
+    "kind": "leisure=park",
+    "metres": 975,
+    "east": 640,
+    "north": 735
+  },
+  {
+    "name": "Delhi Ring Railway - Goods Avoiding Line",
+    "kind": "railway=rail",
+    "metres": 1645,
+    "east": -874,
+    "north": 1394
+  },
+  {
+    "name": "Delhi Ring Railway - Goods Avoiding Line",
+    "kind": "railway=rail",
+    "metres": 1649,
+    "east": -872,
+    "north": 1399
+  },
+  {
+    "name": "543: -> Anand Vihar ISBT",
+    "kind": "bridge=movable",
+    "metres": 6591,
+    "east": 6009,
+    "north": 2709
+  }
+]

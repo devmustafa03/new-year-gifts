@@ -1,0 +1,29 @@
+{
+  "temple-gate": {
+    "title": "Entrance of Navagraha Temple, Guwahati",
+    "creator": "অজয় দাস",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Entrance_of_Navagraha_Temple,_Guwahati.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "umananda": {
+    "title": "Umananda island (Assam, 2006)",
+    "creator": "Yathin S Krishnappa",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Umananda_island_(Assam,_2006).jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "ropeway": {
+    "title": "Ropeway Guwahati",
+    "creator": "Hitesh Talukdar",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ropeway-Guwahati.jpg",
+    "width": 1280,
+    "height": 960
+  }
+}

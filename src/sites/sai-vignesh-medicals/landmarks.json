@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Sai Vignesh Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Kottala",
+    "kind": "place=village",
+    "metres": 316,
+    "east": 310,
+    "north": 61
+  },
+  {
+    "name": "Sri Sathya Sai Institute of Higher Medical Sciences",
+    "kind": "amenity=hospital",
+    "metres": 408,
+    "east": -357,
+    "north": -197
+  },
+  {
+    "name": "Sri Sathya Sai Institute of Higher Medical Sciences",
+    "kind": "amenity=hospital",
+    "metres": 408,
+    "east": -357,
+    "north": -197
+  },
+  {
+    "name": "Brahmanapalle",
+    "kind": "place=village",
+    "metres": 2055,
+    "east": 1870,
+    "north": -853
+  },
+  {
+    "name": "Sri Satya Sai Prashanthi Nilayam Railway Station",
+    "kind": "railway=station",
+    "metres": 2344,
+    "east": -2132,
+    "north": 975
+  },
+  {
+    "name": "Beedupalle",
+    "kind": "place=village",
+    "metres": 2544,
+    "east": 471,
+    "north": -2500
+  },
+  {
+    "name": "Kappala Banda",
+    "kind": "place=village",
+    "metres": 2692,
+    "east": -2645,
+    "north": -499
+  },
+  {
+    "name": "Sri Sathya Sai Institute of Higher Learning",
+    "kind": "amenity=university",
+    "metres": 3519,
+    "east": 3303,
+    "north": 1214
+  },
+  {
+    "name": "Puttaparthi",
+    "kind": "place=town",
+    "metres": 3870,
+    "east": 3656,
+    "north": 1270
+  },
+  {
+    "name": "Kothacheruvu",
+    "kind": "place=village",
+    "metres": 4070,
+    "east": -1241,
+    "north": 3876
+  },
+  {
+    "name": "Jagarajupalle",
+    "kind": "place=village",
+    "metres": 5107,
+    "east": -4419,
+    "north": -2561
+  },
+  {
+    "name": "K.Locharla",
+    "kind": "place=village",
+    "metres": 5262,
+    "east": -4977,
+    "north": 1708
+  },
+  {
+    "name": "Bukkapatnam",
+    "kind": "place=village",
+    "metres": 5703,
+    "east": 2373,
+    "north": 5186
+  },
+  {
+    "name": "Lingareddipalle",
+    "kind": "place=village",
+    "metres": 7203,
+    "east": 80,
+    "north": 7203
+  },
+  {
+    "name": "Byrapuram",
+    "kind": "place=village",
+    "metres": 7565,
+    "east": -7330,
+    "north": -1870
+  },
+  {
+    "name": "Pothulakunta",
+    "kind": "place=village",
+    "metres": 8096,
+    "east": -8050,
+    "north": 858
+  },
+  {
+    "name": "Bandlapalle",
+    "kind": "place=village",
+    "metres": 8828,
+    "east": -8327,
+    "north": -2932
+  },
+  {
+    "name": "Talamarla",
+    "kind": "place=village",
+    "metres": 8962,
+    "east": -5844,
+    "north": 6795
+  },
+  {
+    "name": "Vengalammacheruvu",
+    "kind": "place=village",
+    "metres": 9067,
+    "east": 9067,
+    "north": 23
+  },
+  {
+    "name": "Tirumaladevarapalle",
+    "kind": "place=village",
+    "metres": 9135,
+    "east": -891,
+    "north": 9091
+  },
+  {
+    "name": "Narayanapuram",
+    "kind": "railway=station",
+    "metres": 9287,
+    "east": -8914,
+    "north": -2607
+  },
+  {
+    "name": "Narepalle",
+    "kind": "place=village",
+    "metres": 9706,
+    "east": 784,
+    "north": 9674
+  },
+  {
+    "name": "Kodapaganipalle",
+    "kind": "place=village",
+    "metres": 9966,
+    "east": -2647,
+    "north": 9608
+  },
+  {
+    "name": "Amagondapalem",
+    "kind": "place=village",
+    "metres": 10811,
+    "east": 9552,
+    "north": -5064
+  },
+  {
+    "name": "Kotlapalle",
+    "kind": "place=village",
+    "metres": 10869,
+    "east": -6146,
+    "north": -8964
+  },
+  {
+    "name": "Mylasamudram",
+    "kind": "place=village",
+    "metres": 11843,
+    "east": 286,
+    "north": 11840
+  },
+  {
+    "name": "Kesapuram",
+    "kind": "place=village",
+    "metres": 12165,
+    "east": -1021,
+    "north": 12122
+  },
+  {
+    "name": "Settipalle",
+    "kind": "place=village",
+    "metres": 12167,
+    "east": -10095,
+    "north": -6791
+  },
+  {
+    "name": "Munimadugu",
+    "kind": "place=village",
+    "metres": 13397,
+    "east": -12952,
+    "north": 3426
+  },
+  {
+    "name": "Veldurthi",
+    "kind": "place=village",
+    "metres": 14636,
+    "east": -926,
+    "north": 14607
+  },
+  {
+    "name": "Ganginepalle",
+    "kind": "place=village",
+    "metres": 14850,
+    "east": 2544,
+    "north": 14630
+  },
+  {
+    "name": "Mandalapalle",
+    "kind": "place=village",
+    "metres": 14857,
+    "east": -2845,
+    "north": -14582
+  },
+  {
+    "name": "Rampuram",
+    "kind": "place=village",
+    "metres": 16251,
+    "east": -15747,
+    "north": -4014
+  },
+  {
+    "name": "Gutturu",
+    "kind": "place=village",
+    "metres": 16263,
+    "east": -15702,
+    "north": 4233
+  },
+  {
+    "name": "Kammavaripalle",
+    "kind": "place=village",
+    "metres": 16433,
+    "east": 1993,
+    "north": -16312
+  },
+  {
+    "name": "Makkajipalli",
+    "kind": "railway=station",
+    "metres": 16923,
+    "east": -16208,
+    "north": 4868
+  },
+  {
+    "name": "Kanumukkala",
+    "kind": "place=village",
+    "metres": 17033,
+    "east": -2953,
+    "north": 16775
+  },
+  {
+    "name": "Vanavolu",
+    "kind": "place=village",
+    "metres": 17136,
+    "east": 5757,
+    "north": -16140
+  },
+  {
+    "name": "Siddarampuram",
+    "kind": "place=village",
+    "metres": 17678,
+    "east": 11280,
+    "north": 13611
+  },
+  {
+    "name": "Basampalle",
+    "kind": "railway=station",
+    "metres": 18054,
+    "east": -3574,
+    "north": 17697
+  },
+  {
+    "name": "Gorantla",
+    "kind": "place=village",
+    "metres": 18682,
+    "east": -688,
+    "north": -18669
+  },
+  {
+    "name": "Poletipalle",
+    "kind": "place=village",
+    "metres": 18682,
+    "east": -11576,
+    "north": 14663
+  },
+  {
+    "name": "Gunipalle",
+    "kind": "place=village",
+    "metres": 19206,
+    "east": 13229,
+    "north": 13923
+  },
+  {
+    "name": "Duddebanda",
+    "kind": "place=village",
+    "metres": 19236,
+    "east": -18953,
+    "north": 3290
+  },
+  {
+    "name": "Jakkasamudram",
+    "kind": "place=village",
+    "metres": 19287,
+    "east": 8443,
+    "north": -17341
+  },
+  {
+    "name": "Naginayanicheruvu",
+    "kind": "place=village",
+    "metres": 19919,
+    "east": -13599,
+    "north": -14554
+  },
+  {
+    "name": "Penukonda Junction",
+    "kind": "railway=station",
+    "metres": 20699,
+    "east": -19867,
+    "north": -5811
+  },
+  {
+    "name": "Penukonda",
+    "kind": "place=town",
+    "metres": 21035,
+    "east": -19643,
+    "north": -7524
+  },
+  {
+    "name": "Chennekothapalle",
+    "kind": "place=village",
+    "metres": 21066,
+    "east": -16349,
+    "north": 13285
+  },
+  {
+    "name": "Maredipalle",
+    "kind": "place=village",
+    "metres": 21226,
+    "east": 1592,
+    "north": -21166
+  },
+  {
+    "name": "Kondakamarla",
+    "kind": "place=village",
+    "metres": 21276,
+    "east": 19129,
+    "north": -9315
+  },
+  {
+    "name": "Elukuntla",
+    "kind": "place=village",
+    "metres": 21454,
+    "east": 11793,
+    "north": 17922
+  },
+  {
+    "name": "Nagasamudram",
+    "kind": "place=village",
+    "metres": 21618,
+    "east": -13043,
+    "north": 17240
+  },
+  {
+    "name": "Mallapalle",
+    "kind": "place=village",
+    "metres": 21710,
+    "east": -6721,
+    "north": -20643
+  },
+  {
+    "name": "Medapuram",
+    "kind": "place=village",
+    "metres": 21793,
+    "east": -7113,
+    "north": 20599
+  },
+  {
+    "name": "Agraharam",
+    "kind": "place=village",
+    "metres": 22022,
+    "east": 18827,
+    "north": 11425
+  },
+  {
+    "name": "Nallamada",
+    "kind": "place=village",
+    "metres": 22024,
+    "east": 21994,
+    "north": -1145
+  },
+  {
+    "name": "Puleru",
+    "kind": "place=village",
+    "metres": 22041,
+    "east": 1661,
+    "north": -21978
+  },
+  {
+    "name": "Pothulanagepalle",
+    "kind": "place=village",
+    "metres": 22126,
+    "east": -3169,
+    "north": 21898
+  },
+  {
+    "name": "Gownivaripalle",
+    "kind": "place=village",
+    "metres": 22336,
+    "east": 10606,
+    "north": -19657
+  },
+  {
+    "name": "Chitravati",
+    "kind": "waterway=river",
+    "metres": 22602,
+    "east": 22437,
+    "north": 2724
+  },
+  {
+    "name": "Daburuvaripalle",
+    "kind": "place=village",
+    "metres": 22865,
+    "east": 20028,
+    "north": -11032
+  },
+  {
+    "name": "Marala",
+    "kind": "place=village",
+    "metres": 23699,
+    "east": 16167,
+    "north": 17328
+  },
+  {
+    "name": "Nagasamudram",
+    "kind": "railway=station",
+    "metres": 23858,
+    "east": -14590,
+    "north": 18877
+  },
+  {
+    "name": "Vankarakunta",
+    "kind": "place=village",
+    "metres": 23925,
+    "east": 23433,
+    "north": 4825
+  },
+  {
+    "name": "Nyamaddala",
+    "kind": "place=village",
+    "metres": 24126,
+    "east": -20901,
+    "north": 12050
+  },
+  {
+    "name": "Palasamudram",
+    "kind": "place=village",
+    "metres": 24187,
+    "east": -11163,
+    "north": -21457
+  },
+  {
+    "name": "Somandepalli",
+    "kind": "place=village",
+    "metres": 24402,
+    "east": -18543,
+    "north": -15863
+  },
+  {
+    "name": "Kurumala",
+    "kind": "place=village",
+    "metres": 24418,
+    "east": 23060,
+    "north": -8029
+  },
+  {
+    "name": "Budili",
+    "kind": "place=village",
+    "metres": 24586,
+    "east": -4737,
+    "north": -24125
+  },
+  {
+    "name": "Vadigepalle",
+    "kind": "place=village",
+    "metres": 24725,
+    "east": -9085,
+    "north": -22995
+  },
+  {
+    "name": "Pamudurthi",
+    "kind": "place=village",
+    "metres": 24767,
+    "east": 20998,
+    "north": 13133
+  },
+  {
+    "name": "Allapalle",
+    "kind": "place=village",
+    "metres": 24773,
+    "east": 16097,
+    "north": -18831
+  },
+  {
+    "name": "Mallakalva",
+    "kind": "place=village",
+    "metres": 25097,
+    "east": -2589,
+    "north": 24963
+  },
+  {
+    "name": "Thippepalle",
+    "kind": "place=hamlet",
+    "metres": 25430,
+    "east": 20687,
+    "north": -14789
+  },
+  {
+    "name": "Reddipalle",
+    "kind": "place=village",
+    "metres": 25544,
+    "east": 25002,
+    "north": 5236
+  },
+  {
+    "name": "Gopepalle",
+    "kind": "place=village",
+    "metres": 25683,
+    "east": 25644,
+    "north": -1421
+  },
+  {
+    "name": "Mangalamadaka",
+    "kind": "place=village",
+    "metres": 25757,
+    "east": 19501,
+    "north": 16826
+  },
+  {
+    "name": "Krishnapuram",
+    "kind": "place=village",
+    "metres": 25760,
+    "east": 14294,
+    "north": 21430
+  },
+  {
+    "name": "Rangepalli",
+    "kind": "railway=station",
+    "metres": 26119,
+    "east": -21906,
+    "north": -14225
+  },
+  {
+    "name": "Bokkasampalle",
+    "kind": "place=village",
+    "metres": 26811,
+    "east": -26460,
+    "north": -4326
+  },
+  {
+    "name": "Settipalle",
+    "kind": "place=village",
+    "metres": 27109,
+    "east": -5928,
+    "north": -26453
+  },
+  {
+    "name": "Chakarlapalli",
+    "kind": "railway=station",
+    "metres": 27259,
+    "east": -21132,
+    "north": -17219
+  },
+  {
+    "name": "Tungodu",
+    "kind": "place=village",
+    "metres": 27489,
+    "east": -15358,
+    "north": -22799
+  },
+  {
+    "name": "Mustikovila",
+    "kind": "place=village",
+    "metres": 27550,
+    "east": -26460,
+    "north": 7672
+  },
+  {
+    "name": "Chennapuram",
+    "kind": "place=village",
+    "metres": 27567,
+    "east": -23389,
+    "north": -14590
+  },
+  {
+    "name": "Magecheruvu",
+    "kind": "place=village",
+    "metres": 27669,
+    "east": -22182,
+    "north": -16538
+  },
+  {
+    "name": "Obuladevaracheruvu",
+    "kind": "place=village",
+    "metres": 27798,
+    "east": 24000,
+    "north": -14026
+  },
+  {
+    "name": "Kuntimaddi",
+    "kind": "place=village",
+    "metres": 27905,
+    "east": -19684,
+    "north": 19779
+  }
+]

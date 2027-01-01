@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Mission Hospital",
+    "kind": "amenity=hospital",
+    "metres": 243,
+    "east": 220,
+    "north": 104
+  },
+  {
+    "name": "Jindal Hospital Diagnostics & Research Center",
+    "kind": "amenity=hospital",
+    "metres": 578,
+    "east": -189,
+    "north": 546
+  },
+  {
+    "name": "Mission School ground",
+    "kind": "amenity=school",
+    "metres": 777,
+    "east": 548,
+    "north": 551
+  },
+  {
+    "name": "Seoni",
+    "kind": "place=city",
+    "metres": 825,
+    "east": 504,
+    "north": 653
+  },
+  {
+    "name": "Officer's Club",
+    "kind": "leisure=sports_centre",
+    "metres": 885,
+    "east": 192,
+    "north": 864
+  },
+  {
+    "name": "Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 888,
+    "east": -225,
+    "north": -859
+  },
+  {
+    "name": "Seoni",
+    "kind": "place=city",
+    "metres": 825,
+    "east": 504,
+    "north": 653
+  },
+  {
+    "name": "Seoni",
+    "kind": "railway=station",
+    "metres": 1121,
+    "east": 0,
+    "north": -1121
+  },
+  {
+    "name": "Bhoma",
+    "kind": "railway=station",
+    "metres": 17647,
+    "east": 14808,
+    "north": 9599
+  },
+  {
+    "name": "Kaniwara",
+    "kind": "railway=station",
+    "metres": 24326,
+    "east": 19291,
+    "north": 14819
+  },
+  {
+    "name": "Pench",
+    "kind": "waterway=river",
+    "metres": 61343,
+    "east": -49176,
+    "north": -36670
+  },
+  {
+    "name": "Wainganga",
+    "kind": "waterway=river",
+    "metres": 122330,
+    "east": 28697,
+    "north": -118916
+  }
+]

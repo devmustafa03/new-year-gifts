@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Masjid Ahle Hadees",
+    "kind": "amenity=place_of_worship",
+    "metres": 28,
+    "east": 25,
+    "north": -12
+  },
+  {
+    "name": "Chawri Bazaar Gate No 1",
+    "kind": "railway=subway_entrance",
+    "metres": 109,
+    "east": 85,
+    "north": 69
+  },
+  {
+    "name": "Blue and yellow mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 164,
+    "east": -64,
+    "north": -151
+  },
+  {
+    "name": "Oonchi Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 165,
+    "east": 97,
+    "north": 133
+  },
+  {
+    "name": "Ajmeri Gate",
+    "kind": "historic=city_gate",
+    "metres": 184,
+    "east": -95,
+    "north": -157
+  },
+  {
+    "name": "kuremal mohanlal kulfiwale",
+    "kind": "amenity=ice_cream",
+    "metres": 189,
+    "east": 189,
+    "north": -2
+  },
+  {
+    "name": "Chawri Bazaar Metro Gate Number 2",
+    "kind": "railway=subway_entrance",
+    "metres": 217,
+    "east": 129,
+    "north": 175
+  },
+  {
+    "name": "Chawri Bazaar",
+    "kind": "railway=stop",
+    "metres": 233,
+    "east": 148,
+    "north": 180
+  },
+  {
+    "name": "Chawri Bazaar",
+    "kind": "railway=station",
+    "metres": 233,
+    "east": 151,
+    "north": 178
+  },
+  {
+    "name": "Chawri Bazaar",
+    "kind": "railway=stop",
+    "metres": 234,
+    "east": 153,
+    "north": 177
+  },
+  {
+    "name": "Sita Ram Bazaar",
+    "kind": "place=neighbourhood",
+    "metres": 243,
+    "east": 243,
+    "north": -10
+  },
+  {
+    "name": "Chawri Bazaar Metro Gate Number 2",
+    "kind": "railway=subway_entrance",
+    "metres": 249,
+    "east": 142,
+    "north": 204
+  },
+  {
+    "name": "Chawri Bazaar Gate Number 3",
+    "kind": "railway=subway_entrance",
+    "metres": 253,
+    "east": 174,
+    "north": 184
+  },
+  {
+    "name": "Police Station Hauz Qazi",
+    "kind": "amenity=police",
+    "metres": 253,
+    "east": 79,
+    "north": 240
+  },
+  {
+    "name": "Delhi Police",
+    "kind": "amenity=police",
+    "metres": 254,
+    "east": 156,
+    "north": 201
+  },
+  {
+    "name": "Masjid Mubarak Begum",
+    "kind": "amenity=place_of_worship",
+    "metres": 255,
+    "east": 105,
+    "north": 232
+  },
+  {
+    "name": "Ashok Chaat Bhandar",
+    "kind": "amenity=fast_food",
+    "metres": 260,
+    "east": 182,
+    "north": 185
+  },
+  {
+    "name": "Mughal era mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 260,
+    "east": -199,
+    "north": -167
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "kind": "amenity=bank",
+    "metres": 268,
+    "east": 141,
+    "north": 228
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 276,
+    "east": 118,
+    "north": 250
+  },
+  {
+    "name": "Kathika Cultural Centre And Museum",
+    "kind": "amenity=community_centre",
+    "metres": 290,
+    "east": 228,
+    "north": -180
+  },
+  {
+    "name": "Masjid Badal Beig",
+    "kind": "amenity=place_of_worship",
+    "metres": 298,
+    "east": 38,
+    "north": 296
+  },
+  {
+    "name": "Police Station Rajiv Chowk Metro",
+    "kind": "amenity=police",
+    "metres": 301,
+    "east": 181,
+    "north": 241
+  },
+  {
+    "name": "Red lights district of Deli",
+    "kind": "tourism=attraction",
+    "metres": 304,
+    "east": -286,
+    "north": 102
+  },
+  {
+    "name": "Anglo Arabic Public School",
+    "kind": "tourism=attraction",
+    "metres": 321,
+    "east": -270,
+    "north": -174
+  },
+  {
+    "name": "Manohar Market",
+    "kind": "amenity=marketplace",
+    "metres": 328,
+    "east": 124,
+    "north": 304
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 331,
+    "east": 17,
+    "north": 331
+  },
+  {
+    "name": "Shri Chaumukha Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 342,
+    "east": 214,
+    "north": 267
+  },
+  {
+    "name": "New Delhi Metro Station Gate 3",
+    "kind": "railway=subway_entrance",
+    "metres": 366,
+    "east": -153,
+    "north": -332
+  },
+  {
+    "name": "Kamala Market",
+    "kind": "amenity=marketplace",
+    "metres": 366,
+    "east": 0,
+    "north": -366
+  },
+  {
+    "name": "Kermal Mahal Kulfi",
+    "kind": "amenity=ice_cream",
+    "metres": 381,
+    "east": 380,
+    "north": -28
+  },
+  {
+    "name": "IRCTC-Ginger Rail Yatri Niwas",
+    "kind": "tourism=hotel",
+    "metres": 417,
+    "east": -223,
+    "north": -352
+  },
+  {
+    "name": "Rail Yatri Niwas",
+    "kind": "tourism=hotel",
+    "metres": 421,
+    "east": -227,
+    "north": -354
+  },
+  {
+    "name": "Kamla Nehru Park",
+    "kind": "leisure=park",
+    "metres": 455,
+    "east": 77,
+    "north": -448
+  },
+  {
+    "name": "Shri Harihar Udaseen Ashram",
+    "kind": "amenity=place_of_worship",
+    "metres": 469,
+    "east": 138,
+    "north": -448
+  },
+  {
+    "name": "New Delhi Metro Station Gate 4",
+    "kind": "railway=subway_entrance",
+    "metres": 473,
+    "east": -132,
+    "north": -454
+  },
+  {
+    "name": "New Delhi",
+    "kind": "railway=construction",
+    "metres": 485,
+    "east": 62,
+    "north": -481
+  },
+  {
+    "name": "Mrs. Girdhar Lal Maternity Hospital",
+    "kind": "amenity=hospital",
+    "metres": 485,
+    "east": -46,
+    "north": -483
+  },
+  {
+    "name": "Mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 493,
+    "east": -377,
+    "north": 317
+  },
+  {
+    "name": "New Delhi",
+    "kind": "railway=station",
+    "metres": 514,
+    "east": -218,
+    "north": -465
+  },
+  {
+    "name": "New Delhi",
+    "kind": "railway=stop",
+    "metres": 514,
+    "east": -221,
+    "north": -464
+  },
+  {
+    "name": "New Delhi",
+    "kind": "railway=stop",
+    "metres": 514,
+    "east": -215,
+    "north": -467
+  },
+  {
+    "name": "New Delhi Metro Station",
+    "kind": "railway=subway_entrance",
+    "metres": 515,
+    "east": -169,
+    "north": -486
+  },
+  {
+    "name": "GB Road",
+    "kind": "amenity=nightclub",
+    "metres": 523,
+    "east": -421,
+    "north": 311
+  },
+  {
+    "name": "Chawri Bazaar",
+    "kind": "place=neighbourhood",
+    "metres": 533,
+    "east": 470,
+    "north": 252
+  },
+  {
+    "name": "Mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 537,
+    "east": -399,
+    "north": 359
+  },
+  {
+    "name": "Raziya Sultana's tomn",
+    "kind": "historic=tomb",
+    "metres": 543,
+    "east": 530,
+    "north": -118
+  },
+  {
+    "name": "New Delhi Metro Station Gate No 2",
+    "kind": "railway=subway_entrance",
+    "metres": 548,
+    "east": -316,
+    "north": -448
+  },
+  {
+    "name": "Jain coffee house",
+    "kind": "amenity=cafe",
+    "metres": 557,
+    "east": 450,
+    "north": 328
+  },
+  {
+    "name": "Burger King",
+    "kind": "amenity=fast_food",
+    "metres": 570,
+    "east": -229,
+    "north": -522
+  },
+  {
+    "name": "New Delhi Metro Station Airport Line",
+    "kind": "railway=subway_entrance",
+    "metres": 573,
+    "east": -166,
+    "north": -548
+  },
+  {
+    "name": "Free Maternity & Child Welfare Centeri",
+    "kind": "amenity=hospital",
+    "metres": 576,
+    "east": 574,
+    "north": -44
+  },
+  {
+    "name": "New Delhi Metro Station Airport Line",
+    "kind": "railway=subway_entrance",
+    "metres": 578,
+    "east": -99,
+    "north": -569
+  },
+  {
+    "name": "New Delhi Railway Station (Ajmeri Gate)",
+    "kind": "amenity=bus_station",
+    "metres": 579,
+    "east": -138,
+    "north": -562
+  },
+  {
+    "name": "Ramrakha Bahl",
+    "kind": "tourism=artwork",
+    "metres": 589,
+    "east": 199,
+    "north": -554
+  },
+  {
+    "name": "New Delhi Metro Station Gate No. 1",
+    "kind": "railway=subway_entrance",
+    "metres": 591,
+    "east": -280,
+    "north": -521
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 593,
+    "east": -92,
+    "north": -586
+  },
+  {
+    "name": "New Delhi Airport Express Terminal",
+    "kind": "railway=station",
+    "metres": 605,
+    "east": -182,
+    "north": -577
+  },
+  {
+    "name": "New Delhi Airport Express Terminal",
+    "kind": "railway=stop",
+    "metres": 605,
+    "east": -180,
+    "north": -578
+  },
+  {
+    "name": "New Delhi Airport Express Terminal",
+    "kind": "railway=stop",
+    "metres": 605,
+    "east": -184,
+    "north": -576
+  },
+  {
+    "name": "Masjid Beri Wali",
+    "kind": "amenity=place_of_worship",
+    "metres": 605,
+    "east": 495,
+    "north": -348
+  },
+  {
+    "name": "Haldiram's",
+    "kind": "amenity=fast_food",
+    "metres": 607,
+    "east": -347,
+    "north": -498
+  },
+  {
+    "name": "Satguru’s tea stall",
+    "kind": "amenity=cafe",
+    "metres": 608,
+    "east": 521,
+    "north": 313
+  },
+  {
+    "name": "Wow! Momo",
+    "kind": "amenity=fast_food",
+    "metres": 611,
+    "east": -347,
+    "north": -503
+  },
+  {
+    "name": "Shyam Sweets",
+    "kind": "amenity=fast_food",
+    "metres": 611,
+    "east": 528,
+    "north": 307
+  },
+  {
+    "name": "Ballimaran",
+    "kind": "place=neighbourhood",
+    "metres": 614,
+    "east": 46,
+    "north": 612
+  },
+  {
+    "name": "Diner & Burger",
+    "kind": "amenity=fast_food",
+    "metres": 615,
+    "east": -346,
+    "north": -509
+  },
+  {
+    "name": "Deluxe Bath",
+    "kind": "amenity=public_bath",
+    "metres": 617,
+    "east": -205,
+    "north": -582
+  },
+  {
+    "name": "Deluxe Bath",
+    "kind": "amenity=public_bath",
+    "metres": 618,
+    "east": -152,
+    "north": -599
+  },
+  {
+    "name": "IRCTC Food Plaza",
+    "kind": "amenity=restaurant",
+    "metres": 620,
+    "east": -345,
+    "north": -515
+  },
+  {
+    "name": "Nazeer Foods",
+    "kind": "amenity=restaurant",
+    "metres": 623,
+    "east": -344,
+    "north": -520
+  },
+  {
+    "name": "Mumbai - Delhi Railway",
+    "kind": "railway=rail",
+    "metres": 624,
+    "east": -538,
+    "north": -317
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 628,
+    "east": -343,
+    "north": -526
+  },
+  {
+    "name": "Hauz Wali Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 628,
+    "east": 559,
+    "north": -287
+  },
+  {
+    "name": "Konnect Inn Pod Hotel",
+    "kind": "tourism=hotel",
+    "metres": 630,
+    "east": -75,
+    "north": -626
+  },
+  {
+    "name": "Howrah - Delhi Railway",
+    "kind": "railway=rail",
+    "metres": 635,
+    "east": -391,
+    "north": -500
+  },
+  {
+    "name": "New Delhi Railway Station Flyover",
+    "kind": "bridge=yes",
+    "metres": 636,
+    "east": -536,
+    "north": -343
+  },
+  {
+    "name": "Foot Over Bridge 1",
+    "kind": "bridge=yes",
+    "metres": 637,
+    "east": -439,
+    "north": -461
+  },
+  {
+    "name": "New Delhi Railway Station Flyover",
+    "kind": "bridge=yes",
+    "metres": 638,
+    "east": -532,
+    "north": -353
+  },
+  {
+    "name": "Howrah - Delhi Railway",
+    "kind": "railway=rail",
+    "metres": 650,
+    "east": -444,
+    "north": -475
+  },
+  {
+    "name": "Railway Police Force Station",
+    "kind": "amenity=police",
+    "metres": 653,
+    "east": -595,
+    "north": -269
+  },
+  {
+    "name": "Temporary Cloak Room",
+    "kind": "amenity=luggage_locker",
+    "metres": 658,
+    "east": -593,
+    "north": -286
+  },
+  {
+    "name": "New Delhi",
+    "kind": "railway=stop",
+    "metres": 664,
+    "east": -351,
+    "north": -564
+  },
+  {
+    "name": "HPMC Junction Stall",
+    "kind": "amenity=fast_food",
+    "metres": 665,
+    "east": -579,
+    "north": -327
+  },
+  {
+    "name": "New Delhi",
+    "kind": "railway=stop",
+    "metres": 667,
+    "east": -357,
+    "north": -564
+  },
+  {
+    "name": "Amrood wali Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 668,
+    "east": 625,
+    "north": -237
+  },
+  {
+    "name": "Sudh shakari dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 675,
+    "east": -37,
+    "north": -674
+  },
+  {
+    "name": "New Delhi",
+    "kind": "railway=stop",
+    "metres": 680,
+    "east": -375,
+    "north": -567
+  },
+  {
+    "name": "Platform 1",
+    "kind": "railway=platform",
+    "metres": 685,
+    "east": -552,
+    "north": -405
+  },
+  {
+    "name": "New Delhi",
+    "kind": "railway=stop",
+    "metres": 687,
+    "east": -386,
+    "north": -568
+  }
+]

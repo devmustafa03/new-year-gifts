@@ -1,0 +1,520 @@
+[
+  {
+    "name": "Sarswan",
+    "kind": "place=suburb",
+    "metres": 162,
+    "east": -68,
+    "north": -147
+  },
+  {
+    "name": "IIDM Eco Center",
+    "kind": "amenity=events_venue",
+    "metres": 358,
+    "east": 212,
+    "north": 289
+  },
+  {
+    "name": "Omaxe Mini Hazratganj",
+    "kind": "tourism=hotel",
+    "metres": 458,
+    "east": 139,
+    "north": 436
+  },
+  {
+    "name": "Omaxe Hazratganj",
+    "kind": "tourism=hotel",
+    "metres": 541,
+    "east": 265,
+    "north": 472
+  },
+  {
+    "name": "Radha Krishna Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 692,
+    "east": -171,
+    "north": 671
+  },
+  {
+    "name": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium",
+    "kind": "leisure=stadium",
+    "metres": 2212,
+    "east": 2172,
+    "north": 420
+  },
+  {
+    "name": "BRSABV Ekana Cricket Stadium",
+    "kind": "leisure=stadium",
+    "metres": 2214,
+    "east": 2174,
+    "north": 420
+  },
+  {
+    "name": "Janeshwar Mishra Park",
+    "kind": "leisure=park",
+    "metres": 3284,
+    "east": -874,
+    "north": 3166
+  },
+  {
+    "name": "La Martinière College, Lucknow",
+    "kind": "amenity=school",
+    "metres": 4803,
+    "east": -3197,
+    "north": 3584
+  },
+  {
+    "name": "Bakkas",
+    "kind": "railway=station",
+    "metres": 5000,
+    "east": 2944,
+    "north": -4042
+  },
+  {
+    "name": "Gomti Nagar",
+    "kind": "place=suburb",
+    "metres": 5068,
+    "east": 390,
+    "north": 5053
+  },
+  {
+    "name": "Utrahtia",
+    "kind": "railway=station",
+    "metres": 5322,
+    "east": -2052,
+    "north": -4911
+  },
+  {
+    "name": "Ram Manohar Lohia Park",
+    "kind": "leisure=park",
+    "metres": 5388,
+    "east": -1424,
+    "north": 5196
+  },
+  {
+    "name": "Gomti Nagar",
+    "kind": "railway=station",
+    "metres": 6043,
+    "east": 894,
+    "north": 5977
+  },
+  {
+    "name": "Malhaur",
+    "kind": "railway=station",
+    "metres": 6872,
+    "east": 4558,
+    "north": 5143
+  },
+  {
+    "name": "Lucknow",
+    "kind": "place=city",
+    "metres": 6895,
+    "east": -5994,
+    "north": 3408
+  },
+  {
+    "name": "Hazratganj",
+    "kind": "railway=station",
+    "metres": 7107,
+    "east": -5299,
+    "north": 4736
+  },
+  {
+    "name": "Hazratganj",
+    "kind": "place=suburb",
+    "metres": 7252,
+    "east": -4984,
+    "north": 5268
+  },
+  {
+    "name": "Lucknow Charbagh",
+    "kind": "railway=station",
+    "metres": 7490,
+    "east": -7011,
+    "north": 2635
+  },
+  {
+    "name": "Manyawar Shri Kanshiram Ji Green Eco Garden",
+    "kind": "leisure=park",
+    "metres": 7499,
+    "east": -7496,
+    "north": 213
+  },
+  {
+    "name": "La Martiniere Girl's College",
+    "kind": "amenity=school",
+    "metres": 7506,
+    "east": -5354,
+    "north": 5261
+  },
+  {
+    "name": "Badshahnagar",
+    "kind": "railway=station",
+    "metres": 7594,
+    "east": -3336,
+    "north": 6822
+  },
+  {
+    "name": "Lucknow Junction",
+    "kind": "railway=station",
+    "metres": 7696,
+    "east": -7216,
+    "north": 2674
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 8157,
+    "east": -7438,
+    "north": 3349
+  },
+  {
+    "name": "Aminabad",
+    "kind": "place=suburb",
+    "metres": 8161,
+    "east": -6749,
+    "north": 4588
+  },
+  {
+    "name": "Hanuman Setu Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 8198,
+    "east": -5691,
+    "north": 5901
+  },
+  {
+    "name": "Babasaheb Bhimrao Ambedkar University",
+    "kind": "amenity=university",
+    "metres": 8207,
+    "east": -6964,
+    "north": -4342
+  },
+  {
+    "name": "Indira Nagar",
+    "kind": "place=suburb",
+    "metres": 8344,
+    "east": -486,
+    "north": 8330
+  },
+  {
+    "name": "Dugawan",
+    "kind": "place=neighbourhood",
+    "metres": 8561,
+    "east": -7473,
+    "north": 4177
+  },
+  {
+    "name": "Sanjay Gandhi Postgraduate Institute of Medical Sciences & Hospital",
+    "kind": "amenity=hospital",
+    "metres": 8653,
+    "east": -5709,
+    "north": -6502
+  },
+  {
+    "name": "Mata Ramabai Ambedkar Maidan",
+    "kind": "place=square",
+    "metres": 8666,
+    "east": -7315,
+    "north": -4646
+  },
+  {
+    "name": "Alambagh",
+    "kind": "place=suburb",
+    "metres": 8687,
+    "east": -8657,
+    "north": 720
+  },
+  {
+    "name": "Lucknow University",
+    "kind": "amenity=university",
+    "metres": 8694,
+    "east": -5817,
+    "north": 6461
+  },
+  {
+    "name": "Alambagh Bus Station",
+    "kind": "railway=station",
+    "metres": 8792,
+    "east": -8707,
+    "north": 1223
+  },
+  {
+    "name": "Nadwa Arabic University",
+    "kind": "amenity=university",
+    "metres": 8884,
+    "east": -6207,
+    "north": 6356
+  },
+  {
+    "name": "Isabela Thoburn College",
+    "kind": "amenity=college",
+    "metres": 8920,
+    "east": -5144,
+    "north": 7287
+  },
+  {
+    "name": "Aishbagh",
+    "kind": "railway=station",
+    "metres": 9088,
+    "east": -8458,
+    "north": 3325
+  },
+  {
+    "name": "Alambagh",
+    "kind": "railway=station",
+    "metres": 9211,
+    "east": -9182,
+    "north": 726
+  },
+  {
+    "name": "Lucknow City",
+    "kind": "railway=station",
+    "metres": 9569,
+    "east": -7634,
+    "north": 5769
+  },
+  {
+    "name": "Daliganj",
+    "kind": "railway=station",
+    "metres": 10092,
+    "east": -6692,
+    "north": 7554
+  },
+  {
+    "name": "King George's Medical University",
+    "kind": "amenity=hospital",
+    "metres": 10272,
+    "east": -7847,
+    "north": 6628
+  },
+  {
+    "name": "Manak Nagar",
+    "kind": "railway=station",
+    "metres": 10338,
+    "east": -10332,
+    "north": 355
+  },
+  {
+    "name": "Pucca Bridge",
+    "kind": "bridge=yes",
+    "metres": 10673,
+    "east": -7831,
+    "north": 7252
+  },
+  {
+    "name": "Babu Banarasi Das University",
+    "kind": "amenity=college",
+    "metres": 11054,
+    "east": 6360,
+    "north": 9041
+  },
+  {
+    "name": "Transport Nagar",
+    "kind": "railway=station",
+    "metres": 11632,
+    "east": -11155,
+    "north": -3296
+  },
+  {
+    "name": "Chaudhary Charan Singh International Airport",
+    "kind": "railway=station",
+    "metres": 11971,
+    "east": -11057,
+    "north": -4587
+  },
+  {
+    "name": "Amausi",
+    "kind": "railway=station",
+    "metres": 12228,
+    "east": -11548,
+    "north": -4021
+  },
+  {
+    "name": "Gosaiganj",
+    "kind": "place=village",
+    "metres": 12249,
+    "east": 11409,
+    "north": -4457
+  },
+  {
+    "name": "Jugaur",
+    "kind": "railway=station",
+    "metres": 12456,
+    "east": 9336,
+    "north": 8246
+  },
+  {
+    "name": "Mohibullapur",
+    "kind": "railway=station",
+    "metres": 12634,
+    "east": -5506,
+    "north": 11371
+  },
+  {
+    "name": "Alamnagar",
+    "kind": "railway=station",
+    "metres": 13142,
+    "east": -12584,
+    "north": 3789
+  },
+  {
+    "name": "Institute of Engineering & Technology",
+    "kind": "amenity=college",
+    "metres": 13256,
+    "east": -5316,
+    "north": 12143
+  },
+  {
+    "name": "Mohanlalganj",
+    "kind": "railway=station",
+    "metres": 13572,
+    "east": -1062,
+    "north": -13530
+  },
+  {
+    "name": "Lucknow Sports College",
+    "kind": "amenity=college",
+    "metres": 13598,
+    "east": -1150,
+    "north": 13549
+  },
+  {
+    "name": "Mohanlalganj",
+    "kind": "place=village",
+    "metres": 14170,
+    "east": -1176,
+    "north": -14121
+  },
+  {
+    "name": "Amausi",
+    "kind": "railway=station",
+    "metres": 15692,
+    "east": -15251,
+    "north": -3696
+  },
+  {
+    "name": "Safedabad",
+    "kind": "railway=station",
+    "metres": 15754,
+    "east": 12107,
+    "north": 10080
+  },
+  {
+    "name": "Amethi",
+    "kind": "place=town",
+    "metres": 17154,
+    "east": 16170,
+    "north": -5725
+  },
+  {
+    "name": "Indian Institute of Management Lucknow",
+    "kind": "amenity=university",
+    "metres": 17276,
+    "east": -9637,
+    "north": 14338
+  },
+  {
+    "name": "Piparsand",
+    "kind": "railway=station",
+    "metres": 20997,
+    "east": -19683,
+    "north": -7310
+  },
+  {
+    "name": "Kankaha",
+    "kind": "railway=station",
+    "metres": 21008,
+    "east": 1299,
+    "north": -20968
+  },
+  {
+    "name": "Kakori",
+    "kind": "railway=station",
+    "metres": 21138,
+    "east": -19347,
+    "north": 8514
+  },
+  {
+    "name": "Bakshi Ka Talab",
+    "kind": "railway=station",
+    "metres": 21246,
+    "east": -7277,
+    "north": 19961
+  },
+  {
+    "name": "Kakori",
+    "kind": "place=town",
+    "metres": 21694,
+    "east": -20585,
+    "north": 6848
+  },
+  {
+    "name": "Barabanki Junction",
+    "kind": "railway=station",
+    "metres": 23067,
+    "east": 18264,
+    "north": 14089
+  },
+  {
+    "name": "Barabanki",
+    "kind": "place=city",
+    "metres": 23932,
+    "east": 19863,
+    "north": 13350
+  },
+  {
+    "name": "Samesi",
+    "kind": "place=village",
+    "metres": 23975,
+    "east": 10611,
+    "north": -21499
+  },
+  {
+    "name": "Nagram",
+    "kind": "place=village",
+    "metres": 25564,
+    "east": 14521,
+    "north": -21040
+  },
+  {
+    "name": "Chhandrauli",
+    "kind": "railway=station",
+    "metres": 26329,
+    "east": 23435,
+    "north": -12001
+  },
+  {
+    "name": "Harauni",
+    "kind": "railway=station",
+    "metres": 27004,
+    "east": -24545,
+    "north": -11259
+  },
+  {
+    "name": "Nigohan",
+    "kind": "railway=station",
+    "metres": 27187,
+    "east": 5067,
+    "north": -26711
+  },
+  {
+    "name": "Rasauli",
+    "kind": "railway=station",
+    "metres": 29144,
+    "east": 25678,
+    "north": 13785
+  },
+  {
+    "name": "Sai",
+    "kind": "waterway=river",
+    "metres": 48029,
+    "east": 41197,
+    "north": -24690
+  },
+  {
+    "name": "Gomti",
+    "kind": "waterway=river",
+    "metres": 67333,
+    "east": 65953,
+    "north": 13561
+  }
+]

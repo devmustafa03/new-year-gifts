@@ -1,0 +1,59 @@
+{
+  "osm": "node/4366502490",
+  "name": "Sai Vignesh Medicals",
+  "country": "IN",
+  "kind": "amenity=pharmacy",
+  "phone": "09966878380",
+  "street": "#16-481 Near OPD Gete",
+  "city": "Kottala",
+  "state": "Andhra Pradesh",
+  "postcode": "515134",
+  "lat": 14.1522696,
+  "lon": 77.7786302,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "08:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "22:00"
+      ]
+    ]
+  ]
+}

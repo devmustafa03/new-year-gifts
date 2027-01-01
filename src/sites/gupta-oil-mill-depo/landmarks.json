@@ -1,0 +1,184 @@
+[
+  {
+    "name": "Gumti Gurudwara",
+    "kind": "amenity=place_of_worship",
+    "metres": 201,
+    "east": 75,
+    "north": 187
+  },
+  {
+    "name": "Rama Krishna Mission Hospital",
+    "kind": "amenity=hospital",
+    "metres": 236,
+    "east": 193,
+    "north": 135
+  },
+  {
+    "name": "Ramakrishna Mission Ashrama",
+    "kind": "amenity=place_of_worship",
+    "metres": 264,
+    "east": 232,
+    "north": 127
+  },
+  {
+    "name": "Darshan Purwa Park",
+    "kind": "leisure=park",
+    "metres": 268,
+    "east": -135,
+    "north": -231
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 291,
+    "east": -265,
+    "north": -121
+  },
+  {
+    "name": "New Vasanth Cinema",
+    "kind": "amenity=cinema",
+    "metres": 385,
+    "east": -302,
+    "north": -238
+  },
+  {
+    "name": "St Xaviers High School",
+    "kind": "amenity=school",
+    "metres": 409,
+    "east": 184,
+    "north": 365
+  },
+  {
+    "name": "Agarwal Hospital",
+    "kind": "amenity=hospital",
+    "metres": 415,
+    "east": -189,
+    "north": -369
+  },
+  {
+    "name": "Prem Maternity Home",
+    "kind": "amenity=hospital",
+    "metres": 450,
+    "east": 398,
+    "north": 209
+  },
+  {
+    "name": "Bandariya Park",
+    "kind": "leisure=park",
+    "metres": 459,
+    "east": 80,
+    "north": 452
+  },
+  {
+    "name": "Hiralal Khanna College",
+    "kind": "amenity=college",
+    "metres": 474,
+    "east": 371,
+    "north": 295
+  },
+  {
+    "name": "ssdec",
+    "kind": "amenity=language_school",
+    "metres": 493,
+    "east": -442,
+    "north": 219
+  },
+  {
+    "name": "Central Park",
+    "kind": "leisure=park",
+    "metres": 503,
+    "east": -353,
+    "north": -359
+  },
+  {
+    "name": "ssdec hindi",
+    "kind": "amenity=language_school",
+    "metres": 513,
+    "east": -441,
+    "north": 263
+  },
+  {
+    "name": "Kamala Nehru Park",
+    "kind": "leisure=park",
+    "metres": 517,
+    "east": 475,
+    "north": 203
+  },
+  {
+    "name": "hindi ssdec",
+    "kind": "amenity=language_school",
+    "metres": 523,
+    "east": -458,
+    "north": 252
+  },
+  {
+    "name": "spsec",
+    "kind": "amenity=language_school",
+    "metres": 591,
+    "east": -400,
+    "north": 435
+  },
+  {
+    "name": "Punjabi Rasoi",
+    "kind": "amenity=restaurant",
+    "metres": 649,
+    "east": -543,
+    "north": -356
+  },
+  {
+    "name": "Kumari Udyan Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 668,
+    "east": 24,
+    "north": 668
+  },
+  {
+    "name": "pp park",
+    "kind": "leisure=park",
+    "metres": 676,
+    "east": -671,
+    "north": -86
+  },
+  {
+    "name": "Lajpat Bhavan",
+    "kind": "amenity=auditorium",
+    "metres": 680,
+    "east": -73,
+    "north": 676
+  },
+  {
+    "name": "Mehrotra Ear , Nose, Throat Hospital and Research Centre",
+    "kind": "amenity=hospital",
+    "metres": 729,
+    "east": 424,
+    "north": 593
+  },
+  {
+    "name": "Punjab & Sind Bank Sarojini Nagar",
+    "kind": "amenity=bank",
+    "metres": 744,
+    "east": -662,
+    "north": -339
+  },
+  {
+    "name": "The Pristine Hotel",
+    "kind": "tourism=hotel",
+    "metres": 886,
+    "east": -418,
+    "north": 781
+  },
+  {
+    "name": "Guru Nanak College",
+    "kind": "amenity=college",
+    "metres": 920,
+    "east": -913,
+    "north": 115
+  },
+  {
+    "name": "Kargil Park",
+    "kind": "leisure=park",
+    "metres": 970,
+    "east": -235,
+    "north": 941
+  }
+]

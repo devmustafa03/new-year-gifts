@@ -1,0 +1,485 @@
+[
+  {
+    "name": "Deccan Restro",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Shiv Shakti",
+    "kind": "amenity=restaurant",
+    "metres": 44,
+    "east": -33,
+    "north": 29
+  },
+  {
+    "name": "Bank of Maharashtra",
+    "kind": "amenity=bank",
+    "metres": 52,
+    "east": 52,
+    "north": 3
+  },
+  {
+    "name": "HDFC",
+    "kind": "amenity=bank",
+    "metres": 59,
+    "east": 58,
+    "north": -11
+  },
+  {
+    "name": "Bunty Egg Omelette",
+    "kind": "amenity=fast_food",
+    "metres": 121,
+    "east": -105,
+    "north": 60
+  },
+  {
+    "name": "Udaipol",
+    "kind": "historic=city_gate",
+    "metres": 130,
+    "east": 20,
+    "north": -128
+  },
+  {
+    "name": "The Tummy's",
+    "kind": "amenity=restaurant",
+    "metres": 162,
+    "east": -143,
+    "north": 77
+  },
+  {
+    "name": "Shawarma King",
+    "kind": "amenity=restaurant",
+    "metres": 217,
+    "east": -195,
+    "north": 95
+  },
+  {
+    "name": "The Space",
+    "kind": "tourism=hotel",
+    "metres": 224,
+    "east": -203,
+    "north": 94
+  },
+  {
+    "name": "Ganesha Bhojnalay",
+    "kind": "amenity=cafe",
+    "metres": 229,
+    "east": 81,
+    "north": -214
+  },
+  {
+    "name": "Raghunandan Palace",
+    "kind": "tourism=hotel",
+    "metres": 232,
+    "east": 10,
+    "north": -232
+  },
+  {
+    "name": "Udaipur Bus Stand",
+    "kind": "amenity=bus_station",
+    "metres": 233,
+    "east": 176,
+    "north": -152
+  },
+  {
+    "name": "Hotel udai palace",
+    "kind": "tourism=hotel",
+    "metres": 241,
+    "east": 51,
+    "north": -236
+  },
+  {
+    "name": "Eye Care Hospital",
+    "kind": "amenity=hospital",
+    "metres": 300,
+    "east": -284,
+    "north": 97
+  },
+  {
+    "name": "Tourist Reception Cntre",
+    "kind": "amenity=public_building",
+    "metres": 308,
+    "east": -156,
+    "north": 265
+  },
+  {
+    "name": "Shubh Lakshya Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 384,
+    "east": -336,
+    "north": -185
+  },
+  {
+    "name": "Suraj Pol (Sun Gate)",
+    "kind": "historic=city_gate",
+    "metres": 393,
+    "east": -306,
+    "north": 247
+  },
+  {
+    "name": "Gulab Bagh",
+    "kind": "tourism=hotel",
+    "metres": 445,
+    "east": -402,
+    "north": -190
+  },
+  {
+    "name": "Somani Hospital, Udaipur",
+    "kind": "amenity=hospital",
+    "metres": 449,
+    "east": -192,
+    "north": -406
+  },
+  {
+    "name": "Rose Garden",
+    "kind": "amenity=restaurant",
+    "metres": 450,
+    "east": -409,
+    "north": -187
+  },
+  {
+    "name": "Garden Hotel",
+    "kind": "tourism=hotel",
+    "metres": 458,
+    "east": -429,
+    "north": -160
+  },
+  {
+    "name": "Vintage and Classic Car Collection",
+    "kind": "tourism=museum",
+    "metres": 482,
+    "east": -463,
+    "north": -134
+  },
+  {
+    "name": "Vasudev Dudh Bhandar",
+    "kind": "amenity=fast_food",
+    "metres": 515,
+    "east": -456,
+    "north": 239
+  },
+  {
+    "name": "Shree Manshapurna Mahadev Mata Baan Devi Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 543,
+    "east": -484,
+    "north": 246
+  },
+  {
+    "name": "Hariyali Palace",
+    "kind": "tourism=hotel",
+    "metres": 570,
+    "east": -307,
+    "north": -480
+  },
+  {
+    "name": "Rajasthan Mahila Vidhyalay",
+    "kind": "amenity=school",
+    "metres": 574,
+    "east": -573,
+    "north": 31
+  },
+  {
+    "name": "Natraj Dining Hall",
+    "kind": "amenity=restaurant",
+    "metres": 583,
+    "east": 50,
+    "north": -581
+  },
+  {
+    "name": "Siddharta Inn",
+    "kind": "tourism=hotel",
+    "metres": 584,
+    "east": -301,
+    "north": -501
+  },
+  {
+    "name": "Konark Palace",
+    "kind": "tourism=hotel",
+    "metres": 589,
+    "east": -568,
+    "north": 155
+  },
+  {
+    "name": "Nagar Nigam Udaipur",
+    "kind": "amenity=townhall",
+    "metres": 599,
+    "east": -79,
+    "north": 594
+  },
+  {
+    "name": "Mohit",
+    "kind": "tourism=hotel",
+    "metres": 605,
+    "east": 3,
+    "north": -605
+  },
+  {
+    "name": "Jav Neevan Palace",
+    "kind": "tourism=hotel",
+    "metres": 616,
+    "east": -129,
+    "north": -602
+  },
+  {
+    "name": "Udaipur Police Lines",
+    "kind": "place=neighbourhood",
+    "metres": 631,
+    "east": 258,
+    "north": -576
+  },
+  {
+    "name": "Shreenath",
+    "kind": "tourism=guest_house",
+    "metres": 639,
+    "east": -45,
+    "north": -637
+  },
+  {
+    "name": "City Council Park",
+    "kind": "leisure=park",
+    "metres": 640,
+    "east": -179,
+    "north": 614
+  },
+  {
+    "name": "RMV Girls College",
+    "kind": "amenity=school",
+    "metres": 642,
+    "east": -640,
+    "north": 51
+  },
+  {
+    "name": "Royal Dezire",
+    "kind": "tourism=hotel",
+    "metres": 676,
+    "east": -667,
+    "north": 111
+  },
+  {
+    "name": "Mangal View Residency",
+    "kind": "tourism=hotel",
+    "metres": 730,
+    "east": -729,
+    "north": -30
+  },
+  {
+    "name": "Dr. Atray Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 734,
+    "east": -67,
+    "north": 731
+  },
+  {
+    "name": "Natraj",
+    "kind": "amenity=restaurant",
+    "metres": 741,
+    "east": -111,
+    "north": 733
+  },
+  {
+    "name": "Palace View",
+    "kind": "tourism=hotel",
+    "metres": 746,
+    "east": -714,
+    "north": -215
+  },
+  {
+    "name": "Sparkle Inn",
+    "kind": "tourism=hotel",
+    "metres": 750,
+    "east": -138,
+    "north": -737
+  },
+  {
+    "name": "Pax Grand Blue",
+    "kind": "tourism=hotel",
+    "metres": 750,
+    "east": -173,
+    "north": -730
+  },
+  {
+    "name": "Le Shelton",
+    "kind": "tourism=hotel",
+    "metres": 758,
+    "east": -111,
+    "north": -750
+  },
+  {
+    "name": "Eat Out",
+    "kind": "amenity=restaurant",
+    "metres": 759,
+    "east": -263,
+    "north": 712
+  },
+  {
+    "name": "Spicy Vibes",
+    "kind": "amenity=restaurant",
+    "metres": 761,
+    "east": -735,
+    "north": -199
+  },
+  {
+    "name": "Ishani Palace",
+    "kind": "tourism=hotel",
+    "metres": 774,
+    "east": -748,
+    "north": -199
+  },
+  {
+    "name": "Mumal",
+    "kind": "amenity=restaurant",
+    "metres": 782,
+    "east": -756,
+    "north": -199
+  },
+  {
+    "name": "Palash Regency",
+    "kind": "tourism=hotel",
+    "metres": 788,
+    "east": -110,
+    "north": -780
+  },
+  {
+    "name": "Shiv Shakti Palace",
+    "kind": "tourism=hotel",
+    "metres": 790,
+    "east": -764,
+    "north": -200
+  },
+  {
+    "name": "Rajasthan College of Agriculture",
+    "kind": "amenity=university",
+    "metres": 795,
+    "east": 516,
+    "north": 605
+  },
+  {
+    "name": "Sahu",
+    "kind": "amenity=school",
+    "metres": 798,
+    "east": -770,
+    "north": -211
+  },
+  {
+    "name": "Manoj Prakash",
+    "kind": "tourism=hotel",
+    "metres": 805,
+    "east": -799,
+    "north": -96
+  },
+  {
+    "name": "Gulmhar",
+    "kind": "tourism=hotel",
+    "metres": 821,
+    "east": -793,
+    "north": -211
+  },
+  {
+    "name": "SBI",
+    "kind": "amenity=bank",
+    "metres": 831,
+    "east": -209,
+    "north": 804
+  },
+  {
+    "name": "VIP",
+    "kind": "tourism=hotel",
+    "metres": 845,
+    "east": -817,
+    "north": -215
+  },
+  {
+    "name": "TIPMS Paramedical College Udaipur",
+    "kind": "amenity=hospital",
+    "metres": 847,
+    "east": -69,
+    "north": 844
+  },
+  {
+    "name": "R.K. Chinese",
+    "kind": "amenity=fast_food",
+    "metres": 847,
+    "east": -245,
+    "north": 811
+  },
+  {
+    "name": "Navlakha Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 850,
+    "east": -730,
+    "north": -436
+  },
+  {
+    "name": "Bandwal",
+    "kind": "amenity=restaurant",
+    "metres": 852,
+    "east": -328,
+    "north": 786
+  },
+  {
+    "name": "Gulab Vatika - Rose Garden",
+    "kind": "leisure=garden",
+    "metres": 853,
+    "east": -632,
+    "north": -573
+  },
+  {
+    "name": "Mahadev Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 869,
+    "east": -723,
+    "north": -483
+  },
+  {
+    "name": "Rupamani Palace",
+    "kind": "tourism=hotel",
+    "metres": 878,
+    "east": -859,
+    "north": -180
+  },
+  {
+    "name": "HDFC",
+    "kind": "amenity=bank",
+    "metres": 887,
+    "east": -271,
+    "north": 845
+  },
+  {
+    "name": "City Club Restrobar",
+    "kind": "amenity=restaurant",
+    "metres": 889,
+    "east": -262,
+    "north": 849
+  },
+  {
+    "name": "Saraswati Public Library Gulab Bagh",
+    "kind": "amenity=library",
+    "metres": 891,
+    "east": -552,
+    "north": -699
+  },
+  {
+    "name": "food market",
+    "kind": "amenity=marketplace",
+    "metres": 893,
+    "east": -478,
+    "north": 754
+  },
+  {
+    "name": "ICICI",
+    "kind": "amenity=bank",
+    "metres": 894,
+    "east": -246,
+    "north": 859
+  },
+  {
+    "name": "Saijan Niwas gardens",
+    "kind": "leisure=park",
+    "metres": 897,
+    "east": -735,
+    "north": -514
+  }
+]

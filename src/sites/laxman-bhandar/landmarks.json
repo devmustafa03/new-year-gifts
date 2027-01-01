@@ -1,0 +1,632 @@
+[
+  {
+    "name": "অন্নপূর্ণা মেডিকেল হল",
+    "kind": "amenity=pharmacy",
+    "metres": 47,
+    "east": -32,
+    "north": -35
+  },
+  {
+    "name": "Sabitri Sweets",
+    "kind": "amenity=restaurant",
+    "metres": 70,
+    "east": -23,
+    "north": -66
+  },
+  {
+    "name": "RS Dental & Neuro Care",
+    "kind": "amenity=hospital",
+    "metres": 417,
+    "east": 352,
+    "north": -223
+  },
+  {
+    "name": "Mulaqat BNB",
+    "kind": "tourism=hotel",
+    "metres": 507,
+    "east": 381,
+    "north": 334
+  },
+  {
+    "name": "NBU Garden 1",
+    "kind": "leisure=garden",
+    "metres": 514,
+    "east": -511,
+    "north": -58
+  },
+  {
+    "name": "NBU Garden 2",
+    "kind": "leisure=garden",
+    "metres": 579,
+    "east": -480,
+    "north": -323
+  },
+  {
+    "name": "NBU Cricket Ground",
+    "kind": "amenity=university",
+    "metres": 596,
+    "east": -503,
+    "north": 319
+  },
+  {
+    "name": "Nbu 2no gate",
+    "kind": "amenity=university",
+    "metres": 777,
+    "east": -615,
+    "north": -475
+  },
+  {
+    "name": "উত্তরবঙ্গ বিশ্বাবিদ্যালয়",
+    "kind": "amenity=university",
+    "metres": 834,
+    "east": -820,
+    "north": -153
+  },
+  {
+    "name": "Padmaja Park",
+    "kind": "leisure=park",
+    "metres": 925,
+    "east": -827,
+    "north": -414
+  },
+  {
+    "name": "উত্তরবঙ্গ বিশ্বাবিদ্যালয়",
+    "kind": "amenity=university",
+    "metres": 834,
+    "east": -820,
+    "north": -153
+  },
+  {
+    "name": "Balasan River",
+    "kind": "waterway=river",
+    "metres": 1611,
+    "east": 1590,
+    "north": 260
+  },
+  {
+    "name": "Matigara Station",
+    "kind": "railway=station",
+    "metres": 2366,
+    "east": 2245,
+    "north": 747
+  },
+  {
+    "name": "North Bengal Medical College",
+    "kind": "amenity=hospital",
+    "metres": 3174,
+    "east": 2286,
+    "north": -2202
+  },
+  {
+    "name": "North Bengal Medical College",
+    "kind": "amenity=hospital",
+    "metres": 3309,
+    "east": 2365,
+    "north": -2314
+  },
+  {
+    "name": "Bagdogra",
+    "kind": "railway=station",
+    "metres": 4000,
+    "east": -3730,
+    "north": -1444
+  },
+  {
+    "name": "Bagdogra",
+    "kind": "place=town",
+    "metres": 4394,
+    "east": -4179,
+    "north": -1358
+  },
+  {
+    "name": "Rangapani",
+    "kind": "railway=station",
+    "metres": 5286,
+    "east": 1395,
+    "north": -5099
+  },
+  {
+    "name": "Siliguri Junction",
+    "kind": "railway=station",
+    "metres": 5327,
+    "east": 5136,
+    "north": 1414
+  },
+  {
+    "name": "Tenzing Norgay Bus Terminus",
+    "kind": "amenity=bus_station",
+    "metres": 5479,
+    "east": 5251,
+    "north": 1563
+  },
+  {
+    "name": "Shaktigarh Balika Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 5503,
+    "east": 5205,
+    "north": -1786
+  },
+  {
+    "name": "Army Public School",
+    "kind": "amenity=school",
+    "metres": 5573,
+    "east": -5495,
+    "north": 929
+  },
+  {
+    "name": "Kanchenjunga Stadium",
+    "kind": "leisure=stadium",
+    "metres": 6480,
+    "east": 6476,
+    "north": 235
+  },
+  {
+    "name": "Siliguri",
+    "kind": "place=city",
+    "metres": 6881,
+    "east": 6855,
+    "north": 594
+  },
+  {
+    "name": "Siliguri Town",
+    "kind": "railway=station",
+    "metres": 6893,
+    "east": 6864,
+    "north": -633
+  },
+  {
+    "name": "Siliguri College",
+    "kind": "amenity=college",
+    "metres": 7009,
+    "east": 7009,
+    "north": -18
+  },
+  {
+    "name": "Siliguri",
+    "kind": "place=city",
+    "metres": 7105,
+    "east": 7097,
+    "north": 336
+  },
+  {
+    "name": "New Jalpaiguri Junction",
+    "kind": "railway=station",
+    "metres": 8592,
+    "east": 7997,
+    "north": -3142
+  },
+  {
+    "name": "Sukna",
+    "kind": "railway=station",
+    "metres": 8864,
+    "east": 130,
+    "north": 8863
+  },
+  {
+    "name": "Banglabandha",
+    "kind": "place=locality",
+    "metres": 10116,
+    "east": 5194,
+    "north": -8681
+  },
+  {
+    "name": "Gulma",
+    "kind": "railway=station",
+    "metres": 11071,
+    "east": 4212,
+    "north": 10239
+  },
+  {
+    "name": "Nijbari",
+    "kind": "railway=station",
+    "metres": 11670,
+    "east": -1663,
+    "north": -11551
+  },
+  {
+    "name": "Rangtong",
+    "kind": "railway=station",
+    "metres": 14086,
+    "east": -1943,
+    "north": 13951
+  },
+  {
+    "name": "Tindharia",
+    "kind": "railway=station",
+    "metres": 15959,
+    "east": -2865,
+    "north": 15700
+  },
+  {
+    "name": "Naxalbari Rural Hospital",
+    "kind": "amenity=hospital",
+    "metres": 16115,
+    "east": -15870,
+    "north": -2802
+  },
+  {
+    "name": "Tindharia",
+    "kind": "place=village",
+    "metres": 16151,
+    "east": -2699,
+    "north": 15924
+  },
+  {
+    "name": "Naksalbari",
+    "kind": "railway=station",
+    "metres": 16625,
+    "east": -16258,
+    "north": -3473
+  },
+  {
+    "name": "Ambari Falakata",
+    "kind": "railway=station",
+    "metres": 16688,
+    "east": 14761,
+    "north": -7785
+  },
+  {
+    "name": "Mahananda WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 16994,
+    "east": 6003,
+    "north": 15898
+  },
+  {
+    "name": "Mirik Road",
+    "kind": "bridge=yes",
+    "metres": 17148,
+    "east": -11941,
+    "north": 12307
+  },
+  {
+    "name": "Gayabari",
+    "kind": "railway=station",
+    "metres": 17210,
+    "east": -4931,
+    "north": 16488
+  },
+  {
+    "name": "Chattar Hat",
+    "kind": "railway=station",
+    "metres": 18431,
+    "east": -3807,
+    "north": -18034
+  },
+  {
+    "name": "Mahanadi",
+    "kind": "railway=station",
+    "metres": 19555,
+    "east": -4262,
+    "north": 19085
+  },
+  {
+    "name": "Kurseong",
+    "kind": "railway=station",
+    "metres": 20365,
+    "east": -8434,
+    "north": 18536
+  },
+  {
+    "name": "Panitanki",
+    "kind": "place=town",
+    "metres": 20534,
+    "east": -18975,
+    "north": -7848
+  },
+  {
+    "name": "Kurseong",
+    "kind": "place=town",
+    "metres": 20749,
+    "east": -8323,
+    "north": 19007
+  },
+  {
+    "name": "Purbba Totgaon",
+    "kind": "place=village",
+    "metres": 21398,
+    "east": 14033,
+    "north": 16154
+  },
+  {
+    "name": "Kakarbitta",
+    "kind": "place=suburb",
+    "metres": 21576,
+    "east": -20353,
+    "north": -7161
+  },
+  {
+    "name": "Sivok",
+    "kind": "railway=station",
+    "metres": 21650,
+    "east": 10652,
+    "north": 18848
+  },
+  {
+    "name": "Sevoke",
+    "kind": "place=village",
+    "metres": 21664,
+    "east": 10813,
+    "north": 18773
+  },
+  {
+    "name": "Paschim Totgaon",
+    "kind": "place=village",
+    "metres": 21787,
+    "east": 12331,
+    "north": 17962
+  },
+  {
+    "name": "Batasi",
+    "kind": "railway=station",
+    "metres": 21837,
+    "east": -18681,
+    "north": -11308
+  },
+  {
+    "name": "Sundaribasti",
+    "kind": "place=village",
+    "metres": 22272,
+    "east": 16482,
+    "north": 14980
+  },
+  {
+    "name": "Saogaon",
+    "kind": "place=village",
+    "metres": 23491,
+    "east": 19834,
+    "north": 12587
+  },
+  {
+    "name": "Ellenbury Tea Garden",
+    "kind": "place=village",
+    "metres": 23934,
+    "east": 17016,
+    "north": 16831
+  },
+  {
+    "name": "Coronation Bridge",
+    "kind": "bridge=yes",
+    "metres": 24043,
+    "east": 11064,
+    "north": 21346
+  },
+  {
+    "name": "Kalagaity Tea Garden",
+    "kind": "place=village",
+    "metres": 24154,
+    "east": 18446,
+    "north": 15594
+  },
+  {
+    "name": "Hanskhali",
+    "kind": "place=village",
+    "metres": 24154,
+    "east": 22357,
+    "north": 9143
+  },
+  {
+    "name": "मेचीनगर",
+    "kind": "place=town",
+    "metres": 24192,
+    "east": -23334,
+    "north": -6387
+  },
+  {
+    "name": "Adhikari",
+    "kind": "railway=station",
+    "metres": 24264,
+    "east": -19107,
+    "north": -14956
+  },
+  {
+    "name": "Tung",
+    "kind": "railway=station",
+    "metres": 24450,
+    "east": -6607,
+    "north": 23540
+  },
+  {
+    "name": "Gojaldoba Tea Garden",
+    "kind": "place=village",
+    "metres": 24963,
+    "east": 24308,
+    "north": 5683
+  },
+  {
+    "name": "Saogaon Tea Garden",
+    "kind": "place=village",
+    "metres": 24972,
+    "east": 21140,
+    "north": 13292
+  },
+  {
+    "name": "Kalagaity",
+    "kind": "place=village",
+    "metres": 25081,
+    "east": 19277,
+    "north": 16046
+  },
+  {
+    "name": "Apal Chand",
+    "kind": "place=village",
+    "metres": 25596,
+    "east": 25537,
+    "north": 1739
+  },
+  {
+    "name": "Belakoba",
+    "kind": "railway=station",
+    "metres": 25902,
+    "east": 22211,
+    "north": -13327
+  },
+  {
+    "name": "Washabari Tea Garden",
+    "kind": "place=village",
+    "metres": 25981,
+    "east": 18888,
+    "north": 17840
+  },
+  {
+    "name": "Mirik",
+    "kind": "place=town",
+    "metres": 26180,
+    "east": -17225,
+    "north": 19715
+  },
+  {
+    "name": "Belakoba",
+    "kind": "place=village",
+    "metres": 26483,
+    "east": 22680,
+    "north": -13673
+  },
+  {
+    "name": "Dakshin Phulbari",
+    "kind": "place=village",
+    "metres": 26728,
+    "east": 22869,
+    "north": 13835
+  },
+  {
+    "name": "Dhumdangi",
+    "kind": "railway=station",
+    "metres": 26839,
+    "east": -6554,
+    "north": -26026
+  },
+  {
+    "name": "Sidabari",
+    "kind": "place=village",
+    "metres": 26870,
+    "east": 26786,
+    "north": 2125
+  },
+  {
+    "name": "Gachimari",
+    "kind": "place=village",
+    "metres": 27957,
+    "east": 27920,
+    "north": 1431
+  },
+  {
+    "name": "Neola Basti",
+    "kind": "place=village",
+    "metres": 28124,
+    "east": 28119,
+    "north": -518
+  },
+  {
+    "name": "Bagrakot",
+    "kind": "railway=station",
+    "metres": 28413,
+    "east": 22201,
+    "north": 17732
+  },
+  {
+    "name": "Bagrakote",
+    "kind": "place=village",
+    "metres": 28541,
+    "east": 21348,
+    "north": 18944
+  },
+  {
+    "name": "Odlabari Tea Garden",
+    "kind": "place=village",
+    "metres": 28784,
+    "east": 25540,
+    "north": 13275
+  },
+  {
+    "name": "Golabari",
+    "kind": "place=village",
+    "metres": 28862,
+    "east": 28815,
+    "north": -1651
+  },
+  {
+    "name": "Teesta River",
+    "kind": "waterway=river",
+    "metres": 29060,
+    "east": 18861,
+    "north": 22108
+  },
+  {
+    "name": "Sonada",
+    "kind": "railway=station",
+    "metres": 29153,
+    "east": -8790,
+    "north": 27796
+  },
+  {
+    "name": "Sonada",
+    "kind": "place=town",
+    "metres": 29186,
+    "east": -8667,
+    "north": 27869
+  },
+  {
+    "name": "Uttar Hanskhali",
+    "kind": "place=village",
+    "metres": 29341,
+    "east": 28881,
+    "north": 5174
+  },
+  {
+    "name": "Dakshin Odlabari",
+    "kind": "place=suburb",
+    "metres": 29372,
+    "east": 25696,
+    "north": 14228
+  },
+  {
+    "name": "Targhera",
+    "kind": "place=village",
+    "metres": 29657,
+    "east": 26785,
+    "north": 12733
+  },
+  {
+    "name": "Dakshin Hanskhali",
+    "kind": "place=village",
+    "metres": 29731,
+    "east": 29538,
+    "north": 3381
+  },
+  {
+    "name": "Senchal WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 32015,
+    "east": -7335,
+    "north": 31163
+  },
+  {
+    "name": "Mechi River",
+    "kind": "waterway=river",
+    "metres": 32515,
+    "east": -28630,
+    "north": -15412
+  },
+  {
+    "name": "Mahananda River",
+    "kind": "waterway=river",
+    "metres": 49906,
+    "east": -25473,
+    "north": -42915
+  },
+  {
+    "name": "Teesta River",
+    "kind": "waterway=river",
+    "metres": 69071,
+    "east": 69049,
+    "north": 1743
+  },
+  {
+    "name": "हिमालय / 喜马拉雅山脉 / Himalayas",
+    "kind": "natural=mountain_range",
+    "metres": 579637,
+    "east": -344038,
+    "north": 466494
+  }
+]

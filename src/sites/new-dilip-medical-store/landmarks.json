@@ -1,0 +1,632 @@
+[
+  {
+    "name": "New Dilip Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Shree Radha Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 45,
+    "east": 33,
+    "north": 31
+  },
+  {
+    "name": "Shyam Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 63,
+    "east": 13,
+    "north": 62
+  },
+  {
+    "name": "Suyog Hospital",
+    "kind": "amenity=hospital",
+    "metres": 65,
+    "east": -34,
+    "north": 55
+  },
+  {
+    "name": "Suyog Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 66,
+    "east": -32,
+    "north": 58
+  },
+  {
+    "name": "Bhawarkuwa Road (ROB) Flyover",
+    "kind": "bridge=yes",
+    "metres": 69,
+    "east": -17,
+    "north": 67
+  },
+  {
+    "name": "Bhawarkuwa Road (ROB) Flyover",
+    "kind": "bridge=yes",
+    "metres": 74,
+    "east": -9,
+    "north": 73
+  },
+  {
+    "name": "आनंद हॉस्पिटल एंड रिसर्च सेंटर",
+    "kind": "amenity=hospital",
+    "metres": 95,
+    "east": 46,
+    "north": -83
+  },
+  {
+    "name": "City Gymkhana",
+    "kind": "leisure=sports_centre",
+    "metres": 110,
+    "east": -107,
+    "north": 25
+  },
+  {
+    "name": "Narmada Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 183,
+    "east": -100,
+    "north": 153
+  },
+  {
+    "name": "Navdurga Mata Mandir",
+    "kind": "leisure=park",
+    "metres": 183,
+    "east": -93,
+    "north": -158
+  },
+  {
+    "name": "Vedant Hospital",
+    "kind": "amenity=hospital",
+    "metres": 191,
+    "east": 92,
+    "north": -167
+  },
+  {
+    "name": "GYM KHANA",
+    "kind": "leisure=swimming_pool",
+    "metres": 220,
+    "east": -113,
+    "north": 189
+  },
+  {
+    "name": "KAMU'S",
+    "kind": "amenity=fast_food",
+    "metres": 233,
+    "east": -184,
+    "north": 143
+  },
+  {
+    "name": "CHUNKYS DANCES",
+    "kind": "leisure=dance",
+    "metres": 265,
+    "east": -223,
+    "north": 144
+  },
+  {
+    "name": "KIDS PARDISE",
+    "kind": "amenity=school",
+    "metres": 280,
+    "east": -141,
+    "north": 242
+  },
+  {
+    "name": "KARDA",
+    "kind": "leisure=fitness_centre",
+    "metres": 287,
+    "east": -230,
+    "north": 172
+  },
+  {
+    "name": "LUCKY",
+    "kind": "leisure=fitness_centre",
+    "metres": 307,
+    "east": -278,
+    "north": 130
+  },
+  {
+    "name": "Deaf Dumb And Blind School \"\"Sewa Mandir\"",
+    "kind": "amenity=school",
+    "metres": 333,
+    "east": 324,
+    "north": 75
+  },
+  {
+    "name": "GURUDHWAWA",
+    "kind": "amenity=place_of_worship",
+    "metres": 338,
+    "east": -196,
+    "north": 275
+  },
+  {
+    "name": "Swami Haridas Udaasi Government High School Sindhi Colony",
+    "kind": "amenity=school",
+    "metres": 342,
+    "east": 310,
+    "north": -144
+  },
+  {
+    "name": "Bhawarkuwa Road (ROB) Flyover",
+    "kind": "bridge=yes",
+    "metres": 348,
+    "east": -141,
+    "north": 318
+  },
+  {
+    "name": "Palsikar Gol Bagicha",
+    "kind": "leisure=park",
+    "metres": 364,
+    "east": -325,
+    "north": 164
+  },
+  {
+    "name": "Bhawarkuwa Road (ROB) Flyover",
+    "kind": "bridge=yes",
+    "metres": 364,
+    "east": -156,
+    "north": 329
+  },
+  {
+    "name": "KIDS HEAVEN",
+    "kind": "amenity=school",
+    "metres": 382,
+    "east": -215,
+    "north": 316
+  },
+  {
+    "name": "Dashmesh Garden",
+    "kind": "leisure=park",
+    "metres": 382,
+    "east": -24,
+    "north": -381
+  },
+  {
+    "name": "Malviya Samaj Vidhya Niketan Jaagrati Nagar",
+    "kind": "amenity=school",
+    "metres": 416,
+    "east": 410,
+    "north": 71
+  },
+  {
+    "name": "GANESH VIDYAA",
+    "kind": "amenity=school",
+    "metres": 416,
+    "east": -317,
+    "north": 269
+  },
+  {
+    "name": "BABALDHAM",
+    "kind": "amenity=place_of_worship",
+    "metres": 421,
+    "east": -260,
+    "north": 331
+  },
+  {
+    "name": "FITNESS POIN",
+    "kind": "leisure=fitness_centre",
+    "metres": 428,
+    "east": -264,
+    "north": 337
+  },
+  {
+    "name": "KESARI",
+    "kind": "amenity=place_of_worship",
+    "metres": 445,
+    "east": -267,
+    "north": 356
+  },
+  {
+    "name": "Ram Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 467,
+    "east": 247,
+    "north": -396
+  },
+  {
+    "name": "Khanuja Garden",
+    "kind": "leisure=park",
+    "metres": 539,
+    "east": 90,
+    "north": -531
+  },
+  {
+    "name": "Raj Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 544,
+    "east": -258,
+    "north": -479
+  },
+  {
+    "name": "KOFFEEE",
+    "kind": "amenity=cafe",
+    "metres": 546,
+    "east": -533,
+    "north": 119
+  },
+  {
+    "name": "JOLLY..",
+    "kind": "amenity=cafe",
+    "metres": 550,
+    "east": -533,
+    "north": 134
+  },
+  {
+    "name": "Siddharth Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 553,
+    "east": -238,
+    "north": -499
+  },
+  {
+    "name": "JASSY BURGER",
+    "kind": "amenity=fast_food",
+    "metres": 554,
+    "east": -554,
+    "north": -18
+  },
+  {
+    "name": "Choithram hospital and research center indore",
+    "kind": "amenity=hospital",
+    "metres": 556,
+    "east": -555,
+    "north": -30
+  },
+  {
+    "name": "KEVENTORS.",
+    "kind": "amenity=cafe",
+    "metres": 565,
+    "east": -530,
+    "north": 196
+  },
+  {
+    "name": "Paras Medical Center",
+    "kind": "amenity=pharmacy",
+    "metres": 572,
+    "east": -283,
+    "north": -497
+  },
+  {
+    "name": "Vyas Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 593,
+    "east": 279,
+    "north": -523
+  },
+  {
+    "name": "SHANI MADIR",
+    "kind": "amenity=place_of_worship",
+    "metres": 598,
+    "east": -587,
+    "north": 113
+  },
+  {
+    "name": "Sindhi Colony Garden",
+    "kind": "leisure=park",
+    "metres": 614,
+    "east": 564,
+    "north": -242
+  },
+  {
+    "name": "SK GYM",
+    "kind": "leisure=fitness_centre",
+    "metres": 622,
+    "east": -509,
+    "north": 357
+  },
+  {
+    "name": "JAGDAMBA",
+    "kind": "amenity=place_of_worship",
+    "metres": 623,
+    "east": -616,
+    "north": -94
+  },
+  {
+    "name": "Prem Seva Homoeostore",
+    "kind": "amenity=pharmacy",
+    "metres": 632,
+    "east": 337,
+    "north": -535
+  },
+  {
+    "name": "Jassi Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 635,
+    "east": -635,
+    "north": -23
+  },
+  {
+    "name": "NAMO SANDWICH",
+    "kind": "amenity=cafe",
+    "metres": 637,
+    "east": -637,
+    "north": 9
+  },
+  {
+    "name": "Vedaant Pre School",
+    "kind": "amenity=school",
+    "metres": 643,
+    "east": -410,
+    "north": 495
+  },
+  {
+    "name": "Pishori Dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 655,
+    "east": 311,
+    "north": -576
+  },
+  {
+    "name": "Harumal Rijwani Garden",
+    "kind": "leisure=park",
+    "metres": 655,
+    "east": -437,
+    "north": -488
+  },
+  {
+    "name": "Matlani Garden",
+    "kind": "leisure=park",
+    "metres": 656,
+    "east": 439,
+    "north": -488
+  },
+  {
+    "name": "Aarogya Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 660,
+    "east": -510,
+    "north": 419
+  },
+  {
+    "name": "Khatiwala Tank Small Garden",
+    "kind": "leisure=park",
+    "metres": 666,
+    "east": 126,
+    "north": -654
+  },
+  {
+    "name": "Om Medical Clinic",
+    "kind": "amenity=pharmacy",
+    "metres": 669,
+    "east": 311,
+    "north": -592
+  },
+  {
+    "name": "Sukhmani Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 671,
+    "east": -517,
+    "north": 427
+  },
+  {
+    "name": "Satguru Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 672,
+    "east": -669,
+    "north": -58
+  },
+  {
+    "name": "Manik Bagh Flyover",
+    "kind": "bridge=yes",
+    "metres": 676,
+    "east": -609,
+    "north": -294
+  },
+  {
+    "name": "Government High School No 03 Paganis Paga",
+    "kind": "amenity=school",
+    "metres": 687,
+    "east": -247,
+    "north": 641
+  },
+  {
+    "name": "Guru Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 691,
+    "east": -137,
+    "north": -677
+  },
+  {
+    "name": "Khatiwala Tank Garden",
+    "kind": "leisure=park",
+    "metres": 691,
+    "east": 1,
+    "north": -691
+  },
+  {
+    "name": "Shaskiya High School",
+    "kind": "amenity=school",
+    "metres": 694,
+    "east": -281,
+    "north": 635
+  },
+  {
+    "name": "Prakash Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 701,
+    "east": -648,
+    "north": -268
+  },
+  {
+    "name": "Honey Medical Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 701,
+    "east": 112,
+    "north": 692
+  },
+  {
+    "name": "Manik Bagh Flyover",
+    "kind": "bridge=yes",
+    "metres": 709,
+    "east": -622,
+    "north": -340
+  },
+  {
+    "name": "Brilliant Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 714,
+    "east": 265,
+    "north": -663
+  },
+  {
+    "name": "Indira Vidya Sagar School",
+    "kind": "amenity=school",
+    "metres": 729,
+    "east": -687,
+    "north": 245
+  },
+  {
+    "name": "H.J.Memorial Hospital",
+    "kind": "amenity=hospital",
+    "metres": 729,
+    "east": -562,
+    "north": 464
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "kind": "amenity=bank",
+    "metres": 732,
+    "east": 347,
+    "north": -644
+  },
+  {
+    "name": "Get Well Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 733,
+    "east": -557,
+    "north": 476
+  },
+  {
+    "name": "Shawarma Grill & Momo Station",
+    "kind": "amenity=fast_food",
+    "metres": 745,
+    "east": 347,
+    "north": -659
+  },
+  {
+    "name": "Hari Om Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 752,
+    "east": 541,
+    "north": -522
+  },
+  {
+    "name": "Apna Sweets",
+    "kind": "amenity=restaurant",
+    "metres": 768,
+    "east": 595,
+    "north": -485
+  },
+  {
+    "name": "Sagar Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 772,
+    "east": 492,
+    "north": -595
+  },
+  {
+    "name": "Aman Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 774,
+    "east": -46,
+    "north": 773
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 778,
+    "east": 466,
+    "north": -623
+  },
+  {
+    "name": "Ezzy Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 781,
+    "east": -430,
+    "north": -652
+  },
+  {
+    "name": "Mahvir Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 784,
+    "east": 406,
+    "north": -671
+  },
+  {
+    "name": "Matrum Hospital and Maternity Home",
+    "kind": "amenity=hospital",
+    "metres": 784,
+    "east": 770,
+    "north": -148
+  },
+  {
+    "name": "Ayurveda Pancharam Center",
+    "kind": "amenity=hospital",
+    "metres": 791,
+    "east": -686,
+    "north": -393
+  },
+  {
+    "name": "Vasudev Nagar Garden",
+    "kind": "leisure=park",
+    "metres": 793,
+    "east": -727,
+    "north": 316
+  },
+  {
+    "name": "INOX - Sapna Sangeeta Mall",
+    "kind": "amenity=cinema",
+    "metres": 797,
+    "east": 587,
+    "north": -539
+  },
+  {
+    "name": "Radhaswami Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 799,
+    "east": 571,
+    "north": -559
+  },
+  {
+    "name": "Sanjari Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 801,
+    "east": 573,
+    "north": -559
+  },
+  {
+    "name": "Matram Hospital",
+    "kind": "amenity=hospital",
+    "metres": 801,
+    "east": 786,
+    "north": -153
+  },
+  {
+    "name": "Seva Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 804,
+    "east": -475,
+    "north": -649
+  },
+  {
+    "name": "Indore Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 808,
+    "east": -438,
+    "north": -679
+  },
+  {
+    "name": "Euro Kids Pre-School",
+    "kind": "amenity=school",
+    "metres": 808,
+    "east": -808,
+    "north": -13
+  },
+  {
+    "name": "Pizza Hut",
+    "kind": "amenity=restaurant",
+    "metres": 808,
+    "east": 710,
+    "north": -386
+  }
+]

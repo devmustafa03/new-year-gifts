@@ -1,0 +1,59 @@
+{
+  "osm": "node/4269972191",
+  "name": "Shree Devi Medicals",
+  "country": "IN",
+  "kind": "amenity=pharmacy",
+  "phone": "7200935169",
+  "street": "# 6 Parthasarathy Street",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "postcode": "600005",
+  "lat": 13.0610433,
+  "lon": 80.2765499,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "09:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "22:00"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "osm": "node/6213687985",
+  "name": "New Dilip Medical Store",
+  "country": "IN",
+  "kind": "amenity=pharmacy",
+  "phone": "07314983604,9039516988",
+  "street": "172 bapu nagar ,near anand hospital , tower square",
+  "city": "Indore",
+  "state": "Madhya Pradesh",
+  "postcode": "452001",
+  "lat": 22.7038954,
+  "lon": 75.8611142,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "09:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "22:00"
+      ]
+    ]
+  ]
+}

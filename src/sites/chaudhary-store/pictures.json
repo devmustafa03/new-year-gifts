@@ -1,0 +1,65 @@
+{
+  "station-board": {
+    "title": "Nirmali",
+    "creator": "Pappu552",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nirmali.jpg",
+    "width": 1200,
+    "height": 900
+  },
+  "kosi-map-1907": {
+    "title": "Kosi catchment",
+    "creator": "S.G. Burrard",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Kosi_catchment.jpg",
+    "width": 1418,
+    "height": 1112
+  },
+  "old-engine": {
+    "title": "105-year-old historic steam rail engine installed at Darbhanga station",
+    "creator": "Mumbaipsytrance",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:105-year-old_historic_steam_rail_engine_installed_at_Darbhanga_station.png",
+    "width": 1600,
+    "height": 772
+  },
+  "river-boat": {
+    "title": "Wood collectors Resoun B Acharya",
+    "creator": "Resoun B Acharya",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wood_collectors_Resoun_B_Acharya.jpg",
+    "width": 1600,
+    "height": 800
+  },
+  "saharsa-board": {
+    "title": "Saharsa junction nameplate",
+    "creator": "Surajkumar9931",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Saharsa_junction_nameplate.jpg",
+    "width": 1600,
+    "height": 1032
+  },
+  "kosi-barrage": {
+    "title": "Koshi Barrage",
+    "creator": "Santoshkullung",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Koshi_Barrage.JPG",
+    "width": 1600,
+    "height": 694
+  },
+  "darbhanga-station": {
+    "title": "View of Platforms No. 1 Darbhanga Junction Railway Station",
+    "creator": "Mumbaipsytrance",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Platforms_No._1_Darbhanga_Junction_Railway_Station.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

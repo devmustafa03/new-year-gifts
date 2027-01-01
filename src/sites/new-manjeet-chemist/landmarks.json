@@ -1,0 +1,387 @@
+[
+  {
+    "name": "New Manjeet Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Dilip Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 15,
+    "east": -14,
+    "north": 5
+  },
+  {
+    "name": "Malwa Mill Square",
+    "kind": "place=square",
+    "metres": 23,
+    "east": 23,
+    "north": -1
+  },
+  {
+    "name": "The Deepali pharma",
+    "kind": "amenity=pharmacy",
+    "metres": 71,
+    "east": 68,
+    "north": -21
+  },
+  {
+    "name": "Chhotelal Dadupanthi",
+    "kind": "amenity=pharmacy",
+    "metres": 102,
+    "east": 79,
+    "north": -64
+  },
+  {
+    "name": "City Hospital and Research Centre",
+    "kind": "amenity=hospital",
+    "metres": 104,
+    "east": -101,
+    "north": -23
+  },
+  {
+    "name": "Chetna Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 127,
+    "east": 107,
+    "north": -68
+  },
+  {
+    "name": "Dr Vijay Khetan",
+    "kind": "amenity=hospital",
+    "metres": 130,
+    "east": 90,
+    "north": -94
+  },
+  {
+    "name": "Anurag Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 134,
+    "east": 97,
+    "north": -92
+  },
+  {
+    "name": "Yash Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 164,
+    "east": 117,
+    "north": -115
+  },
+  {
+    "name": "Khan tributary",
+    "kind": "waterway=stream",
+    "metres": 176,
+    "east": 95,
+    "north": 148
+  },
+  {
+    "name": "Malwa Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 252,
+    "east": -28,
+    "north": -250
+  },
+  {
+    "name": "Shree Ji hospital",
+    "kind": "amenity=hospital",
+    "metres": 254,
+    "east": -88,
+    "north": -238
+  },
+  {
+    "name": "Ankur Hospital Pvt Ltd.",
+    "kind": "amenity=hospital",
+    "metres": 262,
+    "east": -59,
+    "north": -255
+  },
+  {
+    "name": "Dr. Neha Goyal",
+    "kind": "amenity=hospital",
+    "metres": 287,
+    "east": -164,
+    "north": -236
+  },
+  {
+    "name": "Shobha's Yoga Studio",
+    "kind": "amenity=hospital",
+    "metres": 303,
+    "east": 40,
+    "north": -300
+  },
+  {
+    "name": "New Vinod Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 315,
+    "east": 237,
+    "north": 208
+  },
+  {
+    "name": "Safe Care Homoeopathy Clinic",
+    "kind": "amenity=hospital",
+    "metres": 325,
+    "east": -31,
+    "north": -324
+  },
+  {
+    "name": "New Jai Minesh Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 326,
+    "east": -194,
+    "north": -262
+  },
+  {
+    "name": "Shah Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 334,
+    "east": -29,
+    "north": -333
+  },
+  {
+    "name": "Sohanlal Holistic Centre",
+    "kind": "amenity=hospital",
+    "metres": 364,
+    "east": 289,
+    "north": -222
+  },
+  {
+    "name": "Govindram Saxeriya Charitable Trust Hospital",
+    "kind": "amenity=hospital",
+    "metres": 369,
+    "east": 9,
+    "north": -369
+  },
+  {
+    "name": "Keshav Vatika",
+    "kind": "leisure=park",
+    "metres": 400,
+    "east": 303,
+    "north": -261
+  },
+  {
+    "name": "Ahilya Mata Colony Udhyan",
+    "kind": "leisure=park",
+    "metres": 509,
+    "east": -234,
+    "north": -452
+  },
+  {
+    "name": "Charak Hospital Pvt Ltd",
+    "kind": "amenity=hospital",
+    "metres": 579,
+    "east": -202,
+    "north": -543
+  },
+  {
+    "name": "M Sector Udyaan",
+    "kind": "leisure=park",
+    "metres": 594,
+    "east": 7,
+    "north": 594
+  },
+  {
+    "name": "Jaay Builders Colony Udhyan",
+    "kind": "leisure=park",
+    "metres": 608,
+    "east": -226,
+    "north": -564
+  },
+  {
+    "name": "S R Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 632,
+    "east": 9,
+    "north": -632
+  },
+  {
+    "name": "Motibaba Garden",
+    "kind": "leisure=park",
+    "metres": 649,
+    "east": 100,
+    "north": 641
+  },
+  {
+    "name": "SITE",
+    "kind": "natural=scrub",
+    "metres": 650,
+    "east": -647,
+    "north": 61
+  },
+  {
+    "name": "Anil Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 688,
+    "east": -469,
+    "north": -503
+  },
+  {
+    "name": "Yanish Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 710,
+    "east": 452,
+    "north": -547
+  },
+  {
+    "name": "Shalby Hospitals",
+    "kind": "amenity=hospital",
+    "metres": 723,
+    "east": 455,
+    "north": -562
+  },
+  {
+    "name": "Sashkiya Prathmik Vidhyalaya",
+    "kind": "amenity=school",
+    "metres": 724,
+    "east": -290,
+    "north": 663
+  },
+  {
+    "name": "Minakshi Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 733,
+    "east": -343,
+    "north": 648
+  },
+  {
+    "name": "Dr. Akash Tiwari - Cancer specialist (Medical Oncologist)",
+    "kind": "amenity=hospital",
+    "metres": 747,
+    "east": 465,
+    "north": -584
+  },
+  {
+    "name": "Yadav Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 752,
+    "east": 466,
+    "north": -590
+  },
+  {
+    "name": "Bhargaw Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 770,
+    "east": 770,
+    "north": -9
+  },
+  {
+    "name": "Ayodhya Nagri Udyaan",
+    "kind": "leisure=park",
+    "metres": 781,
+    "east": 19,
+    "north": 781
+  },
+  {
+    "name": "KK Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 802,
+    "east": 753,
+    "north": 275
+  },
+  {
+    "name": "Sunita Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 803,
+    "east": 580,
+    "north": 556
+  },
+  {
+    "name": "Hostel Ground",
+    "kind": "leisure=pitch",
+    "metres": 805,
+    "east": -235,
+    "north": -770
+  },
+  {
+    "name": "Shiv Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 805,
+    "east": 563,
+    "north": 576
+  },
+  {
+    "name": "Asha Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 808,
+    "east": 567,
+    "north": 575
+  },
+  {
+    "name": "Shiv Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 818,
+    "east": 587,
+    "north": 569
+  },
+  {
+    "name": "Manish Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 839,
+    "east": 585,
+    "north": 601
+  },
+  {
+    "name": "Indore Medical Hall",
+    "kind": "amenity=hospital",
+    "metres": 839,
+    "east": 584,
+    "north": 602
+  },
+  {
+    "name": "The Recovery Hospital",
+    "kind": "amenity=hospital",
+    "metres": 868,
+    "east": 740,
+    "north": -453
+  },
+  {
+    "name": "Sarjubai Parmarthik Netra Chikitsalaya",
+    "kind": "amenity=hospital",
+    "metres": 872,
+    "east": -758,
+    "north": 432
+  },
+  {
+    "name": "The Recovery Hospital",
+    "kind": "amenity=hospital",
+    "metres": 880,
+    "east": 741,
+    "north": -475
+  },
+  {
+    "name": "Mahesh Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 887,
+    "east": 877,
+    "north": 136
+  },
+  {
+    "name": "Nav Sharddha Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 888,
+    "east": 752,
+    "north": -472
+  },
+  {
+    "name": "Naman Medicose",
+    "kind": "amenity=pharmacy",
+    "metres": 896,
+    "east": 790,
+    "north": -422
+  },
+  {
+    "name": "SGSITS",
+    "kind": "amenity=college",
+    "metres": 928,
+    "east": -315,
+    "north": -873
+  },
+  {
+    "name": "Rajkumar Bridge",
+    "kind": "bridge=yes",
+    "metres": 943,
+    "east": -667,
+    "north": -666
+  }
+]

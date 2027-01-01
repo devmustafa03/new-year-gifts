@@ -1,0 +1,56 @@
+{
+  "steel-links": {
+    "title": "Chain 1",
+    "creator": "Stomchak",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Chain_1.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "red-chain": {
+    "title": "CadenaRoja",
+    "creator": "No machine-readable author provided",
+    "licence": "CC BY 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:CadenaRoja.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "museum-chain": {
+    "title": "Altena - Burg in - Osemund 04 ies",
+    "creator": "Frank Vincentz",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Altena_-_Burg_in_-_Osemund_04_ies.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "ajmeri-gate": {
+    "title": "Closeup view of Ajmeri Gate Shahjahanabad Old Delhi",
+    "creator": "Rashid Jorvee",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Closeup_view_of_Ajmeri_Gate_Shahjahanabad_Old_Delhi.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "metro-sign": {
+    "title": "Chawri Bazar",
+    "creator": "Cameron kennedy",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chawri_Bazar.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "tin-load": {
+    "title": "Delivering Tea (4571956150)",
+    "creator": "Jon Connell from Cambridge, UK",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Delivering_Tea_(4571956150).jpg",
+    "width": 1600,
+    "height": 1067
+  }
+}

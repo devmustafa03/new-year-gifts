@@ -1,0 +1,16 @@
+{
+  "osm": "node/9104868777",
+  "name": "Akshay Medicos",
+  "country": "IN",
+  "kind": "amenity=pharmacy",
+  "phone": "+91-93102-82346;+91-82351-84405",
+  "street": "Zafar Mahal Road",
+  "city": "Delhi",
+  "state": "Delhi",
+  "postcode": "110030",
+  "lat": 28.5201233,
+  "lon": 77.1796793,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": null
+}

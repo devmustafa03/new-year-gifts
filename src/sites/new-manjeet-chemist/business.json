@@ -1,0 +1,59 @@
+{
+  "osm": "node/6202175996",
+  "name": "New Manjeet Chemist",
+  "country": "IN",
+  "kind": "amenity=pharmacy",
+  "phone": "9424700000",
+  "street": "Plot No. 30, scheme number 91, Malwa Mill Chauraha, Indore",
+  "city": "Indore",
+  "state": "Madhya Pradesh",
+  "postcode": "452001",
+  "lat": 22.7341073,
+  "lon": 75.874849,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "09:30",
+        "22:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "22:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "22:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "22:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "22:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "22:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "22:30"
+      ]
+    ]
+  ]
+}

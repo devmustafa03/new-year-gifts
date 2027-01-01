@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Shree Devi Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Full Time Library, Triplicane",
+    "kind": "amenity=library",
+    "metres": 97,
+    "east": -90,
+    "north": -36
+  },
+  {
+    "name": "ஹிபா சிறப்பு மருத்துவமனை",
+    "kind": "amenity=hospital",
+    "metres": 102,
+    "east": -87,
+    "north": 53
+  },
+  {
+    "name": "Hiba Hospital",
+    "kind": "amenity=hospital",
+    "metres": 104,
+    "east": -82,
+    "north": 64
+  },
+  {
+    "name": "District Branch Library",
+    "kind": "amenity=library",
+    "metres": 126,
+    "east": 126,
+    "north": -11
+  },
+  {
+    "name": "Triplicane Government Hospital",
+    "kind": "amenity=hospital",
+    "metres": 190,
+    "east": -190,
+    "north": -6
+  },
+  {
+    "name": "Triplicane",
+    "kind": "place=suburb",
+    "metres": 191,
+    "east": -179,
+    "north": -66
+  },
+  {
+    "name": "District Branch Library, Tiruvateeswaranpet, Triplicane",
+    "kind": "amenity=library",
+    "metres": 224,
+    "east": -42,
+    "north": -220
+  },
+  {
+    "name": "Shifa Hospital And Reasearch Centre",
+    "kind": "amenity=hospital",
+    "metres": 245,
+    "east": -221,
+    "north": 105
+  },
+  {
+    "name": "District Branch Library, Kasturiba Gandhi Hospital, Triplicane",
+    "kind": "amenity=library",
+    "metres": 251,
+    "east": 224,
+    "north": -114
+  },
+  {
+    "name": "Anandha Bhavan",
+    "kind": "amenity=restaurant",
+    "metres": 259,
+    "east": -229,
+    "north": -120
+  },
+  {
+    "name": "Government Kasthurbai Gandhi Hospital's Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 264,
+    "east": 202,
+    "north": -170
+  },
+  {
+    "name": "District Branch Library, Triplicane",
+    "kind": "amenity=library",
+    "metres": 270,
+    "east": -102,
+    "north": -250
+  },
+  {
+    "name": "பாரதி மெஸ்",
+    "kind": "amenity=restaurant",
+    "metres": 273,
+    "east": 18,
+    "north": -272
+  },
+  {
+    "name": "Kasturibai Gandhi Hospital",
+    "kind": "amenity=hospital",
+    "metres": 273,
+    "east": 204,
+    "north": -182
+  },
+  {
+    "name": "Apollo Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 276,
+    "east": -60,
+    "north": -269
+  },
+  {
+    "name": "Adyar Ananda Bhavan",
+    "kind": "amenity=restaurant",
+    "metres": 278,
+    "east": 15,
+    "north": -278
+  },
+  {
+    "name": "Siva E N T Hospital",
+    "kind": "amenity=hospital",
+    "metres": 278,
+    "east": -258,
+    "north": 104
+  },
+  {
+    "name": "Arasi Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 281,
+    "east": -18,
+    "north": 280
+  },
+  {
+    "name": "Meridian Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 284,
+    "east": 95,
+    "north": 268
+  },
+  {
+    "name": "Star Theatre",
+    "kind": "amenity=cinema",
+    "metres": 294,
+    "east": -217,
+    "north": 198
+  },
+  {
+    "name": "Aaqil Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 324,
+    "east": 39,
+    "north": 322
+  },
+  {
+    "name": "Thaj guest house",
+    "kind": "tourism=guest_house",
+    "metres": 326,
+    "east": 128,
+    "north": 300
+  },
+  {
+    "name": "chepauk",
+    "kind": "leisure=stadium",
+    "metres": 329,
+    "east": 192,
+    "north": 267
+  },
+  {
+    "name": "Robin Rest House",
+    "kind": "tourism=guest_house",
+    "metres": 330,
+    "east": 31,
+    "north": 329
+  },
+  {
+    "name": "Victoria Hostel",
+    "kind": "tourism=hostel",
+    "metres": 344,
+    "east": 300,
+    "north": -169
+  },
+  {
+    "name": "MA Chidambaram Stadium",
+    "kind": "leisure=stadium",
+    "metres": 351,
+    "east": 293,
+    "north": 194
+  },
+  {
+    "name": "Paradise Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 371,
+    "east": -297,
+    "north": 222
+  },
+  {
+    "name": "Maharaja",
+    "kind": "amenity=restaurant",
+    "metres": 385,
+    "east": -286,
+    "north": 257
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 392,
+    "east": 186,
+    "north": -345
+  },
+  {
+    "name": "RR Multispeciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 397,
+    "east": -275,
+    "north": -286
+  },
+  {
+    "name": "Broadlands Lodge",
+    "kind": "tourism=hotel",
+    "metres": 403,
+    "east": -337,
+    "north": 221
+  },
+  {
+    "name": "broadlands hotel",
+    "kind": "amenity=restaurant",
+    "metres": 403,
+    "east": -336,
+    "north": 223
+  },
+  {
+    "name": "Sakthi Hospital &Reasearch Centre Helath Care Organization",
+    "kind": "amenity=hospital",
+    "metres": 429,
+    "east": -88,
+    "north": -420
+  },
+  {
+    "name": "Masjid d Qudusia",
+    "kind": "amenity=place_of_worship",
+    "metres": 433,
+    "east": 183,
+    "north": 392
+  },
+  {
+    "name": "Thiruveteeswarar Koil",
+    "kind": "amenity=place_of_worship",
+    "metres": 437,
+    "east": -436,
+    "north": 30
+  },
+  {
+    "name": "Thiruvateeswaran Koil Kulam",
+    "kind": "natural=water",
+    "metres": 441,
+    "east": -435,
+    "north": 70
+  },
+  {
+    "name": "Chepauk",
+    "kind": "railway=stop",
+    "metres": 449,
+    "east": 435,
+    "north": 113
+  },
+  {
+    "name": "Chepauk",
+    "kind": "railway=station",
+    "metres": 450,
+    "east": 439,
+    "north": 99
+  },
+  {
+    "name": "Chepauk",
+    "kind": "railway=stop",
+    "metres": 458,
+    "east": 444,
+    "north": 111
+  },
+  {
+    "name": "MRTS",
+    "kind": "bridge=yes",
+    "metres": 469,
+    "east": 447,
+    "north": 141
+  },
+  {
+    "name": "Presidency College, Chennai",
+    "kind": "amenity=college",
+    "metres": 482,
+    "east": 457,
+    "north": -154
+  },
+  {
+    "name": "Chepauk",
+    "kind": "place=suburb",
+    "metres": 494,
+    "east": 345,
+    "north": 354
+  },
+  {
+    "name": "MRTS",
+    "kind": "bridge=yes",
+    "metres": 498,
+    "east": 422,
+    "north": -265
+  },
+  {
+    "name": "Zam Bazaar Market",
+    "kind": "amenity=marketplace",
+    "metres": 500,
+    "east": -471,
+    "north": -169
+  },
+  {
+    "name": "Triplicane Big Wallajah Mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 504,
+    "east": -408,
+    "north": 296
+  },
+  {
+    "name": "MRTS",
+    "kind": "bridge=yes",
+    "metres": 505,
+    "east": 429,
+    "north": -266
+  },
+  {
+    "name": "Bharathi Salai",
+    "kind": "bridge=yes",
+    "metres": 555,
+    "east": 418,
+    "north": -365
+  },
+  {
+    "name": "SPOT ON OYO RKH Inn",
+    "kind": "tourism=hotel",
+    "metres": 559,
+    "east": -335,
+    "north": -448
+  },
+  {
+    "name": "Bharathi Salai",
+    "kind": "bridge=yes",
+    "metres": 559,
+    "east": 419,
+    "north": -370
+  },
+  {
+    "name": "BBQ Bro's",
+    "kind": "amenity=restaurant",
+    "metres": 575,
+    "east": -255,
+    "north": -515
+  },
+  {
+    "name": "C.S.I All Saints Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 580,
+    "east": -187,
+    "north": -549
+  },
+  {
+    "name": "லாம்சி கேப்",
+    "kind": "amenity=fast_food",
+    "metres": 591,
+    "east": -302,
+    "north": 508
+  },
+  {
+    "name": "Wallajah Bridge",
+    "kind": "man_made=bridge",
+    "metres": 592,
+    "east": 469,
+    "north": 361
+  },
+  {
+    "name": "Mattankuppam",
+    "kind": "place=neighbourhood",
+    "metres": 593,
+    "east": 346,
+    "north": -481
+  },
+  {
+    "name": "Public Works Department",
+    "kind": "historic=building",
+    "metres": 606,
+    "east": 600,
+    "north": 87
+  },
+  {
+    "name": "Chepauk Palace",
+    "kind": "historic=castle",
+    "metres": 619,
+    "east": 551,
+    "north": 282
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 650,
+    "east": -298,
+    "north": 578
+  },
+  {
+    "name": "Zam Bazaar",
+    "kind": "place=neighbourhood",
+    "metres": 653,
+    "east": -566,
+    "north": -326
+  },
+  {
+    "name": "Dr. M. G. Ramachandran Memorial Arch",
+    "kind": "historic=monument",
+    "metres": 664,
+    "east": 663,
+    "north": -29
+  },
+  {
+    "name": "Mattankuppam Foot Bridge",
+    "kind": "bridge=yes",
+    "metres": 680,
+    "east": 425,
+    "north": -531
+  },
+  {
+    "name": "District Branch Library, Pudupakkam",
+    "kind": "amenity=library",
+    "metres": 692,
+    "east": -692,
+    "north": 22
+  },
+  {
+    "name": "Government Estate",
+    "kind": "place=neighbourhood",
+    "metres": 704,
+    "east": 27,
+    "north": 703
+  },
+  {
+    "name": "Sri Parthasarathy Hospital",
+    "kind": "amenity=hospital",
+    "metres": 706,
+    "east": -97,
+    "north": -699
+  },
+  {
+    "name": "Thiruvallikeni",
+    "kind": "railway=stop",
+    "metres": 714,
+    "east": 431,
+    "north": -569
+  },
+  {
+    "name": "Bharathiyar",
+    "kind": "tourism=artwork",
+    "metres": 718,
+    "east": 711,
+    "north": 97
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 718,
+    "east": 682,
+    "north": 225
+  },
+  {
+    "name": "Thiruvallikeni",
+    "kind": "railway=station",
+    "metres": 719,
+    "east": 440,
+    "north": -569
+  },
+  {
+    "name": "Syma Hospital",
+    "kind": "amenity=hospital",
+    "metres": 721,
+    "east": 101,
+    "north": -714
+  },
+  {
+    "name": "Kannagi",
+    "kind": "tourism=artwork",
+    "metres": 725,
+    "east": 611,
+    "north": -391
+  },
+  {
+    "name": "Corporation Swimming Pool",
+    "kind": "leisure=sports_centre",
+    "metres": 731,
+    "east": 708,
+    "north": -182
+  },
+  {
+    "name": "Mysaan Hospital",
+    "kind": "amenity=hospital",
+    "metres": 735,
+    "east": -649,
+    "north": 344
+  },
+  {
+    "name": "University of Madras Auditorium",
+    "kind": "amenity=theatre",
+    "metres": 740,
+    "east": 606,
+    "north": 425
+  },
+  {
+    "name": "Mahakavi Subramania Bharati Memorial",
+    "kind": "tourism=museum",
+    "metres": 748,
+    "east": -104,
+    "north": -741
+  },
+  {
+    "name": "Peyalvar Shrine",
+    "kind": "amenity=place_of_worship",
+    "metres": 750,
+    "east": -20,
+    "north": -750
+  },
+  {
+    "name": "D1 Triplicane Police Station",
+    "kind": "amenity=police",
+    "metres": 759,
+    "east": -315,
+    "north": 691
+  },
+  {
+    "name": "MLA's Hostel D-Block",
+    "kind": "tourism=hostel",
+    "metres": 775,
+    "east": -67,
+    "north": 772
+  },
+  {
+    "name": "மணிஸ் நர்சரி மற்றும் பிரைமரி பள்ளி",
+    "kind": "amenity=school",
+    "metres": 776,
+    "east": -504,
+    "north": -590
+  },
+  {
+    "name": "Navalar Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 778,
+    "east": 531,
+    "north": 569
+  },
+  {
+    "name": "Stone inscriptions",
+    "kind": "historic=yes",
+    "metres": 779,
+    "east": -20,
+    "north": -779
+  },
+  {
+    "name": "Victoria",
+    "kind": "tourism=artwork",
+    "metres": 780,
+    "east": 676,
+    "north": 389
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 781,
+    "east": -397,
+    "north": 673
+  },
+  {
+    "name": "Stone inscriptions",
+    "kind": "historic=yes",
+    "metres": 785,
+    "east": -25,
+    "north": -785
+  },
+  {
+    "name": "Sri Parthasarathy Koil",
+    "kind": "amenity=place_of_worship",
+    "metres": 786,
+    "east": -10,
+    "north": -786
+  },
+  {
+    "name": "Arulmigu Parthasarathy Swamy Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 791,
+    "east": -18,
+    "north": -791
+  },
+  {
+    "name": "Subhas Chandra Bose",
+    "kind": "tourism=artwork",
+    "metres": 797,
+    "east": 582,
+    "north": -545
+  },
+  {
+    "name": "Bharat Scouts and Guides",
+    "kind": "amenity=school",
+    "metres": 800,
+    "east": 507,
+    "north": -619
+  },
+  {
+    "name": "Doordarshan TV Tower",
+    "kind": "man_made=tower",
+    "metres": 801,
+    "east": 481,
+    "north": 640
+  },
+  {
+    "name": "Triplican Lebbai Mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 801,
+    "east": -517,
+    "north": -612
+  },
+  {
+    "name": "MRTS",
+    "kind": "bridge=yes",
+    "metres": 804,
+    "east": 70,
+    "north": 801
+  }
+]
