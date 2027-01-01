@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Fabsscoop",
+    "kind": "amenity=restaurant",
+    "metres": 26,
+    "east": 12,
+    "north": 23
+  },
+  {
+    "name": "Shree Bhidbhanjan Hanuman Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 580,
+    "east": 451,
+    "north": -365
+  },
+  {
+    "name": "Harni Primary School",
+    "kind": "amenity=school",
+    "metres": 644,
+    "east": 431,
+    "north": -478
+  },
+  {
+    "name": "Harni Motnath Lake Zone",
+    "kind": "tourism=attraction",
+    "metres": 700,
+    "east": 658,
+    "north": 239
+  },
+  {
+    "name": "Vishwamitri",
+    "kind": "waterway=river",
+    "metres": 753,
+    "east": -696,
+    "north": 288
+  },
+  {
+    "name": "Bright Day School CBSE Harni",
+    "kind": "amenity=school",
+    "metres": 781,
+    "east": 450,
+    "north": -638
+  },
+  {
+    "name": "JM Pandya Hall",
+    "kind": "amenity=community_centre",
+    "metres": 812,
+    "east": 442,
+    "north": -681
+  },
+  {
+    "name": "Shivam Park",
+    "kind": "leisure=park",
+    "metres": 813,
+    "east": -104,
+    "north": -806
+  },
+  {
+    "name": "EV Charging Station",
+    "kind": "man_made=charge_point",
+    "metres": 891,
+    "east": 831,
+    "north": 321
+  },
+  {
+    "name": "Harni Talav",
+    "kind": "natural=water",
+    "metres": 964,
+    "east": 862,
+    "north": -432
+  },
+  {
+    "name": "Walking Track",
+    "kind": "leisure=park",
+    "metres": 964,
+    "east": 862,
+    "north": -432
+  },
+  {
+    "name": "walking track around harni talav",
+    "kind": "leisure=track",
+    "metres": 964,
+    "east": 862,
+    "north": -431
+  }
+]

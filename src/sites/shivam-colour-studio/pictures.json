@@ -1,0 +1,47 @@
+{
+  "indigo-plant": {
+    "title": "Indigofera tinctoria",
+    "creator": "scott.zona from Miami, Florida, USA",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Indigofera_tinctoria.jpg",
+    "width": 1280,
+    "height": 1707
+  },
+  "sarkhej": {
+    "title": "Biggs 1865 plate 41-Sirkhej-View from the South-west corner of the Tank",
+    "creator": "Thomas Biggs",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Biggs_1865_plate_41-Sirkhej-View_from_the_South-west_corner_of_the_Tank.jpg",
+    "width": 960,
+    "height": 749
+  },
+  "shellac": {
+    "title": "Shellac varities",
+    "creator": "Nuberger13 at en.wikipedia",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Shellac_varities.png",
+    "width": 1280,
+    "height": 786
+  },
+  "pigments": {
+    "title": "Indian pigments",
+    "creator": "Dan Brady",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Indian_pigments.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "palace": {
+    "title": "Lakshmi Vilas Palace, Vadodara",
+    "creator": "Birsa Murmu",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lakshmi_Vilas_Palace,_Vadodara.jpg",
+    "width": 1600,
+    "height": 1067
+  }
+}

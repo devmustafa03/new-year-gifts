@@ -1,0 +1,534 @@
+[
+  {
+    "name": "Tandoorworkz",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "World Business House",
+    "kind": "tourism=artwork",
+    "metres": 64,
+    "east": 62,
+    "north": -17
+  },
+  {
+    "name": "Sarthak Orthopaedic Hospital, Parimal Crosssing",
+    "kind": "amenity=hospital",
+    "metres": 84,
+    "east": 56,
+    "north": -62
+  },
+  {
+    "name": "Shyam Urological Hospital",
+    "kind": "amenity=hospital",
+    "metres": 108,
+    "east": -80,
+    "north": -72
+  },
+  {
+    "name": "RBL Bank",
+    "kind": "amenity=bank",
+    "metres": 112,
+    "east": -84,
+    "north": -74
+  },
+  {
+    "name": "Netralaya-The Eye Associates",
+    "kind": "amenity=hospital",
+    "metres": 114,
+    "east": -84,
+    "north": -77
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 132,
+    "east": -17,
+    "north": -131
+  },
+  {
+    "name": "Khush Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 157,
+    "east": 39,
+    "north": -152
+  },
+  {
+    "name": "Parimal Garden",
+    "kind": "leisure=park",
+    "metres": 205,
+    "east": -199,
+    "north": 48
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 210,
+    "east": -163,
+    "north": -132
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 212,
+    "east": -105,
+    "north": 184
+  },
+  {
+    "name": "Meditation Ground",
+    "kind": "leisure=pitch",
+    "metres": 214,
+    "east": -213,
+    "north": -16
+  },
+  {
+    "name": "Shri Maruti Nandan",
+    "kind": "amenity=restaurant",
+    "metres": 217,
+    "east": -108,
+    "north": 188
+  },
+  {
+    "name": "Play Court",
+    "kind": "leisure=pitch",
+    "metres": 222,
+    "east": -190,
+    "north": 115
+  },
+  {
+    "name": "Burger King",
+    "kind": "amenity=fast_food",
+    "metres": 224,
+    "east": -111,
+    "north": 194
+  },
+  {
+    "name": "Diva Eye Institute Hospital",
+    "kind": "amenity=hospital",
+    "metres": 228,
+    "east": -121,
+    "north": -193
+  },
+  {
+    "name": "Bridge",
+    "kind": "bridge=yes",
+    "metres": 228,
+    "east": -218,
+    "north": 68
+  },
+  {
+    "name": "Taco Bell",
+    "kind": "amenity=fast_food",
+    "metres": 231,
+    "east": -115,
+    "north": 200
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 236,
+    "east": -119,
+    "north": 204
+  },
+  {
+    "name": "Wagh Bakri Tea Lounge",
+    "kind": "amenity=cafe",
+    "metres": 236,
+    "east": 236,
+    "north": -6
+  },
+  {
+    "name": "Amphitheatre",
+    "kind": "amenity=theatre",
+    "metres": 263,
+    "east": -253,
+    "north": 72
+  },
+  {
+    "name": "Siddhivinayak Hospital, Ahmedabad",
+    "kind": "amenity=hospital",
+    "metres": 276,
+    "east": -38,
+    "north": -273
+  },
+  {
+    "name": "Gymnasium",
+    "kind": "leisure=fitness_centre",
+    "metres": 285,
+    "east": -261,
+    "north": 114
+  },
+  {
+    "name": "Dr.Joshi Maternity And Gynec Hospital",
+    "kind": "amenity=hospital",
+    "metres": 293,
+    "east": 265,
+    "north": -126
+  },
+  {
+    "name": "Rasala Nature Park",
+    "kind": "leisure=park",
+    "metres": 297,
+    "east": 129,
+    "north": 268
+  },
+  {
+    "name": "Parimal Multispeciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 306,
+    "east": -38,
+    "north": -304
+  },
+  {
+    "name": "Niyati Ent Hospital",
+    "kind": "amenity=hospital",
+    "metres": 353,
+    "east": 353,
+    "north": 14
+  },
+  {
+    "name": "Shree Harikrupa Hospital",
+    "kind": "amenity=hospital",
+    "metres": 357,
+    "east": 357,
+    "north": 7
+  },
+  {
+    "name": "Aash Arthoscopy Centre",
+    "kind": "amenity=hospital",
+    "metres": 365,
+    "east": 256,
+    "north": -260
+  },
+  {
+    "name": "Radisson Blu",
+    "kind": "tourism=hotel",
+    "metres": 377,
+    "east": -88,
+    "north": 367
+  },
+  {
+    "name": "Dr.Maulik Patwa",
+    "kind": "amenity=hospital",
+    "metres": 385,
+    "east": -242,
+    "north": -299
+  },
+  {
+    "name": "Jasuben Pizza",
+    "kind": "amenity=fast_food",
+    "metres": 415,
+    "east": -408,
+    "north": 76
+  },
+  {
+    "name": "Asharfi",
+    "kind": "amenity=ice_cream",
+    "metres": 433,
+    "east": -427,
+    "north": -73
+  },
+  {
+    "name": "Jalaram Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 437,
+    "east": 379,
+    "north": -218
+  },
+  {
+    "name": "Atithi Hostel",
+    "kind": "tourism=hostel",
+    "metres": 440,
+    "east": -440,
+    "north": 4
+  },
+  {
+    "name": "Paldi",
+    "kind": "railway=stop",
+    "metres": 465,
+    "east": 436,
+    "north": -161
+  },
+  {
+    "name": "British Library, Ahmedabad",
+    "kind": "amenity=library",
+    "metres": 498,
+    "east": 190,
+    "north": 460
+  },
+  {
+    "name": "Dr. Rajiv Thakores Hospital",
+    "kind": "amenity=hospital",
+    "metres": 499,
+    "east": -426,
+    "north": -260
+  },
+  {
+    "name": "Sannidhya Hospital",
+    "kind": "amenity=hospital",
+    "metres": 501,
+    "east": 464,
+    "north": -189
+  },
+  {
+    "name": "Swati Snacks",
+    "kind": "amenity=restaurant",
+    "metres": 504,
+    "east": 93,
+    "north": 495
+  },
+  {
+    "name": "Shree Trivedi International Courier & Cargo service",
+    "kind": "amenity=post_depot",
+    "metres": 504,
+    "east": -478,
+    "north": 159
+  },
+  {
+    "name": "Municipal School",
+    "kind": "amenity=school",
+    "metres": 507,
+    "east": 107,
+    "north": -496
+  },
+  {
+    "name": "Thakorbhai Desai Hall",
+    "kind": "amenity=community_centre",
+    "metres": 538,
+    "east": 200,
+    "north": 499
+  },
+  {
+    "name": "Tea Post",
+    "kind": "amenity=cafe",
+    "metres": 542,
+    "east": -522,
+    "north": 146
+  },
+  {
+    "name": "Chitibang Law Garden",
+    "kind": "leisure=amusement_arcade",
+    "metres": 566,
+    "east": 225,
+    "north": 519
+  },
+  {
+    "name": "Downtown 104",
+    "kind": "tourism=apartment",
+    "metres": 570,
+    "east": -127,
+    "north": 556
+  },
+  {
+    "name": "Gujarat College",
+    "kind": "amenity=college",
+    "metres": 593,
+    "east": 555,
+    "north": 210
+  },
+  {
+    "name": "Amardeep Multispeciality Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 635,
+    "east": 635,
+    "north": 23
+  },
+  {
+    "name": "Aarna Super Speciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 637,
+    "east": 169,
+    "north": -614
+  },
+  {
+    "name": "Sheth C. N. School Ground",
+    "kind": "leisure=pitch",
+    "metres": 666,
+    "east": -665,
+    "north": 26
+  },
+  {
+    "name": "Derasar",
+    "kind": "amenity=place_of_worship",
+    "metres": 706,
+    "east": -693,
+    "north": 133
+  },
+  {
+    "name": "HDFC Bank Paldi Branch",
+    "kind": "amenity=bank",
+    "metres": 723,
+    "east": 182,
+    "north": -700
+  },
+  {
+    "name": "Navchetan School",
+    "kind": "amenity=school",
+    "metres": 737,
+    "east": 513,
+    "north": -529
+  },
+  {
+    "name": "Smt. Manekba Swadhyay Khand",
+    "kind": "amenity=food_court",
+    "metres": 750,
+    "east": -750,
+    "north": 20
+  },
+  {
+    "name": "Amrut Jyoti School",
+    "kind": "amenity=school",
+    "metres": 755,
+    "east": 744,
+    "north": -127
+  },
+  {
+    "name": "Pritamnagar Akhada",
+    "kind": "leisure=sports_centre",
+    "metres": 757,
+    "east": 722,
+    "north": -227
+  },
+  {
+    "name": "Just Dial",
+    "kind": "tourism=apartment",
+    "metres": 764,
+    "east": -424,
+    "north": 636
+  },
+  {
+    "name": "Law Garden",
+    "kind": "leisure=park",
+    "metres": 777,
+    "east": 296,
+    "north": 718
+  },
+  {
+    "name": "Gujarat Law Society Grounds",
+    "kind": "amenity=college",
+    "metres": 780,
+    "east": 119,
+    "north": 771
+  },
+  {
+    "name": "ADORN AESTHETIC CLINIC",
+    "kind": "amenity=hospital",
+    "metres": 785,
+    "east": -729,
+    "north": 290
+  },
+  {
+    "name": "Saraiya Plastic Surgery And Burns Hospital",
+    "kind": "amenity=hospital",
+    "metres": 790,
+    "east": 590,
+    "north": -526
+  },
+  {
+    "name": "Krupanidhi Hospital",
+    "kind": "amenity=hospital",
+    "metres": 792,
+    "east": 595,
+    "north": -523
+  },
+  {
+    "name": "Gheewala Hospital",
+    "kind": "amenity=hospital",
+    "metres": 794,
+    "east": 589,
+    "north": -532
+  },
+  {
+    "name": "Navkar Plastic Surgery Hospital",
+    "kind": "amenity=hospital",
+    "metres": 795,
+    "east": 497,
+    "north": -621
+  },
+  {
+    "name": "Paldi (suburb)",
+    "kind": "place=suburb",
+    "metres": 826,
+    "east": 561,
+    "north": -606
+  },
+  {
+    "name": "Takshshila Food Court",
+    "kind": "amenity=restaurant",
+    "metres": 848,
+    "east": 119,
+    "north": 840
+  },
+  {
+    "name": "Cam_04",
+    "kind": "man_made=surveillance",
+    "metres": 851,
+    "east": 622,
+    "north": -581
+  },
+  {
+    "name": "Puffiza",
+    "kind": "amenity=fast_food",
+    "metres": 854,
+    "east": 82,
+    "north": 850
+  },
+  {
+    "name": "Indian Red Cross Society Blood Bank, Ahmedabad",
+    "kind": "amenity=blood_bank",
+    "metres": 855,
+    "east": -12,
+    "north": -855
+  },
+  {
+    "name": "Atlanta",
+    "kind": "amenity=public_building",
+    "metres": 863,
+    "east": -467,
+    "north": 726
+  },
+  {
+    "name": "Jyoti Eye Hospital- Phaco Laser Centre",
+    "kind": "amenity=hospital",
+    "metres": 875,
+    "east": 95,
+    "north": -870
+  },
+  {
+    "name": "Deshi Chulha Non-veg",
+    "kind": "amenity=cafe",
+    "metres": 877,
+    "east": -745,
+    "north": -463
+  },
+  {
+    "name": "Sheth Chimanlal Nagindas Vidyavihar",
+    "kind": "amenity=school",
+    "metres": 897,
+    "east": -890,
+    "north": -110
+  },
+  {
+    "name": "Samartheshwar Mahadev Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 934,
+    "east": 177,
+    "north": 917
+  },
+  {
+    "name": "Ellis Flyover",
+    "kind": "bridge=yes",
+    "metres": 997,
+    "east": 917,
+    "north": 391
+  },
+  {
+    "name": "Red Line, Ahmedabad Metro",
+    "kind": "bridge=viaduct",
+    "metres": 3109,
+    "east": 660,
+    "north": 3038
+  }
+]
