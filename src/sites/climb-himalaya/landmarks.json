@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Rose Garden Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 19,
+    "east": 13,
+    "north": 14
+  },
+  {
+    "name": "Big tree",
+    "kind": "natural=tree",
+    "metres": 172,
+    "east": 136,
+    "north": -106
+  },
+  {
+    "name": "Vashisht homestay",
+    "kind": "tourism=hotel",
+    "metres": 175,
+    "east": -144,
+    "north": 99
+  },
+  {
+    "name": "The Deox Cafe",
+    "kind": "amenity=cafe",
+    "metres": 176,
+    "east": -122,
+    "north": 127
+  },
+  {
+    "name": "La Vaca India (Manali)",
+    "kind": "tourism=hostel",
+    "metres": 202,
+    "east": -160,
+    "north": 124
+  },
+  {
+    "name": "Hotel Bhrigu",
+    "kind": "tourism=hotel",
+    "metres": 215,
+    "east": -160,
+    "north": 143
+  },
+  {
+    "name": "Zostel",
+    "kind": "tourism=guest_house",
+    "metres": 230,
+    "east": -96,
+    "north": 209
+  },
+  {
+    "name": "Vaishno dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 271,
+    "east": -167,
+    "north": 213
+  },
+  {
+    "name": "Vagabond",
+    "kind": "tourism=hostel",
+    "metres": 280,
+    "east": -166,
+    "north": 226
+  },
+  {
+    "name": "Soham Villa roof top Cafe",
+    "kind": "tourism=guest_house",
+    "metres": 294,
+    "east": -176,
+    "north": -235
+  },
+  {
+    "name": "Blue heaven",
+    "kind": "amenity=restaurant",
+    "metres": 303,
+    "east": -180,
+    "north": 244
+  },
+  {
+    "name": "Tara Dhaba",
+    "kind": "amenity=fast_food",
+    "metres": 310,
+    "east": -180,
+    "north": 252
+  },
+  {
+    "name": "Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 313,
+    "east": 229,
+    "north": -213
+  },
+  {
+    "name": "Taste maker",
+    "kind": "amenity=restaurant",
+    "metres": 329,
+    "east": -168,
+    "north": 283
+  },
+  {
+    "name": "Sonam Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 330,
+    "east": -163,
+    "north": 287
+  },
+  {
+    "name": "Surabhi",
+    "kind": "tourism=hotel",
+    "metres": 335,
+    "east": -178,
+    "north": 284
+  },
+  {
+    "name": "Nirvana deluxe dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 353,
+    "east": -167,
+    "north": 311
+  },
+  {
+    "name": "Rohtang View",
+    "kind": "tourism=hotel",
+    "metres": 361,
+    "east": -217,
+    "north": -289
+  },
+  {
+    "name": "Castaway",
+    "kind": "tourism=hostel",
+    "metres": 363,
+    "east": 314,
+    "north": -182
+  },
+  {
+    "name": "Aryan Cottage",
+    "kind": "tourism=guest_house",
+    "metres": 375,
+    "east": -208,
+    "north": -312
+  },
+  {
+    "name": "Dharma Galaxy",
+    "kind": "tourism=hotel",
+    "metres": 377,
+    "east": -92,
+    "north": 366
+  },
+  {
+    "name": "Aryan fastfood",
+    "kind": "amenity=fast_food",
+    "metres": 378,
+    "east": -204,
+    "north": -318
+  },
+  {
+    "name": "Vashisht Bhojnalaya",
+    "kind": "amenity=restaurant",
+    "metres": 383,
+    "east": -168,
+    "north": 344
+  },
+  {
+    "name": "Sujan Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 388,
+    "east": -168,
+    "north": 350
+  },
+  {
+    "name": "Valley of the Gods",
+    "kind": "tourism=guest_house",
+    "metres": 392,
+    "east": -180,
+    "north": 348
+  },
+  {
+    "name": "Sharma Chaat Bhandar",
+    "kind": "amenity=restaurant",
+    "metres": 392,
+    "east": -176,
+    "north": 350
+  },
+  {
+    "name": "German Bakery",
+    "kind": "amenity=cafe",
+    "metres": 394,
+    "east": -176,
+    "north": 352
+  },
+  {
+    "name": "Dharma Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 399,
+    "east": -90,
+    "north": 389
+  },
+  {
+    "name": "Pachamama",
+    "kind": "tourism=hotel",
+    "metres": 399,
+    "east": -95,
+    "north": 388
+  },
+  {
+    "name": "Shiva Moon Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 407,
+    "east": -176,
+    "north": 367
+  },
+  {
+    "name": "Damini guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 419,
+    "east": -100,
+    "north": 407
+  },
+  {
+    "name": "Rana Ji - No. 1 chole",
+    "kind": "amenity=fast_food",
+    "metres": 432,
+    "east": -174,
+    "north": -395
+  },
+  {
+    "name": "Ivory Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 438,
+    "east": -179,
+    "north": 400
+  },
+  {
+    "name": "Rama's temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 439,
+    "east": -164,
+    "north": 407
+  },
+  {
+    "name": "Water point",
+    "kind": "natural=spring",
+    "metres": 439,
+    "east": 120,
+    "north": 422
+  },
+  {
+    "name": "Shoes",
+    "kind": "amenity=cloakroom",
+    "metres": 439,
+    "east": -173,
+    "north": 404
+  },
+  {
+    "name": "Green Garden Café",
+    "kind": "amenity=restaurant",
+    "metres": 442,
+    "east": -142,
+    "north": 419
+  },
+  {
+    "name": "Shiva temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 442,
+    "east": -173,
+    "north": 407
+  },
+  {
+    "name": "Yaarana experience",
+    "kind": "tourism=guest_house",
+    "metres": 448,
+    "east": -130,
+    "north": 429
+  },
+  {
+    "name": "Ladies Bath",
+    "kind": "amenity=public_bath",
+    "metres": 452,
+    "east": -168,
+    "north": 420
+  },
+  {
+    "name": "Vashisht Hotspring",
+    "kind": "natural=hot_spring",
+    "metres": 453,
+    "east": -156,
+    "north": 425
+  },
+  {
+    "name": "Hot Water",
+    "kind": "natural=hot_spring",
+    "metres": 453,
+    "east": -153,
+    "north": 426
+  },
+  {
+    "name": "Sacred hot spring",
+    "kind": "amenity=place_of_worship",
+    "metres": 454,
+    "east": -163,
+    "north": 424
+  },
+  {
+    "name": "Sunface homestay",
+    "kind": "tourism=hotel",
+    "metres": 454,
+    "east": -254,
+    "north": 376
+  },
+  {
+    "name": "Gents Bath",
+    "kind": "amenity=public_bath",
+    "metres": 454,
+    "east": -141,
+    "north": 432
+  },
+  {
+    "name": "Vashisht Sacred Hot Spring Bath (male only)",
+    "kind": "amenity=public_bath",
+    "metres": 454,
+    "east": -164,
+    "north": 423
+  },
+  {
+    "name": "Vashisht Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 458,
+    "east": -169,
+    "north": 426
+  },
+  {
+    "name": "Cafe Civet Cat",
+    "kind": "amenity=cafe",
+    "metres": 473,
+    "east": -191,
+    "north": 433
+  },
+  {
+    "name": "One Light Stays - Taj Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 479,
+    "east": -132,
+    "north": 460
+  },
+  {
+    "name": "Negi",
+    "kind": "tourism=guest_house",
+    "metres": 486,
+    "east": -201,
+    "north": 443
+  },
+  {
+    "name": "Stream",
+    "kind": "natural=spring",
+    "metres": 490,
+    "east": 413,
+    "north": -264
+  },
+  {
+    "name": "Kanchanikoot",
+    "kind": "tourism=hotel",
+    "metres": 508,
+    "east": -116,
+    "north": -495
+  },
+  {
+    "name": "Raj Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 508,
+    "east": -160,
+    "north": 482
+  },
+  {
+    "name": "Manu Zuri House",
+    "kind": "tourism=guest_house",
+    "metres": 513,
+    "east": -155,
+    "north": 489
+  },
+  {
+    "name": "temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 518,
+    "east": -215,
+    "north": 471
+  },
+  {
+    "name": "Bodh Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 521,
+    "east": -199,
+    "north": 481
+  },
+  {
+    "name": "New dharma guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 524,
+    "east": -156,
+    "north": 500
+  },
+  {
+    "name": "Manual lavoir",
+    "kind": "amenity=lavoir",
+    "metres": 545,
+    "east": -205,
+    "north": 505
+  },
+  {
+    "name": "Kyaroo house",
+    "kind": "tourism=guest_house",
+    "metres": 547,
+    "east": -112,
+    "north": -535
+  },
+  {
+    "name": "Enchanted Cottage",
+    "kind": "tourism=chalet",
+    "metres": 555,
+    "east": -184,
+    "north": 524
+  },
+  {
+    "name": "Apple Farm Hut",
+    "kind": "tourism=wilderness_hut",
+    "metres": 567,
+    "east": 225,
+    "north": 520
+  },
+  {
+    "name": "God's Land Stay & Cafe",
+    "kind": "tourism=guest_house",
+    "metres": 570,
+    "east": -249,
+    "north": 513
+  },
+  {
+    "name": "Vashisht",
+    "kind": "place=village",
+    "metres": 598,
+    "east": -193,
+    "north": 566
+  },
+  {
+    "name": "Aarohan adventure campsite",
+    "kind": "tourism=guest_house",
+    "metres": 620,
+    "east": -452,
+    "north": -425
+  },
+  {
+    "name": "WaterBank",
+    "kind": "waterway=waterfall",
+    "metres": 629,
+    "east": 449,
+    "north": -441
+  },
+  {
+    "name": "TreeNido",
+    "kind": "tourism=hostel",
+    "metres": 636,
+    "east": 273,
+    "north": -574
+  },
+  {
+    "name": "Pappu Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 643,
+    "east": -248,
+    "north": 593
+  },
+  {
+    "name": "Selva Waterfall",
+    "kind": "waterway=waterfall",
+    "metres": 656,
+    "east": 173,
+    "north": 633
+  },
+  {
+    "name": "The yogi and the chef",
+    "kind": "amenity=restaurant",
+    "metres": 667,
+    "east": -267,
+    "north": 611
+  },
+  {
+    "name": "Key elementary school Vashisht",
+    "kind": "amenity=school",
+    "metres": 675,
+    "east": -216,
+    "north": 640
+  },
+  {
+    "name": "Water Point",
+    "kind": "natural=spring",
+    "metres": 686,
+    "east": 414,
+    "north": 547
+  },
+  {
+    "name": "Into the wild adventures",
+    "kind": "amenity=cafe",
+    "metres": 688,
+    "east": -142,
+    "north": 673
+  },
+  {
+    "name": "Vashist school",
+    "kind": "amenity=school",
+    "metres": 691,
+    "east": -218,
+    "north": 656
+  },
+  {
+    "name": "Rangoli Cafe & Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 694,
+    "east": -241,
+    "north": 651
+  },
+  {
+    "name": "Yaraana stay & food (studio)",
+    "kind": "tourism=guest_house",
+    "metres": 721,
+    "east": -230,
+    "north": 683
+  },
+  {
+    "name": "Mathiana",
+    "kind": "place=hamlet",
+    "metres": 724,
+    "east": 279,
+    "north": -668
+  },
+  {
+    "name": "Koshla",
+    "kind": "place=hamlet",
+    "metres": 728,
+    "east": 133,
+    "north": -716
+  },
+  {
+    "name": "Cave shrlter",
+    "kind": "amenity=shelter",
+    "metres": 738,
+    "east": 235,
+    "north": 700
+  },
+  {
+    "name": "Karma valley",
+    "kind": "amenity=restaurant",
+    "metres": 746,
+    "east": -246,
+    "north": 704
+  },
+  {
+    "name": "Celebriti Greens",
+    "kind": "tourism=hotel",
+    "metres": 751,
+    "east": -345,
+    "north": -667
+  },
+  {
+    "name": "Mobile tower",
+    "kind": "man_made=tower",
+    "metres": 784,
+    "east": 30,
+    "north": 783
+  },
+  {
+    "name": "Lal place",
+    "kind": "tourism=hotel",
+    "metres": 801,
+    "east": -591,
+    "north": -541
+  },
+  {
+    "name": "Water tap",
+    "kind": "man_made=water_tap",
+    "metres": 811,
+    "east": 415,
+    "north": -697
+  },
+  {
+    "name": "Basho",
+    "kind": "amenity=restaurant",
+    "metres": 811,
+    "east": -265,
+    "north": 766
+  },
+  {
+    "name": "Olive Manali",
+    "kind": "tourism=guest_house",
+    "metres": 849,
+    "east": 400,
+    "north": -749
+  },
+  {
+    "name": "HP Manali Wild Nature Park",
+    "kind": "leisure=park",
+    "metres": 871,
+    "east": -857,
+    "north": 153
+  },
+  {
+    "name": "Tibetan monastry",
+    "kind": "amenity=place_of_worship",
+    "metres": 872,
+    "east": 143,
+    "north": -860
+  },
+  {
+    "name": "HP Nature Park",
+    "kind": "amenity=community_centre",
+    "metres": 874,
+    "east": -858,
+    "north": 164
+  },
+  {
+    "name": "SL restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 875,
+    "east": -542,
+    "north": 687
+  },
+  {
+    "name": "Nehru Park",
+    "kind": "leisure=nature_reserve",
+    "metres": 1313,
+    "east": -387,
+    "north": -1255
+  }
+]

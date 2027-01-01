@@ -1,0 +1,59 @@
+{
+  "osm": "node/5687096021",
+  "name": "Climb Himalaya",
+  "country": "IN",
+  "kind": "office=travel_agent",
+  "phone": "+919816676923",
+  "street": "Vashisht road",
+  "city": "Vashisht",
+  "state": "Himachal Pradesh",
+  "postcode": "175131",
+  "lat": 32.2617752,
+  "lon": 77.1896368,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ]
+  ]
+}

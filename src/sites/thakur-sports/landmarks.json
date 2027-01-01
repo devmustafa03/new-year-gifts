@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Taste 2 Taste",
+    "kind": "amenity=restaurant",
+    "metres": 24,
+    "east": -19,
+    "north": 15
+  },
+  {
+    "name": "Tibetan Baby Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 53,
+    "east": -46,
+    "north": 26
+  },
+  {
+    "name": "VJ Dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 64,
+    "east": -57,
+    "north": 29
+  },
+  {
+    "name": "Boti Dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 91,
+    "east": -83,
+    "north": 37
+  },
+  {
+    "name": "The Willow Tree",
+    "kind": "amenity=restaurant",
+    "metres": 92,
+    "east": -91,
+    "north": 16
+  },
+  {
+    "name": "Shangri-la",
+    "kind": "amenity=restaurant",
+    "metres": 108,
+    "east": -94,
+    "north": 53
+  },
+  {
+    "name": "Dharamshala Palampur Road",
+    "kind": "bridge=yes",
+    "metres": 131,
+    "east": 117,
+    "north": -60
+  },
+  {
+    "name": "R Rudra Cafe",
+    "kind": "amenity=fast_food",
+    "metres": 134,
+    "east": -128,
+    "north": 38
+  },
+  {
+    "name": "Gyuto Monastery",
+    "kind": "tourism=attraction",
+    "metres": 191,
+    "east": 34,
+    "north": 188
+  },
+  {
+    "name": "Kanwar Medical and General Store",
+    "kind": "amenity=pharmacy",
+    "metres": 238,
+    "east": -215,
+    "north": 101
+  },
+  {
+    "name": "Vishwa Manav Ruhani Kendra",
+    "kind": "amenity=place_of_worship",
+    "metres": 268,
+    "east": -112,
+    "north": -243
+  },
+  {
+    "name": "Sukhani medical store",
+    "kind": "amenity=pharmacy",
+    "metres": 367,
+    "east": 340,
+    "north": -139
+  },
+  {
+    "name": "Baba Siddha Gauriya Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 399,
+    "east": -392,
+    "north": -77
+  },
+  {
+    "name": "Clock Tower",
+    "kind": "historic=monument",
+    "metres": 487,
+    "east": -466,
+    "north": 143
+  },
+  {
+    "name": "Veterinary Dispensary",
+    "kind": "amenity=pharmacy",
+    "metres": 573,
+    "east": -572,
+    "north": 24
+  },
+  {
+    "name": "Salaria Cyber Cafe",
+    "kind": "amenity=internet_cafe",
+    "metres": 638,
+    "east": -595,
+    "north": 231
+  },
+  {
+    "name": "Ganesh Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 649,
+    "east": -598,
+    "north": 251
+  },
+  {
+    "name": "Yol Bazaar",
+    "kind": "place=neighbourhood",
+    "metres": 650,
+    "east": 603,
+    "north": -244
+  },
+  {
+    "name": "Yol",
+    "kind": "place=village",
+    "metres": 658,
+    "east": 520,
+    "north": -403
+  },
+  {
+    "name": "Sidhbari Post Office",
+    "kind": "amenity=post_office",
+    "metres": 666,
+    "east": -619,
+    "north": 246
+  },
+  {
+    "name": "Chattair",
+    "kind": "place=village",
+    "metres": 728,
+    "east": 700,
+    "north": 200
+  },
+  {
+    "name": "Sidhbari",
+    "kind": "place=village",
+    "metres": 759,
+    "east": -544,
+    "north": 530
+  },
+  {
+    "name": "Sidhbari Bazaar",
+    "kind": "place=neighbourhood",
+    "metres": 848,
+    "east": -762,
+    "north": 373
+  },
+  {
+    "name": "Food Paradise",
+    "kind": "amenity=restaurant",
+    "metres": 858,
+    "east": -781,
+    "north": 355
+  },
+  {
+    "name": "Ghiari Khad",
+    "kind": "waterway=stream",
+    "metres": 1148,
+    "east": -1131,
+    "north": -195
+  }
+]

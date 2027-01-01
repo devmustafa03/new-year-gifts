@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Chemists Shop",
+    "kind": "amenity=pharmacy",
+    "metres": 9,
+    "east": -4,
+    "north": -8
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 30,
+    "east": 11,
+    "north": -28
+  },
+  {
+    "name": "Raja Raghbir Singh Club",
+    "kind": "amenity=community_centre",
+    "metres": 34,
+    "east": -18,
+    "north": -29
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 49,
+    "east": 18,
+    "north": -46
+  },
+  {
+    "name": "Kotwali Bazaar",
+    "kind": "place=suburb",
+    "metres": 50,
+    "east": -10,
+    "north": 49
+  },
+  {
+    "name": "Hotel Paradise",
+    "kind": "tourism=hotel",
+    "metres": 60,
+    "east": 3,
+    "north": 60
+  },
+  {
+    "name": "Manocha Medicave and General Store",
+    "kind": "amenity=pharmacy",
+    "metres": 73,
+    "east": 36,
+    "north": 64
+  },
+  {
+    "name": "Kala Momo Shop",
+    "kind": "amenity=fast_food",
+    "metres": 88,
+    "east": 30,
+    "north": 83
+  },
+  {
+    "name": "Kangra School of Music and Arts",
+    "kind": "amenity=school",
+    "metres": 89,
+    "east": 64,
+    "north": -62
+  },
+  {
+    "name": "Hotel Midtown",
+    "kind": "amenity=restaurant",
+    "metres": 98,
+    "east": 22,
+    "north": 95
+  },
+  {
+    "name": "Vinod's Rasoi",
+    "kind": "amenity=restaurant",
+    "metres": 98,
+    "east": 22,
+    "north": -95
+  },
+  {
+    "name": "Monal Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 101,
+    "east": -8,
+    "north": 101
+  },
+  {
+    "name": "Jama Masjid Dharamsala",
+    "kind": "amenity=place_of_worship",
+    "metres": 113,
+    "east": 62,
+    "north": 94
+  },
+  {
+    "name": "Museum of Kangra Art",
+    "kind": "tourism=museum",
+    "metres": 118,
+    "east": -3,
+    "north": -118
+  },
+  {
+    "name": "Dharamshala ISBT Bus Stand",
+    "kind": "amenity=bus_station",
+    "metres": 139,
+    "east": -111,
+    "north": -84
+  },
+  {
+    "name": "Shree Ram",
+    "kind": "amenity=restaurant",
+    "metres": 158,
+    "east": -2,
+    "north": 158
+  },
+  {
+    "name": "Athithi",
+    "kind": "amenity=restaurant",
+    "metres": 174,
+    "east": 4,
+    "north": 174
+  },
+  {
+    "name": "IDBI Bank",
+    "kind": "amenity=bank",
+    "metres": 201,
+    "east": 21,
+    "north": -200
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 213,
+    "east": 14,
+    "north": -213
+  },
+  {
+    "name": "Padmini",
+    "kind": "tourism=hotel",
+    "metres": 228,
+    "east": 4,
+    "north": -228
+  },
+  {
+    "name": "Rajinder Vaishnav Dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 235,
+    "east": 64,
+    "north": 226
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 236,
+    "east": -33,
+    "north": -234
+  },
+  {
+    "name": "Bank of Maharashtra",
+    "kind": "amenity=bank",
+    "metres": 239,
+    "east": -2,
+    "north": -239
+  },
+  {
+    "name": "Sunrise Tourist Home",
+    "kind": "tourism=hotel",
+    "metres": 246,
+    "east": 48,
+    "north": -241
+  },
+  {
+    "name": "Sita Palace",
+    "kind": "tourism=hotel",
+    "metres": 251,
+    "east": -18,
+    "north": -250
+  },
+  {
+    "name": "Hotel Gagan",
+    "kind": "tourism=hotel",
+    "metres": 255,
+    "east": 76,
+    "north": -243
+  },
+  {
+    "name": "Hungry Point",
+    "kind": "amenity=fast_food",
+    "metres": 275,
+    "east": -38,
+    "north": -272
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 279,
+    "east": 126,
+    "north": 249
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 279,
+    "east": -37,
+    "north": -277
+  },
+  {
+    "name": "Cafe Coffee Day",
+    "kind": "amenity=cafe",
+    "metres": 282,
+    "east": 137,
+    "north": 246
+  },
+  {
+    "name": "Blue Dart",
+    "kind": "amenity=post_office",
+    "metres": 282,
+    "east": 24,
+    "north": -281
+  },
+  {
+    "name": "Hotel Dewan Palace",
+    "kind": "tourism=hotel",
+    "metres": 287,
+    "east": -70,
+    "north": -278
+  },
+  {
+    "name": "SBI",
+    "kind": "amenity=bank",
+    "metres": 287,
+    "east": -72,
+    "north": -278
+  },
+  {
+    "name": "Chungi",
+    "kind": "place=neighbourhood",
+    "metres": 288,
+    "east": 175,
+    "north": -229
+  },
+  {
+    "name": "Asian Plaza",
+    "kind": "tourism=hotel",
+    "metres": 294,
+    "east": 92,
+    "north": 279
+  },
+  {
+    "name": "Shyam Nagar Road",
+    "kind": "bridge=yes",
+    "metres": 298,
+    "east": 232,
+    "north": -187
+  },
+  {
+    "name": "Bank of India",
+    "kind": "amenity=bank",
+    "metres": 305,
+    "east": -54,
+    "north": -300
+  },
+  {
+    "name": "Shri Laxmi Narayan",
+    "kind": "amenity=place_of_worship",
+    "metres": 308,
+    "east": -2,
+    "north": 308
+  },
+  {
+    "name": "Dawat",
+    "kind": "amenity=restaurant",
+    "metres": 321,
+    "east": -80,
+    "north": -311
+  },
+  {
+    "name": "hotel maya",
+    "kind": "tourism=hotel",
+    "metres": 324,
+    "east": -244,
+    "north": -213
+  },
+  {
+    "name": "Prakash Chicken Corner",
+    "kind": "amenity=fast_food",
+    "metres": 337,
+    "east": 233,
+    "north": -244
+  },
+  {
+    "name": "Jawahar Smriti Vatika",
+    "kind": "leisure=park",
+    "metres": 345,
+    "east": -91,
+    "north": -333
+  },
+  {
+    "name": "Durga Mata Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 346,
+    "east": 34,
+    "north": -344
+  },
+  {
+    "name": "Hanuman Ji",
+    "kind": "amenity=place_of_worship",
+    "metres": 371,
+    "east": 21,
+    "north": 370
+  },
+  {
+    "name": "Dharamshala Municipal Council",
+    "kind": "amenity=townhall",
+    "metres": 371,
+    "east": -21,
+    "north": -370
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 378,
+    "east": -14,
+    "north": -378
+  },
+  {
+    "name": "Bhadrakali Mata",
+    "kind": "amenity=place_of_worship",
+    "metres": 386,
+    "east": -40,
+    "north": 384
+  },
+  {
+    "name": "Gandhi Smriti Vatika",
+    "kind": "leisure=park",
+    "metres": 391,
+    "east": -122,
+    "north": -372
+  },
+  {
+    "name": "Friends Corner",
+    "kind": "amenity=restaurant",
+    "metres": 392,
+    "east": -55,
+    "north": 388
+  },
+  {
+    "name": "Dharamsala Fire Brigade",
+    "kind": "amenity=fire_station",
+    "metres": 399,
+    "east": -28,
+    "north": -398
+  },
+  {
+    "name": "Chandra Marg",
+    "kind": "bridge=yes",
+    "metres": 424,
+    "east": 269,
+    "north": 328
+  },
+  {
+    "name": "Wings Academy",
+    "kind": "amenity=college",
+    "metres": 427,
+    "east": 313,
+    "north": -291
+  },
+  {
+    "name": "The Kunal",
+    "kind": "tourism=hotel",
+    "metres": 434,
+    "east": -7,
+    "north": -434
+  },
+  {
+    "name": "Tourist Information Center",
+    "kind": "tourism=information",
+    "metres": 457,
+    "east": -35,
+    "north": -456
+  },
+  {
+    "name": "Gol Gappa Shop",
+    "kind": "amenity=fast_food",
+    "metres": 470,
+    "east": 368,
+    "north": -293
+  },
+  {
+    "name": "Lajwani Nursery",
+    "kind": "leisure=garden",
+    "metres": 499,
+    "east": 263,
+    "north": -424
+  },
+  {
+    "name": "Dharamshala",
+    "kind": "place=city",
+    "metres": 507,
+    "east": 118,
+    "north": -493
+  },
+  {
+    "name": "Sai Mahima Hospital",
+    "kind": "amenity=hospital",
+    "metres": 509,
+    "east": 464,
+    "north": -209
+  },
+  {
+    "name": "Gold Cinema",
+    "kind": "amenity=cinema",
+    "metres": 518,
+    "east": -108,
+    "north": -507
+  },
+  {
+    "name": "IPH Office",
+    "kind": "man_made=water_works",
+    "metres": 520,
+    "east": -47,
+    "north": -518
+  },
+  {
+    "name": "Pizza Hut",
+    "kind": "amenity=restaurant",
+    "metres": 530,
+    "east": -115,
+    "north": -517
+  },
+  {
+    "name": "Cafe coffee day",
+    "kind": "amenity=cafe",
+    "metres": 537,
+    "east": -116,
+    "north": -524
+  },
+  {
+    "name": "Akshay Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 557,
+    "east": 479,
+    "north": -285
+  },
+  {
+    "name": "SBI Life Insurance",
+    "kind": "amenity=bank",
+    "metres": 571,
+    "east": 467,
+    "north": -328
+  },
+  {
+    "name": "Ram Nagar",
+    "kind": "place=suburb",
+    "metres": 572,
+    "east": 525,
+    "north": 226
+  },
+  {
+    "name": "Mahajan Medical Agencies",
+    "kind": "amenity=pharmacy",
+    "metres": 577,
+    "east": 113,
+    "north": -566
+  },
+  {
+    "name": "District Ayurvedic Hospital, Dharamshala",
+    "kind": "amenity=hospital",
+    "metres": 580,
+    "east": 174,
+    "north": -553
+  },
+  {
+    "name": "Shri Sai Medical and General Store",
+    "kind": "amenity=pharmacy",
+    "metres": 584,
+    "east": 128,
+    "north": -570
+  },
+  {
+    "name": "Lower Ram Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 612,
+    "east": 580,
+    "north": -196
+  },
+  {
+    "name": "Shukla Hospital",
+    "kind": "amenity=hospital",
+    "metres": 612,
+    "east": 582,
+    "north": -188
+  },
+  {
+    "name": "Ramnagar Link Road 1",
+    "kind": "bridge=yes",
+    "metres": 614,
+    "east": 577,
+    "north": 209
+  },
+  {
+    "name": "Dharamsala - Khaniara Road",
+    "kind": "bridge=yes",
+    "metres": 633,
+    "east": 573,
+    "north": 270
+  },
+  {
+    "name": "Consumer Court",
+    "kind": "amenity=courthouse",
+    "metres": 634,
+    "east": 253,
+    "north": -581
+  },
+  {
+    "name": "Dharamshala Zonal Hospital Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 647,
+    "east": 89,
+    "north": -641
+  },
+  {
+    "name": "Country Lodge",
+    "kind": "tourism=guest_house",
+    "metres": 660,
+    "east": 584,
+    "north": -308
+  },
+  {
+    "name": "Zonal Hospital, Dharamshala",
+    "kind": "amenity=hospital",
+    "metres": 668,
+    "east": 91,
+    "north": -662
+  },
+  {
+    "name": "Upper Sudher",
+    "kind": "place=neighbourhood",
+    "metres": 679,
+    "east": -616,
+    "north": 285
+  },
+  {
+    "name": "Men-Tsee-Khang Museum",
+    "kind": "tourism=museum",
+    "metres": 690,
+    "east": 249,
+    "north": 643
+  },
+  {
+    "name": "Bachpan Playschool",
+    "kind": "amenity=school",
+    "metres": 708,
+    "east": 553,
+    "north": -442
+  },
+  {
+    "name": "Sai Mahima Hospital, Dharamshala",
+    "kind": "amenity=hospital",
+    "metres": 716,
+    "east": 589,
+    "north": -407
+  },
+  {
+    "name": "Academic Heights Public School",
+    "kind": "amenity=school",
+    "metres": 730,
+    "east": 573,
+    "north": -453
+  },
+  {
+    "name": "Men Tsee Khang Head Office",
+    "kind": "amenity=public_building",
+    "metres": 731,
+    "east": 269,
+    "north": 680
+  },
+  {
+    "name": "bachpan acedemic heights",
+    "kind": "amenity=school",
+    "metres": 737,
+    "east": 592,
+    "north": -439
+  },
+  {
+    "name": "Ik Jot Colony",
+    "kind": "place=neighbourhood",
+    "metres": 738,
+    "east": 702,
+    "north": -228
+  },
+  {
+    "name": "Baba Medical and General Store",
+    "kind": "amenity=pharmacy",
+    "metres": 744,
+    "east": 257,
+    "north": -698
+  },
+  {
+    "name": "Men-Tsee-Khang Tibetan Medical and Astro-Sciences Institute",
+    "kind": "amenity=college",
+    "metres": 752,
+    "east": 252,
+    "north": 709
+  },
+  {
+    "name": "Vaishni Devi Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 786,
+    "east": 397,
+    "north": 678
+  },
+  {
+    "name": "Dharamshala Shahpur Road",
+    "kind": "bridge=yes",
+    "metres": 824,
+    "east": -809,
+    "north": 154
+  },
+  {
+    "name": "Judical Courts Complex",
+    "kind": "amenity=courthouse",
+    "metres": 857,
+    "east": 216,
+    "north": -829
+  },
+  {
+    "name": "Police Station Dharamshala",
+    "kind": "amenity=police",
+    "metres": 858,
+    "east": 285,
+    "north": -809
+  }
+]
