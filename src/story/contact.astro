@@ -9,10 +9,11 @@ interface Props {
 
 const { shop, class: className } = Astro.props;
 const { address, phone } = shop.story;
+const network = shop.social.includes("instagram.com") ? "Instagram" : "Facebook";
 ---
 
 <address class:list={["space-y-1 not-italic", className]}>
   {address.map((line) => <p>{line}</p>)}
   {phone && <p><a class="link" href={phone.href}>{phone.label}</a></p>}
-  {shop.social && <p><a class="link" href={shop.social}>Facebook</a></p>}
+  {shop.social && <p><a class="link" href={shop.social}>{network}</a></p>}
 </address>
