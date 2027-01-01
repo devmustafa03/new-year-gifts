@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Seva Hospital",
+    "kind": "amenity=hospital",
+    "metres": 521,
+    "east": -484,
+    "north": 194
+  },
+  {
+    "name": "Mumbai - Delhi Railway",
+    "kind": "railway=rail",
+    "metres": 687,
+    "east": 661,
+    "north": 186
+  },
+  {
+    "name": "Pramukh Park Flyover",
+    "kind": "bridge=yes",
+    "metres": 838,
+    "east": 830,
+    "north": -114
+  }
+]

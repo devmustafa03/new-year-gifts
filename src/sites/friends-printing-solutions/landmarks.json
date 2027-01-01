@@ -1,0 +1,632 @@
+[
+  {
+    "name": "A-1 Chicken Biryani",
+    "kind": "amenity=fast_food",
+    "metres": 17,
+    "east": 17,
+    "north": -1
+  },
+  {
+    "name": "The Roll Bite",
+    "kind": "amenity=fast_food",
+    "metres": 21,
+    "east": 20,
+    "north": 7
+  },
+  {
+    "name": "Fresh Fruit Chaat",
+    "kind": "amenity=fast_food",
+    "metres": 49,
+    "east": 9,
+    "north": 48
+  },
+  {
+    "name": "Swad",
+    "kind": "amenity=fast_food",
+    "metres": 50,
+    "east": 7,
+    "north": 50
+  },
+  {
+    "name": "Bagicho",
+    "kind": "amenity=cafe",
+    "metres": 60,
+    "east": -11,
+    "north": 59
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 73,
+    "east": -28,
+    "north": 67
+  },
+  {
+    "name": "M/S Aggarwal Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 79,
+    "east": -22,
+    "north": 76
+  },
+  {
+    "name": "Starbucks",
+    "kind": "amenity=cafe",
+    "metres": 90,
+    "east": 30,
+    "north": 85
+  },
+  {
+    "name": "Third Wave Coffee Roasters",
+    "kind": "amenity=cafe",
+    "metres": 95,
+    "east": 44,
+    "north": 84
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 95,
+    "east": 49,
+    "north": 81
+  },
+  {
+    "name": "Max Multi Speciality Centre, Pitampura",
+    "kind": "amenity=hospital",
+    "metres": 97,
+    "east": 20,
+    "north": 95
+  },
+  {
+    "name": "Chain Sutta Bar",
+    "kind": "amenity=cafe",
+    "metres": 100,
+    "east": 52,
+    "north": 85
+  },
+  {
+    "name": "Karan Di Hatti",
+    "kind": "amenity=fast_food",
+    "metres": 104,
+    "east": 8,
+    "north": 104
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 106,
+    "east": 106,
+    "north": 5
+  },
+  {
+    "name": "Bulls And Beans Cafe",
+    "kind": "amenity=cafe",
+    "metres": 109,
+    "east": 20,
+    "north": 107
+  },
+  {
+    "name": "AML",
+    "kind": "amenity=fast_food",
+    "metres": 110,
+    "east": 18,
+    "north": 109
+  },
+  {
+    "name": "IDFC First Bank",
+    "kind": "amenity=bank",
+    "metres": 116,
+    "east": -10,
+    "north": 116
+  },
+  {
+    "name": "Bistro 57",
+    "kind": "amenity=cafe",
+    "metres": 118,
+    "east": -10,
+    "north": 118
+  },
+  {
+    "name": "Cafe Crew Brew",
+    "kind": "amenity=cafe",
+    "metres": 120,
+    "east": -36,
+    "north": 114
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 120,
+    "east": -19,
+    "north": 118
+  },
+  {
+    "name": "Sukhchai",
+    "kind": "amenity=cafe",
+    "metres": 120,
+    "east": -14,
+    "north": 119
+  },
+  {
+    "name": "Tim Hortons",
+    "kind": "amenity=cafe",
+    "metres": 129,
+    "east": -46,
+    "north": 121
+  },
+  {
+    "name": "Chaayos",
+    "kind": "amenity=cafe",
+    "metres": 137,
+    "east": -57,
+    "north": 125
+  },
+  {
+    "name": "Cafe Coffee Day",
+    "kind": "amenity=cafe",
+    "metres": 138,
+    "east": 125,
+    "north": 59
+  },
+  {
+    "name": "Haldiram's",
+    "kind": "amenity=fast_food",
+    "metres": 138,
+    "east": 123,
+    "north": 63
+  },
+  {
+    "name": "Mania's Cafe",
+    "kind": "amenity=cafe",
+    "metres": 142,
+    "east": -62,
+    "north": 128
+  },
+  {
+    "name": "Modi Mania",
+    "kind": "amenity=restaurant",
+    "metres": 144,
+    "east": -61,
+    "north": 130
+  },
+  {
+    "name": "Netaji Subhash Place",
+    "kind": "place=neighbourhood",
+    "metres": 145,
+    "east": -144,
+    "north": 15
+  },
+  {
+    "name": "Brownfry",
+    "kind": "amenity=fast_food",
+    "metres": 146,
+    "east": -65,
+    "north": 131
+  },
+  {
+    "name": "Bubble Mystery",
+    "kind": "amenity=cafe",
+    "metres": 146,
+    "east": -64,
+    "north": 131
+  },
+  {
+    "name": "Sheikh Chang Singh",
+    "kind": "amenity=fast_food",
+    "metres": 148,
+    "east": -66,
+    "north": 132
+  },
+  {
+    "name": "Pind Baluchi",
+    "kind": "amenity=restaurant",
+    "metres": 154,
+    "east": -68,
+    "north": 138
+  },
+  {
+    "name": "Cascara Coffee",
+    "kind": "amenity=cafe",
+    "metres": 165,
+    "east": -89,
+    "north": 139
+  },
+  {
+    "name": "Netaji Subhash Place (subway_entrance)",
+    "kind": "railway=subway_entrance",
+    "metres": 170,
+    "east": 167,
+    "north": 34
+  },
+  {
+    "name": "Unaav",
+    "kind": "amenity=cafe",
+    "metres": 171,
+    "east": -95,
+    "north": 142
+  },
+  {
+    "name": "JBR Foods",
+    "kind": "amenity=fast_food",
+    "metres": 177,
+    "east": -101,
+    "north": 145
+  },
+  {
+    "name": "Biryani Matke Wale",
+    "kind": "amenity=fast_food",
+    "metres": 196,
+    "east": -161,
+    "north": 112
+  },
+  {
+    "name": "Masala Potz",
+    "kind": "amenity=restaurant",
+    "metres": 196,
+    "east": -164,
+    "north": 107
+  },
+  {
+    "name": "Chain Chulha",
+    "kind": "amenity=cafe",
+    "metres": 197,
+    "east": -150,
+    "north": 128
+  },
+  {
+    "name": "The Belgian Waffle Co.",
+    "kind": "amenity=fast_food",
+    "metres": 197,
+    "east": -159,
+    "north": 117
+  },
+  {
+    "name": "Babu Ram Gupta Kulfi Wale",
+    "kind": "amenity=fast_food",
+    "metres": 198,
+    "east": -133,
+    "north": 147
+  },
+  {
+    "name": "Moolchand Parantha",
+    "kind": "amenity=fast_food",
+    "metres": 199,
+    "east": -157,
+    "north": 123
+  },
+  {
+    "name": "Giani",
+    "kind": "amenity=ice_cream",
+    "metres": 202,
+    "east": -155,
+    "north": 129
+  },
+  {
+    "name": "Karunam",
+    "kind": "amenity=fast_food",
+    "metres": 214,
+    "east": -146,
+    "north": 156
+  },
+  {
+    "name": "Nainital Momos",
+    "kind": "amenity=fast_food",
+    "metres": 216,
+    "east": -145,
+    "north": 160
+  },
+  {
+    "name": "Waffle Castle",
+    "kind": "amenity=fast_food",
+    "metres": 217,
+    "east": -144,
+    "north": 163
+  },
+  {
+    "name": "Tealogy Cafe",
+    "kind": "amenity=cafe",
+    "metres": 219,
+    "east": -186,
+    "north": 115
+  },
+  {
+    "name": "Khoofiya Cafe",
+    "kind": "amenity=cafe",
+    "metres": 220,
+    "east": -142,
+    "north": 168
+  },
+  {
+    "name": "Baljeet's Amritsari Koolcha",
+    "kind": "amenity=fast_food",
+    "metres": 223,
+    "east": -182,
+    "north": 128
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "kind": "amenity=bank",
+    "metres": 226,
+    "east": -186,
+    "north": 128
+  },
+  {
+    "name": "Magic Delight",
+    "kind": "amenity=restaurant",
+    "metres": 228,
+    "east": -215,
+    "north": 76
+  },
+  {
+    "name": "The Chai Factory",
+    "kind": "amenity=cafe",
+    "metres": 228,
+    "east": -214,
+    "north": 79
+  },
+  {
+    "name": "Gourmet Dhaba",
+    "kind": "amenity=fast_food",
+    "metres": 229,
+    "east": -191,
+    "north": 126
+  },
+  {
+    "name": "Chaurasia Shake & Snacks",
+    "kind": "amenity=fast_food",
+    "metres": 229,
+    "east": -209,
+    "north": 94
+  },
+  {
+    "name": "Wang House",
+    "kind": "amenity=fast_food",
+    "metres": 229,
+    "east": -213,
+    "north": 83
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 230,
+    "east": -217,
+    "north": 76
+  },
+  {
+    "name": "Samay Cold Drink Shop",
+    "kind": "amenity=fast_food",
+    "metres": 230,
+    "east": -138,
+    "north": 184
+  },
+  {
+    "name": "Dhawan Corner",
+    "kind": "amenity=cafe",
+    "metres": 232,
+    "east": 227,
+    "north": -48
+  },
+  {
+    "name": "Factory Outlet",
+    "kind": "amenity=fast_food",
+    "metres": 232,
+    "east": -179,
+    "north": 148
+  },
+  {
+    "name": "Keventers",
+    "kind": "amenity=cafe",
+    "metres": 232,
+    "east": -187,
+    "north": 138
+  },
+  {
+    "name": "The Ouay",
+    "kind": "amenity=cafe",
+    "metres": 234,
+    "east": -177,
+    "north": 153
+  },
+  {
+    "name": "Wazirpur Flyover",
+    "kind": "bridge=yes",
+    "metres": 234,
+    "east": 191,
+    "north": 135
+  },
+  {
+    "name": "Billu's Hut",
+    "kind": "amenity=fast_food",
+    "metres": 236,
+    "east": -225,
+    "north": 71
+  },
+  {
+    "name": "Dips",
+    "kind": "amenity=fast_food",
+    "metres": 236,
+    "east": -172,
+    "north": 162
+  },
+  {
+    "name": "Nagori Tea Point",
+    "kind": "amenity=cafe",
+    "metres": 236,
+    "east": -202,
+    "north": 122
+  },
+  {
+    "name": "Express Paji",
+    "kind": "amenity=fast_food",
+    "metres": 236,
+    "east": -200,
+    "north": 125
+  },
+  {
+    "name": "Dosto ki Mehfil",
+    "kind": "amenity=fast_food",
+    "metres": 237,
+    "east": -205,
+    "north": 119
+  },
+  {
+    "name": "Hashtag Foods",
+    "kind": "amenity=fast_food",
+    "metres": 238,
+    "east": -193,
+    "north": 140
+  },
+  {
+    "name": "Spice Grill Flame",
+    "kind": "amenity=fast_food",
+    "metres": 239,
+    "east": -197,
+    "north": 135
+  },
+  {
+    "name": "BTW",
+    "kind": "amenity=fast_food",
+    "metres": 242,
+    "east": -168,
+    "north": 174
+  },
+  {
+    "name": "Empire Cafe House",
+    "kind": "amenity=cafe",
+    "metres": 242,
+    "east": -220,
+    "north": 100
+  },
+  {
+    "name": "Delicious Cravings Double",
+    "kind": "amenity=fast_food",
+    "metres": 244,
+    "east": -224,
+    "north": 98
+  },
+  {
+    "name": "Food Kiosk",
+    "kind": "amenity=fast_food",
+    "metres": 245,
+    "east": -223,
+    "north": 101
+  },
+  {
+    "name": "Bole To Vada Pav",
+    "kind": "amenity=fast_food",
+    "metres": 246,
+    "east": -172,
+    "north": 176
+  },
+  {
+    "name": "Hot Spot Mini Shop",
+    "kind": "amenity=fast_food",
+    "metres": 247,
+    "east": -192,
+    "north": 155
+  },
+  {
+    "name": "Footover Bridge",
+    "kind": "bridge=yes",
+    "metres": 248,
+    "east": -128,
+    "north": 212
+  },
+  {
+    "name": "AU Small Finance Bank",
+    "kind": "amenity=bank",
+    "metres": 252,
+    "east": -180,
+    "north": 176
+  },
+  {
+    "name": "Treat on Meals",
+    "kind": "amenity=fast_food",
+    "metres": 252,
+    "east": -197,
+    "north": 157
+  },
+  {
+    "name": "Netaji Subhash Place Metro (Pink Line) Gate 2",
+    "kind": "railway=subway_entrance",
+    "metres": 271,
+    "east": 208,
+    "north": 174
+  },
+  {
+    "name": "Blue Tokai Coffee Roasters",
+    "kind": "amenity=cafe",
+    "metres": 282,
+    "east": -216,
+    "north": 181
+  },
+  {
+    "name": "Currywalas",
+    "kind": "amenity=restaurant",
+    "metres": 287,
+    "east": -220,
+    "north": 185
+  },
+  {
+    "name": "Themis Barbeque House",
+    "kind": "amenity=restaurant",
+    "metres": 289,
+    "east": -224,
+    "north": 182
+  },
+  {
+    "name": "Dasaprakash",
+    "kind": "amenity=restaurant",
+    "metres": 293,
+    "east": -225,
+    "north": 187
+  },
+  {
+    "name": "Baaruwala Bar & Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 335,
+    "east": -302,
+    "north": 146
+  },
+  {
+    "name": "Talli Station",
+    "kind": "amenity=restaurant",
+    "metres": 336,
+    "east": -297,
+    "north": 158
+  },
+  {
+    "name": "Moti Mahal",
+    "kind": "amenity=restaurant",
+    "metres": 338,
+    "east": -294,
+    "north": 166
+  },
+  {
+    "name": "Sukoon Cafe",
+    "kind": "amenity=fast_food",
+    "metres": 339,
+    "east": -290,
+    "north": 175
+  },
+  {
+    "name": "Amritsari Naan",
+    "kind": "amenity=fast_food",
+    "metres": 342,
+    "east": -103,
+    "north": 326
+  },
+  {
+    "name": "Hot Pot Kitchen LLP",
+    "kind": "amenity=fast_food",
+    "metres": 363,
+    "east": -315,
+    "north": 180
+  },
+  {
+    "name": "Netaji Subhash Place (Pink Line)",
+    "kind": "railway=stop",
+    "metres": 373,
+    "east": 260,
+    "north": 268
+  }
+]

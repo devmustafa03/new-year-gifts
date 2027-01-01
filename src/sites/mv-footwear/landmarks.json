@@ -1,0 +1,135 @@
+[
+  {
+    "name": "Bombay Multi Speciality Hospital, Bhimrad",
+    "kind": "amenity=hospital",
+    "metres": 8,
+    "east": 8,
+    "north": -2
+  },
+  {
+    "name": "Narang Orthopaedic Hospital",
+    "kind": "amenity=hospital",
+    "metres": 33,
+    "east": -9,
+    "north": -32
+  },
+  {
+    "name": "Joshi Eye Hospital and Psychiatric Clinic",
+    "kind": "amenity=hospital",
+    "metres": 43,
+    "east": -5,
+    "north": -43
+  },
+  {
+    "name": "METRO HOMEOPATHY",
+    "kind": "amenity=hospital",
+    "metres": 157,
+    "east": -59,
+    "north": -145
+  },
+  {
+    "name": "VIP Road",
+    "kind": "railway=station",
+    "metres": 187,
+    "east": 17,
+    "north": 186
+  },
+  {
+    "name": "Red Line",
+    "kind": "bridge=viaduct",
+    "metres": 187,
+    "east": 20,
+    "north": 186
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 269,
+    "east": -200,
+    "north": 180
+  },
+  {
+    "name": "Ashish Hospital",
+    "kind": "amenity=hospital",
+    "metres": 307,
+    "east": -9,
+    "north": 307
+  },
+  {
+    "name": "Shraddha Maternity & Multispeciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 318,
+    "east": -14,
+    "north": 318
+  },
+  {
+    "name": "Darak Dental Care",
+    "kind": "amenity=hospital",
+    "metres": 326,
+    "east": 33,
+    "north": 324
+  },
+  {
+    "name": "Prathna Multispeciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 448,
+    "east": 90,
+    "north": 439
+  },
+  {
+    "name": "Siddharaj Jaysinh Solanki Garden",
+    "kind": "leisure=park",
+    "metres": 462,
+    "east": -86,
+    "north": 454
+  },
+  {
+    "name": "Sri Sathya Sai Seva Sankul",
+    "kind": "amenity=hospital",
+    "metres": 615,
+    "east": -429,
+    "north": 441
+  },
+  {
+    "name": "Shree Shyam Baba Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 628,
+    "east": -626,
+    "north": 51
+  },
+  {
+    "name": "Bamroli-Althan Expressway",
+    "kind": "bridge=yes",
+    "metres": 739,
+    "east": 609,
+    "north": 418
+  },
+  {
+    "name": "Greenlife Garden",
+    "kind": "leisure=park",
+    "metres": 745,
+    "east": -745,
+    "north": 12
+  },
+  {
+    "name": "Muve Hospital",
+    "kind": "amenity=hospital",
+    "metres": 796,
+    "east": -796,
+    "north": 10
+  },
+  {
+    "name": "Mansarovar Bungalows",
+    "kind": "place=neighbourhood",
+    "metres": 849,
+    "east": -91,
+    "north": -844
+  },
+  {
+    "name": "SMC Swimming Pool",
+    "kind": "leisure=swimming_pool",
+    "metres": 923,
+    "east": -411,
+    "north": 826
+  }
+]

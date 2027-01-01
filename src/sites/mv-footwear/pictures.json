@@ -1,0 +1,47 @@
+{
+  "red-shoes": {
+    "title": "Shoes MET 54.61.147a-b CP4",
+    "creator": "",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Shoes_MET_54.61.147a-b_CP4.jpg",
+    "width": 1600,
+    "height": 948
+  },
+  "satin-oxfords": {
+    "title": "Pair of Woman's Oxford Shoes (Wedding) LACMA M.83.156.1a-b",
+    "creator": "",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Pair_of_Woman%27s_Oxford_Shoes_(Wedding)_LACMA_M.83.156.1a-b.jpg",
+    "width": 1600,
+    "height": 1248
+  },
+  "cobbler-tile": {
+    "title": "Azulejo oficios-Zapatero34",
+    "creator": "anónimo del siglo XVIII",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Azulejo_oficios-Zapatero34.png",
+    "width": 960,
+    "height": 971
+  },
+  "shoemaker-israels": {
+    "title": "Jozef Israëls - De schoenmaker",
+    "creator": "Jozef Israëls",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Jozef_Isra%C3%ABls_-_De_schoenmaker.jpg",
+    "width": 1280,
+    "height": 1908
+  },
+  "lasts": {
+    "title": "Tools of Michael Scherl, shoemaker in Philadelphia (3)",
+    "creator": "Own work",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Tools_of_Michael_Scherl,_shoemaker_in_Philadelphia_(3).jpg",
+    "width": 960,
+    "height": 808
+  }
+}

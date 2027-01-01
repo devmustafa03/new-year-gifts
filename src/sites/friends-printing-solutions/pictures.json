@@ -1,0 +1,47 @@
+{
+  "greuze-card": {
+    "title": "Jean-Baptiste Greuze, calling card MET DP862686",
+    "creator": "Jean-Baptiste Greuze",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Greuze,_calling_card_MET_DP862686.jpg",
+    "width": 1280,
+    "height": 915
+  },
+  "langweil-card": {
+    "title": "Antonin Langweil navstivenka",
+    "creator": "Antonín Langweil",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Antonin_Langweil_navstivenka.jpg",
+    "width": 960,
+    "height": 586
+  },
+  "print-shop": {
+    "title": "A Short History of the World, p0300",
+    "creator": "Unknown Unknown .",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Short_History_of_the_World,_p0300.jpg",
+    "width": 960,
+    "height": 1248
+  },
+  "composing-stick": {
+    "title": "Bleisatz im Winkelhaken",
+    "creator": "Wilhei",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bleisatz_im_Winkelhaken.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "at-home-card": {
+    "title": "A Desk Book on the Etiquette of Social Stationery Card63",
+    "creator": "Jean Wilde Clark",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Desk_Book_on_the_Etiquette_of_Social_Stationery_Card63.png",
+    "width": 960,
+    "height": 694
+  }
+}
