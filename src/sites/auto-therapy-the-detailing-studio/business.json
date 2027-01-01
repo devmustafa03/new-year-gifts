@@ -1,0 +1,59 @@
+{
+  "osm": "node/10792332987",
+  "name": "Auto Therapy The Detailing Studio Kurukshetra",
+  "country": "IN",
+  "kind": "amenity=car_wash",
+  "phone": "",
+  "street": "KDB Rd, opposite KR palace, Vishwas Nagar, Gurdev Nagar",
+  "city": "Kurukshetra",
+  "state": "Haryana",
+  "postcode": "136118",
+  "lat": 29.9560963,
+  "lon": 76.8516714,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ]
+  ]
+}

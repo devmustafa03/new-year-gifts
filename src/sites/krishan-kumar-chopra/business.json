@@ -1,0 +1,59 @@
+{
+  "osm": "node/5829078785",
+  "name": "Krishan Kumar Chopra",
+  "country": "IN",
+  "kind": "shop=hardware",
+  "phone": "9813462338",
+  "street": "Jatusana Road Berli Kalan rewari",
+  "city": "Berli Kalan",
+  "state": "Haryana",
+  "postcode": "123401",
+  "lat": 28.3062178,
+  "lon": 76.5065264,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ]
+  ]
+}

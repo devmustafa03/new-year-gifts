@@ -1,0 +1,38 @@
+{
+  "water-drop": {
+    "title": "Dew on nasturtium leaf",
+    "creator": "Elucidate",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dew_on_nasturtium_leaf.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "wax-palm": {
+    "title": "Copernicia cerifera (3768428995)",
+    "creator": "Paul K from Sydney, Australia",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Copernicia_cerifera_(3768428995).jpg",
+    "width": 1280,
+    "height": 1738
+  },
+  "chariot": {
+    "title": "Shri Krishna Chariot",
+    "creator": "Dr GSB",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shri_Krishna_Chariot.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "sarovar": {
+    "title": "Brahma Sarovar, Kurukshetra",
+    "creator": "आशीष_भटनागर",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brahma_Sarovar,_Kurukshetra.jpg",
+    "width": 1600,
+    "height": 901
+  }
+}

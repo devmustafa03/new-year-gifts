@@ -1,0 +1,247 @@
+[
+  {
+    "name": "Hotel D9 Kurukshetra",
+    "kind": "tourism=hotel",
+    "metres": 438,
+    "east": -430,
+    "north": -82
+  },
+  {
+    "name": "Brahma Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 461,
+    "east": 423,
+    "north": -184
+  },
+  {
+    "name": "Delhi - Kalka Line",
+    "kind": "railway=rail",
+    "metres": 5037,
+    "east": 2935,
+    "north": -4093
+  },
+  {
+    "name": "Kurukshetra",
+    "kind": "place=city",
+    "metres": 1514,
+    "east": -327,
+    "north": 1478
+  },
+  {
+    "name": "Kurukshetra Junction",
+    "kind": "railway=station",
+    "metres": 1532,
+    "east": 4,
+    "north": 1532
+  },
+  {
+    "name": "Kheri Ram Nagar",
+    "kind": "place=village",
+    "metres": 1979,
+    "east": 498,
+    "north": -1915
+  },
+  {
+    "name": "Kurukshetra Panorama and Science Centre",
+    "kind": "tourism=museum",
+    "metres": 2068,
+    "east": -1760,
+    "north": 1085
+  },
+  {
+    "name": "Brahma sarovar",
+    "kind": "tourism=attraction",
+    "metres": 2411,
+    "east": -2341,
+    "north": 577
+  },
+  {
+    "name": "Thanesar City",
+    "kind": "railway=station",
+    "metres": 2853,
+    "east": -2587,
+    "north": 1203
+  },
+  {
+    "name": "Thanesar",
+    "kind": "place=suburb",
+    "metres": 2907,
+    "east": -1999,
+    "north": 2111
+  },
+  {
+    "name": "Kurukshetra University",
+    "kind": "amenity=university",
+    "metres": 3411,
+    "east": -3402,
+    "north": 242
+  },
+  {
+    "name": "National Institute of Technology Kurukshetra",
+    "kind": "amenity=university",
+    "metres": 3607,
+    "east": -3426,
+    "north": -1128
+  },
+  {
+    "name": "Umri",
+    "kind": "place=village",
+    "metres": 5619,
+    "east": 5519,
+    "north": -1057
+  },
+  {
+    "name": "Amin",
+    "kind": "place=village",
+    "metres": 5916,
+    "east": 1514,
+    "north": -5719
+  },
+  {
+    "name": "Dhoda Kheri",
+    "kind": "railway=station",
+    "metres": 7010,
+    "east": -893,
+    "north": 6953
+  },
+  {
+    "name": "Amin (station)",
+    "kind": "railway=station",
+    "metres": 7362,
+    "east": 4623,
+    "north": -5730
+  },
+  {
+    "name": "Jyotisar",
+    "kind": "place=village",
+    "metres": 7745,
+    "east": -7701,
+    "north": 827
+  },
+  {
+    "name": "Dhirpur",
+    "kind": "railway=station",
+    "metres": 12301,
+    "east": -698,
+    "north": 12281
+  },
+  {
+    "name": "Pindarsi",
+    "kind": "railway=station",
+    "metres": 14789,
+    "east": -14179,
+    "north": -4204
+  },
+  {
+    "name": "Nilokheri",
+    "kind": "place=town",
+    "metres": 15080,
+    "east": 7729,
+    "north": -12949
+  },
+  {
+    "name": "Nilokheri (station)",
+    "kind": "railway=station",
+    "metres": 15543,
+    "east": 7118,
+    "north": -13817
+  },
+  {
+    "name": "Chhilchhila WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 16583,
+    "east": -16463,
+    "north": -1994
+  },
+  {
+    "name": "Dhola Mazra",
+    "kind": "railway=station",
+    "metres": 17734,
+    "east": 209,
+    "north": 17733
+  },
+  {
+    "name": "Taraori",
+    "kind": "place=town",
+    "metres": 18802,
+    "east": 7302,
+    "north": -17326
+  },
+  {
+    "name": "Taraori (station)",
+    "kind": "railway=station",
+    "metres": 19493,
+    "east": 8330,
+    "north": -17623
+  },
+  {
+    "name": "Ladwa",
+    "kind": "place=town",
+    "metres": 19579,
+    "east": 19099,
+    "north": 4311
+  },
+  {
+    "name": "Indri",
+    "kind": "place=town",
+    "metres": 21150,
+    "east": 19328,
+    "north": -8589
+  },
+  {
+    "name": "Kaul",
+    "kind": "place=town",
+    "metres": 22119,
+    "east": -18414,
+    "north": -12255
+  },
+  {
+    "name": "Killa Sikhan",
+    "kind": "historic=city_gate",
+    "metres": 23228,
+    "east": 1784,
+    "north": 23159
+  },
+  {
+    "name": "Shahabad Markanda",
+    "kind": "railway=station",
+    "metres": 23374,
+    "east": 964,
+    "north": 23354
+  },
+  {
+    "name": "Shahbad",
+    "kind": "place=town",
+    "metres": 23437,
+    "east": 1562,
+    "north": 23385
+  },
+  {
+    "name": "Pehowa Road",
+    "kind": "railway=station",
+    "metres": 23640,
+    "east": -22239,
+    "north": -8017
+  },
+  {
+    "name": "Bhaini Khurd",
+    "kind": "railway=station",
+    "metres": 24831,
+    "east": 10017,
+    "north": -22721
+  },
+  {
+    "name": "Pehowa",
+    "kind": "place=town",
+    "metres": 26009,
+    "east": -25890,
+    "north": 2480
+  },
+  {
+    "name": "Karna Lake",
+    "kind": "natural=water",
+    "metres": 26548,
+    "east": 12015,
+    "north": -23674
+  }
+]

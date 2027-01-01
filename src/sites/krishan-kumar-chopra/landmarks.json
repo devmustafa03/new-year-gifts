@@ -1,0 +1,289 @@
+[
+  {
+    "name": "Berli Kalan",
+    "kind": "place=village",
+    "metres": 228,
+    "east": -124,
+    "north": -191
+  },
+  {
+    "name": "Jatusana",
+    "kind": "railway=station",
+    "metres": 3027,
+    "east": 1447,
+    "north": 2659
+  },
+  {
+    "name": "Nangal Mundi",
+    "kind": "railway=station",
+    "metres": 6258,
+    "east": -731,
+    "north": -6215
+  },
+  {
+    "name": "Gudiyani",
+    "kind": "place=village",
+    "metres": 6338,
+    "east": 2816,
+    "north": 5678
+  },
+  {
+    "name": "Kishangarh Balawas",
+    "kind": "railway=station",
+    "metres": 7925,
+    "east": 6320,
+    "north": -4781
+  },
+  {
+    "name": "Jakhala",
+    "kind": "place=village",
+    "metres": 9295,
+    "east": 2798,
+    "north": 8864
+  },
+  {
+    "name": "Dahina Zainabad",
+    "kind": "railway=station",
+    "metres": 11381,
+    "east": -11252,
+    "north": -1711
+  },
+  {
+    "name": "Kosli",
+    "kind": "railway=station",
+    "metres": 12389,
+    "east": -4022,
+    "north": 11718
+  },
+  {
+    "name": "Gokulgarh",
+    "kind": "railway=station",
+    "metres": 12745,
+    "east": 10891,
+    "north": -6620
+  },
+  {
+    "name": "Khori",
+    "kind": "railway=station",
+    "metres": 13110,
+    "east": -426,
+    "north": -13103
+  },
+  {
+    "name": "Palhawas",
+    "kind": "railway=station",
+    "metres": 13455,
+    "east": 12073,
+    "north": 5939
+  },
+  {
+    "name": "Rewari Junction",
+    "kind": "railway=station",
+    "metres": 15425,
+    "east": 10226,
+    "north": -11548
+  },
+  {
+    "name": "Pali",
+    "kind": "railway=station",
+    "metres": 15432,
+    "east": -5482,
+    "north": -14426
+  },
+  {
+    "name": "Nahar WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 15558,
+    "east": -9980,
+    "north": 11935
+  },
+  {
+    "name": "Rewari",
+    "kind": "place=city",
+    "metres": 16362,
+    "east": 10780,
+    "north": -12309
+  },
+  {
+    "name": "Anajmandi Rewari",
+    "kind": "railway=station",
+    "metres": 16742,
+    "east": 9705,
+    "north": -13642
+  },
+  {
+    "name": "Khalilpur",
+    "kind": "railway=station",
+    "metres": 17189,
+    "east": 16841,
+    "north": -3439
+  },
+  {
+    "name": "Sudharana",
+    "kind": "railway=station",
+    "metres": 17596,
+    "east": -7481,
+    "north": 15927
+  },
+  {
+    "name": "Kanina Khas",
+    "kind": "railway=station",
+    "metres": 20124,
+    "east": -20053,
+    "north": 1693
+  },
+  {
+    "name": "Inchhapuri",
+    "kind": "railway=station",
+    "metres": 20867,
+    "east": 20810,
+    "north": 1545
+  },
+  {
+    "name": "Karnawas New Grain Market",
+    "kind": "railway=station",
+    "metres": 20870,
+    "east": 8214,
+    "north": -19186
+  },
+  {
+    "name": "Birar",
+    "kind": "place=village",
+    "metres": 21051,
+    "east": -3472,
+    "north": 20763
+  },
+  {
+    "name": "Kund",
+    "kind": "railway=station",
+    "metres": 21179,
+    "east": -11102,
+    "north": -18036
+  },
+  {
+    "name": "Mohanbari",
+    "kind": "railway=station",
+    "metres": 22239,
+    "east": -10561,
+    "north": 19571
+  },
+  {
+    "name": "Bharawas",
+    "kind": "railway=station",
+    "metres": 22477,
+    "east": 7738,
+    "north": -21103
+  },
+  {
+    "name": "Machhrauli",
+    "kind": "railway=station",
+    "metres": 24134,
+    "east": 13417,
+    "north": 20061
+  },
+  {
+    "name": "Pataudi Road",
+    "kind": "railway=station",
+    "metres": 24525,
+    "east": 24082,
+    "north": 4638
+  },
+  {
+    "name": "Gurha Kemla",
+    "kind": "railway=halt",
+    "metres": 24607,
+    "east": -24592,
+    "north": 849
+  },
+  {
+    "name": "Kathuwas",
+    "kind": "railway=station",
+    "metres": 24976,
+    "east": -15919,
+    "north": -19245
+  },
+  {
+    "name": "Haileymandi",
+    "kind": "place=town",
+    "metres": 25078,
+    "east": 24583,
+    "north": 4957
+  },
+  {
+    "name": "Bhindawas WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 25719,
+    "east": 3953,
+    "north": 25413
+  },
+  {
+    "name": "Jharli",
+    "kind": "railway=station",
+    "metres": 25829,
+    "east": -13004,
+    "north": 22317
+  },
+  {
+    "name": "Masani Barrage",
+    "kind": "bridge=yes",
+    "metres": 26227,
+    "east": 23365,
+    "north": -11914
+  },
+  {
+    "name": "Pataudi",
+    "kind": "place=town",
+    "metres": 26766,
+    "east": 26676,
+    "north": 2193
+  },
+  {
+    "name": "Bawal",
+    "kind": "railway=station",
+    "metres": 27070,
+    "east": 6466,
+    "north": -26286
+  },
+  {
+    "name": "Pataudi Palace",
+    "kind": "historic=castle",
+    "metres": 27113,
+    "east": 27071,
+    "north": 1509
+  },
+  {
+    "name": "Bawal (town)",
+    "kind": "place=town",
+    "metres": 27142,
+    "east": 7288,
+    "north": -26145
+  },
+  {
+    "name": "Khandewla",
+    "kind": "place=village",
+    "metres": 27309,
+    "east": 25955,
+    "north": 8493
+  },
+  {
+    "name": "Bojawas",
+    "kind": "railway=halt",
+    "metres": 28767,
+    "east": -28741,
+    "north": -1232
+  },
+  {
+    "name": "Khaparwas WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 28795,
+    "east": 1982,
+    "north": 28727
+  },
+  {
+    "name": "Jataula Jauri Sampka",
+    "kind": "railway=station",
+    "metres": 29649,
+    "east": 28707,
+    "north": 7413
+  }
+]
