@@ -1,0 +1,65 @@
+{
+  "mount-garfield": {
+    "title": "Mount Garfield, Mesa County, Colorado",
+    "creator": "jimmy thomas",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Garfield,_Mesa_County,_Colorado.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "truck-at-dusk": {
+    "title": "Volvo 860, Globetrotter",
+    "creator": "Janusz Sobolewski",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Volvo_860,_Globetrotter.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "zephyr-under-garfield": {
+    "title": "Zephyr westbound from Palisade (5168691598)",
+    "creator": "jimmy thomas from Seattle",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zephyr_westbound_from_Palisade_(5168691598).jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "f-road": {
+    "title": "Clifton, Colorado",
+    "creator": "Jeffrey Beall",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Clifton,_Colorado.JPG",
+    "width": 1600,
+    "height": 1067
+  },
+  "peach-orchard": {
+    "title": "Young peach trees in the orchard-filled town of Palisade, outside Grand Junction, Colorado. In the distance is the area's famous Grand Mesa, which, at 40 miles in length, is reputed to be the world's LCCN2015633533",
+    "creator": "Carol M. Highsmith",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Young_peach_trees_in_the_orchard-filled_town_of_Palisade,_outside_Grand_Junction,_Colorado._In_the_distance_is_the_area%27s_famous_Grand_Mesa,_which,_at_40_miles_in_length,_is_reputed_to_be_the_world%27s_LCCN2015633533.tif",
+    "width": 1600,
+    "height": 1067
+  },
+  "rim-rock-drive": {
+    "title": "Colorado National Monument motorcycle ride",
+    "creator": "Jadee911",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Colorado_National_Monument_motorcycle_ride.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "highway-65": {
+    "title": "Colorado State Highway 65",
+    "creator": "Jeffrey Beall",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Colorado_State_Highway_65.JPG",
+    "width": 1600,
+    "height": 1067
+  }
+}

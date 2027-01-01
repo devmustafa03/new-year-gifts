@@ -1,0 +1,457 @@
+[
+  {
+    "name": "Triple Tree Tavern",
+    "kind": "amenity=pub",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Mesa County Sheriff's Office",
+    "kind": "amenity=police",
+    "metres": 109,
+    "east": 60,
+    "north": -91
+  },
+  {
+    "name": "Recla Metals",
+    "kind": "amenity=recycling",
+    "metres": 160,
+    "east": 50,
+    "north": 152
+  },
+  {
+    "name": "Clifton Siding",
+    "kind": "railway=rail",
+    "metres": 196,
+    "east": 147,
+    "north": -130
+  },
+  {
+    "name": "Clifton Community Center and Church",
+    "kind": "historic=building",
+    "metres": 230,
+    "east": -7,
+    "north": 230
+  },
+  {
+    "name": "Smokin' Oak",
+    "kind": "amenity=restaurant",
+    "metres": 244,
+    "east": -228,
+    "north": 86
+  },
+  {
+    "name": "Wells Fargo",
+    "kind": "amenity=bank",
+    "metres": 270,
+    "east": -256,
+    "north": 87
+  },
+  {
+    "name": "Starvin' Arvin's",
+    "kind": "amenity=restaurant",
+    "metres": 277,
+    "east": -164,
+    "north": 223
+  },
+  {
+    "name": "Clifton",
+    "kind": "place=town",
+    "metres": 282,
+    "east": 66,
+    "north": 274
+  },
+  {
+    "name": "Clifton Post Office",
+    "kind": "amenity=post_office",
+    "metres": 285,
+    "east": -9,
+    "north": 285
+  },
+  {
+    "name": "Homespun Shipping & Gifts LLC",
+    "kind": "amenity=post_office",
+    "metres": 286,
+    "east": -277,
+    "north": 72
+  },
+  {
+    "name": "Mesa Fitness",
+    "kind": "leisure=fitness_centre",
+    "metres": 289,
+    "east": -288,
+    "north": 20
+  },
+  {
+    "name": "Maxi Money Transfers",
+    "kind": "amenity=money_transfer",
+    "metres": 297,
+    "east": -292,
+    "north": 55
+  },
+  {
+    "name": "Clifton Fire Station",
+    "kind": "amenity=fire_station",
+    "metres": 308,
+    "east": 36,
+    "north": 306
+  },
+  {
+    "name": "Dos Hombres",
+    "kind": "amenity=restaurant",
+    "metres": 313,
+    "east": -228,
+    "north": 215
+  },
+  {
+    "name": "El J's",
+    "kind": "amenity=fast_food",
+    "metres": 315,
+    "east": 136,
+    "north": 284
+  },
+  {
+    "name": "The Novel Cup",
+    "kind": "amenity=cafe",
+    "metres": 318,
+    "east": 144,
+    "north": 284
+  },
+  {
+    "name": "La Korita",
+    "kind": "amenity=ice_cream",
+    "metres": 336,
+    "east": -326,
+    "north": -83
+  },
+  {
+    "name": "Alpine Bank",
+    "kind": "amenity=bank",
+    "metres": 349,
+    "east": -285,
+    "north": 201
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 359,
+    "east": -318,
+    "north": 166
+  },
+  {
+    "name": "Taqueria Sonoyta",
+    "kind": "amenity=fast_food",
+    "metres": 360,
+    "east": -350,
+    "north": -83
+  },
+  {
+    "name": "357 Reloaded",
+    "kind": "amenity=bar",
+    "metres": 363,
+    "east": -331,
+    "north": 150
+  },
+  {
+    "name": "Chipotle",
+    "kind": "amenity=fast_food",
+    "metres": 380,
+    "east": -356,
+    "north": 132
+  },
+  {
+    "name": "Taco Bell",
+    "kind": "amenity=fast_food",
+    "metres": 397,
+    "east": -384,
+    "north": 99
+  },
+  {
+    "name": "Clifton Assembly of God",
+    "kind": "amenity=place_of_worship",
+    "metres": 401,
+    "east": 394,
+    "north": 74
+  },
+  {
+    "name": "Popeyes",
+    "kind": "amenity=fast_food",
+    "metres": 461,
+    "east": -461,
+    "north": 20
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 514,
+    "east": -514,
+    "north": -21
+  },
+  {
+    "name": "Freddy's",
+    "kind": "amenity=fast_food",
+    "metres": 516,
+    "east": -381,
+    "north": 348
+  },
+  {
+    "name": "Arby's",
+    "kind": "amenity=fast_food",
+    "metres": 522,
+    "east": -416,
+    "north": 315
+  },
+  {
+    "name": "McDonald's PlayPlace",
+    "kind": "leisure=playground",
+    "metres": 530,
+    "east": -529,
+    "north": -33
+  },
+  {
+    "name": "The Human Bean",
+    "kind": "amenity=cafe",
+    "metres": 541,
+    "east": -463,
+    "north": 280
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 544,
+    "east": -498,
+    "north": 218
+  },
+  {
+    "name": "Best Western Grande River Inn & Suites",
+    "kind": "tourism=hotel",
+    "metres": 544,
+    "east": -524,
+    "north": 148
+  },
+  {
+    "name": "Panda Express",
+    "kind": "amenity=restaurant",
+    "metres": 557,
+    "east": -552,
+    "north": 75
+  },
+  {
+    "name": "Clifton Elementary School",
+    "kind": "amenity=school",
+    "metres": 580,
+    "east": 401,
+    "north": 419
+  },
+  {
+    "name": "Clifton Christian Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 584,
+    "east": -129,
+    "north": 570
+  },
+  {
+    "name": "Kyan-Te",
+    "kind": "amenity=dojo",
+    "metres": 611,
+    "east": -609,
+    "north": 49
+  },
+  {
+    "name": "Denny's",
+    "kind": "amenity=restaurant",
+    "metres": 616,
+    "east": -600,
+    "north": -140
+  },
+  {
+    "name": "RV Ranch At Grand Junction",
+    "kind": "tourism=caravan_site",
+    "metres": 638,
+    "east": -339,
+    "north": 541
+  },
+  {
+    "name": "Wendy's",
+    "kind": "amenity=fast_food",
+    "metres": 651,
+    "east": -626,
+    "north": -178
+  },
+  {
+    "name": "Chin Chin",
+    "kind": "amenity=restaurant",
+    "metres": 669,
+    "east": -667,
+    "north": -47
+  },
+  {
+    "name": "La Michoacana",
+    "kind": "amenity=ice_cream",
+    "metres": 693,
+    "east": -693,
+    "north": 6
+  },
+  {
+    "name": "Monarca Taqueria & Cantina",
+    "kind": "amenity=restaurant",
+    "metres": 708,
+    "east": -708,
+    "north": 4
+  },
+  {
+    "name": "Burger King",
+    "kind": "amenity=fast_food",
+    "metres": 715,
+    "east": -709,
+    "north": -93
+  },
+  {
+    "name": "Price Ditch",
+    "kind": "waterway=drain",
+    "metres": 740,
+    "east": 48,
+    "north": 738
+  },
+  {
+    "name": "Price Ditch",
+    "kind": "waterway=drain",
+    "metres": 752,
+    "east": 410,
+    "north": 630
+  },
+  {
+    "name": "32 Road",
+    "kind": "bridge=yes",
+    "metres": 762,
+    "east": -664,
+    "north": -374
+  },
+  {
+    "name": "Price Ditch",
+    "kind": "waterway=drain",
+    "metres": 764,
+    "east": 20,
+    "north": 764
+  },
+  {
+    "name": "Sonic",
+    "kind": "amenity=fast_food",
+    "metres": 768,
+    "east": -714,
+    "north": -284
+  },
+  {
+    "name": "Papa John's",
+    "kind": "amenity=fast_food",
+    "metres": 797,
+    "east": -746,
+    "north": -280
+  },
+  {
+    "name": "Price Ditch",
+    "kind": "waterway=drain",
+    "metres": 804,
+    "east": -24,
+    "north": 804
+  },
+  {
+    "name": "Little Caesars",
+    "kind": "amenity=fast_food",
+    "metres": 808,
+    "east": -803,
+    "north": -92
+  },
+  {
+    "name": "Qdoba",
+    "kind": "amenity=fast_food",
+    "metres": 818,
+    "east": -814,
+    "north": -77
+  },
+  {
+    "name": "Jimmy John's",
+    "kind": "amenity=fast_food",
+    "metres": 824,
+    "east": -765,
+    "north": -307
+  },
+  {
+    "name": "Kingdom Hall of Jehovah's Witnesses",
+    "kind": "amenity=place_of_worship",
+    "metres": 835,
+    "east": 816,
+    "north": -178
+  },
+  {
+    "name": "Walgreens",
+    "kind": "amenity=pharmacy",
+    "metres": 839,
+    "east": -816,
+    "north": -193
+  },
+  {
+    "name": "BMO",
+    "kind": "amenity=bank",
+    "metres": 844,
+    "east": -812,
+    "north": 229
+  },
+  {
+    "name": "Price Ditch",
+    "kind": "waterway=drain",
+    "metres": 869,
+    "east": -131,
+    "north": 859
+  },
+  {
+    "name": "Grand Valley Taekwondo",
+    "kind": "amenity=dojo",
+    "metres": 885,
+    "east": -885,
+    "north": 2
+  },
+  {
+    "name": "Door Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 889,
+    "east": -886,
+    "north": -74
+  },
+  {
+    "name": "Pizza Hut",
+    "kind": "amenity=restaurant",
+    "metres": 891,
+    "east": -886,
+    "north": -90
+  },
+  {
+    "name": "Randy's Southside Diner",
+    "kind": "amenity=restaurant",
+    "metres": 899,
+    "east": -890,
+    "north": -124
+  },
+  {
+    "name": "Clifton",
+    "kind": "place=locality",
+    "metres": 1546,
+    "east": -1136,
+    "north": -1048
+  },
+  {
+    "name": "Fruitvale",
+    "kind": "place=village",
+    "metres": 2414,
+    "east": -2387,
+    "north": 358
+  },
+  {
+    "name": "UP Glenwood Springs Subdivision",
+    "kind": "railway=rail",
+    "metres": 3157,
+    "east": 3064,
+    "north": 762
+  }
+]

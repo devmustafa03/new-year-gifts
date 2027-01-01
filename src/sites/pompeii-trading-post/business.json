@@ -1,0 +1,44 @@
+{
+  "osm": "way/1481627743",
+  "name": "Pompeii Trading Post",
+  "country": "US",
+  "kind": "shop=general",
+  "phone": "+1-989-600-0991",
+  "street": "102 West Fulton Avenue",
+  "city": "Pompeii",
+  "state": "MI",
+  "postcode": "48874",
+  "lat": 43.1841879,
+  "lon": -84.6008754,
+  "social": "https://www.facebook.com/people/Pompeii-Trading-Post/100057855230385/",
+  "timeZone": "America/Detroit",
+  "week": [
+    [],
+    [
+      [
+        "09:00",
+        "17:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "17:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "17:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "17:00"
+      ]
+    ],
+    [],
+    []
+  ]
+}

@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Pompeii",
+    "kind": "place=hamlet",
+    "metres": 30,
+    "east": 4,
+    "north": -30
+  },
+  {
+    "name": "United States Postal Service",
+    "kind": "amenity=post_office",
+    "metres": 37,
+    "east": 37,
+    "north": -2
+  },
+  {
+    "name": "Pompeii County Park",
+    "kind": "leisure=park",
+    "metres": 452,
+    "east": 60,
+    "north": 448
+  },
+  {
+    "name": "Great Lakes Central Railroad Middleton Branch",
+    "kind": "railway=rail",
+    "metres": 1334,
+    "east": 1328,
+    "north": -122
+  },
+  {
+    "name": "Perrinton",
+    "kind": "place=village",
+    "metres": 6332,
+    "east": -6330,
+    "north": -150
+  },
+  {
+    "name": "Perrinton",
+    "kind": "place=village",
+    "metres": 6362,
+    "east": -6355,
+    "north": -289
+  },
+  {
+    "name": "Ashley",
+    "kind": "place=village",
+    "metres": 10157,
+    "east": 10154,
+    "north": 266
+  },
+  {
+    "name": "Ashley",
+    "kind": "place=village",
+    "metres": 10267,
+    "east": 10263,
+    "north": 279
+  },
+  {
+    "name": "McNabb Park",
+    "kind": "leisure=park",
+    "metres": 10774,
+    "east": -919,
+    "north": 10735
+  },
+  {
+    "name": "Maple Rapids",
+    "kind": "place=village",
+    "metres": 11166,
+    "east": -7218,
+    "north": -8520
+  },
+  {
+    "name": "Maple Rapids",
+    "kind": "place=village",
+    "metres": 11525,
+    "east": -7392,
+    "north": -8842
+  },
+  {
+    "name": "Ithaca",
+    "kind": "place=city",
+    "metres": 11566,
+    "east": 266,
+    "north": 11563
+  },
+  {
+    "name": "North Shade Drain",
+    "kind": "waterway=drain",
+    "metres": 11758,
+    "east": -11561,
+    "north": 2142
+  },
+  {
+    "name": "Gratiot County Courthouse",
+    "kind": "amenity=courthouse",
+    "metres": 11891,
+    "east": -330,
+    "north": 11886
+  },
+  {
+    "name": "Ithaca",
+    "kind": "place=village",
+    "metres": 11980,
+    "east": -538,
+    "north": 11968
+  },
+  {
+    "name": "Gratiot County",
+    "kind": "place=county",
+    "metres": 12002,
+    "east": -483,
+    "north": 11992
+  },
+  {
+    "name": "Woodland Park",
+    "kind": "leisure=park",
+    "metres": 12295,
+    "east": -1173,
+    "north": 12239
+  },
+  {
+    "name": "Maple River State Game Area",
+    "kind": "leisure=nature_reserve",
+    "metres": 12319,
+    "east": -6182,
+    "north": -10655
+  },
+  {
+    "name": "Ithaca Junior-Senior High School",
+    "kind": "amenity=school",
+    "metres": 13029,
+    "east": 605,
+    "north": 13015
+  },
+  {
+    "name": "Potato Creek",
+    "kind": "waterway=drain",
+    "metres": 13821,
+    "east": 12573,
+    "north": 5739
+  },
+  {
+    "name": "Potato Creek",
+    "kind": "waterway=drain",
+    "metres": 14084,
+    "east": 12765,
+    "north": 5950
+  },
+  {
+    "name": "Woodberry Drain",
+    "kind": "waterway=drain",
+    "metres": 14164,
+    "east": -13346,
+    "north": 4743
+  },
+  {
+    "name": "Francis Motz County Park",
+    "kind": "leisure=park",
+    "metres": 14529,
+    "east": 1750,
+    "north": -14423
+  },
+  {
+    "name": "Potato Creek",
+    "kind": "waterway=drain",
+    "metres": 14706,
+    "east": 13165,
+    "north": 6554
+  },
+  {
+    "name": "White and Blain Drain",
+    "kind": "waterway=drain",
+    "metres": 14894,
+    "east": -14619,
+    "north": 2851
+  },
+  {
+    "name": "Potato Creek",
+    "kind": "waterway=drain",
+    "metres": 15340,
+    "east": 13567,
+    "north": 7160
+  },
+  {
+    "name": "Potato Creek",
+    "kind": "waterway=drain",
+    "metres": 15650,
+    "east": 13766,
+    "north": 7445
+  },
+  {
+    "name": "Potato Creek",
+    "kind": "waterway=drain",
+    "metres": 15965,
+    "east": 13974,
+    "north": 7720
+  },
+  {
+    "name": "Maple River",
+    "kind": "waterway=river",
+    "metres": 16330,
+    "east": 6508,
+    "north": -14977
+  },
+  {
+    "name": "Potato Creek",
+    "kind": "waterway=drain",
+    "metres": 16471,
+    "east": 14580,
+    "north": 7662
+  },
+  {
+    "name": "Potato Creek",
+    "kind": "waterway=drain",
+    "metres": 17064,
+    "east": 15179,
+    "north": 7796
+  },
+  {
+    "name": "Potato Creek",
+    "kind": "waterway=drain",
+    "metres": 17428,
+    "east": 15376,
+    "north": 8205
+  },
+  {
+    "name": "Potato Creek",
+    "kind": "waterway=drain",
+    "metres": 17801,
+    "east": 15579,
+    "north": 8612
+  },
+  {
+    "name": "South Fork Hayworth Creek",
+    "kind": "waterway=stream",
+    "metres": 18686,
+    "east": -3073,
+    "north": -18432
+  },
+  {
+    "name": "Potato Creek",
+    "kind": "waterway=drain",
+    "metres": 18691,
+    "east": 16093,
+    "north": 9506
+  },
+  {
+    "name": "Fifield Creek",
+    "kind": "waterway=stream",
+    "metres": 19268,
+    "east": -18106,
+    "north": -6589
+  },
+  {
+    "name": "Nichols Drain",
+    "kind": "waterway=drain",
+    "metres": 19497,
+    "east": -17345,
+    "north": -8904
+  },
+  {
+    "name": "Potato Creek",
+    "kind": "waterway=drain",
+    "metres": 19598,
+    "east": 16604,
+    "north": 10411
+  },
+  {
+    "name": "Elsie",
+    "kind": "place=village",
+    "metres": 19687,
+    "east": 16749,
+    "north": -10346
+  },
+  {
+    "name": "Carson City",
+    "kind": "place=village",
+    "metres": 19945,
+    "east": -19929,
+    "north": -803
+  },
+  {
+    "name": "Carson City",
+    "kind": "place=village",
+    "metres": 19974,
+    "east": -19967,
+    "north": -511
+  },
+  {
+    "name": "Potato Creek",
+    "kind": "waterway=drain",
+    "metres": 20037,
+    "east": 16886,
+    "north": 10787
+  },
+  {
+    "name": "Huckleberry Drain",
+    "kind": "waterway=drain",
+    "metres": 20107,
+    "east": 13666,
+    "north": 14749
+  },
+  {
+    "name": "Briggs Public Library",
+    "kind": "amenity=library",
+    "metres": 20334,
+    "east": 3521,
+    "north": -20027
+  },
+  {
+    "name": "Elsie",
+    "kind": "place=village",
+    "metres": 20365,
+    "east": 17366,
+    "north": -10637
+  },
+  {
+    "name": "Wise Creek",
+    "kind": "waterway=stream",
+    "metres": 20407,
+    "east": 15785,
+    "north": -12933
+  },
+  {
+    "name": "Potato Creek",
+    "kind": "waterway=stream",
+    "metres": 20483,
+    "east": 17174,
+    "north": 11163
+  },
+  {
+    "name": "St. Johns",
+    "kind": "place=city",
+    "metres": 20681,
+    "east": 3817,
+    "north": -20326
+  },
+  {
+    "name": "St. Johns",
+    "kind": "place=town",
+    "metres": 20688,
+    "east": 3439,
+    "north": -20400
+  },
+  {
+    "name": "East Ward School",
+    "kind": "amenity=school",
+    "metres": 20744,
+    "east": 4190,
+    "north": -20316
+  },
+  {
+    "name": "Bradshaw Hill",
+    "kind": "natural=peak",
+    "metres": 21316,
+    "east": 16013,
+    "north": -14069
+  },
+  {
+    "name": "Pine River Park",
+    "kind": "leisure=park",
+    "metres": 21461,
+    "east": -5643,
+    "north": 20706
+  },
+  {
+    "name": "Potato Creek",
+    "kind": "waterway=stream",
+    "metres": 21647,
+    "east": 18815,
+    "north": 10705
+  },
+  {
+    "name": "Riverside Park",
+    "kind": "leisure=park",
+    "metres": 21783,
+    "east": -4931,
+    "north": 21218
+  },
+  {
+    "name": "Saint Johns High School",
+    "kind": "amenity=school",
+    "metres": 21784,
+    "east": 2681,
+    "north": -21618
+  },
+  {
+    "name": "Alma",
+    "kind": "place=city",
+    "metres": 21800,
+    "east": -4640,
+    "north": 21300
+  },
+  {
+    "name": "Hubbardston",
+    "kind": "place=village",
+    "metres": 21853,
+    "east": -19426,
+    "north": -10010
+  },
+  {
+    "name": "Hubbardston",
+    "kind": "place=village",
+    "metres": 22102,
+    "east": -19590,
+    "north": -10234
+  },
+  {
+    "name": "Alma",
+    "kind": "place=town",
+    "metres": 22198,
+    "east": -4777,
+    "north": 21678
+  },
+  {
+    "name": "Wright Park",
+    "kind": "leisure=park",
+    "metres": 22584,
+    "east": -5132,
+    "north": 21993
+  },
+  {
+    "name": "Bad River",
+    "kind": "waterway=river",
+    "metres": 22626,
+    "east": 19874,
+    "north": 10815
+  },
+  {
+    "name": "Potato Creek",
+    "kind": "waterway=stream",
+    "metres": 22827,
+    "east": 20457,
+    "north": 10129
+  },
+  {
+    "name": "Potato Creek",
+    "kind": "waterway=stream",
+    "metres": 22861,
+    "east": 20553,
+    "north": 10011
+  },
+  {
+    "name": "Potato Creek",
+    "kind": "waterway=stream",
+    "metres": 22883,
+    "east": 20638,
+    "north": 9885
+  },
+  {
+    "name": "Fowler",
+    "kind": "place=village",
+    "metres": 22947,
+    "east": -11429,
+    "north": -19898
+  },
+  {
+    "name": "Alma College",
+    "kind": "amenity=university",
+    "metres": 23005,
+    "east": -5952,
+    "north": 22222
+  },
+  {
+    "name": "Fowler",
+    "kind": "place=village",
+    "metres": 23236,
+    "east": -11282,
+    "north": -20313
+  },
+  {
+    "name": "Maple River",
+    "kind": "waterway=river",
+    "metres": 23383,
+    "east": -18142,
+    "north": -14752
+  },
+  {
+    "name": "Potato Creek",
+    "kind": "waterway=stream",
+    "metres": 23394,
+    "east": 21315,
+    "north": 9641
+  },
+  {
+    "name": "Baker Creek",
+    "kind": "waterway=stream",
+    "metres": 23439,
+    "east": 20347,
+    "north": -11635
+  },
+  {
+    "name": "Potato Creek",
+    "kind": "waterway=stream",
+    "metres": 24138,
+    "east": 22075,
+    "north": 9763
+  },
+  {
+    "name": "Duck Lake",
+    "kind": "natural=water",
+    "metres": 24430,
+    "east": -22524,
+    "north": 9460
+  },
+  {
+    "name": "Potato Creek",
+    "kind": "waterway=stream",
+    "metres": 24785,
+    "east": 22745,
+    "north": 9848
+  },
+  {
+    "name": "Galloway",
+    "kind": "place=hamlet",
+    "metres": 24951,
+    "east": 18786,
+    "north": 16420
+  },
+  {
+    "name": "Saint Louis",
+    "kind": "place=town",
+    "metres": 24959,
+    "east": -470,
+    "north": 24955
+  },
+  {
+    "name": "Saint Louis",
+    "kind": "place=city",
+    "metres": 24994,
+    "east": -715,
+    "north": 24984
+  },
+  {
+    "name": "Potato Creek",
+    "kind": "waterway=stream",
+    "metres": 25379,
+    "east": 23413,
+    "north": 9793
+  },
+  {
+    "name": "Stoughton Creek",
+    "kind": "waterway=stream",
+    "metres": 25604,
+    "east": -23428,
+    "north": -10330
+  },
+  {
+    "name": "Alma Cinemas Ncg",
+    "kind": "amenity=cinema",
+    "metres": 25696,
+    "east": -5444,
+    "north": 25113
+  },
+  {
+    "name": "Gumaer Memorial Park",
+    "kind": "leisure=park",
+    "metres": 26651,
+    "east": 18391,
+    "north": -19289
+  },
+  {
+    "name": "Clinton County",
+    "kind": "place=county",
+    "metres": 26721,
+    "east": 24,
+    "north": -26721
+  },
+  {
+    "name": "Breckenridge",
+    "kind": "place=village",
+    "metres": 26762,
+    "east": 9905,
+    "north": 24861
+  },
+  {
+    "name": "Breckenridge",
+    "kind": "place=village",
+    "metres": 26937,
+    "east": 10217,
+    "north": 24924
+  },
+  {
+    "name": "Crystal Box Office Theater",
+    "kind": "amenity=cinema",
+    "metres": 26969,
+    "east": -25516,
+    "north": 8732
+  },
+  {
+    "name": "Bonnie Moor Drain",
+    "kind": "waterway=drain",
+    "metres": 27028,
+    "east": -24421,
+    "north": -11581
+  },
+  {
+    "name": "Lake Steven",
+    "kind": "natural=water",
+    "metres": 27185,
+    "east": -23018,
+    "north": 14463
+  },
+  {
+    "name": "Ovid",
+    "kind": "place=village",
+    "metres": 27457,
+    "east": 18463,
+    "north": -20323
+  },
+  {
+    "name": "Peterman Lake",
+    "kind": "natural=water",
+    "metres": 27521,
+    "east": -12296,
+    "north": 24621
+  },
+  {
+    "name": "Crystal Lake",
+    "kind": "natural=water",
+    "metres": 28411,
+    "east": -27034,
+    "north": 8739
+  },
+  {
+    "name": "Pewamo",
+    "kind": "place=village",
+    "metres": 28486,
+    "east": -20006,
+    "north": -20279
+  }
+]
