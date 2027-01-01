@@ -143,6 +143,8 @@
 
   /* Sizes the name to run from margin to margin, or to --most of the screen's height. */
   .opening {
+    /* What the notice, the menu and the invitation take of a low, wide screen. The rest is the name's. */
+    --words: 27rem;
     --em: var(--em-tall);
     --lines: var(--lines-tall);
     --room: calc(100cqw - 2 * var(--spacing-margin));

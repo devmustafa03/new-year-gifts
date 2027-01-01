@@ -35,7 +35,7 @@ const shape = nameShape(shop.story.name, themes[shop.story.theme].faces, 0);
   .side {
     display: flex;
     flex-direction: column;
-    gap: 2.5rem;
+    gap: min(2.5rem, 3svh);
     justify-content: space-between;
     min-height: 74svh;
   }
@@ -46,7 +46,7 @@ const shape = nameShape(shop.story.name, themes[shop.story.theme].faces, 0);
 
   @media (width >= 64rem) {
     .panel {
-      --most: 52svh;
+      --most: min(52svh, 100svh - var(--words));
       --room: calc(50cqw - 2 * var(--spacing-margin));
       display: grid;
       grid-template-columns: 1fr 1fr;

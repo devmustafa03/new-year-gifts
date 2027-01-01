@@ -4,8 +4,12 @@ import { shopStatus, type Week } from "../../src/lib/opening-hours.ts";
 
 export const DEVICES = {
   desktop: { width: 1440, height: 900 },
+  /** What a browser leaves of the screen of a Windows laptop that shows everything at 150%. */
+  laptop: { width: 1280, height: 600 },
   tablet: { width: 768, height: 1024 },
   phone: { width: 390, height: 844 },
+  /** The picture that a chat app shows beside a link. */
+  preview: { width: 1200, height: 630 },
 } as const;
 export type Device = keyof typeof DEVICES;
 

@@ -47,8 +47,9 @@ body {
 /* The name fills the first screen. As the camera lands "felt" goes, and "Linger" stays through the
    story while the pictures pass behind it. */
 [data-lingering] {
-  /* "Lingerfelt" is 3.61 times as wide as its type size, so this runs it from margin to margin. */
-  --name: min(calc((100vw - 2 * var(--spacing-margin)) / 3.63), 50svh);
+  /* "Lingerfelt" is 3.61 times as wide as its type size, so this runs it from margin to margin. In a
+     low window the words under it come first. */
+  --name: min(calc((100vw - 2 * var(--spacing-margin)) / 3.63), 50svh, 100svh - 24.5rem);
   /* On the first screen only, the room the menu takes. */
   --name-drop: 2.5rem;
   --name-top: calc(1.75rem + var(--name) * 0.08);

@@ -20,7 +20,9 @@ const shape = nameShape(shop.story.name, themes[shop.story.theme].faces);
   <Fall shop={shop} framed>
     <TopMenu shop={shop} />
     <Name class="px-margin" lines={shop.story.name} late={shop.story.late} shape={shape} />
-    <div class="px-margin pt-8 lg:pt-12"><Invitation shop={shop} /></div>
+    <div class="px-margin pt-8 lg:w-1/3 lg:pt-[min(3rem,5svh)] lg:pr-0">
+      <Invitation shop={shop} />
+    </div>
   </Fall>
 </div>
 
@@ -36,7 +38,7 @@ const shape = nameShape(shop.story.name, themes[shop.story.theme].faces);
 
   @media (width >= 64rem) {
     .window {
-      --most: 36svh;
+      --most: min(36svh, 100svh - var(--words));
       --frame-top: calc(var(--block) + 6.5rem);
       --frame-left: calc(33.3% + var(--spacing-margin));
       --frame-x: 16.6%;

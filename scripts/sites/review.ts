@@ -1,5 +1,5 @@
 /**
- * Checks shops before they are published: the words, then the built page at three widths.
+ * Checks shops before they are published: the words, then the built page on four screens.
  *
  *   node scripts/sites/review.ts <folder name>...
  *
@@ -111,8 +111,9 @@ async function pageOf(slug: string, business: Business, browser: Browser): Promi
       const found = [...problems, ...result.faults, ...blanks].map((line) => `${device}: ${line}`);
       return { found, screens: result.screens };
     };
-    const [desktop, tablet, phone] = await Promise.all([
+    const [desktop, laptop, tablet, phone] = await Promise.all([
       on("desktop", true),
+      on("laptop", false),
       on("tablet", false),
       on("phone", true),
     ]);
@@ -125,7 +126,7 @@ async function pageOf(slug: string, business: Business, browser: Browser): Promi
       ).flatMap(([screens, across]) => (screens ? [sheetOf(screens, across, SHEET_WIDTH)] : [])),
     );
     await stack(sheets, join("data/private/work", slug, "film.jpg"));
-    return [desktop, tablet, phone].flatMap(({ found }) => found);
+    return [desktop, laptop, tablet, phone].flatMap(({ found }) => found);
   } finally {
     site.close();
     await rm(folder, { recursive: true, force: true });

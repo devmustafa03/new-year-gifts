@@ -38,7 +38,7 @@ const shape = nameShape(shop.story.name, themes[shop.story.theme].faces);
 
   @media (width >= 64rem) {
     .banner {
-      --most: 44svh;
+      --most: min(44svh, 100svh - var(--words));
     }
   }
 </style>

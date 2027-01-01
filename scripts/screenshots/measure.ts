@@ -27,6 +27,52 @@ async function faultsInPage(): Promise<string[]> {
     if (lines > MOST_LINES) faults.push(`${lines} lines: ${quote(heading)}`);
   }
 
+  const isPainted = (element: Element) =>
+    element.matches("img, svg, video") ||
+    !/^(transparent|rgba\(.*, 0\))$/.test(getComputedStyle(element).backgroundColor);
+  const isCovered = (element: Element) =>
+    [...textIn(element).getClientRects()].some(({ left, right, top, bottom }) =>
+      [left + SLACK, (left + right) / 2, right - SLACK].some((x) => {
+        const stack = document.elementsFromPoint(x, (top + bottom) / 2);
+        const own = stack.findIndex((one) => one.contains(element) || element.contains(one));
+        return stack.slice(0, Math.max(0, own)).some(isPainted);
+      }),
+    );
+  // Otherwise the page leaves out whatever lets the pointer through, a title for one.
+  const everything = document.createElement("style");
+  everything.textContent = "* { pointer-events: auto !important }";
+  document.head.append(everything);
+  const inSight = [...document.querySelectorAll("main *")].filter(
+    (element) =>
+      [...element.childNodes].some(
+        (node) => node.nodeType === Node.TEXT_NODE && node.textContent?.trim(),
+      ) &&
+      !element.closest("svg, [aria-hidden=true], .sr-only") &&
+      element.checkVisibility({ opacityProperty: true, visibilityProperty: true }) &&
+      element.getBoundingClientRect().top < window.innerHeight,
+  );
+  for (const element of inSight.filter(isCovered)) {
+    faults.push(`covered by something: ${quote(element)}`);
+  }
+  everything.remove();
+  // Further down, pinned words may pass over others. On the first screen nothing may touch.
+  const blocks = [...new Set(inSight.map((element) => element.closest("h1, p, a, li") ?? element))];
+  for (const [index, one] of blocks.entries()) {
+    for (const other of blocks.slice(index + 1)) {
+      if (one.contains(other) || other.contains(one)) continue;
+      const [a, b] = [one.getBoundingClientRect(), other.getBoundingClientRect()];
+      const wide = Math.min(a.right, b.right) - Math.max(a.left, b.left);
+      const high = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top);
+      if (wide > SLACK && high > SLACK) {
+        faults.push(`touching on the first screen: ${quote(one)} and ${quote(other)}`);
+      }
+    }
+  }
+  const button = document.querySelector("main .button");
+  if (button && button.getBoundingClientRect().bottom > window.innerHeight) {
+    faults.push(`below the first screen: ${quote(button)}`);
+  }
+
   for (const image of document.images) image.loading = "eager";
   await Promise.all([...document.images].map((image) => image.decode().catch(() => undefined)));
 

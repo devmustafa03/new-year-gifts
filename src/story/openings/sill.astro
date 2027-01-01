@@ -20,7 +20,7 @@ const shape = nameShape(shop.story.name, themes[shop.story.theme].faces);
   <div class="hang"><Name lines={shop.story.name} late={shop.story.late} shape={shape} /></div>
   <Fall shop={shop}>
     <TopMenu shop={shop} />
-    <div class="px-margin pt-6 lg:pt-12"><Invitation shop={shop} /></div>
+    <div class="px-margin pt-6 lg:pt-[min(3rem,5svh)]"><Invitation shop={shop} /></div>
   </Fall>
 </div>
 
@@ -37,7 +37,7 @@ const shape = nameShape(shop.story.name, themes[shop.story.theme].faces);
 
   @media (width >= 64rem) {
     .sill {
-      --most: 50svh;
+      --most: min(50svh, 100svh - var(--words) - 1.5rem);
       --focus: 37%;
     }
   }

@@ -78,11 +78,14 @@ const { shop, section } = Astro.props;
 
   @media (width >= 64rem) and (prefers-reduced-motion: no-preference) {
     @supports (animation-timeline: view()) {
-      /* One frame and the gap after it, and how far the row has to travel, in hundredths of the width. */
       .strip {
+        /* A hundredth of the width, or less in a low window, which would cut the pictures to slits. */
+        --unit: min(1vw, 1.6svh);
+        --across: tan(atan2(100vw, var(--unit)));
+        /* One frame and the gap after it, and how far the row has to travel, in those units. */
         --step: 64;
-        --travel: calc(var(--step) * var(--frames) - 102);
-        height: calc(100svh + var(--travel) * 1vw);
+        --travel: max(1, var(--step) * var(--frames) - 2 - var(--across));
+        height: calc(100svh + var(--travel) * var(--unit));
         view-timeline: --walk block;
       }
 
@@ -98,7 +101,7 @@ const { shop, section } = Astro.props;
 
       .track {
         display: flex;
-        gap: 6vw;
+        gap: calc(6 * var(--unit));
         width: max-content;
         margin-top: clamp(1.75rem, 5svh, 3.5rem);
         animation: walk linear both;
@@ -108,7 +111,7 @@ const { shop, section } = Astro.props;
 
       .frame,
       .frame:nth-child(even) {
-        width: 58vw;
+        width: calc(58 * var(--unit));
         margin-top: 0;
       }
 
@@ -122,9 +125,15 @@ const { shop, section } = Astro.props;
         --at: calc(var(--step) * var(--frame));
         grid-template-columns: 2fr 3fr;
         max-width: none;
-        animation: stand linear both;
-        animation-range: contain calc(100% * (var(--at) - 50) / var(--travel)) contain
-          calc(100% * (var(--at) + 12) / var(--travel));
+        --in: calc(var(--at) + 50 - var(--across));
+        animation:
+          words-in linear backwards,
+          words-out linear forwards;
+        animation-range:
+          contain calc(100% * var(--in) / var(--travel)) contain
+            calc(100% * (var(--in) + 12) / var(--travel)),
+          contain calc(100% * var(--at) / var(--travel)) contain
+            calc(100% * (var(--at) + 12) / var(--travel));
         animation-timeline: --walk;
       }
 
@@ -137,19 +146,19 @@ const { shop, section } = Astro.props;
 
   @keyframes walk {
     to {
-      translate: calc(-100% + 100cqw - 2 * var(--spacing-margin));
+      translate: min(0px, -100% + 100cqw - 2 * var(--spacing-margin));
     }
   }
 
-  @keyframes stand {
-    from,
-    to {
+  @keyframes words-in {
+    from {
       opacity: 0;
     }
+  }
 
-    20%,
-    80% {
-      opacity: 1;
+  @keyframes words-out {
+    to {
+      opacity: 0;
     }
   }
 </style>
