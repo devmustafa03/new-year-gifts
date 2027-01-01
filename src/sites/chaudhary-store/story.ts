@@ -108,7 +108,7 @@ const story: Story = {
         {
           picture: {
             name: "darbhanga-station",
-            alt: "The entrance of Darbhanga Junction railway station",
+            alt: "Red and blue benches on a wide covered platform",
           },
           name: "Darbhanga Junction",
           away: "69 km west",
@@ -116,7 +116,7 @@ const story: Story = {
         {
           picture: {
             name: "kosi-barrage",
-            alt: "A long barrage with many gates across a wide river",
+            alt: "The long barrage on its pillars, reflected in still water at sunset",
           },
           name: "Koshi Barrage, in Nepal",
           away: "43 km north-east",

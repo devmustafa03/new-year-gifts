@@ -43,7 +43,7 @@ const story: Story = {
           ],
           picture: {
             name: "brass-lamp",
-            alt: "A small brass oil lamp with a lit flame",
+            alt: "A brass oil lamp seen from above, with five small cups round a larger one",
             caption: "A brass lamp",
           },
         },

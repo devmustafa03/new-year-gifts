@@ -115,7 +115,7 @@ const story: Story = {
           ],
           picture: {
             name: "pench",
-            alt: "Forest and water under the sky in Pench",
+            alt: "Tall dry grass and a dark tree under a clear sky",
             caption: "Landscape in Pench Tiger Reserve",
           },
         },

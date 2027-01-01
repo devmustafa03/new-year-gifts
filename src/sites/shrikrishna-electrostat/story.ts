@@ -61,7 +61,7 @@ const story: Story = {
       chapters: [
         {
           year: "Dot",
-          title: "First, a different shape",
+          title: "Some wrote it as a dot",
           text: [
             "The Bakhshali manuscript, an arithmetic book for merchants, writes zero as a black dot. Gwalior's is the round kind you still use.",
           ],
@@ -75,7 +75,7 @@ const story: Story = {
           year: "Sifr",
           title: "Then it changed its name",
           text: [
-            "In Sanskrit it was shunya, empty. Arabic turned that into sifr, and sifr is where the English word zero comes from.",
+            "In Sanskrit it was shunya, empty. Arabic used its own word for empty, sifr, and that is where the English word zero comes from.",
           ],
         },
         {

@@ -66,7 +66,7 @@ const story: Story = {
       menu: "The plates",
       on: "paper",
       title: "Some of what was packed",
-      lead: "Drawn in Cochin, engraved in copper, sent round the world flat.",
+      lead: "Drawn in Cochin, sent by sea, engraved in copper in Amsterdam.",
       chapters: [
         {
           title: "Tenga",

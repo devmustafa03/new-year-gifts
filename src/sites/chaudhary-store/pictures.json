@@ -44,21 +44,21 @@
     "width": 1600,
     "height": 1032
   },
-  "kosi-barrage": {
-    "title": "Koshi Barrage",
-    "creator": "Santoshkullung",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Koshi_Barrage.JPG",
-    "width": 1600,
-    "height": 694
-  },
   "darbhanga-station": {
     "title": "View of Platforms No. 1 Darbhanga Junction Railway Station",
     "creator": "Mumbaipsytrance",
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:View_of_Platforms_No._1_Darbhanga_Junction_Railway_Station.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "kosi-barrage": {
+    "title": "Koshi Bridge at Evening (By Biplab)",
+    "creator": "बिप्लब आनन्द",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Koshi_Bridge_at_Evening_(By_Biplab).JPG",
     "width": 1600,
     "height": 1200
   }

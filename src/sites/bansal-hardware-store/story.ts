@@ -91,7 +91,7 @@ const story: Story = {
           ],
           picture: {
             name: "metro-station",
-            alt: "The entrance of Chawri Bazar metro station on a busy street",
+            alt: "Round red and blue metro sign reading Chawri Bazar in Hindi and English",
             caption: "Chawri Bazar metro station",
           },
         },

@@ -41,7 +41,7 @@ const story: Story = {
           year: "1923",
           title: "Then a procession",
           text: [
-            "Seth Hukumchand starts a tableau at his mill for Anant Chaturdashi, and workers give a day's wages to it. Malwa Mill and others take up the custom.",
+            "By one account this is when Seth Hukumchand starts a tableau at his mill for Anant Chaturdashi. Workers give a day's wages to it. Malwa Mill and others take up the custom.",
           ],
           picture: {
             name: "looms",
