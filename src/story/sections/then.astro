@@ -21,9 +21,13 @@ const at = (name: string) => `${shop.folder}/place/${name}.avif`;
 <section class="then" id={section.id} data-on={printedOn(section)}>
   <div class="grid gap-x-gutter gap-y-6 px-margin pt-section pb-14 lg:grid-cols-12 lg:items-end">
     <h2 class="year display lg:col-span-7" data-reveal>{section.title}</h2>
-    <p class="max-w-[36ch] text-lead lg:col-span-4 lg:col-start-9" data-reveal style="--order: 1">
+    {section.lead && <p
+      class="max-w-[36ch] text-lead lg:col-span-4 lg:col-start-9"
+      data-reveal
+      style="--order: 1"
+    >
       {section.lead}
-    </p>
+    </p>}
   </div>
   <div class="ground" data-then>
     <img
