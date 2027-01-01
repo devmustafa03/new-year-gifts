@@ -49,14 +49,14 @@ const story: Story = {
           },
         },
         {
-          title: "The last hour of light",
+          title: "First light and last light",
           text: [
-            "The road follows the cliffs, and the cliffs change color all evening. It is two miles from the bar. Ride out and look, then come back and tell someone.",
+            "The road follows the cliffs, and the cliffs change color at both ends of the day. It is two miles from the bar. Ride out and look, then come back and tell someone. The bar opens at noon, which favors the evening.",
           ],
           picture: {
             name: "truck-at-dusk",
-            alt: "A red truck on a dark road under Mount Garfield, with an orange sunset behind",
-            caption: "Dusk on the road below Mount Garfield",
+            alt: "A red truck on a dark road under Mount Garfield, with an orange sky behind",
+            caption: "An orange sky on the road below Mount Garfield",
           },
         },
       ],
@@ -68,8 +68,11 @@ const story: Story = {
       title: "From noon, every day",
       lead: "Some nights have a plan. The rest have a pool table.",
       offers: [
-        { name: "Karaoke", detail: "Mondays and Saturdays. Nobody is keeping score." },
-        { name: "Live music", detail: "Fridays." },
+        {
+          name: "Karaoke",
+          detail: "Mondays, and once more before the week is out. Nobody is keeping score.",
+        },
+        { name: "Live music", detail: "Toward the weekend. Call to ask which night." },
         { name: "Pool and darts", detail: "For settling things politely." },
         { name: "A patio", detail: "Same company, more air." },
       ],

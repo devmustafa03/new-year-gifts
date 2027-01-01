@@ -102,7 +102,7 @@ const story: Story = {
         {
           title: "And then books",
           text: [
-            "He built a museum on the school grounds for rare papers and paintings. He also wrote or arranged Hindi translations of about a hundred books.",
+            "He built a museum on the school grounds for rare papers and paintings. About a hundred books he either wrote or had put into Hindi.",
           ],
         },
       ],
@@ -114,7 +114,7 @@ const story: Story = {
       on: "paper",
       title: "Bring the booklist here",
       lead: "Bhagat Singh Chowk, opposite the State School. Sangaria station is about two hundred metres off.",
-      note: "Ring first about a title or the hour: 72405 19505.",
+      note: "Ring first about a title or the hour: 72405 19505 or 89638 99054.",
     },
   ],
   ending: { as: "roof", line: "A fresh page" },
@@ -122,7 +122,10 @@ const story: Story = {
   phone: { label: "72405 19505", href: "tel:+917240519505" },
   sources: [
     { label: "The shop's map listing", href: "https://www.openstreetmap.org/node/10129794963" },
-    { label: "The shop's Facebook page", href: "https://www.facebook.com/Rambookdepotsangaria/" },
+    {
+      label: "The shop's Facebook page",
+      href: "https://www.facebook.com/people/Ram-book-depot/61557410625937/",
+    },
     { label: "The shop on IndiaMART", href: "https://www.indiamart.com/ram-book-depot-sangaria/" },
     {
       label: "The Better India on the jail notebook",

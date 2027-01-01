@@ -55,7 +55,7 @@ const story: Story = {
         {
           title: "Ice from other ponds",
           text: [
-            "From 1842 to about 1880 a Boston man, Frederic Tudor, sold Madras ice cut from ponds in New England. His ice house stands by the shore.",
+            "From 1842 to about 1880 the business of a Boston man, Frederic Tudor, sold Madras ice cut from ponds in New England. Its ice house stands by the shore.",
             "It is now Vivekanandar Illam. The ice did not stay.",
           ],
           picture: {

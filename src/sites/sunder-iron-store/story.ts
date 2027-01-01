@@ -99,7 +99,7 @@ const story: Story = {
         {
           title: "Twenty two yards",
           text: [
-            "That same length is the cricket pitch. Every quick single ever run was one chain, give or take a dive.",
+            "Stumps to stumps, that same length is the cricket pitch. A quick single is one chain less eight feet, give or take a dive.",
           ],
           picture: {
             name: "red-chain",

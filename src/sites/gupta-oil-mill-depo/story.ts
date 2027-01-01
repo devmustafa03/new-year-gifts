@@ -45,7 +45,7 @@ const story: Story = {
         {
           title: "Gumti is a small room",
           text: [
-            "In Hindi a gumti is a kiosk, a cabin or a roadside shop. Here it has grown into the name of a whole neighbourhood.",
+            "In Hindi a gumti is a kiosk, a cabin or a roadside shop. Here it is also the name of a whole neighbourhood.",
             "Not bad for a word that means something you can barely turn around in.",
           ],
           picture: {
@@ -72,7 +72,7 @@ const story: Story = {
       as: "lit",
       id: "canal",
       on: "deep",
-      title: "Kanpur's biggest channel",
+      title: "A bamba on a grand scale",
       text: "The Ganges Canal formally opened in April 1854, and one of its branches was dug for Kanpur. It had locks, so boats could step down with the water. Oil, as a rule, is poured more gently.",
       picture: {
         name: "canal-lock",

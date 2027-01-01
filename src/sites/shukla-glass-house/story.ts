@@ -95,7 +95,7 @@ const story: Story = {
       menu: "The town",
       on: "ground",
       title: "The author never had a look",
-      lead: "Kipling never visited this country. He wrote about it in Vermont. The book came out in 1894.",
+      lead: "Kipling never came to these forests. He wrote about them in Vermont. The book came out in 1894.",
       chapters: [
         {
           title: "Spot the neighbour",

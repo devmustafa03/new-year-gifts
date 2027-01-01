@@ -83,7 +83,7 @@ const story: Story = {
         },
         {
           name: "What you forgot to pack",
-          detail: "Travel basics, from toiletries to something for that cough.",
+          detail: "Travel essentials, for whatever is still on the bathroom shelf at home.",
         },
         { name: "Something from Alaska", detail: "Souvenirs, hats, and snacks for the walk back." },
       ],
@@ -99,7 +99,7 @@ const story: Story = {
       id: "visit",
       menu: "Hours",
       title: "On the corner of Seward",
-      note: "The pharmacy counter is open Monday to Friday, 10 am to 6 pm. Hours can change with the season, so call ahead before a special trip.",
+      note: "Travel Juneau lists shorter hours for the store, so call ahead before a special trip. The pharmacy counter is open Monday to Friday, 10 am to 6 pm.",
     },
   ],
   ending: {
