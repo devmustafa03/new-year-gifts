@@ -1,0 +1,154 @@
+---
+/** Chapters in a row, like a walk down the street: on a wide screen, scrolling walks past them. */
+import Photo from "../picture.astro";
+import type { Shop, Strip } from "../story";
+import Heading from "./heading.astro";
+
+interface Props {
+  shop: Shop;
+  section: Strip;
+}
+
+const { shop, section } = Astro.props;
+---
+
+<section
+  class="strip"
+  id={section.id}
+  data-on={section.on ?? "paper"}
+  style={`--frames:${section.chapters.length}`}
+>
+  <div class="window">
+    <Heading title={section.title} lead={section.lead} />
+    <div class="track">
+      {section.chapters.map(({ title, text, picture }, index) => <div
+        class="frame"
+        style={`--frame:${index}`}
+      >
+        <Photo
+          class="frame-picture"
+          shop={shop}
+          picture={picture}
+          sizes="(width >= 64rem) 58vw, 100vw"
+        />
+        <div class="words">
+          <h3 class="title">{title}</h3>
+          <div>
+            {text.map((paragraph) => <p class="mb-4">{paragraph}</p>)}
+            {picture.caption && <p class="text-small text-soft">{picture.caption}</p>}
+          </div>
+        </div>
+      </div>)}
+    </div>
+  </div>
+</section>
+
+<style>
+  .window {
+    padding: var(--spacing-section) var(--spacing-margin);
+  }
+
+  .track {
+    display: grid;
+    gap: 4.5rem var(--spacing-gutter);
+    margin-top: clamp(3rem, 6vw, 5rem);
+  }
+
+  .words {
+    display: grid;
+    gap: 0.75rem var(--spacing-gutter);
+    max-width: 62ch;
+    margin-top: 1.5rem;
+  }
+
+  @media (width >= 48rem) {
+    .track {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .frame:nth-child(even) {
+      margin-top: 7rem;
+    }
+
+    .frame :global(.frame-picture) {
+      aspect-ratio: 4 / 3;
+    }
+  }
+
+  @media (width >= 64rem) and (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      /* One frame and the gap after it, and how far the row has to travel, in hundredths of the width. */
+      .strip {
+        --step: 64;
+        --travel: calc(var(--step) * var(--frames) - 102);
+        height: calc(100svh + var(--travel) * 1vw);
+        view-timeline: --walk block;
+      }
+
+      .window {
+        position: sticky;
+        top: 0;
+        display: grid;
+        align-content: center;
+        height: 100svh;
+        padding-block: 0;
+        overflow: clip;
+      }
+
+      .track {
+        display: flex;
+        gap: 6vw;
+        width: max-content;
+        margin-top: clamp(1.75rem, 5svh, 3.5rem);
+        animation: walk linear both;
+        animation-range: contain 0% contain 100%;
+        animation-timeline: --walk;
+      }
+
+      .frame,
+      .frame:nth-child(even) {
+        width: 58vw;
+        margin-top: 0;
+      }
+
+      .frame :global(.frame-picture) {
+        height: 52svh;
+        aspect-ratio: auto;
+      }
+
+      /* The words are only lit while the whole of their frame is on the screen. */
+      .words {
+        --at: calc(var(--step) * var(--frame));
+        grid-template-columns: 2fr 3fr;
+        max-width: none;
+        animation: stand linear both;
+        animation-range: contain calc(100% * (var(--at) - 50) / var(--travel)) contain
+          calc(100% * (var(--at) + 12) / var(--travel));
+        animation-timeline: --walk;
+      }
+
+      .words > div {
+        max-width: 52ch;
+        margin-top: 0.2rem;
+      }
+    }
+  }
+
+  @keyframes walk {
+    to {
+      translate: calc(-100% + 100cqw - 2 * var(--spacing-margin));
+    }
+  }
+
+  @keyframes stand {
+    from,
+    to {
+      opacity: 0;
+    }
+
+    20%,
+    80% {
+      opacity: 1;
+    }
+  }
+</style>

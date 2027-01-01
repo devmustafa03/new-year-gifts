@@ -7,13 +7,15 @@ interface Props {
   title: string;
   description: string;
   lang?: string;
+  /** Attributes for <html>, where a theme sets its colours and type. */
+  root?: Record<string, string>;
 }
 
-const { business, title, description, lang = "en" } = Astro.props;
+const { business, title, description, lang = "en", root = {} } = Astro.props;
 ---
 
 <!doctype html>
-<html lang={lang}>
+<html lang={lang} {...root}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />

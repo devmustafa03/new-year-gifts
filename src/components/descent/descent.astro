@@ -8,20 +8,22 @@ import type { ImageMetadata } from "astro";
 import { GROUND_METRES } from "./camera";
 
 interface Props {
-  aerials: readonly ImageMetadata[];
+  aerials: readonly Pick<ImageMetadata, "src" | "width" | "height">[];
   /** SVG path of the shop's building, in decimetres from the centre of the photos. */
   roof: string | null;
   /** What each photo shows, widest first. Read out as captions on the way down. */
   places: readonly string[];
+  /** Starts as a window in the page, and opens to fill the screen before the camera falls. */
+  framed?: boolean | undefined;
 }
 
-const { aerials, roof, places } = Astro.props;
+const { aerials, roof, places, framed = false } = Astro.props;
 const closest = aerials.length - 1;
 // The roof is drawn on the same square of ground as the closest photo.
 const reach = (GROUND_METRES.at(-1) ?? 0) * 5;
 ---
 
-<section class="descent" data-descent>
+<section class="descent" data-descent data-framed={framed || undefined}>
   <div class="stage">
     <div class="ground">
       {aerials.map((photo, index) => (
@@ -36,6 +38,7 @@ const reach = (GROUND_METRES.at(-1) ?? 0) * 5;
           decoding="async"
         />
       ))}
+      <div class="tint" aria-hidden="true"></div>
       {roof && <svg
         class="roof"
         data-roof
@@ -62,18 +65,22 @@ const reach = (GROUND_METRES.at(-1) ?? 0) * 5;
 
 <style>
   .descent {
-    --focus: 64%;
+    /* Where on the screen the shop is. A page can move it with --focus. */
+    --x: 50%;
+    --y: var(--focus, 64%);
     position: relative;
   }
 
   .stage {
     position: relative;
     overflow: clip;
-    background: var(--color-night);
+    background: var(--color-ground);
   }
 
   .ground {
+    position: relative;
     display: grid;
+    isolation: isolate;
   }
 
   .layer {
@@ -96,8 +103,26 @@ const reach = (GROUND_METRES.at(-1) ?? 0) * 5;
     grid-area: 2 / 1;
   }
 
+  .is-last {
+    filter: var(--close-filter, var(--aerial-filter, none));
+  }
+
   .roof {
     position: relative;
+  }
+
+  /* A flat colour over the photos and under the roof, so only the light keeps its own colour. */
+  .tint {
+    display: none;
+    position: absolute;
+    inset: 0;
+    background: var(--color-ground);
+    mix-blend-mode: var(--tint);
+  }
+
+  :global([data-print="dark"]) .tint,
+  :global([data-print="bright"]) .tint {
+    display: block;
   }
 
   .roof path {
@@ -130,7 +155,7 @@ const reach = (GROUND_METRES.at(-1) ?? 0) * 5;
     position: absolute;
     inset: 0 0 auto;
     height: 100svh;
-    background: rgb(from var(--color-night) r g b / 0.32);
+    background: rgb(from var(--color-ground) r g b / var(--scrim, 0.32));
     content: "";
   }
 
@@ -149,8 +174,8 @@ const reach = (GROUND_METRES.at(-1) ?? 0) * 5;
 
   .places {
     position: absolute;
-    /* The notice above pushes the first screen down by about this much. */
-    bottom: calc(var(--spacing-margin) + 2.75rem);
+    top: var(--places-top, auto);
+    bottom: var(--places-bottom, calc(var(--spacing-margin) + var(--notice)));
     inset-inline: var(--spacing-margin);
     display: grid;
     margin: 0;
@@ -181,16 +206,18 @@ const reach = (GROUND_METRES.at(-1) ?? 0) * 5;
     }
 
     :global(.js) .stage {
+      container-type: size;
       position: sticky;
       top: 0;
       height: 100svh;
     }
 
     :global(.js) .ground {
-      --side: max(100vw, calc(2 * var(--focus) / 100% * 100svh), 128svh);
+      /* Reaches every edge of the screen for a focus between 36% and 64% of the way down. */
+      --side: max(100cqw, 128cqh);
       position: absolute;
-      top: var(--focus);
-      left: 50%;
+      top: var(--y);
+      left: var(--x);
       display: block;
       width: var(--side);
       height: var(--side);
@@ -215,7 +242,8 @@ const reach = (GROUND_METRES.at(-1) ?? 0) * 5;
     }
 
     :global(.js) .lamp {
-      top: var(--focus);
+      top: var(--y);
+      left: var(--x);
       animation: lamp 3.2s ease-in-out infinite;
     }
 
@@ -247,10 +275,37 @@ const reach = (GROUND_METRES.at(-1) ?? 0) * 5;
         visibility 400ms;
     }
 
+    /* A page whose menu stands where these captions go hides them until the fall begins. */
+    :global(.js) .descent:not([data-falling]) .places {
+      opacity: var(--places-resting, 1);
+    }
+
     :global(.js) .places li:first-child:not([data-past]),
     :global(.js) .places li[data-here] {
       visibility: visible;
       opacity: 1;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    /* A window in the page. --open goes from 0 to 1 as it grows to fill the screen. */
+    :global(.js) [data-framed] {
+      --shut: calc(1 - var(--open, 0));
+      --x: calc(50% + var(--frame-x, 0%) * var(--shut));
+      --y: calc(var(--focus, 64%) + var(--frame-y, 0%) * var(--shut));
+      height: 440svh;
+    }
+
+    :global(.js) [data-framed] .stage {
+      z-index: 12;
+      clip-path: inset(
+        calc(var(--frame-top) * var(--shut)) calc(var(--frame-right) * var(--shut))
+          calc(var(--frame-bottom) * var(--shut)) calc(var(--frame-left) * var(--shut))
+      );
+    }
+
+    :global(.js) [data-framed] .stage::after {
+      display: none;
     }
   }
 

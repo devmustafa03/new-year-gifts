@@ -1,0 +1,29 @@
+---
+import type { Picture, Shop } from "./story";
+
+interface Props {
+  shop: Shop;
+  picture: Picture;
+  /** How wide it is shown, for the browser to pick a file. */
+  sizes: string;
+  class?: string;
+}
+
+const { shop, picture, sizes, class: className } = Astro.props;
+const saved = shop.pictures[picture.name];
+if (!saved) throw new Error(`${shop.name} has no picture called ${picture.name}`);
+const at = (width: number) => `${shop.folder}/pictures/${picture.name}-${width}.avif`;
+---
+
+<div class:list={["picture", className]}>
+  <img
+    src={at(1600)}
+    srcset={`${at(800)} ${Math.min(800, saved.width)}w, ${at(1600)} ${saved.width}w`}
+    sizes={sizes}
+    width={saved.width}
+    height={saved.height}
+    alt={picture.alt}
+    loading="lazy"
+    decoding="async"
+  />
+</div>

@@ -1,0 +1,65 @@
+---
+/** Back where the fall ended: the shop's own roof, and whether its light is on. */
+import OpenLight from "@/components/open-light.astro";
+import Contact from "../contact.astro";
+import RoofView from "../roof-view.astro";
+import type { Ending, Shop } from "../story";
+
+interface Props {
+  shop: Shop;
+  ending: Extract<Ending, { as: "roof" }>;
+}
+
+const { shop, ending } = Astro.props;
+const { story, week, timeZone } = shop;
+---
+
+<footer class="end" data-on="ground">
+  <RoofView shop={shop} class="view" />
+  <div class="words">
+    <h2 class="head" data-reveal>{ending.line}</h2>
+    {story.light && week && (
+      <OpenLight
+        class="open-line max-w-[34ch] text-lead"
+        week={week}
+        timeZone={timeZone}
+        words={story.light}
+      />
+    )}
+    <div>
+      <p class="mb-1">{shop.name}</p>
+      <Contact shop={shop} />
+    </div>
+    <a class="button self-start" href={story.action.href}>{story.action.label}</a>
+  </div>
+</footer>
+
+<style>
+  .end {
+    display: grid;
+  }
+
+  .end > :global(.view) {
+    height: 64svh;
+    --zoom: 1.35;
+  }
+
+  .words {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    justify-content: center;
+    padding: 4rem var(--spacing-margin);
+  }
+
+  @media (width >= 64rem) {
+    .end {
+      grid-template-columns: 5fr 8fr;
+    }
+
+    .end > :global(.view) {
+      order: 1;
+      height: 100svh;
+    }
+  }
+</style>

@@ -1,0 +1,21 @@
+---
+/** The fall from the whole valley to this shop's roof, with its own photos. */
+import Descent from "@/components/descent/descent.astro";
+import type { Shop } from "../story";
+
+interface Props {
+  shop: Shop;
+  framed?: boolean;
+}
+
+const { shop, framed } = Astro.props;
+const aerials = shop.story.places.map((_, index) => ({
+  src: `${shop.folder}/place/aerial-${index + 1}.avif`,
+  width: 1600,
+  height: 1600,
+}));
+---
+
+<Descent aerials={aerials} roof={shop.map.roof} places={shop.story.places} framed={framed}>
+  <slot />
+</Descent>

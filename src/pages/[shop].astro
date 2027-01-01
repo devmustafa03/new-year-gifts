@@ -1,0 +1,138 @@
+---
+/** One page for every shop with a story.ts. What makes each one different is in its story. */
+import { Font } from "astro:assets";
+import PictureCredits from "@/components/picture-credits.astro";
+import ConceptSite from "@/layouts/concept-site.astro";
+import type { Week } from "@/lib/opening-hours";
+import { faces } from "@/story/faces";
+import { roofIcon } from "@/story/roof-icon";
+import type { Shop, Story } from "@/story/story";
+import { themeStyle } from "@/story/theme-style";
+import { themes } from "@/story/themes";
+import Banner from "@/story/openings/banner.astro";
+import Panel from "@/story/openings/panel.astro";
+import Sill from "@/story/openings/sill.astro";
+import Window from "@/story/openings/window.astro";
+import Beside from "@/story/sections/beside.astro";
+import Ledger from "@/story/sections/ledger.astro";
+import Lit from "@/story/sections/lit.astro";
+import Menu from "@/story/sections/menu.astro";
+import Poster from "@/story/sections/poster.astro";
+import Row from "@/story/sections/row.astro";
+import Sheets from "@/story/sections/sheets.astro";
+import Signpost from "@/story/sections/signpost.astro";
+import Spread from "@/story/sections/spread.astro";
+import Strip from "@/story/sections/strip.astro";
+import Then from "@/story/sections/then.astro";
+import VisitMap from "@/story/sections/visit-map.astro";
+import VisitWeek from "@/story/sections/visit-week.astro";
+import Years from "@/story/sections/years.astro";
+import EndPicture from "@/story/endings/picture.astro";
+import EndRoof from "@/story/endings/roof.astro";
+import EndWall from "@/story/endings/wall.astro";
+import "@/story/story.css";
+
+export function getStaticPaths() {
+  const stories = import.meta.glob<{ default: Story }>("../sites/*/story.ts", { eager: true });
+  return Object.entries(stories).map(([path, { default: story }]) => ({
+    params: { shop: path.split("/").at(-2) },
+    props: { story },
+  }));
+}
+
+const openings = { banner: Banner, sill: Sill, panel: Panel, window: Window };
+const sections = {
+  beside: Beside,
+  ledger: Ledger,
+  lit: Lit,
+  map: VisitMap,
+  menu: Menu,
+  poster: Poster,
+  row: Row,
+  sheets: Sheets,
+  signpost: Signpost,
+  spread: Spread,
+  strip: Strip,
+  then: Then,
+  week: VisitWeek,
+  years: Years,
+};
+const endings = { picture: EndPicture, roof: EndRoof, wall: EndWall };
+
+const files = import.meta.glob("../sites/*/*.json", { import: "default" });
+const slug = Astro.params.shop;
+async function gathered<Facts>(name: string, otherwise?: Facts): Promise<Facts> {
+  const read = files[`../sites/${slug}/${name}.json`];
+  if (read) return (await read()) as Facts;
+  if (otherwise === undefined) throw new Error(`${slug} has no ${name}.json`);
+  return otherwise;
+}
+
+interface Business {
+  name: string;
+  timeZone: string;
+  week: Week | null;
+  social: string;
+}
+
+const { story } = Astro.props;
+const { name, timeZone, week, social } = await gathered<Business>("business");
+const destination = encodeURIComponent([name, ...story.address].join(", "));
+const shop: Shop = {
+  story,
+  name,
+  timeZone,
+  week,
+  social: social.startsWith("https://") ? social : "",
+  folder: `${import.meta.env.BASE_URL.replace(/\/$/, "")}/${slug}`,
+  map: await gathered("street-map"),
+  landmarks: await gathered("landmarks"),
+  oldMap: await gathered("old-map", null),
+  pictures: await gathered("pictures", {}),
+  directions: `https://www.google.com/maps/dir/?api=1&destination=${destination}`,
+};
+const theme = themes[story.theme];
+const face = faces[theme.faces];
+const Opening = openings[story.opening];
+const Ending = endings[story.ending.as];
+---
+
+<ConceptSite
+  business={name}
+  title={story.title}
+  description={story.description}
+  root={{
+    style: themeStyle(story.theme),
+    "data-print": theme.print,
+    "data-photos": story.photos ?? theme.photos,
+  }}
+>
+  <Fragment slot="head">
+    <meta name="theme-color" content={theme.ground} />
+    <link rel="icon" href={roofIcon(shop.map.roof, theme.lamp, theme.ground)} />
+    <Font cssVariable={`--font-${face.display}`} preload />
+    <Font cssVariable={`--font-${face.text}`} preload />
+  </Fragment>
+
+  <Opening shop={shop} />
+  {story.sections.map((section) => {
+    const Section = sections[section.as];
+    return <Section shop={shop} section={section as never} />;
+  })}
+
+  <Ending slot="footer" shop={shop} ending={story.ending as never} />
+
+  <div class="space-y-10" slot="picture-credits">
+    <div>
+      <h3 class="mb-5 text-lead">Where the story comes from</h3>
+      <p class="max-w-[75ch] text-small text-onground-muted">
+        {story.sources.map(({ label, href }, index) => <Fragment
+          >{index > 0 && ", "}<a class="link" href={href}>{label}</a></Fragment
+        >)}.
+      </p>
+    </div>
+    <PictureCredits credits={shop.pictures}>
+      {shop.oldMap && `Map of ${shop.oldMap.year}: US Geological Survey, public domain.`}
+    </PictureCredits>
+  </div>
+</ConceptSite>

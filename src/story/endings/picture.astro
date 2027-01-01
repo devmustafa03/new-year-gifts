@@ -1,0 +1,72 @@
+---
+/** The page closes on one last picture, with every way back to the shop beside it. */
+import Contact from "../contact.astro";
+import Photo from "../picture.astro";
+import type { Ending, Shop } from "../story";
+
+interface Props {
+  shop: Shop;
+  ending: Extract<Ending, { as: "picture" }>;
+}
+
+const { shop, ending } = Astro.props;
+const menu = shop.story.sections.filter((section) => section.menu);
+---
+
+<footer class="end" data-on="paper">
+  <div class="view">
+    <Photo
+      class="picture-fill"
+      shop={shop}
+      picture={ending.picture}
+      sizes="(width >= 64rem) 55vw, 100vw"
+    />
+  </div>
+  <div class="words">
+    <h2 class="head" data-reveal>{ending.line}</h2>
+    <nav aria-label="Footer">
+      <ul class="space-y-2 text-lead">
+        {menu.map(({ id, menu: label }) => <li><a class="link" href={`#${id}`}>{label}</a></li>)}
+      </ul>
+    </nav>
+    <div>
+      <p class="mb-1">{shop.name}</p>
+      <Contact shop={shop} />
+    </div>
+  </div>
+</footer>
+
+<style>
+  .end {
+    display: grid;
+  }
+
+  .view {
+    position: relative;
+    height: 60svh;
+  }
+
+  .view > :global(.picture-fill) {
+    position: absolute;
+    inset: 0;
+  }
+
+  .words {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    justify-content: space-between;
+    padding: 4rem var(--spacing-margin);
+  }
+
+  @media (width >= 64rem) {
+    .end {
+      grid-template-columns: 7fr 5fr;
+      min-height: 92svh;
+    }
+
+    .view {
+      height: auto;
+    }
+  }
+</style>

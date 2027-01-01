@@ -1,0 +1,50 @@
+---
+/** The name again, painted right across the bottom of the page. */
+import { nameShape } from "../fit";
+import Contact from "../contact.astro";
+import Name from "../openings/name.astro";
+import type { Ending, Shop } from "../story";
+import { themes } from "../themes";
+
+interface Props {
+  shop: Shop;
+  ending: Extract<Ending, { as: "wall" }>;
+}
+
+const { shop, ending } = Astro.props;
+const shape = nameShape(shop.story.name, themes[shop.story.theme].faces);
+---
+
+<footer class="wall opening" style={shape.style} data-on="field">
+  <div class="words">
+    <h2 class="head max-w-[16ch]" data-reveal>{ending.line}</h2>
+    <div class="flex flex-col items-start gap-8">
+      <Contact shop={shop} />
+      <a class="button" href={shop.story.action.href}>{shop.story.action.label}</a>
+    </div>
+  </div>
+  <Name lines={shop.story.name} shape={shape} again />
+</footer>
+
+<style>
+  .wall {
+    --most: 52svh;
+    --room: calc(100vw - 2 * var(--spacing-margin));
+    display: flex;
+    flex-direction: column;
+    gap: clamp(5rem, 10vw, 9rem);
+    justify-content: space-between;
+    padding: var(--spacing-section) var(--spacing-margin) calc(var(--spacing-margin) + 0.5rem);
+  }
+
+  .words {
+    display: grid;
+    gap: 3rem var(--spacing-gutter);
+  }
+
+  @media (width >= 64rem) {
+    .words {
+      grid-template-columns: 8fr 4fr;
+    }
+  }
+</style>

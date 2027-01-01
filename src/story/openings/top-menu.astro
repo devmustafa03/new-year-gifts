@@ -1,0 +1,21 @@
+---
+import type { Shop } from "../story";
+
+interface Props {
+  shop: Shop;
+}
+
+const { town, sections } = Astro.props.shop.story;
+const items = sections.filter(({ menu }) => menu);
+---
+
+<nav class="flex justify-between gap-gutter px-margin py-4 text-small" aria-label="On this page">
+  <span>{town}</span>
+  <ul class="flex gap-6">
+    {items.map(({ id, menu }, index) => <li
+      class:list={{ "max-lg:hidden": index < items.length - 1 }}
+    >
+      <a class="link" href={`#${id}`}>{menu}</a>
+    </li>)}
+  </ul>
+</nav>

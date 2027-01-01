@@ -1,0 +1,51 @@
+---
+/** A menu as a menu: groups in columns, each dish with what is in it. */
+import type { Menu, Shop } from "../story";
+import Heading from "./heading.astro";
+
+interface Props {
+  shop: Shop;
+  section: Menu;
+}
+
+const { section } = Astro.props;
+---
+
+<section class="part" id={section.id} data-on={section.on ?? "paper"}>
+  <Heading title={section.title} lead={section.lead} />
+  <div class="groups" style={`--columns:${Math.min(3, section.groups.length)}`}>
+    {section.groups.map(({ title, items }) => <div>
+      <h3 class="title" data-reveal>{title}</h3>
+      <ul class="mt-6 grid gap-5">
+        {items.map(({ name, detail }, index) => <li
+          data-reveal
+          style={`--order:${Math.min(index, 5)}`}
+        >
+          <p class="text-lead">{name}</p>
+          {detail && <p class="mt-1 max-w-[44ch] text-soft">{detail}</p>}
+        </li>)}
+      </ul>
+    </div>)}
+  </div>
+  {section.note && <p class="mt-14 max-w-[60ch] text-small text-soft">{section.note}</p>}
+</section>
+
+<style>
+  .groups {
+    display: grid;
+    gap: 4rem var(--spacing-gutter);
+    margin-top: clamp(3.5rem, 6vw, 6rem);
+  }
+
+  @media (width >= 48rem) {
+    .groups {
+      grid-template-columns: repeat(min(2, var(--columns)), 1fr);
+    }
+  }
+
+  @media (width >= 64rem) {
+    .groups {
+      grid-template-columns: repeat(var(--columns), 1fr);
+    }
+  }
+</style>

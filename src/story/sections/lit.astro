@@ -1,0 +1,74 @@
+---
+/** A few sentences that light up word by word as they are read, beside one tall picture. */
+import Photo from "../picture.astro";
+import type { Lit, Shop } from "../story";
+
+interface Props {
+  shop: Shop;
+  section: Lit;
+}
+
+const { shop, section } = Astro.props;
+const words = section.text.split(" ");
+---
+
+<section class="part lit" id={section.id} data-on={section.on ?? "ground"}>
+  <figure class="view">
+    <Photo shop={shop} picture={section.picture} sizes="(width >= 64rem) 42vw, 100vw" />
+  </figure>
+  <div class="words">
+    <h2 class="head" data-reveal>{section.title}</h2>
+    <p class="statement" style={`--words:${words.length}`}>
+      {words.map((word, index) => <Fragment
+        ><span style={`--word:${index}`}>{word}</span>{" "}</Fragment
+      >)}
+    </p>
+    {section.picture.caption && <p class="mt-8 text-small text-soft">{section.picture.caption}</p>}
+  </div>
+</section>
+
+<style>
+  .lit {
+    display: grid;
+    gap: 3rem var(--spacing-gutter);
+  }
+
+  .statement {
+    margin-top: 2.5rem;
+    font-size: clamp(1.4375rem, 1.1rem + 1.5vw, 2.25rem);
+    line-height: 1.32;
+  }
+
+  @media (width >= 64rem) {
+    .lit {
+      grid-template-columns: 5fr 6fr;
+      column-gap: 8.33%;
+      align-items: center;
+    }
+
+    .view :global(.picture) {
+      aspect-ratio: 4 / 5;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      .statement {
+        view-timeline: --read block;
+      }
+
+      .statement span {
+        --at: calc(8% + 46% * var(--word) / var(--words));
+        animation: light linear both;
+        animation-range: cover var(--at) cover calc(var(--at) + 7%);
+        animation-timeline: --read;
+      }
+    }
+  }
+
+  @keyframes light {
+    from {
+      opacity: 0.28;
+    }
+  }
+</style>

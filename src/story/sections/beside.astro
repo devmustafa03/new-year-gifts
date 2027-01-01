@@ -1,0 +1,108 @@
+---
+/** Chapters with a picture beside each, never placed the same way twice in a row. */
+import Photo from "../picture.astro";
+import type { Beside, Shop } from "../story";
+import Heading from "./heading.astro";
+
+interface Props {
+  shop: Shop;
+  section: Beside;
+}
+
+const { shop, section } = Astro.props;
+const shapes = ["left", "right", "tall"];
+---
+
+<section class="part" id={section.id} data-on={section.on ?? "ground"}>
+  <Heading title={section.title} lead={section.lead} />
+  {section.chapters.map(({ title, text, picture }, index) => <div
+    class:list={["chapter", picture ? shapes[index % shapes.length] : "alone"]}
+  >
+    {picture && <figure>
+      <Photo shop={shop} picture={picture} sizes="(width >= 64rem) 60vw, 100vw" />
+    </figure>}
+    <div class="words">
+      <h3 class="title" data-reveal>{title}</h3>
+      {text.map((paragraph, line) => <p class="mt-5" data-reveal style={`--order:${line + 1}`}>
+        {paragraph}
+      </p>)}
+      {picture?.caption && <p class="mt-6 text-small text-soft">{picture.caption}</p>}
+    </div>
+  </div>)}
+</section>
+
+<style>
+  .chapter {
+    display: grid;
+    gap: 2rem var(--spacing-gutter);
+    margin-top: clamp(5rem, 9vw, 8.5rem);
+  }
+
+  .words {
+    max-width: 62ch;
+  }
+
+  @media (width >= 48rem) {
+    .chapter {
+      grid-template-columns: repeat(12, 1fr);
+      align-items: end;
+    }
+
+    .chapter > * {
+      grid-row: 1;
+    }
+
+    .left > figure {
+      grid-column: 1 / 8;
+    }
+
+    .left > .words {
+      grid-column: 8 / 13;
+    }
+
+    .right > figure {
+      grid-column: 6 / 13;
+    }
+
+    .right > .words {
+      grid-column: 1 / 6;
+    }
+
+    .tall > figure {
+      grid-column: 1 / 7;
+    }
+
+    .tall > .words {
+      grid-column: 7 / 13;
+      align-self: center;
+    }
+
+    .tall :global(.picture) {
+      aspect-ratio: 4 / 5;
+    }
+
+    .alone > .words {
+      grid-column: 1 / 9;
+      font-size: var(--text-lead);
+      line-height: var(--text-lead--line-height);
+    }
+  }
+
+  @media (width >= 64rem) {
+    .left > figure {
+      grid-column: 1 / 9;
+    }
+
+    .left > .words {
+      grid-column: 9 / 13;
+    }
+
+    .right > .words {
+      grid-column: 1 / 5;
+    }
+
+    .tall > .words {
+      grid-column: 8 / 12;
+    }
+  }
+</style>

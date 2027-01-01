@@ -1,0 +1,44 @@
+---
+/** The name stands along the bottom of the screen, like gold letters on a shop window. */
+import { nameShape } from "../fit";
+import type { Shop } from "../story";
+import { themes } from "../themes";
+import Fall from "./fall.astro";
+import Invitation from "./invitation.astro";
+import Name from "./name.astro";
+import TopMenu from "./top-menu.astro";
+
+interface Props {
+  shop: Shop;
+}
+
+const { shop } = Astro.props;
+const shape = nameShape(shop.story.name, themes[shop.story.theme].faces);
+---
+
+<div class="opening sill" style={shape.style}>
+  <div class="hang"><Name lines={shop.story.name} shape={shape} /></div>
+  <Fall shop={shop}>
+    <TopMenu shop={shop} />
+    <div class="px-margin pt-6 lg:pt-12"><Invitation shop={shop} /></div>
+  </Fall>
+</div>
+
+<style>
+  .sill {
+    --most: 28svh;
+    --focus: 62%;
+    --stand: calc(100svh - var(--block) - var(--spacing-margin));
+    --drop: calc(var(--stand) - var(--notice));
+    --places-top: calc(var(--spacing-margin) + 0.5rem);
+    --places-bottom: auto;
+    --places-resting: 0;
+  }
+
+  @media (width >= 64rem) {
+    .sill {
+      --most: 50svh;
+      --focus: 37%;
+    }
+  }
+</style>

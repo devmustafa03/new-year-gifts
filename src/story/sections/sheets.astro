@@ -1,0 +1,110 @@
+---
+/** One chapter to a sheet. Each sheet slides over the one before and covers it. */
+import Photo from "../picture.astro";
+import type { On, Sheets, Shop } from "../story";
+
+interface Props {
+  shop: Shop;
+  section: Sheets;
+}
+
+const { shop, section } = Astro.props;
+const first = section.on ?? "field";
+const colours: On[] = [first, ...(["paper", "ground", "deep", "field"] as const)].filter(
+  (colour, index, all) => all.indexOf(colour) === index,
+);
+---
+
+<section id={section.id} data-on={first}>
+  {section.chapters.map(({ title, text, picture }, index) => <div
+    class="sheet"
+    data-on={colours[index % colours.length]}
+  >
+    <div class="view">
+      <Photo
+        class="picture-fill"
+        shop={shop}
+        picture={picture}
+        sizes="(width >= 64rem) 58vw, 100vw"
+      />
+    </div>
+    <div class="words">
+      <div>
+        {index === 0 && <h2 class="head" data-reveal>{section.title}</h2>}
+        {index === 0 && section.lead && <p
+          class="mt-6 max-w-[34ch] text-lead"
+          data-reveal
+          style="--order: 1"
+        >
+          {section.lead}
+        </p>}
+      </div>
+      <div>
+        <h3 class="title" data-reveal>{title}</h3>
+        {text.map((paragraph, line) => <p
+          class="mt-5 max-w-[58ch]"
+          data-reveal
+          style={`--order:${line + 1}`}
+        >
+          {paragraph}
+        </p>)}
+        {picture.caption && <p class="mt-8 text-small text-soft">{picture.caption}</p>}
+      </div>
+    </div>
+  </div>)}
+</section>
+
+<style>
+  .sheet {
+    display: grid;
+  }
+
+  .view {
+    position: relative;
+    height: 58svh;
+  }
+
+  .view > :global(.picture-fill) {
+    position: absolute;
+    inset: 0;
+  }
+
+  .words {
+    display: flex;
+    flex-direction: column;
+    gap: 3.5rem;
+    justify-content: space-between;
+    padding: 3.5rem var(--spacing-margin) 4.5rem;
+  }
+
+  @media (width >= 64rem) {
+    .sheet {
+      grid-template-columns: 7fr 5fr;
+      min-height: 100svh;
+    }
+
+    .sheet:nth-child(even) {
+      grid-template-columns: 5fr 7fr;
+    }
+
+    .sheet:nth-child(even) > .view {
+      order: 1;
+    }
+
+    .view {
+      height: auto;
+    }
+
+    .words {
+      padding-block: var(--spacing-margin) calc(var(--spacing-margin) + 1rem);
+    }
+  }
+
+  /* Only where a whole sheet fits, or its last lines would never be seen. */
+  @media (width >= 64rem) and (height >= 44rem) {
+    .sheet {
+      position: sticky;
+      top: 0;
+    }
+  }
+</style>

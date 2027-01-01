@@ -10,7 +10,7 @@ const { credits } = Astro.props;
 
 <div>
   <h3 class="mb-5 text-lead">Pictures and maps</h3>
-  <p class="max-w-[75ch] text-small text-chalk-muted">
+  <p class="max-w-[75ch] text-small text-onground-muted">
     {Object.values(credits).map(({ title, creator, licence, licenceUrl, page }) => <span><a
         class="link"
         href={page}

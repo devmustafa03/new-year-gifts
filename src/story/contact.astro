@@ -1,0 +1,18 @@
+---
+/** The shop's address, telephone and page, the same wherever the page gives them. */
+import type { Shop } from "./story";
+
+interface Props {
+  shop: Shop;
+  class?: string;
+}
+
+const { shop, class: className } = Astro.props;
+const { address, phone } = shop.story;
+---
+
+<address class:list={["space-y-1 not-italic", className]}>
+  {address.map((line) => <p>{line}</p>)}
+  {phone && <p><a class="link" href={phone.href}>{phone.label}</a></p>}
+  {shop.social && <p><a class="link" href={shop.social}>Facebook</a></p>}
+</address>

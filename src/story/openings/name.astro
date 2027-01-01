@@ -1,0 +1,23 @@
+---
+import type { NameShape } from "../fit";
+
+interface Props {
+  lines: readonly string[];
+  shape: NameShape;
+  /** Painted again at the foot of the page, where a screen reader needn't hear it twice. */
+  again?: boolean;
+  class?: string;
+}
+
+const { lines, shape, again = false, class: className } = Astro.props;
+const Tag = again ? "p" : "h1";
+---
+
+<Tag
+  class:list={["name display", { "is-one-line": shape.oneLine }, className]}
+  aria-hidden={again ? "true" : undefined}
+>
+  {lines.map((line, index) => <Fragment
+    >{index > 0 && " "}<span style={`--lead:${shape.leads[index]}`}>{line}</span></Fragment
+  >)}
+</Tag>

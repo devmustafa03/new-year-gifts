@@ -3,6 +3,7 @@
 import { Font } from "astro:assets";
 import { MAKER } from "@/config";
 import type { Week } from "@/lib/opening-hours";
+import { roofIcon } from "@/story/roof-icon";
 import "./_index.css";
 
 interface Business {
@@ -30,6 +31,7 @@ const shops = Object.entries(
       name="description"
       content="Unofficial websites made as New Year gifts for small shops that had none."
     />
+    <link rel="icon" href={roofIcon(null, "#ffc23d", "#0a0a0a")} />
     <Font cssVariable="--font-newsreader-display" preload />
     <Font cssVariable="--font-newsreader-text" preload />
   </head>
@@ -48,7 +50,7 @@ const shops = Object.entries(
           data-time-zone={timeZone}
         >
           <a
-            class="text-chalk-muted hover:text-chalk"
+            class="text-onground-muted hover:text-onground"
             href={`${import.meta.env.BASE_URL}/${slug}/`}
           >
             {name}

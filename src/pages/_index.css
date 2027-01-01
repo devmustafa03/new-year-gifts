@@ -6,12 +6,12 @@
   --color-paper-deep: #cfcac1;
   --color-ink: #0a0a0a;
   --color-ink-muted: #55514b;
-  --color-night: #0a0a0a;
-  --color-chalk: #dedad3;
-  --color-chalk-muted: #8f8b84;
+  --color-ground: #0a0a0a;
+  --color-onground: #dedad3;
+  --color-onground-muted: #8f8b84;
   --color-lamp: #ffc23d;
   --color-lamp-strong: #ffd373;
-  --color-lamp-ink: #0a0a0a;
+  --color-onlamp: #0a0a0a;
   --font-display: var(--font-newsreader-display);
   --font-text: var(--font-newsreader-text);
   --text-small: clamp(0.875rem, 0.85rem + 0.1vw, 0.9375rem);
@@ -24,8 +24,8 @@
 }
 
 body {
-  background: var(--color-night);
-  color: var(--color-chalk);
+  background: var(--color-ground);
+  color: var(--color-onground);
   font-family: var(--font-text);
   font-size: var(--text-body);
   line-height: 1.5;

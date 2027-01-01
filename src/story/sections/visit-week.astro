@@ -1,0 +1,159 @@
+---
+/** The week as light: a bar for every hour the shop is open, and a mark for right now. */
+import { clockTime, dayName, minutesAt } from "@/lib/opening-hours";
+import Contact from "../contact.astro";
+import RoofView from "../roof-view.astro";
+import type { Shop, Visit } from "../story";
+
+interface Props {
+  shop: Shop;
+  section: Visit;
+}
+
+const { shop, section } = Astro.props;
+const { week, timeZone } = shop;
+if (!week) throw new Error(`${shop.name} has no opening hours, so its week can't be drawn`);
+
+const DAY = 24 * 60;
+const ends = (open: number, close: number) => (close > open ? close : close + DAY);
+const spans = week.map((shifts) =>
+  shifts.map(([open, close]) => {
+    const [from, to] = [minutesAt(open), minutesAt(close)];
+    return { from, to: ends(from, to), words: `${clockTime(open)} to ${clockTime(close)}` };
+  }),
+);
+const all = spans.flat();
+const start = Math.min(...all.map(({ from }) => from)) - 60;
+const length = Math.max(...all.map(({ to }) => to)) + 60 - start;
+const share = (minutes: number) => `${(((minutes - start) / length) * 100).toFixed(2)}%`;
+const mondayFirst = [1, 2, 3, 4, 5, 6, 0];
+---
+
+<section class="part week" id={section.id} data-on={section.on ?? "ground"}>
+  <div>
+    <h2 class="head" data-reveal>{section.title}</h2>
+    {section.lead && <p class="mt-6 max-w-[40ch] text-lead" data-reveal style="--order: 1">
+      {section.lead}
+    </p>}
+    <ul class="days" data-week={JSON.stringify({ timeZone, start, length })}>
+      {mondayFirst.map((day, index) => <li data-day={day} data-reveal style={`--order:${index}`}>
+        <span class="day">{dayName(day, "en-US")}</span>
+        <span class="bars" aria-hidden="true">
+          {spans[day]?.map(({ from, to }) => (
+            <span class="bar" style={`left:${share(from)};right:calc(100% - ${share(to)})`}></span>
+          ))}
+        </span>
+        <span class="hours">{spans[day]?.map(({ words }) => words).join(", ") || "Closed"}</span>
+      </li>)}
+    </ul>
+    {section.note && <p class="mt-8 max-w-[52ch]">{section.note}</p>}
+  </div>
+  <div class="find">
+    <RoofView shop={shop} class="roof" />
+    <div class="mt-8 flex flex-wrap items-end justify-between gap-8">
+      <Contact shop={shop} />
+      <a class="button" href={shop.directions}>Get directions</a>
+    </div>
+  </div>
+</section>
+
+<script>
+  import { clockIn } from "@/lib/opening-hours";
+
+  for (const list of document.querySelectorAll<HTMLElement>("[data-week]")) {
+    const { timeZone, start, length } = JSON.parse(list.dataset["week"] ?? "{}") as {
+      timeZone: string;
+      start: number;
+      length: number;
+    };
+    const { day, minute } = clockIn(timeZone, new Date());
+    const today = list.querySelector<HTMLElement>(`[data-day="${day}"]`);
+    today?.setAttribute("aria-current", "date");
+    const now = (minute - start) / length;
+    if (now >= 0 && now <= 1) today?.style.setProperty("--now", `${now * 100}%`);
+  }
+</script>
+
+<style>
+  .week {
+    display: grid;
+    gap: 4rem var(--spacing-gutter);
+  }
+
+  .days {
+    display: grid;
+    gap: 0.75rem;
+    margin: clamp(2.5rem, 5vw, 4.5rem) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0.35rem 1rem;
+    align-items: center;
+  }
+
+  .bars {
+    position: relative;
+    grid-row: 2;
+    grid-column: 1 / -1;
+    height: 1.5rem;
+    background: color-mix(in srgb, var(--color-fg) 12%, var(--color-bg));
+  }
+
+  .bar {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    background: color-mix(in srgb, var(--color-fg) 55%, var(--color-bg));
+  }
+
+  [aria-current] .bar {
+    background: var(--color-lamp);
+  }
+
+  /* Where today has got to. Only today's row has --now. */
+  [aria-current] .bars::after {
+    position: absolute;
+    top: -0.4rem;
+    bottom: -0.4rem;
+    left: var(--now, -100vw);
+    width: 0.4rem;
+    background: var(--color-fg);
+    content: "";
+  }
+
+  .hours {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .find > :global(.roof) {
+    height: 56svh;
+    --zoom: 1.5;
+  }
+
+  @media (width >= 40rem) {
+    li {
+      grid-template-columns: 7.5rem 1fr 12.5rem;
+    }
+
+    .bars {
+      grid-row: auto;
+      grid-column: auto;
+      height: 2.25rem;
+    }
+
+    .hours {
+      text-align: right;
+    }
+  }
+
+  @media (width >= 64rem) {
+    .week {
+      grid-template-columns: 7fr 4fr;
+      column-gap: 8.33%;
+    }
+  }
+</style>

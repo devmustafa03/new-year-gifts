@@ -1,0 +1,46 @@
+---
+/** A bright page with one window in it. The window opens to the whole screen, and the fall begins. */
+import { nameShape } from "../fit";
+import type { Shop } from "../story";
+import { themes } from "../themes";
+import Fall from "./fall.astro";
+import Invitation from "./invitation.astro";
+import Name from "./name.astro";
+import TopMenu from "./top-menu.astro";
+
+interface Props {
+  shop: Shop;
+}
+
+const { shop } = Astro.props;
+const shape = nameShape(shop.story.name, themes[shop.story.theme].faces);
+---
+
+<div class="opening window" style={shape.style} data-on="paper">
+  <Fall shop={shop} framed>
+    <TopMenu shop={shop} />
+    <Name class="px-margin" lines={shop.story.name} shape={shape} />
+    <div class="px-margin pt-8 lg:pt-12"><Invitation shop={shop} /></div>
+  </Fall>
+</div>
+
+<style>
+  .window {
+    --most: 24svh;
+    --frame-top: 64%;
+    --frame-right: var(--spacing-margin);
+    --frame-bottom: calc(var(--spacing-margin) + var(--notice));
+    --frame-left: var(--spacing-margin);
+    --frame-y: 14%;
+  }
+
+  @media (width >= 64rem) {
+    .window {
+      --most: 36svh;
+      --frame-top: calc(var(--block) + 6.5rem);
+      --frame-left: calc(33.3% + var(--spacing-margin));
+      --frame-x: 16.6%;
+      --frame-y: 8%;
+    }
+  }
+</style>

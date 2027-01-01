@@ -1,0 +1,61 @@
+---
+/** Half the screen is a painted panel with the name on it, and the camera falls beside it. */
+import { nameShape } from "../fit";
+import type { Shop } from "../story";
+import { themes } from "../themes";
+import Fall from "./fall.astro";
+import Invitation from "./invitation.astro";
+import Name from "./name.astro";
+import TopMenu from "./top-menu.astro";
+
+interface Props {
+  shop: Shop;
+}
+
+const { shop } = Astro.props;
+// Half a screen is too narrow for a name on one line, however short.
+const shape = nameShape(shop.story.name, themes[shop.story.theme].faces, 0);
+---
+
+<div class="opening panel" style={shape.style}>
+  <div class="side" data-on="field">
+    <TopMenu shop={shop} />
+    <Name class="px-margin" lines={shop.story.name} shape={shape} />
+    <div class="invitation px-margin"><Invitation shop={shop} /></div>
+  </div>
+  <Fall shop={shop} />
+</div>
+
+<style>
+  .panel {
+    --most: 34svh;
+    --focus: 50%;
+  }
+
+  .side {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    justify-content: space-between;
+    min-height: 74svh;
+  }
+
+  .invitation {
+    padding-bottom: calc(var(--spacing-margin) + var(--notice));
+  }
+
+  @media (width >= 64rem) {
+    .panel {
+      --most: 52svh;
+      --room: calc(50cqw - 2 * var(--spacing-margin));
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .side {
+      position: sticky;
+      top: 0;
+      height: 100svh;
+    }
+  }
+</style>

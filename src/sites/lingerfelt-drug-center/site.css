@@ -6,13 +6,13 @@
   --color-paper-deep: #cfcac1;
   --color-ink: #0a0a0a;
   --color-ink-muted: #55514b;
-  --color-night: #0a0a0a;
-  --color-chalk: #dedad3;
-  --color-chalk-muted: #a9a59d;
+  --color-ground: #0a0a0a;
+  --color-onground: #dedad3;
+  --color-onground-muted: #a9a59d;
   /* The one colour on the site: the light that is on while the store is open. */
   --color-lamp: #ffc23d;
   --color-lamp-strong: #ffd373;
-  --color-lamp-ink: #0a0a0a;
+  --color-onlamp: #0a0a0a;
 
   --font-display: var(--font-newsreader-display);
   --font-text: var(--font-newsreader-text);
@@ -37,8 +37,8 @@
 }
 
 body {
-  background: var(--color-night);
-  color: var(--color-chalk);
+  background: var(--color-ground);
+  color: var(--color-onground);
   font-family: var(--font-text);
   font-size: var(--text-body);
   line-height: var(--text-body--line-height);
@@ -105,7 +105,7 @@ body {
     position: absolute;
     inset: 0;
     z-index: -1;
-    background: var(--color-night);
+    background: var(--color-ground);
     content: "";
     opacity: var(--settle, 0);
   }
@@ -126,7 +126,7 @@ body {
       pointer-events: none;
       position: absolute;
       inset: 0;
-      background: var(--color-night);
+      background: var(--color-ground);
       content: "";
       opacity: 0;
       animation: pass-behind linear both;

@@ -1,0 +1,90 @@
+---
+/** A fingerpost at the shop's door: every arrow points the way that place really lies. */
+import { bearingOf, distanceOf } from "../bearing";
+import type { Shop, Signpost } from "../story";
+import Heading from "./heading.astro";
+
+interface Props {
+  shop: Shop;
+  section: Signpost;
+}
+
+const { shop, section } = Astro.props;
+const stops = section.stops.map((stop) => {
+  const [listed, shown] = typeof stop === "string" ? [stop, stop] : stop;
+  const place = shop.landmarks.find(({ name }) => name === listed);
+  if (!place) throw new Error(`${shop.name} has no landmark called ${listed}`);
+  return { shown, ...bearingOf(place), away: distanceOf(place) };
+});
+---
+
+<section class="part" id={section.id} data-on={section.on ?? "ground"}>
+  <Heading title={section.title} lead={section.lead} />
+  <ul class="stops">
+    {stops.map(({ shown, degrees, way, away }, index) => <li data-reveal style={`--order:${index}`}>
+      <svg
+        class="arrow"
+        style={`--turn:${degrees}deg`}
+        viewBox="-50 -50 100 100"
+        role="img"
+        aria-label={way}
+      >
+        <path d="M0-46 38-4H14V46H-14V-4H-38Z"></path>
+      </svg>
+      <p class="title">{shown}</p>
+      <p class="away">{away}</p>
+    </li>)}
+  </ul>
+</section>
+
+<style>
+  .stops {
+    display: grid;
+    gap: clamp(1.5rem, 2.4vw, 2.25rem) var(--spacing-gutter);
+    margin: clamp(3rem, 6vw, 6rem) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: clamp(1rem, 2.4vw, 2.25rem);
+    align-items: center;
+  }
+
+  .arrow {
+    grid-row: span 2;
+    width: clamp(2.75rem, 5vw, 4.5rem);
+    fill: var(--color-lamp);
+    rotate: var(--turn);
+  }
+
+  [data-on="field"] .arrow {
+    fill: var(--color-fg);
+  }
+
+  @media (width >= 64rem) {
+    li {
+      grid-template-columns: auto 1fr auto;
+    }
+
+    .arrow {
+      grid-row: auto;
+    }
+
+    .away {
+      font-size: var(--text-lead);
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .arrow {
+      transition: rotate 1.4s var(--ease-settle) calc(var(--order) * 80ms);
+    }
+
+    li:global(.is-waiting) .arrow {
+      rotate: calc(var(--turn) - 200deg);
+    }
+  }
+</style>

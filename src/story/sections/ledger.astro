@@ -1,0 +1,65 @@
+---
+/** What the shop does, one large line each, beside a title that stays in view. */
+import Photo from "../picture.astro";
+import type { Ledger, Shop } from "../story";
+
+interface Props {
+  shop: Shop;
+  section: Ledger;
+}
+
+const { shop, section } = Astro.props;
+---
+
+<section class="part ledger" id={section.id} data-on={section.on ?? "paper"}>
+  <div class="side">
+    <h2 class="head" data-reveal>{section.title}</h2>
+    {section.lead && <p class="mt-6 max-w-[32ch] text-lead" data-reveal style="--order: 1">
+      {section.lead}
+    </p>}
+    {section.picture && <figure class="mt-10 max-lg:hidden">
+      <Photo shop={shop} picture={section.picture} sizes="40vw" />
+      {section.picture.caption && <figcaption class="mt-3 text-small text-soft">
+        {section.picture.caption}
+      </figcaption>}
+    </figure>}
+  </div>
+  <dl class="offers">
+    {section.offers.map(({ name, detail }) => <div data-reveal>
+      <dt class="title">{name}</dt>
+      {detail && <dd class="mt-3 max-w-[52ch]">{detail}</dd>}
+    </div>)}
+  </dl>
+</section>
+
+<style>
+  .ledger {
+    display: grid;
+    gap: 3.5rem var(--spacing-gutter);
+  }
+
+  .offers {
+    display: grid;
+    gap: clamp(2.25rem, 4vw, 3.75rem);
+    align-content: start;
+    margin: 0;
+  }
+
+  @media (width >= 64rem) {
+    .ledger {
+      grid-template-columns: 5fr 6fr;
+      column-gap: 8.33%;
+    }
+
+    .side {
+      position: sticky;
+      top: 4rem;
+      align-self: start;
+    }
+
+    .side :global(.picture) {
+      aspect-ratio: 4 / 3;
+      max-height: 46svh;
+    }
+  }
+</style>

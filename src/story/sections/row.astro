@@ -1,0 +1,83 @@
+---
+/** Places near the shop standing on one line, the last one larger than the rest. */
+import Photo from "../picture.astro";
+import type { Row, Shop } from "../story";
+import Heading from "./heading.astro";
+
+interface Props {
+  shop: Shop;
+  section: Row;
+}
+
+const { shop, section } = Astro.props;
+---
+
+<section class="part" id={section.id} data-on={section.on ?? "deep"}>
+  <Heading title={section.title} lead={section.lead} />
+  <ul class="stops" style={`--others:${section.stops.length - 1}`}>
+    {section.stops.map(({ picture, name, away }, index) => <li
+      data-reveal
+      style={`--order:${index}`}
+    >
+      <Photo
+        shop={shop}
+        picture={picture}
+        sizes={
+          index === section.stops.length - 1
+            ? "(width >= 64rem) 44vw, 100vw"
+            : "(width >= 64rem) 24vw, 80vw"
+        }
+      />
+      <p class="mt-3 max-w-[28ch]">{name}</p>
+      <p class="text-soft">{away}</p>
+    </li>)}
+  </ul>
+</section>
+
+<style>
+  .stops {
+    display: grid;
+    gap: 3rem var(--spacing-gutter);
+    margin: clamp(3rem, 6vw, 6rem) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  @media (width < 40rem) {
+    .stops li:nth-child(odd) {
+      width: 80%;
+    }
+
+    .stops li:nth-child(4n + 2) {
+      margin-left: 14%;
+    }
+
+    .stops li:last-child {
+      width: auto;
+      margin-left: 0;
+    }
+  }
+
+  @media (40rem <= width < 64rem) {
+    .stops {
+      grid-template-columns: 1fr 1fr;
+      align-items: end;
+    }
+  }
+
+  @media (width >= 64rem) {
+    .stops {
+      grid-template-columns: repeat(var(--others), 1fr) 2.1fr;
+      align-items: end;
+    }
+
+    .stops li {
+      display: grid;
+      grid-template-rows: auto 4.5rem auto;
+    }
+
+    .stops :global(.picture) {
+      max-height: 72svh;
+    }
+  }
+</style>

@@ -1,0 +1,44 @@
+---
+/** The name runs across the top of the sky and stays there while the camera falls beneath it. */
+import { nameShape } from "../fit";
+import type { Shop } from "../story";
+import { themes } from "../themes";
+import Fall from "./fall.astro";
+import Invitation from "./invitation.astro";
+import Name from "./name.astro";
+import TopMenu from "./top-menu.astro";
+
+interface Props {
+  shop: Shop;
+}
+
+const { shop } = Astro.props;
+const shape = nameShape(shop.story.name, themes[shop.story.theme].faces);
+---
+
+<div class="opening banner" style={shape.style}>
+  <div class="hang"><Name lines={shop.story.name} shape={shape} /></div>
+  <Fall shop={shop}>
+    <TopMenu shop={shop} />
+    <div class="words px-margin"><Invitation shop={shop} /></div>
+  </Fall>
+</div>
+
+<style>
+  .banner {
+    --most: 30svh;
+    --stand: var(--spacing-margin);
+    --drop: 3.5rem;
+  }
+
+  /* The menu is above these words; the name floats over the gap left for it. */
+  .words {
+    padding-top: calc(var(--block) + 2rem);
+  }
+
+  @media (width >= 64rem) {
+    .banner {
+      --most: 44svh;
+    }
+  }
+</style>

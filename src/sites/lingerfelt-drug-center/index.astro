@@ -9,6 +9,7 @@ import PictureCredits from "@/components/picture-credits.astro";
 import StreetMap from "@/components/street-map.astro";
 import ConceptSite from "@/layouts/concept-site.astro";
 import { parseOpeningHours } from "@/lib/opening-hours";
+import { roofIcon } from "@/story/roof-icon";
 import PillPack from "./pill-pack.astro";
 import business from "./business.json";
 import credits from "./pictures.json";
@@ -121,6 +122,7 @@ const menu = [
   description="An independent pharmacy on East Elk Avenue in downtown Elizabethton, Tennessee, and a gathering spot since 1963."
 >
   <Fragment slot="head">
+    <link rel="icon" href={roofIcon(map.roof, "#ffc23d", "#0a0a0a")} />
     <Font cssVariable="--font-newsreader-display" preload />
     <Font cssVariable="--font-newsreader-text" preload />
   </Fragment>
@@ -193,7 +195,7 @@ const menu = [
               sizes="(width >= 64rem) 66vw, 100vw"
             />
           </div>
-          <figcaption class="mt-3 text-small text-chalk-muted md:text-right">
+          <figcaption class="mt-3 text-small text-onground-muted md:text-right">
             {caption}
           </figcaption>
         </figure>
@@ -220,7 +222,7 @@ const menu = [
           >
             <p>“At Lingerfelt's, you're not just another number, you're a friend.”</p>
           </blockquote>
-          <figcaption class="mt-6 max-w-[60ch] text-small text-chalk-muted">
+          <figcaption class="mt-6 max-w-[60ch] text-small text-onground-muted">
             The owner, in the
             <a
               class="link"
@@ -283,7 +285,7 @@ const menu = [
     </ul>
   </section>
 
-  <section class="grid bg-night lg:min-h-svh lg:grid-cols-12" id="visit">
+  <section class="grid bg-ground lg:min-h-svh lg:grid-cols-12" id="visit">
     <div class="px-margin py-section lg:col-span-5">
       <h2 class="font-display text-head" data-reveal>When the light is on</h2>
       <div class="mt-8" data-reveal style="--order: 1">

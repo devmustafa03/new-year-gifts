@@ -1,0 +1,84 @@
+---
+/** The closest aerial photo with the shop's roof lit, printed the way the fall prints it. */
+import { GROUND_METRES } from "@/components/descent/camera";
+import type { Shop } from "./story";
+
+interface Props {
+  shop: Shop;
+  class?: string;
+}
+
+const { shop, class: className } = Astro.props;
+const reach = (GROUND_METRES.at(-1) ?? 0) * 5;
+const closest = GROUND_METRES.length;
+---
+
+<div class:list={["roof-view", className]}>
+  <div class="square">
+    <img
+      src={`${shop.folder}/place/aerial-${closest}.avif`}
+      width="1600"
+      height="1600"
+      alt={`${shop.story.places[3]} from the air, with the shop's roof lit`}
+      loading="lazy"
+      decoding="async"
+    />
+    <div class="tint" aria-hidden="true"></div>
+    {shop.map.roof && <svg
+      viewBox={`${-reach} ${-reach} ${reach * 2} ${reach * 2}`}
+      aria-hidden="true"
+    >
+      <path d={shop.map.roof}></path>
+    </svg>}
+  </div>
+</div>
+
+<style>
+  .roof-view {
+    position: relative;
+    overflow: clip;
+    container-type: size;
+    background: var(--color-ground);
+  }
+
+  /* The photo stays square whatever the shape of the view, so the roof sits where it should. */
+  .square {
+    position: absolute;
+    top: var(--focus, 50%);
+    left: 50%;
+    width: calc(max(100cqw, 130cqh) * var(--zoom, 1));
+    aspect-ratio: 1;
+    isolation: isolate;
+    translate: -50% -50%;
+  }
+
+  .square > * {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  img {
+    filter: var(--close-filter, var(--aerial-filter));
+  }
+
+  .tint {
+    display: none;
+    background: var(--color-ground);
+    mix-blend-mode: var(--tint);
+  }
+
+  :global([data-print="dark"]) .tint,
+  :global([data-print="bright"]) .tint {
+    display: block;
+  }
+
+  path {
+    fill: var(--color-lamp);
+  }
+
+  :global([data-shop="closed"]) path {
+    fill: var(--lamp-off);
+  }
+</style>

@@ -3,6 +3,8 @@ import { layersAt } from "./camera";
 /** The camera lands here, and the rest of the scroll holds on the lit roof. */
 const LANDED = 0.84;
 const STARTED = 0.05;
+/** A framed fall spends this much of the scroll opening its window first. */
+const OPENED = 0.15;
 /** Seconds the camera takes to catch up with the scroll, which gives it some weight. */
 const LAG = 0.09;
 const SETTLED = 0.0004;
@@ -14,6 +16,8 @@ function startDescent(section: HTMLElement): void {
   const [lamp] = all("[data-lamp]");
   const roof = section.querySelector<SVGElement>("[data-roof]");
 
+  const start = section.hasAttribute("data-framed") ? OPENED : 0;
+
   let shown = 0;
   let lastFrame = 0;
 
@@ -23,7 +27,8 @@ function startDescent(section: HTMLElement): void {
   };
 
   const draw = (progress: number) => {
-    const views = layersAt(progress / LANDED, layers.length);
+    if (start) section.style.setProperty("--open", String(Math.min(1, progress / start)));
+    const views = layersAt((progress - start) / (LANDED - start), layers.length);
     for (const [index, view] of views.entries()) {
       const layer = layers[index];
       if (!layer) continue;
@@ -37,7 +42,7 @@ function startDescent(section: HTMLElement): void {
       roof.style.opacity = String(last.opacity);
       lamp?.style.setProperty("opacity", String(1 - last.opacity));
     }
-    section.toggleAttribute("data-falling", progress > STARTED);
+    section.toggleAttribute("data-falling", progress > start + STARTED);
     // The photo filling the screen names the place.
     const here = views.findLastIndex((view) => view.opacity > 0.5);
     for (const [index, place] of places.entries()) {

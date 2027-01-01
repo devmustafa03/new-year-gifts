@@ -1,0 +1,74 @@
+---
+/** Each year stands still, as tall as the page allows, while what happened in it goes by. */
+import { inkOf } from "../fit";
+import Photo from "../picture.astro";
+import type { Shop, Years } from "../story";
+import { themes } from "../themes";
+import Heading from "./heading.astro";
+
+interface Props {
+  shop: Shop;
+  section: Years;
+}
+
+const { shop, section } = Astro.props;
+const inks = section.chapters.map(({ year }) => inkOf(year, themes[shop.story.theme].faces));
+const widest = Math.max(...inks.map(({ width }) => width));
+---
+
+<section
+  class="part"
+  id={section.id}
+  data-on={section.on ?? "ground"}
+  style={`--em:${widest.toFixed(3)}`}
+>
+  <Heading title={section.title} lead={section.lead} />
+  {section.chapters.map(({ year, title, text, picture }, index) => <div class="chapter">
+    <h3 class="year display" style={`--lead:${inks[index]?.lead}`}>{year}</h3>
+    <div>
+      {picture && <figure class="view mb-8">
+        <Photo shop={shop} picture={picture} sizes="(width >= 64rem) 55vw, 100vw" />
+      </figure>}
+      <p class="title" data-reveal>{title}</p>
+      {text.map((paragraph, line) => <p
+        class="mt-5 max-w-[60ch]"
+        data-reveal
+        style={`--order:${line + 1}`}
+      >
+        {paragraph}
+      </p>)}
+      {picture?.caption && <p class="mt-6 text-small text-soft">{picture.caption}</p>}
+    </div>
+  </div>)}
+</section>
+
+<style>
+  /* A tall picture would push its own words off the screen. */
+  .view :global(.picture) {
+    max-height: 74svh;
+  }
+
+  .chapter {
+    display: grid;
+    gap: 1.5rem var(--spacing-gutter);
+    margin-top: clamp(9rem, 10vw, 10rem);
+  }
+
+  .year {
+    margin-left: calc(-1em * var(--lead));
+    font-size: calc((100cqw - 2 * var(--spacing-margin)) * 0.72 / var(--em));
+  }
+
+  @media (width >= 64rem) {
+    .chapter {
+      grid-template-columns: 5fr 7fr;
+    }
+
+    .year {
+      position: sticky;
+      top: 14svh;
+      align-self: start;
+      font-size: calc((100cqw - 2 * var(--spacing-margin)) * 0.385 / var(--em));
+    }
+  }
+</style>

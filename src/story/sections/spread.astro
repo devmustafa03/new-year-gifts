@@ -1,0 +1,80 @@
+---
+/** One picture over half the page, edge to edge, with everything the shop does listed across from it. */
+import Photo from "../picture.astro";
+import type { Shop, Spread } from "../story";
+
+interface Props {
+  shop: Shop;
+  section: Spread;
+}
+
+const { shop, section } = Astro.props;
+---
+
+<section class="spread" id={section.id} data-on={section.on ?? "field"}>
+  <figure class="view">
+    <Photo
+      class="picture-fill"
+      shop={shop}
+      picture={section.picture}
+      sizes="(width >= 64rem) 50vw, 100vw"
+    />
+  </figure>
+  <div class="words">
+    <div>
+      <h2 class="head" data-reveal>{section.title}</h2>
+      {section.lead && <p class="mt-6 max-w-[34ch] text-lead" data-reveal style="--order: 1">
+        {section.lead}
+      </p>}
+    </div>
+    <ul class="grid gap-8">
+      {section.offers.map(({ name, detail }) => <li data-reveal>
+        <p class="title">{name}</p>
+        {detail && <p class="mt-2 max-w-[50ch]">{detail}</p>}
+      </li>)}
+    </ul>
+    {section.picture.caption && <p class="text-small text-soft">{section.picture.caption}</p>}
+  </div>
+</section>
+
+<style>
+  .spread {
+    display: grid;
+  }
+
+  .view {
+    position: relative;
+    height: 62svh;
+  }
+
+  .view > :global(.picture-fill) {
+    position: absolute;
+    inset: 0;
+  }
+
+  .words {
+    display: flex;
+    flex-direction: column;
+    gap: 3.5rem;
+    justify-content: space-between;
+    padding: 4rem var(--spacing-margin);
+  }
+
+  @media (width >= 64rem) {
+    .spread {
+      grid-template-columns: 1fr 1fr;
+      min-height: 100svh;
+    }
+
+    .view {
+      position: sticky;
+      top: 0;
+      height: 100svh;
+    }
+
+    .words {
+      padding-block: clamp(4rem, 7vw, 7rem);
+      padding-left: 8%;
+    }
+  }
+</style>

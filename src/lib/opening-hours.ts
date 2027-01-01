@@ -53,12 +53,14 @@ export function parseOpeningHours(text: string): Week | null {
   );
 }
 
-const minutesAt = (time: string) => {
+/** Minutes since midnight. */
+export const minutesAt = (time: string) => {
   const [hours = 0, minutes = 0] = time.split(":").map(Number);
   return hours * 60 + minutes;
 };
 
-function clockIn(timeZone: string, now: Date) {
+/** The day and minute it is in a place. */
+export function clockIn(timeZone: string, now: Date) {
   const parts = new Intl.DateTimeFormat("en-US", {
     timeZone,
     weekday: "short",
@@ -98,7 +100,8 @@ export function shopStatus(week: Week, now: Date, timeZone: string): ShopStatus 
   return next ? { open: false, opens: next.open, daysAway: next.daysAway, day: next.day } : null;
 }
 
-function clockTime(time: string): string {
+/** "17:30" as people say it: 5:30 pm. */
+export function clockTime(time: string): string {
   const minutes = minutesAt(time) % DAY_MINUTES;
   if (minutes === 0) return "midnight";
   if (minutes === 12 * 60) return "noon";
@@ -107,7 +110,7 @@ function clockTime(time: string): string {
   return `${hour % 12 || 12}${past ? `:${String(past).padStart(2, "0")}` : ""} ${hour < 12 ? "am" : "pm"}`;
 }
 
-const dayName = (day: number, locale: string) =>
+export const dayName = (day: number, locale: string) =>
   // 3 January 2027 was a Sunday.
   new Intl.DateTimeFormat(locale, { weekday: "long", timeZone: "UTC" }).format(
     Date.UTC(2027, 0, 3 + day),

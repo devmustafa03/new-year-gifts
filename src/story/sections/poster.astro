@@ -1,0 +1,73 @@
+---
+/** What the shop does, set like a wood-type show poster: every line as wide as the page. */
+import { inkOf } from "../fit";
+import type { Poster, Shop } from "../story";
+import { themes } from "../themes";
+
+interface Props {
+  shop: Shop;
+  section: Poster;
+}
+
+const { shop, section } = Astro.props;
+const measured = (line: string) => {
+  const { width, lead } = inkOf(line, themes[shop.story.theme].faces);
+  return `--em:${width.toFixed(3)};--lead:${lead}`;
+};
+---
+
+<section class="part" id={section.id} data-on={section.on ?? "field"}>
+  <div class="heading grid gap-x-gutter gap-y-6 md:grid-cols-12">
+    <h2 class="title md:col-span-6" data-reveal>{section.title}</h2>
+    {section.lead && <p
+      class="max-w-[40ch] text-lead md:col-span-6 lg:col-span-5 lg:col-start-8"
+      data-reveal
+      style="--order: 1"
+    >
+      {section.lead}
+    </p>}
+  </div>
+  <ul class="lines">
+    {section.offers.map(({ name, detail }) => <li data-reveal>
+      <p class="line display" style={measured(name)}>{name}</p>
+      {detail && <p class="detail">{detail}</p>}
+    </li>)}
+  </ul>
+</section>
+
+<style>
+  .lines {
+    display: grid;
+    gap: clamp(1.5rem, 2.6vw, 2.5rem);
+    margin: clamp(3rem, 6vw, 5.5rem) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .line {
+    margin-left: calc(-1em * var(--lead));
+    font-size: min(calc((100cqw - 2 * var(--spacing-margin)) / var(--em)), 62svh);
+    line-height: max(calc(var(--face-leading) * 0.94), 0.82);
+    white-space: nowrap;
+    /* Letters this size have tall empty boxes, which would lie over the words above them. */
+    clip-path: inset(-0.1em -0.5em -0.35em);
+  }
+
+  .detail,
+  .heading {
+    position: relative;
+    z-index: 1;
+  }
+
+  .detail {
+    max-width: 60ch;
+    margin-top: 0.6rem;
+  }
+
+  @media (width >= 64rem) {
+    .lines li:nth-child(even) .detail {
+      margin-left: auto;
+      text-align: right;
+    }
+  }
+</style>

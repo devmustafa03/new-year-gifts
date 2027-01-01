@@ -1,0 +1,56 @@
+---
+/** The streets around the shop with its roof lit, and the week beside them. */
+import HoursTable from "@/components/hours-table.astro";
+import StreetMap from "@/components/street-map.astro";
+import Contact from "../contact.astro";
+import type { Shop, Visit } from "../story";
+
+interface Props {
+  shop: Shop;
+  section: Visit;
+}
+
+const { shop, section } = Astro.props;
+---
+
+<section class="visit" id={section.id} data-on={section.on ?? "ground"}>
+  <div class="px-margin py-section">
+    <h2 class="head" data-reveal>{section.title}</h2>
+    {section.lead && <p class="mt-6 max-w-[34ch] text-lead" data-reveal style="--order: 1">
+      {section.lead}
+    </p>}
+    {shop.week && <div class="mt-8" data-reveal style="--order: 1">
+      <HoursTable week={shop.week} caption={`${shop.name} opening hours`} />
+    </div>}
+    {section.note && <p class="mt-6 max-w-[44ch]" data-reveal style="--order: 2">{section.note}</p>}
+    <div class="mt-10" data-reveal style="--order: 2"><Contact shop={shop} /></div>
+    <a class="button mt-10" href={shop.directions} data-reveal style="--order: 3">Get directions</a>
+  </div>
+  <StreetMap
+    class="map"
+    map={shop.map}
+    label={`Street map with ${shop.name} lit up at ${shop.story.address[0]}`}
+  />
+</section>
+
+<style>
+  .visit {
+    display: grid;
+  }
+
+  .visit > :global(.map) {
+    width: 100%;
+    height: 62svh;
+  }
+
+  @media (width >= 64rem) {
+    .visit {
+      grid-template-columns: 5fr 7fr;
+      min-height: 100svh;
+    }
+
+    .visit > :global(.map) {
+      height: 100%;
+    }
+  }
+</style>
