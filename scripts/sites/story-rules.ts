@@ -55,7 +55,7 @@ const QUOTATION = /“[^”]*”/g;
 /** These pages are about a shop and not by it. "US" in capitals is a country or a road. */
 const AS_THE_SHOP = /\b(?:[Ww]e(?:'(?:re|ve|ll))?|[Oo]urs?|us|[Mm]y)\b/;
 const STOCK_PHRASE =
-  /hidden gem|nestled|bustling|vibrant|charming|quaint|passion|journey|tapestry|testament|elevate|unforgettable|timeless|iconic|beloved|one-stop|state-of-the-art|more than (?:just )?an? |(?:not|isn't|wasn't) just|step (?:inside|into|back)|\bwhere \w+ meets|taste of|heart of|look no further|whether you|world-class|second to none|friendly faces|something for everyone|best-kept secret|rich history|(?:stands|serves) as|boasts|must-visit|memory lane|time stands still/i;
+  /hidden gem|nestled|bustling|vibrant|charming|quaint|passion|journey|tapestry|testament|elevates?\b|unforgettable|timeless|iconic|beloved|one-stop|state-of-the-art|more than (?:just )?an? |(?:not|isn't|wasn't) just|step (?:inside|into|back)|\bwhere \w+ meets|taste of|heart of|look no further|whether you|world-class|second to none|friendly faces|something for everyone|best-kept secret|rich history|(?:stands|serves) as|boasts|must-visit|memory lane|time stands still/i;
 const DASH = /[—–]| - /;
 const BRITISH =
   /\b\w*(?:colour|flavour|favour|neighbour|harbour|centre|theatre|jeweller|storey|kerb|tyre|metre|grey|travell|organis|realis|recognis)\w*/i;
