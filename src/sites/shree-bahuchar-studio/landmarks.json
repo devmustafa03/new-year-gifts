@@ -1,0 +1,135 @@
+[
+  {
+    "name": "Hocco Eatery",
+    "kind": "amenity=restaurant",
+    "metres": 8,
+    "east": 2,
+    "north": 8
+  },
+  {
+    "name": "Gwalia Sweets",
+    "kind": "amenity=fast_food",
+    "metres": 62,
+    "east": 61,
+    "north": -8
+  },
+  {
+    "name": "Havmor Ice Creams",
+    "kind": "amenity=ice_cream",
+    "metres": 66,
+    "east": 65,
+    "north": -10
+  },
+  {
+    "name": "Union Bank of India",
+    "kind": "amenity=bank",
+    "metres": 225,
+    "east": -216,
+    "north": -64
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 264,
+    "east": -254,
+    "north": -72
+  },
+  {
+    "name": "AUDA Garden South Bopal",
+    "kind": "leisure=park",
+    "metres": 289,
+    "east": -289,
+    "north": -2
+  },
+  {
+    "name": "Purohit Chavana and Sweet Mart",
+    "kind": "amenity=fast_food",
+    "metres": 363,
+    "east": -352,
+    "north": 87
+  },
+  {
+    "name": "Shree Naklang Hanuman / Shree Naklang Mahadev",
+    "kind": "amenity=place_of_worship",
+    "metres": 470,
+    "east": -182,
+    "north": -433
+  },
+  {
+    "name": "Shree Naklang Hanuman / Shree Naklang Mahadev",
+    "kind": "amenity=place_of_worship",
+    "metres": 470,
+    "east": -182,
+    "north": -433
+  },
+  {
+    "name": "Upper Crest",
+    "kind": "amenity=restaurant",
+    "metres": 488,
+    "east": -483,
+    "north": -70
+  },
+  {
+    "name": "Apollo Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 498,
+    "east": -492,
+    "north": -77
+  },
+  {
+    "name": "Sannidhya Hospital",
+    "kind": "amenity=hospital",
+    "metres": 562,
+    "east": -554,
+    "north": -97
+  },
+  {
+    "name": "Bopal Fire Station",
+    "kind": "amenity=fire_station",
+    "metres": 659,
+    "east": -358,
+    "north": -553
+  },
+  {
+    "name": "Bopal Fire Station",
+    "kind": "amenity=fire_station",
+    "metres": 659,
+    "east": -357,
+    "north": -554
+  },
+  {
+    "name": "South Bopal",
+    "kind": "place=neighbourhood",
+    "metres": 815,
+    "east": -566,
+    "north": 586
+  },
+  {
+    "name": "Mumatpura Flyover",
+    "kind": "bridge=yes",
+    "metres": 907,
+    "east": 262,
+    "north": -868
+  },
+  {
+    "name": "Mumatpura Flyover",
+    "kind": "bridge=yes",
+    "metres": 914,
+    "east": 275,
+    "north": -872
+  },
+  {
+    "name": "Vakil Saheb Flyover",
+    "kind": "bridge=yes",
+    "metres": 1103,
+    "east": 280,
+    "north": 1067
+  },
+  {
+    "name": "Vakil Saheb Flyover",
+    "kind": "bridge=yes",
+    "metres": 1109,
+    "east": 293,
+    "north": 1070
+  }
+]

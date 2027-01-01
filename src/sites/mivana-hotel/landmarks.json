@@ -1,0 +1,366 @@
+[
+  {
+    "name": "Mivana Hotel",
+    "kind": "tourism=hotel",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "MANYAWAR KASHIRAM HOSPITAL",
+    "kind": "amenity=hospital",
+    "metres": 490,
+    "east": 313,
+    "north": -377
+  },
+  {
+    "name": "Jain Hospital, Kanpur Nagar",
+    "kind": "amenity=hospital",
+    "metres": 669,
+    "east": 488,
+    "north": -458
+  },
+  {
+    "name": "HOTEL MANOJ INTERNATIONAL",
+    "kind": "tourism=hotel",
+    "metres": 867,
+    "east": -575,
+    "north": 649
+  },
+  {
+    "name": "Howrah - Delhi Railway",
+    "kind": "railway=rail",
+    "metres": 2678,
+    "east": 1290,
+    "north": -2347
+  },
+  {
+    "name": "Howrah - Delhi Railway",
+    "kind": "railway=rail",
+    "metres": 2765,
+    "east": 1353,
+    "north": -2411
+  },
+  {
+    "name": "Kanpur Cantonment",
+    "kind": "place=city",
+    "metres": 3164,
+    "east": -1118,
+    "north": 2960
+  },
+  {
+    "name": "Jajmau",
+    "kind": "place=town",
+    "metres": 2869,
+    "east": 2157,
+    "north": -1892
+  },
+  {
+    "name": "Kanpur Cantonment",
+    "kind": "place=city",
+    "metres": 3164,
+    "east": -1118,
+    "north": 2960
+  },
+  {
+    "name": "Kanpur Central",
+    "kind": "railway=station",
+    "metres": 4834,
+    "east": -2705,
+    "north": 4006
+  },
+  {
+    "name": "Chakeri",
+    "kind": "railway=station",
+    "metres": 5219,
+    "east": 3015,
+    "north": -4260
+  },
+  {
+    "name": "Kanpur Bridge Left Bank",
+    "kind": "railway=station",
+    "metres": 6551,
+    "east": 59,
+    "north": 6551
+  },
+  {
+    "name": "Kanpur Anwarganj",
+    "kind": "railway=station",
+    "metres": 6556,
+    "east": -5012,
+    "north": 4227
+  },
+  {
+    "name": "Shuklaganj",
+    "kind": "place=town",
+    "metres": 6875,
+    "east": 1055,
+    "north": 6794
+  },
+  {
+    "name": "Kanpur",
+    "kind": "place=city",
+    "metres": 7403,
+    "east": -5644,
+    "north": 4791
+  },
+  {
+    "name": "Govindpuri",
+    "kind": "railway=station",
+    "metres": 7650,
+    "east": -6529,
+    "north": 3986
+  },
+  {
+    "name": "Green Park Stadium",
+    "kind": "leisure=stadium",
+    "metres": 7774,
+    "east": -3053,
+    "north": 7149
+  },
+  {
+    "name": "Moti Jheel",
+    "kind": "railway=station",
+    "metres": 9102,
+    "east": -6029,
+    "north": 6819
+  },
+  {
+    "name": "Ganesh Shanker Vidyarthi College",
+    "kind": "amenity=college",
+    "metres": 9510,
+    "east": -6829,
+    "north": 6619
+  },
+  {
+    "name": "LLR Hospital",
+    "kind": "railway=station",
+    "metres": 9540,
+    "east": -6657,
+    "north": 6834
+  },
+  {
+    "name": "JK Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 9563,
+    "east": -7282,
+    "north": 6198
+  },
+  {
+    "name": "Rawatpur",
+    "kind": "railway=station",
+    "metres": 10643,
+    "east": -7806,
+    "north": 7235
+  },
+  {
+    "name": "Rawatpur",
+    "kind": "railway=station",
+    "metres": 10809,
+    "east": -7992,
+    "north": 7278
+  },
+  {
+    "name": "Chandra Shekhar Azad University of Agriculture and Technology",
+    "kind": "amenity=university",
+    "metres": 11169,
+    "east": -7720,
+    "north": 8072
+  },
+  {
+    "name": "Geeta Nagar",
+    "kind": "railway=station",
+    "metres": 11542,
+    "east": -8600,
+    "north": 7698
+  },
+  {
+    "name": "Harcourt Butler Technical University",
+    "kind": "amenity=university",
+    "metres": 12118,
+    "east": -8214,
+    "north": 8910
+  },
+  {
+    "name": "Kanpur Zoological Park",
+    "kind": "tourism=zoo",
+    "metres": 12143,
+    "east": -8018,
+    "north": 9119
+  },
+  {
+    "name": "Gurudev Chauraha",
+    "kind": "railway=station",
+    "metres": 12456,
+    "east": -9372,
+    "north": 8204
+  },
+  {
+    "name": "Magarwara",
+    "kind": "railway=station",
+    "metres": 12991,
+    "east": 5270,
+    "north": 11874
+  },
+  {
+    "name": "Vishwavidyalaya",
+    "kind": "railway=station",
+    "metres": 14116,
+    "east": -11076,
+    "north": 8751
+  },
+  {
+    "name": "Chhatrapati Shahu Ji Maharaj University",
+    "kind": "amenity=university",
+    "metres": 14561,
+    "east": -11054,
+    "north": 9478
+  },
+  {
+    "name": "Panki",
+    "kind": "railway=station",
+    "metres": 14643,
+    "east": -13888,
+    "north": 4641
+  },
+  {
+    "name": "SPM Hospital",
+    "kind": "railway=station",
+    "metres": 14940,
+    "east": -11911,
+    "north": 9019
+  },
+  {
+    "name": "Kalianpur",
+    "kind": "railway=station",
+    "metres": 15727,
+    "east": -12530,
+    "north": 9504
+  },
+  {
+    "name": "Bhimsen Junction",
+    "kind": "railway=station",
+    "metres": 15862,
+    "east": -15860,
+    "north": 277
+  },
+  {
+    "name": "National Sugar Institute",
+    "kind": "amenity=university",
+    "metres": 16000,
+    "east": -12590,
+    "north": 9873
+  },
+  {
+    "name": "Sirsaul",
+    "kind": "railway=station",
+    "metres": 16052,
+    "east": 8550,
+    "north": -13586
+  },
+  {
+    "name": "IIT Kanpur",
+    "kind": "railway=station",
+    "metres": 16477,
+    "east": -12966,
+    "north": 10167
+  },
+  {
+    "name": "Sirhi Itara",
+    "kind": "railway=station",
+    "metres": 17175,
+    "east": -16226,
+    "north": -5629
+  },
+  {
+    "name": "Unnao",
+    "kind": "place=city",
+    "metres": 17704,
+    "east": 10844,
+    "north": 13994
+  },
+  {
+    "name": "Indian Institute of Technology Kanpur",
+    "kind": "amenity=university",
+    "metres": 17967,
+    "east": -14502,
+    "north": 10606
+  },
+  {
+    "name": "Unnao Junction",
+    "kind": "railway=station",
+    "metres": 18222,
+    "east": 10873,
+    "north": 14623
+  },
+  {
+    "name": "Kathara Road",
+    "kind": "railway=station",
+    "metres": 19170,
+    "east": -14934,
+    "north": -12019
+  },
+  {
+    "name": "Binaur",
+    "kind": "railway=station",
+    "metres": 21706,
+    "east": -21559,
+    "north": -2525
+  },
+  {
+    "name": "Mandhana Junction",
+    "kind": "railway=station",
+    "metres": 21926,
+    "east": -15514,
+    "north": 15494
+  },
+  {
+    "name": "Bithur",
+    "kind": "tourism=attraction",
+    "metres": 22949,
+    "east": -10582,
+    "north": 20364
+  },
+  {
+    "name": "Rasulpur Gogumau",
+    "kind": "railway=station",
+    "metres": 25551,
+    "east": -25196,
+    "north": -4246
+  },
+  {
+    "name": "Bhaupur",
+    "kind": "railway=station",
+    "metres": 25897,
+    "east": -25271,
+    "north": 5658
+  },
+  {
+    "name": "Sonik",
+    "kind": "railway=station",
+    "metres": 26045,
+    "east": 18091,
+    "north": 18737
+  },
+  {
+    "name": "Patara",
+    "kind": "railway=station",
+    "metres": 26963,
+    "east": -17393,
+    "north": -20603
+  },
+  {
+    "name": "Karbigwan",
+    "kind": "railway=station",
+    "metres": 27593,
+    "east": 12727,
+    "north": -24483
+  },
+  {
+    "name": "Ganga",
+    "kind": "waterway=river",
+    "metres": 289196,
+    "east": 272178,
+    "north": 97743
+  }
+]

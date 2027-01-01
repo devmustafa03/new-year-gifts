@@ -1,0 +1,65 @@
+{
+  "sun": {
+    "title": "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819-02",
+    "creator": "NASA/SDO (AIA)",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819-02.jpg",
+    "width": 1600,
+    "height": 1528
+  },
+  "moon": {
+    "title": "FullMoon2010",
+    "creator": "Gregory H. Revera",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+    "width": 1600,
+    "height": 1521
+  },
+  "mars": {
+    "title": "Mars Valles Marineris",
+    "creator": "NASA / USGS (see PIA04304 catalog page )",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Mars_Valles_Marineris.jpeg",
+    "width": 1552,
+    "height": 1552
+  },
+  "mercury": {
+    "title": "Mercury in color - Prockter07 centered",
+    "creator": "NASA / Johns Hopkins University Applied Physics Laboratory / Carnegie Institution of Washington ",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07_centered.jpg",
+    "width": 1600,
+    "height": 1587
+  },
+  "jupiter": {
+    "title": "Jupiter and its shrunken Great Red Spot (14171466666)",
+    "creator": "Hubble ESA",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jupiter_and_its_shrunken_Great_Red_Spot_(14171466666).jpg",
+    "width": 1000,
+    "height": 1000
+  },
+  "venus": {
+    "title": "PIA23791-Venus-RealAndEnhancedContrastViews-20200608 (cropped)",
+    "creator": "NASA/JPL-Caltech",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:PIA23791-Venus-RealAndEnhancedContrastViews-20200608_(cropped).jpg",
+    "width": 1096,
+    "height": 1096
+  },
+  "saturn": {
+    "title": "Saturn during Equinox",
+    "creator": "NASA / JPL / Space Science Institute",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg",
+    "width": 1600,
+    "height": 774
+  }
+}

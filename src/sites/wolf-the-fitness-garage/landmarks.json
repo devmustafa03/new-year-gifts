@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Wolf The Fitness Garage",
+    "kind": "leisure=fitness_centre",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Hanuman Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 292,
+    "east": 273,
+    "north": 103
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 576,
+    "east": -574,
+    "north": -45
+  },
+  {
+    "name": "Aqua Line",
+    "kind": "bridge=yes",
+    "metres": 796,
+    "east": 645,
+    "north": 466
+  },
+  {
+    "name": "Aqua Line",
+    "kind": "bridge=yes",
+    "metres": 802,
+    "east": 651,
+    "north": 468
+  },
+  {
+    "name": "Vishwakarma Road",
+    "kind": "bridge=yes",
+    "metres": 846,
+    "east": 433,
+    "north": 727
+  },
+  {
+    "name": "Vishwakarma Road",
+    "kind": "bridge=yes",
+    "metres": 848,
+    "east": 411,
+    "north": 742
+  },
+  {
+    "name": "Nithari",
+    "kind": "place=suburb",
+    "metres": 3939,
+    "east": -3271,
+    "north": 2195
+  },
+  {
+    "name": "Kailash Hospital & Heart Institute",
+    "kind": "amenity=hospital",
+    "metres": 4914,
+    "east": -4327,
+    "north": 2328
+  },
+  {
+    "name": "Noida",
+    "kind": "place=city",
+    "metres": 4993,
+    "east": -4738,
+    "north": 1574
+  },
+  {
+    "name": "Noida Sector 16",
+    "kind": "railway=stop",
+    "metres": 6143,
+    "east": -5651,
+    "north": 2410
+  },
+  {
+    "name": "Okhla Village",
+    "kind": "place=neighbourhood",
+    "metres": 8507,
+    "east": -8469,
+    "north": 798
+  },
+  {
+    "name": "Mohan Estate",
+    "kind": "railway=stop",
+    "metres": 8932,
+    "east": -7939,
+    "north": -4093
+  },
+  {
+    "name": "Tughlakabad",
+    "kind": "railway=stop",
+    "metres": 9600,
+    "east": -7473,
+    "north": -6026
+  },
+  {
+    "name": "Badarpur",
+    "kind": "place=suburb",
+    "metres": 9662,
+    "east": -6728,
+    "north": -6934
+  },
+  {
+    "name": "Badarpur",
+    "kind": "railway=stop",
+    "metres": 10007,
+    "east": -7103,
+    "north": -7049
+  },
+  {
+    "name": "New Friends Colony",
+    "kind": "place=suburb",
+    "metres": 10422,
+    "east": -10355,
+    "north": 1181
+  },
+  {
+    "name": "Okhla",
+    "kind": "railway=station",
+    "metres": 10765,
+    "east": -10760,
+    "north": 332
+  },
+  {
+    "name": "Kalkaji Mandir",
+    "kind": "railway=station",
+    "metres": 11426,
+    "east": -11399,
+    "north": -781
+  },
+  {
+    "name": "Anand Vihar (Blue Line)",
+    "kind": "railway=stop",
+    "metres": 11629,
+    "east": -5829,
+    "north": 10063
+  },
+  {
+    "name": "Tughlakabad",
+    "kind": "place=suburb",
+    "metres": 11692,
+    "east": -10623,
+    "north": -4883
+  },
+  {
+    "name": "Anand Vihar Terminal",
+    "kind": "railway=station",
+    "metres": 11845,
+    "east": -5883,
+    "north": 10281
+  },
+  {
+    "name": "Preet Vihar",
+    "kind": "railway=stop",
+    "metres": 12298,
+    "east": -7863,
+    "north": 9456
+  },
+  {
+    "name": "Nizamuddin East",
+    "kind": "place=neighbourhood",
+    "metres": 12795,
+    "east": -12250,
+    "north": 3693
+  },
+  {
+    "name": "Tomb of Abdul Rahim Khan-i-Khanan",
+    "kind": "historic=monument",
+    "metres": 12966,
+    "east": -12481,
+    "north": 3514
+  },
+  {
+    "name": "Sahibabad Junction",
+    "kind": "railway=station",
+    "metres": 13158,
+    "east": -1099,
+    "north": 13112
+  },
+  {
+    "name": "Nizamuddin West",
+    "kind": "place=neighbourhood",
+    "metres": 13264,
+    "east": -12781,
+    "north": 3548
+  },
+  {
+    "name": "Isa Khan's Tomb",
+    "kind": "historic=archaeological_site",
+    "metres": 13271,
+    "east": -12661,
+    "north": 3978
+  },
+  {
+    "name": "Mirza Ghalib's Tomb",
+    "kind": "historic=memorial",
+    "metres": 13541,
+    "east": -12971,
+    "north": 3889
+  },
+  {
+    "name": "Vivek Vihar",
+    "kind": "railway=station",
+    "metres": 14151,
+    "east": -5610,
+    "north": 12991
+  },
+  {
+    "name": "Naya Ghaziabad",
+    "kind": "railway=station",
+    "metres": 14459,
+    "east": 6073,
+    "north": 13122
+  },
+  {
+    "name": "Jhilmil",
+    "kind": "railway=station",
+    "metres": 14643,
+    "east": -6187,
+    "north": 13272
+  },
+  {
+    "name": "Sewa Nagar",
+    "kind": "railway=station",
+    "metres": 14683,
+    "east": -14469,
+    "north": 2500
+  },
+  {
+    "name": "Golf Links",
+    "kind": "place=neighbourhood",
+    "metres": 14797,
+    "east": -14130,
+    "north": 4394
+  },
+  {
+    "name": "Khanpur",
+    "kind": "place=neighbourhood",
+    "metres": 14829,
+    "east": -14009,
+    "north": -4864
+  },
+  {
+    "name": "Lodhi Colony",
+    "kind": "place=suburb",
+    "metres": 14922,
+    "east": -14551,
+    "north": 3307
+  },
+  {
+    "name": "Kisan Ghat",
+    "kind": "historic=memorial",
+    "metres": 15162,
+    "east": -12011,
+    "north": 9253
+  },
+  {
+    "name": "Delhi Shahdara Junction",
+    "kind": "railway=station",
+    "metres": 15366,
+    "east": -8161,
+    "north": 13020
+  },
+  {
+    "name": "Shahdara",
+    "kind": "railway=station",
+    "metres": 15486,
+    "east": -8388,
+    "north": 13017
+  },
+  {
+    "name": "Kiran Nadar Museum of Art",
+    "kind": "tourism=gallery",
+    "metres": 15493,
+    "east": -15185,
+    "north": -3075
+  },
+  {
+    "name": "Welcome (Red Line)",
+    "kind": "railway=station",
+    "metres": 16007,
+    "east": -9565,
+    "north": 12835
+  },
+  {
+    "name": "Malviya Nagar",
+    "kind": "place=suburb",
+    "metres": 16157,
+    "east": -15960,
+    "north": -2513
+  },
+  {
+    "name": "Saket",
+    "kind": "place=suburb",
+    "metres": 16233,
+    "east": -15835,
+    "north": -3572
+  },
+  {
+    "name": "Dilli Haat - INA",
+    "kind": "railway=stop",
+    "metres": 16382,
+    "east": -16264,
+    "north": 1966
+  },
+  {
+    "name": "Seelampur",
+    "kind": "railway=station",
+    "metres": 16506,
+    "east": -10644,
+    "north": 12615
+  },
+  {
+    "name": "Hauz Khas (Yellow Line)",
+    "kind": "railway=station",
+    "metres": 16577,
+    "east": -16521,
+    "north": -1362
+  },
+  {
+    "name": "Safdarjung",
+    "kind": "place=neighbourhood",
+    "metres": 16615,
+    "east": -16111,
+    "north": 4060
+  },
+  {
+    "name": "Laxmi Bai Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 16716,
+    "east": -16563,
+    "north": 2260
+  },
+  {
+    "name": "Greater Noida",
+    "kind": "place=city",
+    "metres": 16775,
+    "east": 13502,
+    "north": -9954
+  },
+  {
+    "name": "Green Park",
+    "kind": "place=suburb",
+    "metres": 16798,
+    "east": -16798,
+    "north": -6
+  },
+  {
+    "name": "Sunehri Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 16920,
+    "east": -13300,
+    "north": 10460
+  },
+  {
+    "name": "Malviya Nagar",
+    "kind": "railway=stop",
+    "metres": 16979,
+    "east": -16702,
+    "north": -3053
+  },
+  {
+    "name": "Diwan-e-Aam",
+    "kind": "tourism=attraction",
+    "metres": 17094,
+    "east": -13040,
+    "north": 11053
+  },
+  {
+    "name": "Central Secretariat",
+    "kind": "railway=stop",
+    "metres": 17279,
+    "east": -15965,
+    "north": 6610
+  },
+  {
+    "name": "Connaught Place",
+    "kind": "place=suburb",
+    "metres": 17428,
+    "east": -15282,
+    "north": 8379
+  },
+  {
+    "name": "Delhi",
+    "kind": "place=state",
+    "metres": 17451,
+    "east": -15244,
+    "north": 8495
+  },
+  {
+    "name": "Shastri Park",
+    "kind": "railway=station",
+    "metres": 17464,
+    "east": -12236,
+    "north": 12461
+  },
+  {
+    "name": "New Delhi",
+    "kind": "place=city",
+    "metres": 17504,
+    "east": -16296,
+    "north": 6390
+  },
+  {
+    "name": "Faridabad",
+    "kind": "railway=station",
+    "metres": 17555,
+    "east": -6707,
+    "north": -16223
+  },
+  {
+    "name": "Dadri",
+    "kind": "place=town",
+    "metres": 17591,
+    "east": 17588,
+    "north": -339
+  },
+  {
+    "name": "Sarojini Nagar",
+    "kind": "place=suburb",
+    "metres": 17651,
+    "east": -17537,
+    "north": 2002
+  },
+  {
+    "name": "Hauz Khas",
+    "kind": "place=suburb",
+    "metres": 17687,
+    "east": -17684,
+    "north": -322
+  },
+  {
+    "name": "New Delhi Airport Express Terminal",
+    "kind": "railway=station",
+    "metres": 17724,
+    "east": -14917,
+    "north": 9572
+  },
+  {
+    "name": "New Delhi",
+    "kind": "railway=station",
+    "metres": 17814,
+    "east": -14953,
+    "north": 9683
+  },
+  {
+    "name": "Shivaji Stadium",
+    "kind": "railway=station",
+    "metres": 17978,
+    "east": -16070,
+    "north": 8060
+  },
+  {
+    "name": "Munda Gumbad",
+    "kind": "historic=monument",
+    "metres": 17988,
+    "east": -17988,
+    "north": 13
+  },
+  {
+    "name": "Delhi Junction",
+    "kind": "railway=station",
+    "metres": 18564,
+    "east": -14473,
+    "north": 11626
+  },
+  {
+    "name": "Delhi Safdarjang",
+    "kind": "railway=station",
+    "metres": 18745,
+    "east": -18525,
+    "north": 2862
+  },
+  {
+    "name": "Chanakyapuri",
+    "kind": "place=suburb",
+    "metres": 18786,
+    "east": -18299,
+    "north": 4250
+  },
+  {
+    "name": "Kashmere Gate",
+    "kind": "place=neighbourhood",
+    "metres": 18804,
+    "east": -14359,
+    "north": 12142
+  },
+  {
+    "name": "Jamali Kamali Tomb",
+    "kind": "historic=monument",
+    "metres": 18877,
+    "east": -18431,
+    "north": -4078
+  },
+  {
+    "name": "Yamuna Vihar",
+    "kind": "place=suburb",
+    "metres": 18914,
+    "east": -10061,
+    "north": 16016
+  },
+  {
+    "name": "Iron Pillar",
+    "kind": "historic=monument",
+    "metres": 18979,
+    "east": -18647,
+    "north": -3534
+  },
+  {
+    "name": "Kashmere Gate",
+    "kind": "railway=station",
+    "metres": 18983,
+    "east": -14415,
+    "north": 12351
+  },
+  {
+    "name": "Mehrauli",
+    "kind": "place=suburb",
+    "metres": 19678,
+    "east": -19296,
+    "north": -3859
+  },
+  {
+    "name": "Ramakrishna Puram",
+    "kind": "place=suburb",
+    "metres": 19683,
+    "east": -19656,
+    "north": 1024
+  },
+  {
+    "name": "Tis Hazari",
+    "kind": "railway=station",
+    "metres": 19839,
+    "east": -15551,
+    "north": 12319
+  },
+  {
+    "name": "Chattarpur",
+    "kind": "place=locality",
+    "metres": 20125,
+    "east": -19010,
+    "north": -6607
+  },
+  {
+    "name": "Pul Bangash",
+    "kind": "railway=station",
+    "metres": 20503,
+    "east": -16452,
+    "north": 12235
+  },
+  {
+    "name": "Karol Bagh",
+    "kind": "railway=station",
+    "metres": 20731,
+    "east": -18299,
+    "north": 9742
+  },
+  {
+    "name": "Vasant Vihar",
+    "kind": "place=suburb",
+    "metres": 20813,
+    "east": -20809,
+    "north": 423
+  },
+  {
+    "name": "Subzimandi",
+    "kind": "railway=station",
+    "metres": 21187,
+    "east": -17129,
+    "north": 12469
+  },
+  {
+    "name": "Pratap Nagar",
+    "kind": "railway=station",
+    "metres": 21197,
+    "east": -17285,
+    "north": 12270
+  },
+  {
+    "name": "Loni",
+    "kind": "place=town",
+    "metres": 21226,
+    "east": -8368,
+    "north": 19507
+  },
+  {
+    "name": "Dhaula Kuan",
+    "kind": "railway=station",
+    "metres": 21287,
+    "east": -20920,
+    "north": 3938
+  },
+  {
+    "name": "Majnu Ka Tila",
+    "kind": "place=suburb",
+    "metres": 21556,
+    "east": -14633,
+    "north": 15828
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 21661,
+    "east": -21376,
+    "north": -3501
+  },
+  {
+    "name": "Karawal Nagar",
+    "kind": "place=locality",
+    "metres": 21800,
+    "east": -9864,
+    "north": 19441
+  },
+  {
+    "name": "Noli",
+    "kind": "railway=station",
+    "metres": 21884,
+    "east": -6458,
+    "north": 20909
+  },
+  {
+    "name": "Sonia Vihar",
+    "kind": "place=locality",
+    "metres": 22054,
+    "east": -12466,
+    "north": 18193
+  }
+]

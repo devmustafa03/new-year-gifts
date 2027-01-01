@@ -1,0 +1,184 @@
+[
+  {
+    "name": "tadka n tapas",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Pizza Hut",
+    "kind": "amenity=restaurant",
+    "metres": 28,
+    "east": 0,
+    "north": 28
+  },
+  {
+    "name": "Burger King",
+    "kind": "amenity=fast_food",
+    "metres": 33,
+    "east": 16,
+    "north": 29
+  },
+  {
+    "name": "Domino's Pizaa",
+    "kind": "amenity=restaurant",
+    "metres": 46,
+    "east": -43,
+    "north": -17
+  },
+  {
+    "name": "Black Pepper",
+    "kind": "amenity=restaurant",
+    "metres": 46,
+    "east": -44,
+    "north": 12
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 83,
+    "east": -82,
+    "north": -13
+  },
+  {
+    "name": "Sunshine Global Hospital",
+    "kind": "amenity=hospital",
+    "metres": 85,
+    "east": 83,
+    "north": 18
+  },
+  {
+    "name": "Lancer Army School",
+    "kind": "amenity=school",
+    "metres": 264,
+    "east": 222,
+    "north": 143
+  },
+  {
+    "name": "Lalbhai Contractor Stadium",
+    "kind": "leisure=sports_centre",
+    "metres": 294,
+    "east": -68,
+    "north": -286
+  },
+  {
+    "name": "Yoko Sizzler",
+    "kind": "amenity=restaurant",
+    "metres": 417,
+    "east": 354,
+    "north": 220
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 420,
+    "east": 343,
+    "north": 242
+  },
+  {
+    "name": "PVR Cinema",
+    "kind": "amenity=cinema",
+    "metres": 424,
+    "east": -280,
+    "north": -318
+  },
+  {
+    "name": "Sizzling Salsa",
+    "kind": "amenity=restaurant",
+    "metres": 561,
+    "east": 485,
+    "north": 281
+  },
+  {
+    "name": "Rajhans Cinema",
+    "kind": "amenity=cinema",
+    "metres": 591,
+    "east": 501,
+    "north": 313
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 598,
+    "east": -540,
+    "north": -257
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 612,
+    "east": -480,
+    "north": -379
+  },
+  {
+    "name": "Valentine Multiplex",
+    "kind": "amenity=cinema",
+    "metres": 615,
+    "east": -551,
+    "north": -273
+  },
+  {
+    "name": "Cinemax",
+    "kind": "amenity=cinema",
+    "metres": 635,
+    "east": -488,
+    "north": -407
+  },
+  {
+    "name": "SD Jain Sports Ground",
+    "kind": "amenity=school",
+    "metres": 717,
+    "east": 298,
+    "north": -652
+  },
+  {
+    "name": "Sushrut Ayurved Hospital",
+    "kind": "amenity=hospital",
+    "metres": 748,
+    "east": 435,
+    "north": 608
+  },
+  {
+    "name": "Dr Nimesh Verma",
+    "kind": "tourism=caravan_site",
+    "metres": 754,
+    "east": 713,
+    "north": -244
+  },
+  {
+    "name": "Florence Hospital",
+    "kind": "amenity=hospital",
+    "metres": 755,
+    "east": 657,
+    "north": -372
+  },
+  {
+    "name": "Geetha Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 815,
+    "east": 472,
+    "north": -664
+  },
+  {
+    "name": "Ansh Hospital",
+    "kind": "amenity=hospital",
+    "metres": 827,
+    "east": 810,
+    "north": -168
+  },
+  {
+    "name": "Tapi",
+    "kind": "waterway=river",
+    "metres": 2371,
+    "east": -187,
+    "north": 2364
+  },
+  {
+    "name": "Tapi",
+    "kind": "waterway=river",
+    "metres": 277758,
+    "east": 276004,
+    "north": 31169
+  }
+]

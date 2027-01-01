@@ -1,0 +1,38 @@
+{
+  "box-camera": {
+    "title": "Front-Box camera",
+    "creator": "Julo",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Front-Box_camera.JPG",
+    "width": 1600,
+    "height": 2092
+  },
+  "sarkhej-1865": {
+    "title": "Biggs 1865 plate 49-Sirkhej-Porch in the Southern Colonade of the Mosque",
+    "creator": "Thomas Biggs",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Biggs_1865_plate_49-Sirkhej-Porch_in_the_Southern_Colonade_of_the_Mosque.jpg",
+    "width": 1266,
+    "height": 991
+  },
+  "flamingos": {
+    "title": "Nal sarovar birds 4",
+    "creator": "Sheetal Kulkarni",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nal_sarovar_birds_4.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "thol-lake": {
+    "title": "Thol Lake - Gujarat, India (5746841948)",
+    "creator": "Emmanuel DYAN from Paris, France",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thol_Lake_-_Gujarat,_India_(5746841948).jpg",
+    "width": 1600,
+    "height": 1048
+  }
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Shyama Prasad Mukharjee New Bus Stand Tikamgarh",
+    "kind": "amenity=bus_station",
+    "metres": 544,
+    "east": -443,
+    "north": -315
+  },
+  {
+    "name": "Tikamgarh",
+    "kind": "railway=station",
+    "metres": 2381,
+    "east": -1793,
+    "north": 1566
+  },
+  {
+    "name": "Tikamgarh",
+    "kind": "place=town",
+    "metres": 2833,
+    "east": -2622,
+    "north": -1073
+  },
+  {
+    "name": "Mawai",
+    "kind": "railway=station",
+    "metres": 7915,
+    "east": 6706,
+    "north": 4205
+  },
+  {
+    "name": "Dhasan",
+    "kind": "waterway=river",
+    "metres": 14171,
+    "east": 10138,
+    "north": -9902
+  },
+  {
+    "name": "Jamni river",
+    "kind": "waterway=river",
+    "metres": 20159,
+    "east": -18385,
+    "north": -8270
+  },
+  {
+    "name": "Udaipura",
+    "kind": "railway=station",
+    "metres": 20894,
+    "east": -20737,
+    "north": 2560
+  },
+  {
+    "name": "Baldeogarh",
+    "kind": "place=town",
+    "metres": 21422,
+    "east": 21419,
+    "north": 364
+  },
+  {
+    "name": "Sarkanpur",
+    "kind": "railway=station",
+    "metres": 22247,
+    "east": 20808,
+    "north": 7871
+  },
+  {
+    "name": "Mahrauni",
+    "kind": "place=town",
+    "metres": 22858,
+    "east": -13220,
+    "north": -18647
+  },
+  {
+    "name": "Badagaon",
+    "kind": "place=town",
+    "metres": 26033,
+    "east": 16194,
+    "north": -20383
+  },
+  {
+    "name": "Khargapur",
+    "kind": "place=town",
+    "metres": 29971,
+    "east": 28951,
+    "north": 7753
+  }
+]

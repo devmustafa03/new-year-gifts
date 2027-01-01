@@ -1,0 +1,38 @@
+{
+  "ponies": {
+    "title": "Travelling on the Grand Trunk Road, Riding a native TAT (Pony)",
+    "creator": "F.B. Bradley-Birt, I.C.S, F.R.G.S.",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Travelling_on_the_Grand_Trunk_Road,_Riding_a_native_TAT_(Pony).jpg",
+    "width": 1036,
+    "height": 798
+  },
+  "kos-minar": {
+    "title": "KosMinar",
+    "creator": "Rashid Jorvee",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:KosMinar.jpg",
+    "width": 1600,
+    "height": 2090
+  },
+  "gateway": {
+    "title": "Gateway to the caravanserai at Rajmahal, Bihar. Coloured etc Wellcome V0050431",
+    "creator": "William Hodges",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gateway_to_the_caravanserai_at_Rajmahal,_Bihar._Coloured_etc_Wellcome_V0050431.jpg",
+    "width": 1600,
+    "height": 1078
+  },
+  "station": {
+    "title": "Kanpurcentral",
+    "creator": "Raulcaeser",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kanpurcentral.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

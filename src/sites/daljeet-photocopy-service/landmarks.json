@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Brothers Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 2,
+    "east": 2,
+    "north": -1
+  },
+  {
+    "name": "Amazing Solution Cyber Cafe",
+    "kind": "amenity=internet_cafe",
+    "metres": 4,
+    "east": 3,
+    "north": -2
+  },
+  {
+    "name": "Empire Cafe House",
+    "kind": "amenity=cafe",
+    "metres": 17,
+    "east": 16,
+    "north": -7
+  },
+  {
+    "name": "Brothers Medicare",
+    "kind": "amenity=pharmacy",
+    "metres": 17,
+    "east": -16,
+    "north": 6
+  },
+  {
+    "name": "Pink Booth",
+    "kind": "amenity=police",
+    "metres": 76,
+    "east": 75,
+    "north": -10
+  },
+  {
+    "name": "Little Hut",
+    "kind": "amenity=fast_food",
+    "metres": 78,
+    "east": 70,
+    "north": -35
+  },
+  {
+    "name": "Chaap Adda",
+    "kind": "amenity=fast_food",
+    "metres": 85,
+    "east": 77,
+    "north": -37
+  },
+  {
+    "name": "Patel Niwas Hostel",
+    "kind": "amenity=dormitory",
+    "metres": 88,
+    "east": -5,
+    "north": -88
+  },
+  {
+    "name": "Vallabhbhai Patel",
+    "kind": "tourism=artwork",
+    "metres": 91,
+    "east": 62,
+    "north": -66
+  },
+  {
+    "name": "Shri Ram Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 92,
+    "east": -9,
+    "north": -92
+  },
+  {
+    "name": "Hot & Fresh Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 99,
+    "east": 89,
+    "north": -43
+  },
+  {
+    "name": "Christian Colony",
+    "kind": "place=neighbourhood",
+    "metres": 105,
+    "east": -105,
+    "north": -9
+  },
+  {
+    "name": "Break Time Cafe",
+    "kind": "amenity=fast_food",
+    "metres": 116,
+    "east": -106,
+    "north": 48
+  },
+  {
+    "name": "Newar Chinese Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 118,
+    "east": -109,
+    "north": 45
+  },
+  {
+    "name": "Jai Jawan Stall",
+    "kind": "amenity=fast_food",
+    "metres": 122,
+    "east": 110,
+    "north": -52
+  },
+  {
+    "name": "Reids Line",
+    "kind": "place=neighbourhood",
+    "metres": 122,
+    "east": 15,
+    "north": 121
+  },
+  {
+    "name": "Al-Zaika Murdabai Chicken Biryani",
+    "kind": "amenity=fast_food",
+    "metres": 127,
+    "east": -116,
+    "north": 52
+  },
+  {
+    "name": "Master Food Restaurant",
+    "kind": "amenity=fast_food",
+    "metres": 130,
+    "east": -119,
+    "north": 53
+  },
+  {
+    "name": "Maurice Nagar Police Station",
+    "kind": "amenity=police",
+    "metres": 130,
+    "east": -94,
+    "north": 90
+  },
+  {
+    "name": "Tom Uncle Maggi Point",
+    "kind": "amenity=fast_food",
+    "metres": 132,
+    "east": 109,
+    "north": 74
+  },
+  {
+    "name": "The Non-Veg Adda",
+    "kind": "amenity=fast_food",
+    "metres": 132,
+    "east": -121,
+    "north": 53
+  },
+  {
+    "name": "Delhi Computer",
+    "kind": "amenity=internet_cafe",
+    "metres": 133,
+    "east": -122,
+    "north": 54
+  },
+  {
+    "name": "Professor Autal Singh Paintal Memorial Museum",
+    "kind": "tourism=museum",
+    "metres": 133,
+    "east": 33,
+    "north": -129
+  },
+  {
+    "name": "Khushbu Vaishav Dhaba",
+    "kind": "amenity=fast_food",
+    "metres": 138,
+    "east": -126,
+    "north": 56
+  },
+  {
+    "name": "National Centre of Respiratory Allergy, Asthma and Immunology",
+    "kind": "amenity=research_institute",
+    "metres": 145,
+    "east": 47,
+    "north": -137
+  },
+  {
+    "name": "VPCI Canteen",
+    "kind": "amenity=fast_food",
+    "metres": 145,
+    "east": 111,
+    "north": -94
+  },
+  {
+    "name": "Paintal Memorial Golden Jubilee Auditorium",
+    "kind": "amenity=conference_centre",
+    "metres": 169,
+    "east": 133,
+    "north": -104
+  },
+  {
+    "name": "Tea Grow Metry Cafe",
+    "kind": "amenity=cafe",
+    "metres": 171,
+    "east": 126,
+    "north": 116
+  },
+  {
+    "name": "Uncle Momos",
+    "kind": "amenity=fast_food",
+    "metres": 177,
+    "east": -5,
+    "north": -177
+  },
+  {
+    "name": "Braille Library",
+    "kind": "amenity=library",
+    "metres": 179,
+    "east": 38,
+    "north": -175
+  },
+  {
+    "name": "Vallabhbhai Patel Chest Institute",
+    "kind": "amenity=college",
+    "metres": 181,
+    "east": 145,
+    "north": -108
+  },
+  {
+    "name": "Arts Library",
+    "kind": "amenity=library",
+    "metres": 214,
+    "east": 28,
+    "north": -212
+  },
+  {
+    "name": "Tagore Hall",
+    "kind": "amenity=conference_centre",
+    "metres": 225,
+    "east": 38,
+    "north": -222
+  },
+  {
+    "name": "Kawaii",
+    "kind": "amenity=restaurant",
+    "metres": 235,
+    "east": -201,
+    "north": 121
+  },
+  {
+    "name": "Kiiza",
+    "kind": "amenity=cafe",
+    "metres": 235,
+    "east": -203,
+    "north": 119
+  },
+  {
+    "name": "Viswanathan Chest Hospital",
+    "kind": "amenity=hospital",
+    "metres": 239,
+    "east": 199,
+    "north": -133
+  },
+  {
+    "name": "Miranda House",
+    "kind": "amenity=college",
+    "metres": 244,
+    "east": 233,
+    "north": 73
+  },
+  {
+    "name": "Prachin Durga Mata Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 250,
+    "east": -31,
+    "north": -248
+  },
+  {
+    "name": "Araba Coffee",
+    "kind": "amenity=cafe",
+    "metres": 270,
+    "east": -254,
+    "north": 92
+  },
+  {
+    "name": "Shri Ram College of Commerce",
+    "kind": "amenity=college",
+    "metres": 270,
+    "east": -201,
+    "north": -180
+  },
+  {
+    "name": "Taau Ji Ke Kulche Chhole",
+    "kind": "amenity=fast_food",
+    "metres": 294,
+    "east": -56,
+    "north": -289
+  },
+  {
+    "name": "Sardarji Bakhsh Coffee and Company",
+    "kind": "amenity=cafe",
+    "metres": 306,
+    "east": -275,
+    "north": 134
+  },
+  {
+    "name": "Crypto Door",
+    "kind": "amenity=restaurant",
+    "metres": 309,
+    "east": -277,
+    "north": 138
+  },
+  {
+    "name": "Super",
+    "kind": "amenity=fast_food",
+    "metres": 315,
+    "east": -280,
+    "north": 144
+  },
+  {
+    "name": "League of Nations",
+    "kind": "amenity=restaurant",
+    "metres": 318,
+    "east": -282,
+    "north": 146
+  },
+  {
+    "name": "Mute",
+    "kind": "amenity=restaurant",
+    "metres": 318,
+    "east": -283,
+    "north": 144
+  },
+  {
+    "name": "Swami Vivekananda",
+    "kind": "tourism=artwork",
+    "metres": 322,
+    "east": 66,
+    "north": -315
+  },
+  {
+    "name": "Centre for Hindu Studies",
+    "kind": "amenity=research_institute",
+    "metres": 329,
+    "east": 0,
+    "north": -329
+  },
+  {
+    "name": "Coffee Up",
+    "kind": "amenity=cafe",
+    "metres": 331,
+    "east": -289,
+    "north": 162
+  },
+  {
+    "name": "Central Insitute of Education Experimental Basic School",
+    "kind": "amenity=school",
+    "metres": 337,
+    "east": 209,
+    "north": 264
+  },
+  {
+    "name": "Shagun Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 338,
+    "east": -293,
+    "north": 169
+  },
+  {
+    "name": "The Silent Burr",
+    "kind": "amenity=cafe",
+    "metres": 342,
+    "east": -295,
+    "north": 173
+  },
+  {
+    "name": "Galaxy Cafe",
+    "kind": "amenity=cafe",
+    "metres": 343,
+    "east": -297,
+    "north": 172
+  },
+  {
+    "name": "The Star Heights",
+    "kind": "amenity=cafe",
+    "metres": 344,
+    "east": -297,
+    "north": 174
+  },
+  {
+    "name": "Kulfiano",
+    "kind": "amenity=ice_cream",
+    "metres": 351,
+    "east": -300,
+    "north": 183
+  },
+  {
+    "name": "Desi Culture",
+    "kind": "amenity=fast_food",
+    "metres": 351,
+    "east": 350,
+    "north": 22
+  },
+  {
+    "name": "Pluto Gaming Lounge",
+    "kind": "leisure=amusement_arcade",
+    "metres": 358,
+    "east": -307,
+    "north": 184
+  },
+  {
+    "name": "Keventers",
+    "kind": "amenity=ice_cream",
+    "metres": 362,
+    "east": -306,
+    "north": 193
+  },
+  {
+    "name": "Nescafé",
+    "kind": "amenity=cafe",
+    "metres": 363,
+    "east": 317,
+    "north": 177
+  },
+  {
+    "name": "Spice Grill Flame",
+    "kind": "amenity=fast_food",
+    "metres": 364,
+    "east": -281,
+    "north": 231
+  },
+  {
+    "name": "Apni Rasoi",
+    "kind": "amenity=restaurant",
+    "metres": 365,
+    "east": -308,
+    "north": 196
+  },
+  {
+    "name": "Jack 'n' Chill",
+    "kind": "amenity=fast_food",
+    "metres": 367,
+    "east": -309,
+    "north": 198
+  },
+  {
+    "name": "The Veg House",
+    "kind": "amenity=fast_food",
+    "metres": 369,
+    "east": -310,
+    "north": 200
+  },
+  {
+    "name": "Urban Jungle",
+    "kind": "amenity=restaurant",
+    "metres": 369,
+    "east": -312,
+    "north": 197
+  },
+  {
+    "name": "Decent",
+    "kind": "amenity=cafe",
+    "metres": 371,
+    "east": -313,
+    "north": 199
+  },
+  {
+    "name": "Diane Coffee",
+    "kind": "amenity=cafe",
+    "metres": 372,
+    "east": -311,
+    "north": 204
+  },
+  {
+    "name": "Maulana Azad Centre for Elementary and Social Education",
+    "kind": "amenity=research_institute",
+    "metres": 374,
+    "east": 235,
+    "north": 291
+  },
+  {
+    "name": "Lakshmi Girls PG",
+    "kind": "tourism=hostel",
+    "metres": 376,
+    "east": -289,
+    "north": 241
+  },
+  {
+    "name": "Burgrill",
+    "kind": "amenity=fast_food",
+    "metres": 378,
+    "east": -315,
+    "north": 209
+  },
+  {
+    "name": "Vande Mataram Hall",
+    "kind": "amenity=conference_centre",
+    "metres": 380,
+    "east": 39,
+    "north": -378
+  },
+  {
+    "name": "Mojo Pizza",
+    "kind": "amenity=fast_food",
+    "metres": 382,
+    "east": -317,
+    "north": 213
+  },
+  {
+    "name": "Nostalgia Cafe",
+    "kind": "amenity=cafe",
+    "metres": 382,
+    "east": -319,
+    "north": 211
+  },
+  {
+    "name": "Durgabai Deshmukh Balwadi",
+    "kind": "amenity=school",
+    "metres": 383,
+    "east": 383,
+    "north": 15
+  },
+  {
+    "name": "Sri Guru Tegh Bahadur Khalsa College",
+    "kind": "amenity=college",
+    "metres": 384,
+    "east": 120,
+    "north": 365
+  },
+  {
+    "name": "Central Institute of Education",
+    "kind": "amenity=college",
+    "metres": 384,
+    "east": 292,
+    "north": 249
+  },
+  {
+    "name": "Department of Zoology",
+    "kind": "amenity=university",
+    "metres": 384,
+    "east": 335,
+    "north": -187
+  },
+  {
+    "name": "Telegram",
+    "kind": "amenity=cafe",
+    "metres": 385,
+    "east": -319,
+    "north": 216
+  },
+  {
+    "name": "Paradise",
+    "kind": "amenity=cafe",
+    "metres": 387,
+    "east": -322,
+    "north": 214
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 388,
+    "east": -320,
+    "north": 220
+  },
+  {
+    "name": "Usha Ganguli Shishu Vihar",
+    "kind": "amenity=school",
+    "metres": 389,
+    "east": 388,
+    "north": 25
+  },
+  {
+    "name": "Department of Geology",
+    "kind": "amenity=university",
+    "metres": 398,
+    "east": 298,
+    "north": -264
+  },
+  {
+    "name": "Cue X Console",
+    "kind": "leisure=amusement_arcade",
+    "metres": 402,
+    "east": -291,
+    "north": 278
+  },
+  {
+    "name": "Design Innovative Centre",
+    "kind": "amenity=research_institute",
+    "metres": 410,
+    "east": 252,
+    "north": -323
+  },
+  {
+    "name": "Pump House",
+    "kind": "man_made=pumping_station",
+    "metres": 412,
+    "east": 216,
+    "north": -351
+  },
+  {
+    "name": "Department of Geology Centre for Advanced Studies",
+    "kind": "amenity=university",
+    "metres": 413,
+    "east": 330,
+    "north": -249
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 415,
+    "east": -313,
+    "north": 273
+  },
+  {
+    "name": "Integrated Police Booth",
+    "kind": "amenity=police",
+    "metres": 416,
+    "east": 203,
+    "north": -363
+  },
+  {
+    "name": "MCD Primary Co-Ed School",
+    "kind": "amenity=school",
+    "metres": 419,
+    "east": -345,
+    "north": 237
+  },
+  {
+    "name": "Centre for Himalayan Studies",
+    "kind": "amenity=research_institute",
+    "metres": 420,
+    "east": 261,
+    "north": -329
+  },
+  {
+    "name": "Welcome Boss",
+    "kind": "amenity=cafe",
+    "metres": 424,
+    "east": -316,
+    "north": 282
+  }
+]

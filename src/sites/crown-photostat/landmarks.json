@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Annapurna Bhojnalai",
+    "kind": "amenity=restaurant",
+    "metres": 3,
+    "east": -3,
+    "north": 1
+  },
+  {
+    "name": "Jan Seva Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 6,
+    "east": 5,
+    "north": -3
+  },
+  {
+    "name": "La Sona Gym",
+    "kind": "leisure=fitness_station",
+    "metres": 6,
+    "east": 6,
+    "north": -2
+  },
+  {
+    "name": "Annapurna Bhojanalaya",
+    "kind": "amenity=restaurant",
+    "metres": 9,
+    "east": -8,
+    "north": 3
+  },
+  {
+    "name": "Vohra Money Exchanger",
+    "kind": "amenity=bureau_de_change",
+    "metres": 35,
+    "east": -34,
+    "north": 10
+  },
+  {
+    "name": "Wadhwa Market",
+    "kind": "amenity=marketplace",
+    "metres": 39,
+    "east": -39,
+    "north": -5
+  },
+  {
+    "name": "Rahman Chicken Corner",
+    "kind": "amenity=restaurant",
+    "metres": 41,
+    "east": -40,
+    "north": -7
+  },
+  {
+    "name": "Happy Living Girl's PG",
+    "kind": "tourism=hostel",
+    "metres": 47,
+    "east": 42,
+    "north": -20
+  },
+  {
+    "name": "GTB Nagar Metro Gate No. 1",
+    "kind": "railway=subway_entrance",
+    "metres": 50,
+    "east": 24,
+    "north": 44
+  },
+  {
+    "name": "Chakarvato Enterprises",
+    "kind": "amenity=fixme",
+    "metres": 56,
+    "east": 51,
+    "north": -23
+  },
+  {
+    "name": "Fire Brigade Station",
+    "kind": "amenity=fire_station",
+    "metres": 58,
+    "east": -58,
+    "north": 4
+  },
+  {
+    "name": "Sound And Sketch Studio",
+    "kind": "amenity=studio",
+    "metres": 61,
+    "east": 55,
+    "north": -27
+  },
+  {
+    "name": "Veshno Dabha",
+    "kind": "amenity=restaurant",
+    "metres": 64,
+    "east": -62,
+    "north": -15
+  },
+  {
+    "name": "Burger King",
+    "kind": "amenity=fast_food",
+    "metres": 69,
+    "east": 8,
+    "north": 69
+  },
+  {
+    "name": "Jagdish Auto Electrical",
+    "kind": "amenity=fixme",
+    "metres": 71,
+    "east": 64,
+    "north": -30
+  },
+  {
+    "name": "The Burger Club",
+    "kind": "amenity=fast_food",
+    "metres": 72,
+    "east": 2,
+    "north": 72
+  },
+  {
+    "name": "Wow! Momo",
+    "kind": "amenity=fast_food",
+    "metres": 73,
+    "east": -2,
+    "north": 73
+  },
+  {
+    "name": "GTB Nagar Metro Gate No. 4",
+    "kind": "railway=subway_entrance",
+    "metres": 76,
+    "east": -76,
+    "north": 0
+  },
+  {
+    "name": "Chinese Wok",
+    "kind": "amenity=fast_food",
+    "metres": 80,
+    "east": 69,
+    "north": 40
+  },
+  {
+    "name": "GTB Nagar",
+    "kind": "railway=station",
+    "metres": 84,
+    "east": 84,
+    "north": -7
+  },
+  {
+    "name": "GTB Nagar",
+    "kind": "railway=stop",
+    "metres": 85,
+    "east": 84,
+    "north": -10
+  },
+  {
+    "name": "Ankur Park",
+    "kind": "leisure=park",
+    "metres": 85,
+    "east": 22,
+    "north": -82
+  },
+  {
+    "name": "GTB Nagar",
+    "kind": "railway=stop",
+    "metres": 86,
+    "east": 86,
+    "north": -5
+  },
+  {
+    "name": "Samrat Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 101,
+    "east": -43,
+    "north": 91
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 114,
+    "east": -90,
+    "north": -70
+  },
+  {
+    "name": "Hudson Cafe",
+    "kind": "amenity=cafe",
+    "metres": 118,
+    "east": 109,
+    "north": -45
+  },
+  {
+    "name": "Police Assistant Booth",
+    "kind": "amenity=police",
+    "metres": 118,
+    "east": -103,
+    "north": 57
+  },
+  {
+    "name": "GTB Nagar Metro Gate No. 3",
+    "kind": "railway=subway_entrance",
+    "metres": 134,
+    "east": 124,
+    "north": -50
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 145,
+    "east": 145,
+    "north": 10
+  },
+  {
+    "name": "Laxmi Ice Cream Pvt. Ltd.",
+    "kind": "amenity=ice_cream",
+    "metres": 175,
+    "east": -101,
+    "north": -143
+  },
+  {
+    "name": "GTB Nagar Metro Gate No. 5",
+    "kind": "railway=subway_entrance",
+    "metres": 177,
+    "east": -120,
+    "north": 130
+  },
+  {
+    "name": "Burger Singh",
+    "kind": "amenity=fast_food",
+    "metres": 178,
+    "east": 165,
+    "north": -68
+  },
+  {
+    "name": "GTB Nagar Metro Gate No. 2",
+    "kind": "railway=subway_entrance",
+    "metres": 185,
+    "east": 185,
+    "north": 6
+  },
+  {
+    "name": "Yes Bank",
+    "kind": "amenity=bank",
+    "metres": 216,
+    "east": -107,
+    "north": -188
+  },
+  {
+    "name": "Tata 1mg",
+    "kind": "amenity=pharmacy",
+    "metres": 220,
+    "east": 207,
+    "north": 74
+  },
+  {
+    "name": "Hudson Line",
+    "kind": "place=locality",
+    "metres": 244,
+    "east": 38,
+    "north": -241
+  },
+  {
+    "name": "For The Vibe",
+    "kind": "amenity=cafe",
+    "metres": 261,
+    "east": -111,
+    "north": -236
+  },
+  {
+    "name": "Azad Park",
+    "kind": "leisure=park",
+    "metres": 263,
+    "east": 62,
+    "north": 256
+  },
+  {
+    "name": "Krishna Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 266,
+    "east": -145,
+    "north": -223
+  },
+  {
+    "name": "National Agencies",
+    "kind": "amenity=pharmacy",
+    "metres": 274,
+    "east": -146,
+    "north": -232
+  },
+  {
+    "name": "Pizza Hut",
+    "kind": "amenity=restaurant",
+    "metres": 278,
+    "east": 238,
+    "north": 144
+  },
+  {
+    "name": "Kwality Chicken",
+    "kind": "amenity=restaurant",
+    "metres": 284,
+    "east": 241,
+    "north": 150
+  },
+  {
+    "name": "Indus Flavour",
+    "kind": "amenity=restaurant",
+    "metres": 287,
+    "east": -116,
+    "north": -263
+  },
+  {
+    "name": "Café Crew Brew",
+    "kind": "amenity=cafe",
+    "metres": 289,
+    "east": 243,
+    "north": 156
+  },
+  {
+    "name": "Zeelab Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 298,
+    "east": 250,
+    "north": 163
+  },
+  {
+    "name": "Hong's Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 298,
+    "east": -116,
+    "north": -274
+  },
+  {
+    "name": "Hakikat Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 314,
+    "east": 309,
+    "north": 58
+  },
+  {
+    "name": "Health Care Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 322,
+    "east": -154,
+    "north": -283
+  },
+  {
+    "name": "Teawaro",
+    "kind": "amenity=cafe",
+    "metres": 324,
+    "east": -119,
+    "north": -301
+  },
+  {
+    "name": "HealthKart",
+    "kind": "amenity=pharmacy",
+    "metres": 337,
+    "east": -156,
+    "north": -299
+  },
+  {
+    "name": "Paparizza",
+    "kind": "amenity=restaurant",
+    "metres": 342,
+    "east": -122,
+    "north": -320
+  },
+  {
+    "name": "House of Boards",
+    "kind": "leisure=amusement_arcade",
+    "metres": 350,
+    "east": -123,
+    "north": -328
+  },
+  {
+    "name": "Delifrance",
+    "kind": "amenity=cafe",
+    "metres": 353,
+    "east": -124,
+    "north": -331
+  },
+  {
+    "name": "Hans Charitable Hospital",
+    "kind": "amenity=hospital",
+    "metres": 360,
+    "east": 276,
+    "north": 231
+  },
+  {
+    "name": "Mahatma Gandhi Marg",
+    "kind": "bridge=yes",
+    "metres": 360,
+    "east": 346,
+    "north": -101
+  },
+  {
+    "name": "Mahatma Gandhi Marg",
+    "kind": "bridge=yes",
+    "metres": 361,
+    "east": 342,
+    "north": -116
+  },
+  {
+    "name": "The Belgian Waffle Co.",
+    "kind": "amenity=fast_food",
+    "metres": 363,
+    "east": -126,
+    "north": -340
+  },
+  {
+    "name": "Mr. Crust",
+    "kind": "amenity=restaurant",
+    "metres": 366,
+    "east": -127,
+    "north": -343
+  },
+  {
+    "name": "Big Yellow Door",
+    "kind": "amenity=restaurant",
+    "metres": 369,
+    "east": -127,
+    "north": -346
+  },
+  {
+    "name": "311",
+    "kind": "man_made=flagpole",
+    "metres": 379,
+    "east": -157,
+    "north": -345
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 380,
+    "east": -125,
+    "north": -359
+  },
+  {
+    "name": "Dr. Mukherjee Nagar Police Station",
+    "kind": "amenity=police",
+    "metres": 381,
+    "east": 320,
+    "north": 206
+  },
+  {
+    "name": "Nazeer Foods",
+    "kind": "amenity=restaurant",
+    "metres": 391,
+    "east": -124,
+    "north": -371
+  },
+  {
+    "name": "market place",
+    "kind": "amenity=marketplace",
+    "metres": 393,
+    "east": 150,
+    "north": 363
+  },
+  {
+    "name": "Nothing Before Coffee",
+    "kind": "amenity=cafe",
+    "metres": 395,
+    "east": -124,
+    "north": -375
+  },
+  {
+    "name": "Special Bistro",
+    "kind": "amenity=cafe",
+    "metres": 397,
+    "east": -121,
+    "north": -378
+  },
+  {
+    "name": "Uttam Chai",
+    "kind": "amenity=cafe",
+    "metres": 398,
+    "east": -123,
+    "north": -379
+  },
+  {
+    "name": "QD",
+    "kind": "amenity=restaurant",
+    "metres": 402,
+    "east": -123,
+    "north": -383
+  },
+  {
+    "name": "Police Booth",
+    "kind": "amenity=police",
+    "metres": 403,
+    "east": -163,
+    "north": -369
+  },
+  {
+    "name": "V4U",
+    "kind": "amenity=restaurant",
+    "metres": 407,
+    "east": -123,
+    "north": -388
+  },
+  {
+    "name": "Dam Frites",
+    "kind": "amenity=fast_food",
+    "metres": 410,
+    "east": -122,
+    "north": -391
+  },
+  {
+    "name": "Bagheera",
+    "kind": "amenity=cafe",
+    "metres": 418,
+    "east": -119,
+    "north": -401
+  },
+  {
+    "name": "Japji Park",
+    "kind": "leisure=park",
+    "metres": 418,
+    "east": 180,
+    "north": 377
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 420,
+    "east": -120,
+    "north": -403
+  },
+  {
+    "name": "Mukherjee Nagar Police Station (Guru Tegh Bahadur Nagar)",
+    "kind": "amenity=police",
+    "metres": 420,
+    "east": 363,
+    "north": 211
+  },
+  {
+    "name": "Nulife Multi Specialty Hospital",
+    "kind": "amenity=hospital",
+    "metres": 421,
+    "east": 302,
+    "north": 293
+  },
+  {
+    "name": "RS.PG",
+    "kind": "tourism=hostel",
+    "metres": 422,
+    "east": -7,
+    "north": 422
+  },
+  {
+    "name": "Black Panther",
+    "kind": "amenity=cafe",
+    "metres": 423,
+    "east": -117,
+    "north": -407
+  },
+  {
+    "name": "Patiala Kulcha",
+    "kind": "amenity=fast_food",
+    "metres": 424,
+    "east": -196,
+    "north": -376
+  },
+  {
+    "name": "Giani's",
+    "kind": "amenity=ice_cream",
+    "metres": 424,
+    "east": -197,
+    "north": -376
+  },
+  {
+    "name": "Zero Degrees",
+    "kind": "amenity=restaurant",
+    "metres": 425,
+    "east": -184,
+    "north": -383
+  },
+  {
+    "name": "Sambookas",
+    "kind": "amenity=restaurant",
+    "metres": 426,
+    "east": -118,
+    "north": -409
+  },
+  {
+    "name": "Snowberry",
+    "kind": "amenity=ice_cream",
+    "metres": 426,
+    "east": -174,
+    "north": -389
+  },
+  {
+    "name": "Sukhchai",
+    "kind": "amenity=cafe",
+    "metres": 428,
+    "east": -170,
+    "north": -393
+  },
+  {
+    "name": "Berco's",
+    "kind": "amenity=restaurant",
+    "metres": 429,
+    "east": -116,
+    "north": -413
+  },
+  {
+    "name": "The Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 431,
+    "east": -115,
+    "north": -415
+  },
+  {
+    "name": "Mukherjee Nagar Police Station (Guru Tegh Bahadur Nagar)",
+    "kind": "amenity=police",
+    "metres": 431,
+    "east": 365,
+    "north": 229
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 432,
+    "east": -163,
+    "north": -400
+  },
+  {
+    "name": "Cue X Console",
+    "kind": "leisure=amusement_arcade",
+    "metres": 433,
+    "east": -86,
+    "north": -424
+  },
+  {
+    "name": "Welcome Boss",
+    "kind": "amenity=cafe",
+    "metres": 434,
+    "east": -111,
+    "north": -420
+  }
+]

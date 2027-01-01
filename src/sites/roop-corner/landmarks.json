@@ -1,0 +1,163 @@
+[
+  {
+    "name": "Rajgurunagar",
+    "kind": "place=suburb",
+    "metres": 177,
+    "east": 60,
+    "north": 166
+  },
+  {
+    "name": "Khed",
+    "kind": "place=town",
+    "metres": 178,
+    "east": -121,
+    "north": -131
+  },
+  {
+    "name": "Good Luck Lunch Home",
+    "kind": "amenity=restaurant",
+    "metres": 212,
+    "east": 173,
+    "north": -122
+  },
+  {
+    "name": "Atharva Hospital",
+    "kind": "amenity=hospital",
+    "metres": 238,
+    "east": 186,
+    "north": 149
+  },
+  {
+    "name": "Hotel Suruchi Satyam Lodge",
+    "kind": "tourism=hotel",
+    "metres": 243,
+    "east": 190,
+    "north": 152
+  },
+  {
+    "name": "RAJGURUNAGAR ST STAND",
+    "kind": "amenity=bus_station",
+    "metres": 261,
+    "east": 261,
+    "north": 1
+  },
+  {
+    "name": "Rajgurunagar Bus Stop",
+    "kind": "amenity=bus_station",
+    "metres": 267,
+    "east": 267,
+    "north": 7
+  },
+  {
+    "name": "RAJGURUNAGAR ST DEPOT",
+    "kind": "amenity=bus_station",
+    "metres": 284,
+    "east": 280,
+    "north": -46
+  },
+  {
+    "name": "Sushrut Hospital",
+    "kind": "amenity=hospital",
+    "metres": 335,
+    "east": 121,
+    "north": -312
+  },
+  {
+    "name": "Mahatma Gandhi Vidhyalay PlayGround",
+    "kind": "amenity=school",
+    "metres": 415,
+    "east": -404,
+    "north": 97
+  },
+  {
+    "name": "HRM College Canteen",
+    "kind": "amenity=restaurant",
+    "metres": 453,
+    "east": 195,
+    "north": -409
+  },
+  {
+    "name": "Khed Police Station",
+    "kind": "amenity=police",
+    "metres": 470,
+    "east": 94,
+    "north": -460
+  },
+  {
+    "name": "Khed Police Station",
+    "kind": "amenity=police",
+    "metres": 473,
+    "east": -473,
+    "north": 9
+  },
+  {
+    "name": "The Bombay Mothers and Children Welfare Society",
+    "kind": "amenity=hospital",
+    "metres": 478,
+    "east": -402,
+    "north": 258
+  },
+  {
+    "name": "Hutatma Rajguru Arts, Science & Commerce College",
+    "kind": "amenity=college",
+    "metres": 498,
+    "east": 242,
+    "north": -435
+  },
+  {
+    "name": "Wafgaonkar Hospital",
+    "kind": "amenity=hospital",
+    "metres": 500,
+    "east": -448,
+    "north": 221
+  },
+  {
+    "name": "Rajgurunagar",
+    "kind": "amenity=courthouse",
+    "metres": 551,
+    "east": -549,
+    "north": 48
+  },
+  {
+    "name": "Pune Nashik Road",
+    "kind": "bridge=yes",
+    "metres": 579,
+    "east": 12,
+    "north": -579
+  },
+  {
+    "name": "Water Tank (Wada Road)",
+    "kind": "man_made=storage_tank",
+    "metres": 590,
+    "east": -535,
+    "north": 248
+  },
+  {
+    "name": "Z. P. School Ground",
+    "kind": "amenity=school",
+    "metres": 612,
+    "east": 360,
+    "north": 495
+  },
+  {
+    "name": "Hotel Atithi Pure Veg",
+    "kind": "amenity=restaurant",
+    "metres": 665,
+    "east": -564,
+    "north": 352
+  },
+  {
+    "name": "Bhima",
+    "kind": "waterway=river",
+    "metres": 9793,
+    "east": -9327,
+    "north": 2984
+  },
+  {
+    "name": "Bhima",
+    "kind": "waterway=river",
+    "metres": 209210,
+    "east": 166492,
+    "north": -126685
+  }
+]

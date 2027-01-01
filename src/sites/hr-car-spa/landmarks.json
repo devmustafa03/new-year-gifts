@@ -1,0 +1,331 @@
+[
+  {
+    "name": "Sharma Sweets",
+    "kind": "amenity=fast_food",
+    "metres": 36,
+    "east": -1,
+    "north": -36
+  },
+  {
+    "name": "Lajwanthi Foundation Trust Physiotherapy",
+    "kind": "amenity=hospital",
+    "metres": 84,
+    "east": 83,
+    "north": 11
+  },
+  {
+    "name": "Shukla Sweets",
+    "kind": "amenity=fast_food",
+    "metres": 94,
+    "east": 94,
+    "north": -9
+  },
+  {
+    "name": "Preet Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 101,
+    "east": 101,
+    "north": 2
+  },
+  {
+    "name": "Gurudwara Ram Nagar",
+    "kind": "amenity=place_of_worship",
+    "metres": 106,
+    "east": 97,
+    "north": 42
+  },
+  {
+    "name": "Sahil Hospital",
+    "kind": "amenity=hospital",
+    "metres": 168,
+    "east": 129,
+    "north": -107
+  },
+  {
+    "name": "Namdhari Dharamshala Partap",
+    "kind": "amenity=place_of_worship",
+    "metres": 206,
+    "east": 10,
+    "north": -206
+  },
+  {
+    "name": "Kalicharan Di Hatti",
+    "kind": "amenity=fast_food",
+    "metres": 225,
+    "east": 147,
+    "north": -171
+  },
+  {
+    "name": "S.A.S. Public School",
+    "kind": "amenity=school",
+    "metres": 281,
+    "east": 175,
+    "north": -220
+  },
+  {
+    "name": "Gurudwara Sahibzada ajist singh Ji",
+    "kind": "amenity=place_of_worship",
+    "metres": 297,
+    "east": 165,
+    "north": -247
+  },
+  {
+    "name": "Gurudwara Sahibzada Ajit Singh Nagar",
+    "kind": "amenity=place_of_worship",
+    "metres": 299,
+    "east": 169,
+    "north": -247
+  },
+  {
+    "name": "Gurudwara Mata Bhagwanti",
+    "kind": "amenity=place_of_worship",
+    "metres": 404,
+    "east": -268,
+    "north": -302
+  },
+  {
+    "name": "Sangeet Cinema",
+    "kind": "amenity=cinema",
+    "metres": 451,
+    "east": -413,
+    "north": 182
+  },
+  {
+    "name": "Hotel Rajpal Regency",
+    "kind": "tourism=hotel",
+    "metres": 501,
+    "east": -133,
+    "north": -483
+  },
+  {
+    "name": "Basant Park",
+    "kind": "leisure=park",
+    "metres": 501,
+    "east": -458,
+    "north": -202
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 519,
+    "east": -430,
+    "north": 290
+  },
+  {
+    "name": "Shri Rama Charitable Hospital",
+    "kind": "amenity=hospital",
+    "metres": 523,
+    "east": 222,
+    "north": 474
+  },
+  {
+    "name": "Shri Radhe Krishna Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 537,
+    "east": 194,
+    "north": -501
+  },
+  {
+    "name": "V.K. Steel",
+    "kind": "tourism=artwork",
+    "metres": 539,
+    "east": -285,
+    "north": 458
+  },
+  {
+    "name": "Pahwa Hospital",
+    "kind": "amenity=hospital",
+    "metres": 566,
+    "east": -566,
+    "north": -22
+  },
+  {
+    "name": "Link Road Flyover",
+    "kind": "bridge=yes",
+    "metres": 585,
+    "east": -469,
+    "north": 349
+  },
+  {
+    "name": "Link Road Flyover",
+    "kind": "bridge=yes",
+    "metres": 591,
+    "east": -473,
+    "north": 355
+  },
+  {
+    "name": "SNS Pahawa Charitable Hospital Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 593,
+    "east": -582,
+    "north": -114
+  },
+  {
+    "name": "Police station Shimla puri",
+    "kind": "amenity=police",
+    "metres": 667,
+    "east": -632,
+    "north": 214
+  },
+  {
+    "name": "K B Machine Tools",
+    "kind": "man_made=works",
+    "metres": 679,
+    "east": -544,
+    "north": 406
+  },
+  {
+    "name": "Link Road Flyover Ramp",
+    "kind": "bridge=yes",
+    "metres": 683,
+    "east": -627,
+    "north": 270
+  },
+  {
+    "name": "Link Road Flyover Ramp",
+    "kind": "bridge=yes",
+    "metres": 691,
+    "east": -629,
+    "north": 287
+  },
+  {
+    "name": "Shri Waheguru Public School",
+    "kind": "amenity=school",
+    "metres": 702,
+    "east": -31,
+    "north": -701
+  },
+  {
+    "name": "Govt. senior Model School",
+    "kind": "amenity=school",
+    "metres": 723,
+    "east": 341,
+    "north": 637
+  },
+  {
+    "name": "Kalsi Metal Craft",
+    "kind": "man_made=works",
+    "metres": 732,
+    "east": 160,
+    "north": -714
+  },
+  {
+    "name": "Vishkarma School, ",
+    "kind": "amenity=school",
+    "metres": 732,
+    "east": 720,
+    "north": 133
+  },
+  {
+    "name": "Vishkarma School",
+    "kind": "amenity=school",
+    "metres": 733,
+    "east": 721,
+    "north": 131
+  },
+  {
+    "name": "Link Road Flyover",
+    "kind": "bridge=yes",
+    "metres": 738,
+    "east": -687,
+    "north": 270
+  },
+  {
+    "name": "Link Road Flyover",
+    "kind": "bridge=yes",
+    "metres": 740,
+    "east": -686,
+    "north": 278
+  },
+  {
+    "name": "Water tank",
+    "kind": "amenity=drinking_water",
+    "metres": 774,
+    "east": 48,
+    "north": 773
+  },
+  {
+    "name": "Dholewal Flyover Ramp",
+    "kind": "bridge=yes",
+    "metres": 827,
+    "east": 308,
+    "north": 768
+  },
+  {
+    "name": "Dholewal Chowk",
+    "kind": "place=Chowk",
+    "metres": 841,
+    "east": 158,
+    "north": 826
+  },
+  {
+    "name": "Division No. 6",
+    "kind": "amenity=police",
+    "metres": 854,
+    "east": 313,
+    "north": 795
+  },
+  {
+    "name": "Vishkarma Park",
+    "kind": "leisure=park",
+    "metres": 898,
+    "east": -653,
+    "north": -617
+  },
+  {
+    "name": "Dholewal Flyover Ramp",
+    "kind": "bridge=yes",
+    "metres": 925,
+    "east": 42,
+    "north": 924
+  },
+  {
+    "name": "Dholewal Flyover",
+    "kind": "bridge=yes",
+    "metres": 1118,
+    "east": 272,
+    "north": 1084
+  },
+  {
+    "name": "Dholewal Flyover",
+    "kind": "bridge=yes",
+    "metres": 1121,
+    "east": 265,
+    "north": 1089
+  },
+  {
+    "name": "Link Road Flyover",
+    "kind": "bridge=yes",
+    "metres": 1240,
+    "east": -1211,
+    "north": 265
+  },
+  {
+    "name": "Link Road Flyover",
+    "kind": "bridge=yes",
+    "metres": 1244,
+    "east": -1213,
+    "north": 274
+  },
+  {
+    "name": "Delhi-Ldh",
+    "kind": "railway=rail",
+    "metres": 3888,
+    "east": 3734,
+    "north": -1083
+  },
+  {
+    "name": "Ludhiana-Chandigarh Railway Track",
+    "kind": "railway=rail",
+    "metres": 3922,
+    "east": 3761,
+    "north": -1113
+  },
+  {
+    "name": "Delhi-Ldh",
+    "kind": "railway=rail",
+    "metres": 3974,
+    "east": 3794,
+    "north": -1182
+  }
+]

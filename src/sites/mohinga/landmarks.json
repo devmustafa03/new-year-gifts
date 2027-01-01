@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Mohinga",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Green Neko",
+    "kind": "amenity=cafe",
+    "metres": 11,
+    "east": 0,
+    "north": -11
+  },
+  {
+    "name": "Chak-Khum",
+    "kind": "amenity=restaurant",
+    "metres": 11,
+    "east": -11,
+    "north": 3
+  },
+  {
+    "name": "Kittea",
+    "kind": "amenity=fast_food",
+    "metres": 13,
+    "east": -11,
+    "north": -7
+  },
+  {
+    "name": "Dear Naga",
+    "kind": "amenity=restaurant",
+    "metres": 15,
+    "east": -12,
+    "north": 9
+  },
+  {
+    "name": "Cultured",
+    "kind": "amenity=cafe",
+    "metres": 19,
+    "east": 15,
+    "north": 11
+  },
+  {
+    "name": "Kori's",
+    "kind": "amenity=restaurant",
+    "metres": 21,
+    "east": -20,
+    "north": 7
+  },
+  {
+    "name": "Kunal Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 22,
+    "east": 16,
+    "north": 15
+  },
+  {
+    "name": "Dine Estee",
+    "kind": "amenity=restaurant",
+    "metres": 23,
+    "east": -23,
+    "north": -1
+  },
+  {
+    "name": "The Categorical Eat-Pham",
+    "kind": "amenity=restaurant",
+    "metres": 25,
+    "east": 17,
+    "north": 18
+  },
+  {
+    "name": "Heritage Naga Food Nagaland",
+    "kind": "amenity=restaurant",
+    "metres": 29,
+    "east": 12,
+    "north": 26
+  },
+  {
+    "name": "Mila's Mama Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 33,
+    "east": 13,
+    "north": 30
+  },
+  {
+    "name": "Mila's Mama Kitchen Himalayan Cuisine",
+    "kind": "amenity=restaurant",
+    "metres": 39,
+    "east": 15,
+    "north": 36
+  },
+  {
+    "name": "Breigh",
+    "kind": "amenity=cafe",
+    "metres": 51,
+    "east": -50,
+    "north": 8
+  },
+  {
+    "name": "Tinku Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 53,
+    "east": 27,
+    "north": 46
+  },
+  {
+    "name": "Humayunpur",
+    "kind": "place=neighbourhood",
+    "metres": 54,
+    "east": 54,
+    "north": -7
+  },
+  {
+    "name": "Lama Bakery and Cafe",
+    "kind": "amenity=cafe",
+    "metres": 59,
+    "east": 20,
+    "north": 55
+  },
+  {
+    "name": "Oh! Assam",
+    "kind": "amenity=restaurant",
+    "metres": 61,
+    "east": -53,
+    "north": 30
+  },
+  {
+    "name": "Chak-Shang",
+    "kind": "amenity=restaurant",
+    "metres": 62,
+    "east": -61,
+    "north": 8
+  },
+  {
+    "name": "Noods",
+    "kind": "amenity=fast_food",
+    "metres": 63,
+    "east": 29,
+    "north": 56
+  },
+  {
+    "name": "Tkyak",
+    "kind": "amenity=restaurant",
+    "metres": 66,
+    "east": 14,
+    "north": 64
+  },
+  {
+    "name": "Bhamsagar",
+    "kind": "amenity=restaurant",
+    "metres": 67,
+    "east": -9,
+    "north": -66
+  },
+  {
+    "name": "Rosang cafe",
+    "kind": "amenity=cafe",
+    "metres": 70,
+    "east": -9,
+    "north": 69
+  },
+  {
+    "name": "4B's Flavor House",
+    "kind": "amenity=fast_food",
+    "metres": 73,
+    "east": 1,
+    "north": 73
+  },
+  {
+    "name": "Kimi & Co",
+    "kind": "amenity=restaurant",
+    "metres": 73,
+    "east": -7,
+    "north": 73
+  },
+  {
+    "name": "Yorkobi House",
+    "kind": "amenity=restaurant",
+    "metres": 74,
+    "east": 63,
+    "north": 39
+  },
+  {
+    "name": "Yalla Lucknawi Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 75,
+    "east": 53,
+    "north": -53
+  },
+  {
+    "name": "Bing Cha",
+    "kind": "amenity=cafe",
+    "metres": 79,
+    "east": 73,
+    "north": 30
+  },
+  {
+    "name": "10zin Restro",
+    "kind": "amenity=cafe",
+    "metres": 79,
+    "east": 4,
+    "north": 79
+  },
+  {
+    "name": "Bhansaghar",
+    "kind": "amenity=restaurant",
+    "metres": 85,
+    "east": -85,
+    "north": 0
+  },
+  {
+    "name": "Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 88,
+    "east": 85,
+    "north": 23
+  },
+  {
+    "name": "Wake & Shake",
+    "kind": "amenity=fast_food",
+    "metres": 90,
+    "east": -35,
+    "north": 83
+  },
+  {
+    "name": "R R Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 92,
+    "east": 92,
+    "north": 9
+  },
+  {
+    "name": "Jat Choupal",
+    "kind": "amenity=community_centre",
+    "metres": 93,
+    "east": 76,
+    "north": -53
+  },
+  {
+    "name": "Shri Shyam Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 98,
+    "east": -52,
+    "north": 83
+  },
+  {
+    "name": "Laphing's Corner",
+    "kind": "amenity=fast_food",
+    "metres": 101,
+    "east": 4,
+    "north": 101
+  },
+  {
+    "name": "Shilloi Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 104,
+    "east": -103,
+    "north": 13
+  },
+  {
+    "name": "Kidang",
+    "kind": "amenity=restaurant",
+    "metres": 106,
+    "east": -104,
+    "north": -22
+  },
+  {
+    "name": "Jaatav Chaupal",
+    "kind": "amenity=community_centre",
+    "metres": 107,
+    "east": 104,
+    "north": 25
+  },
+  {
+    "name": "The Chef",
+    "kind": "amenity=restaurant",
+    "metres": 109,
+    "east": -83,
+    "north": 71
+  },
+  {
+    "name": "Northeast Kitchen",
+    "kind": "amenity=fast_food",
+    "metres": 110,
+    "east": -109,
+    "north": 16
+  },
+  {
+    "name": "Mizo Diner",
+    "kind": "amenity=restaurant",
+    "metres": 132,
+    "east": -122,
+    "north": 50
+  },
+  {
+    "name": "Oichi",
+    "kind": "amenity=fast_food",
+    "metres": 134,
+    "east": 8,
+    "north": 134
+  },
+  {
+    "name": "Krishna Nagar Sewage Pumping Station",
+    "kind": "man_made=pumping_station",
+    "metres": 141,
+    "east": 62,
+    "north": 127
+  },
+  {
+    "name": "Pahadi Kitchen and Bistro",
+    "kind": "amenity=restaurant",
+    "metres": 146,
+    "east": 9,
+    "north": 146
+  },
+  {
+    "name": "Wa-ri",
+    "kind": "amenity=restaurant",
+    "metres": 150,
+    "east": 9,
+    "north": 150
+  },
+  {
+    "name": "Hinoki - Slow Bar",
+    "kind": "amenity=cafe",
+    "metres": 152,
+    "east": 98,
+    "north": -116
+  },
+  {
+    "name": "Momos Stand",
+    "kind": "amenity=fast_food",
+    "metres": 156,
+    "east": 6,
+    "north": 156
+  },
+  {
+    "name": "Shri Shyam Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 157,
+    "east": -11,
+    "north": 157
+  },
+  {
+    "name": "Hentak",
+    "kind": "amenity=restaurant",
+    "metres": 158,
+    "east": -16,
+    "north": 157
+  },
+  {
+    "name": "Laphing's Corner",
+    "kind": "amenity=restaurant",
+    "metres": 158,
+    "east": -18,
+    "north": 157
+  },
+  {
+    "name": "Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 159,
+    "east": 148,
+    "north": 59
+  },
+  {
+    "name": "Humayunpur Barat Ghar",
+    "kind": "amenity=community_centre",
+    "metres": 160,
+    "east": 87,
+    "north": 134
+  },
+  {
+    "name": "Cafe Doma",
+    "kind": "amenity=cafe",
+    "metres": 170,
+    "east": 96,
+    "north": -140
+  },
+  {
+    "name": "Yong's Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 177,
+    "east": -171,
+    "north": 46
+  },
+  {
+    "name": "D.M.G. play school",
+    "kind": "amenity=school",
+    "metres": 179,
+    "east": -65,
+    "north": 167
+  },
+  {
+    "name": "Gurudwara Sri Guru Singh Sabha",
+    "kind": "amenity=place_of_worship",
+    "metres": 181,
+    "east": 78,
+    "north": 163
+  },
+  {
+    "name": "Golden China Hut",
+    "kind": "amenity=restaurant",
+    "metres": 216,
+    "east": 213,
+    "north": 37
+  },
+  {
+    "name": "Lunia Ita-Chi",
+    "kind": "amenity=restaurant",
+    "metres": 217,
+    "east": 213,
+    "north": 41
+  },
+  {
+    "name": "Jai Mata Di",
+    "kind": "amenity=restaurant",
+    "metres": 220,
+    "east": 215,
+    "north": 45
+  },
+  {
+    "name": "Maheshi Da Frontier Punjabi Dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 222,
+    "east": 219,
+    "north": 36
+  },
+  {
+    "name": "Delhi Chaat House",
+    "kind": "amenity=fast_food",
+    "metres": 239,
+    "east": 233,
+    "north": 54
+  },
+  {
+    "name": "Center for Sight",
+    "kind": "amenity=hospital",
+    "metres": 309,
+    "east": -276,
+    "north": -139
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 318,
+    "east": 189,
+    "north": -256
+  },
+  {
+    "name": "IndusInd Bank",
+    "kind": "amenity=bank",
+    "metres": 333,
+    "east": 210,
+    "north": -258
+  },
+  {
+    "name": "Pali Dhaba",
+    "kind": "amenity=fast_food",
+    "metres": 335,
+    "east": 335,
+    "north": -8
+  },
+  {
+    "name": "IDFC First Bank",
+    "kind": "amenity=bank",
+    "metres": 340,
+    "east": 223,
+    "north": -257
+  },
+  {
+    "name": "Ram park",
+    "kind": "leisure=park",
+    "metres": 341,
+    "east": -337,
+    "north": 49
+  },
+  {
+    "name": "Yes Bank",
+    "kind": "amenity=bank",
+    "metres": 345,
+    "east": 229,
+    "north": -258
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 349,
+    "east": 235,
+    "north": -258
+  },
+  {
+    "name": "Blue Tokai",
+    "kind": "amenity=pub",
+    "metres": 353,
+    "east": 298,
+    "north": -189
+  },
+  {
+    "name": "Bank of India",
+    "kind": "amenity=bank",
+    "metres": 359,
+    "east": 249,
+    "north": -259
+  },
+  {
+    "name": "Jan Aushadhi",
+    "kind": "amenity=pharmacy",
+    "metres": 359,
+    "east": 349,
+    "north": 86
+  },
+  {
+    "name": "The Piano Man",
+    "kind": "amenity=bar",
+    "metres": 361,
+    "east": 298,
+    "north": -203
+  },
+  {
+    "name": "Guru Harkrishan Public School",
+    "kind": "amenity=school",
+    "metres": 367,
+    "east": 342,
+    "north": 132
+  },
+  {
+    "name": "Maademy Studio",
+    "kind": "amenity=music_school",
+    "metres": 378,
+    "east": -79,
+    "north": 370
+  },
+  {
+    "name": "Sukhchai",
+    "kind": "amenity=cafe",
+    "metres": 383,
+    "east": 302,
+    "north": -236
+  },
+  {
+    "name": "Sant Nirankari Satsang Bhavan",
+    "kind": "amenity=community_centre",
+    "metres": 384,
+    "east": -101,
+    "north": 370
+  },
+  {
+    "name": "Grover Cafe",
+    "kind": "amenity=fast_food",
+    "metres": 396,
+    "east": 301,
+    "north": -257
+  },
+  {
+    "name": "Saint Mary's School",
+    "kind": "amenity=school",
+    "metres": 416,
+    "east": -289,
+    "north": 299
+  },
+  {
+    "name": "The Dreamhouse",
+    "kind": "tourism=guest_house",
+    "metres": 421,
+    "east": -363,
+    "north": 213
+  },
+  {
+    "name": "Badminton park",
+    "kind": "leisure=park",
+    "metres": 429,
+    "east": -428,
+    "north": 35
+  },
+  {
+    "name": "Safdarjung Enclave",
+    "kind": "place=suburb",
+    "metres": 430,
+    "east": -122,
+    "north": 412
+  },
+  {
+    "name": "Arjun Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 435,
+    "east": 435,
+    "north": 1
+  },
+  {
+    "name": "Shorout villa",
+    "kind": "tourism=hotel",
+    "metres": 448,
+    "east": -233,
+    "north": 383
+  },
+  {
+    "name": "Dr. Sudha`s Ayurveda Kendra",
+    "kind": "amenity=hospital",
+    "metres": 483,
+    "east": -482,
+    "north": -36
+  },
+  {
+    "name": "Block B-3",
+    "kind": "place=city_block",
+    "metres": 484,
+    "east": -192,
+    "north": 444
+  },
+  {
+    "name": "Block B-2",
+    "kind": "place=city_block",
+    "metres": 495,
+    "east": -398,
+    "north": 294
+  },
+  {
+    "name": "Baikunth Kutter",
+    "kind": "tourism=guest_house",
+    "metres": 508,
+    "east": -292,
+    "north": 416
+  },
+  {
+    "name": "Deer Park",
+    "kind": "leisure=park",
+    "metres": 517,
+    "east": 51,
+    "north": -514
+  }
+]

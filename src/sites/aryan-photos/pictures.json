@@ -1,0 +1,29 @@
+{
+  "karve-hut": {
+    "title": "Karve Kutir, Pune",
+    "creator": "DesiBoy101",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Karve_Kutir,_Pune.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "mutha": {
+    "title": "A beautiful view of Mutha River from Rajaram Bridge in Pune",
+    "creator": "DesiBoy101",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_beautiful_view_of_Mutha_River_from_Rajaram_Bridge_in_Pune.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "bridge": {
+    "title": "Rajaram Bridge on Mutha River as seen from Hingneshwar Temple ghat in Pune",
+    "creator": "DesiBoy101",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rajaram_Bridge_on_Mutha_River_as_seen_from_Hingneshwar_Temple_ghat_in_Pune.jpg",
+    "width": 1600,
+    "height": 900
+  }
+}

@@ -1,0 +1,184 @@
+[
+  {
+    "name": "Deva Food Mart",
+    "kind": "amenity=restaurant",
+    "metres": 123,
+    "east": 102,
+    "north": -68
+  },
+  {
+    "name": "novelty cinema aliganj",
+    "kind": "amenity=cinema",
+    "metres": 167,
+    "east": 82,
+    "north": -145
+  },
+  {
+    "name": "Butter Story Times",
+    "kind": "amenity=cafe",
+    "metres": 171,
+    "east": -126,
+    "north": 116
+  },
+  {
+    "name": "Government Industrial Training Institute",
+    "kind": "amenity=college",
+    "metres": 343,
+    "east": 243,
+    "north": 242
+  },
+  {
+    "name": "Susanjeevani Hospital Maternity and Eye Care Centre",
+    "kind": "amenity=hospital",
+    "metres": 345,
+    "east": 222,
+    "north": -264
+  },
+  {
+    "name": "Shri Mahabir Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 472,
+    "east": 469,
+    "north": 54
+  },
+  {
+    "name": "Sunflower Medical and Gynae Centre",
+    "kind": "amenity=hospital",
+    "metres": 528,
+    "east": -327,
+    "north": -414
+  },
+  {
+    "name": "Vidisha Park",
+    "kind": "leisure=park",
+    "metres": 543,
+    "east": 529,
+    "north": -123
+  },
+  {
+    "name": "Hoerner College",
+    "kind": "amenity=college",
+    "metres": 607,
+    "east": 419,
+    "north": -439
+  },
+  {
+    "name": "Neera Hospital - Lucknow",
+    "kind": "amenity=hospital",
+    "metres": 631,
+    "east": 591,
+    "north": 221
+  },
+  {
+    "name": "Chandganj Flyover",
+    "kind": "bridge=yes",
+    "metres": 634,
+    "east": -133,
+    "north": -620
+  },
+  {
+    "name": "Ginger Eats and Arts",
+    "kind": "amenity=cafe",
+    "metres": 756,
+    "east": 541,
+    "north": -528
+  },
+  {
+    "name": "Precision Eye Care",
+    "kind": "amenity=hospital",
+    "metres": 795,
+    "east": -735,
+    "north": 302
+  },
+  {
+    "name": "B.N.K. Hospital Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 831,
+    "east": -753,
+    "north": -351
+  },
+  {
+    "name": "Dandaiya Market",
+    "kind": "place=neighbourhood",
+    "metres": 835,
+    "east": 691,
+    "north": 469
+  },
+  {
+    "name": "Nirala Nagar Railway Crossing Flyover",
+    "kind": "bridge=yes",
+    "metres": 859,
+    "east": -850,
+    "north": 123
+  },
+  {
+    "name": "Nehru Bal Vatika",
+    "kind": "leisure=park",
+    "metres": 860,
+    "east": -715,
+    "north": 477
+  },
+  {
+    "name": "Nirala Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 888,
+    "east": -499,
+    "north": -734
+  },
+  {
+    "name": "Seemanjay Park Running Track",
+    "kind": "leisure=track",
+    "metres": 893,
+    "east": 856,
+    "north": -253
+  },
+  {
+    "name": "Dr Kanchan Srivastava Dermatologist",
+    "kind": "amenity=hospital",
+    "metres": 894,
+    "east": 142,
+    "north": 883
+  },
+  {
+    "name": "Seemanjay Park",
+    "kind": "leisure=park",
+    "metres": 894,
+    "east": 857,
+    "north": -253
+  },
+  {
+    "name": "Vivekananda Polyclinic and Institute Of Medical Sciences",
+    "kind": "amenity=hospital",
+    "metres": 915,
+    "east": -198,
+    "north": -893
+  },
+  {
+    "name": "Chetan Vihar Vatika",
+    "kind": "leisure=park",
+    "metres": 934,
+    "east": -783,
+    "north": 510
+  },
+  {
+    "name": "L Park - Mahanagar",
+    "kind": "leisure=park",
+    "metres": 952,
+    "east": 872,
+    "north": -381
+  },
+  {
+    "name": "Nirala Nagar Railway Crossing Flyover",
+    "kind": "bridge=yes",
+    "metres": 998,
+    "east": -981,
+    "north": -183
+  },
+  {
+    "name": "Rajkiya Udyan, Aliganj",
+    "kind": "leisure=park",
+    "metres": 1014,
+    "east": 473,
+    "north": 897
+  }
+]

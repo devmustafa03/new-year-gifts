@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Itwa",
+    "kind": "place=village",
+    "metres": 472,
+    "east": -139,
+    "north": -451
+  },
+  {
+    "name": "Domariaganj",
+    "kind": "place=town",
+    "metres": 15119,
+    "east": -4472,
+    "north": -14443
+  },
+  {
+    "name": "Barhni",
+    "kind": "railway=station",
+    "metres": 20258,
+    "east": 9280,
+    "north": 18008
+  },
+  {
+    "name": "Barhni",
+    "kind": "place=town",
+    "metres": 20371,
+    "east": 9205,
+    "north": 18173
+  },
+  {
+    "name": "Pachperwa",
+    "kind": "railway=station",
+    "metres": 22588,
+    "east": -5813,
+    "north": 21827
+  },
+  {
+    "name": "Gainsari Junction",
+    "kind": "railway=station",
+    "metres": 26171,
+    "east": -14907,
+    "north": 21510
+  },
+  {
+    "name": "Utraula",
+    "kind": "place=town",
+    "metres": 27573,
+    "east": -27514,
+    "north": -1804
+  },
+  {
+    "name": "Bansi",
+    "kind": "place=village",
+    "metres": 29120,
+    "east": 23245,
+    "north": -17540
+  },
+  {
+    "name": "Chilhia",
+    "kind": "railway=station",
+    "metres": 29534,
+    "east": 29499,
+    "north": 1433
+  }
+]

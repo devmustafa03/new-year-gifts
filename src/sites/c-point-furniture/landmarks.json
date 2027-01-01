@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Shaaheed vir rushikesh park",
+    "kind": "leisure=park",
+    "metres": 353,
+    "east": 305,
+    "north": 177
+  },
+  {
+    "name": "Prasad Hospital, Ahmedabad",
+    "kind": "amenity=hospital",
+    "metres": 641,
+    "east": -628,
+    "north": -127
+  },
+  {
+    "name": "TEJASYA ORTHOPAEDIC HOSPITAL - DR RAVI PATEL orthopaedic surgeon",
+    "kind": "amenity=hospital",
+    "metres": 690,
+    "east": 679,
+    "north": -120
+  },
+  {
+    "name": "Dadu Cafe",
+    "kind": "amenity=cafe",
+    "metres": 735,
+    "east": 723,
+    "north": -131
+  },
+  {
+    "name": "Naroda",
+    "kind": "place=suburb",
+    "metres": 2817,
+    "east": -1296,
+    "north": 2501
+  },
+  {
+    "name": "Sardargram",
+    "kind": "railway=station",
+    "metres": 3157,
+    "east": -2156,
+    "north": 2306
+  },
+  {
+    "name": "Naroda",
+    "kind": "railway=station",
+    "metres": 3893,
+    "east": -552,
+    "north": 3854
+  },
+  {
+    "name": "Asarva",
+    "kind": "railway=station",
+    "metres": 5203,
+    "east": -5149,
+    "north": -745
+  },
+  {
+    "name": "Dada Harir Vav",
+    "kind": "tourism=attraction",
+    "metres": 6047,
+    "east": -5942,
+    "north": -1124
+  },
+  {
+    "name": "Government Dental College ,Ahemedabad",
+    "kind": "amenity=college",
+    "metres": 6061,
+    "east": -6060,
+    "north": -118
+  },
+  {
+    "name": "Vastral",
+    "kind": "place=suburb",
+    "metres": 6226,
+    "east": -107,
+    "north": -6225
+  },
+  {
+    "name": "Kalupur Railway Station",
+    "kind": "railway=station",
+    "metres": 6830,
+    "east": -6181,
+    "north": -2905
+  },
+  {
+    "name": "Shahibaug",
+    "kind": "place=suburb",
+    "metres": 6877,
+    "east": -6856,
+    "north": 540
+  },
+  {
+    "name": "Ahmedabad Junction",
+    "kind": "railway=station",
+    "metres": 6955,
+    "east": -6400,
+    "north": -2723
+  },
+  {
+    "name": "Kankaria East",
+    "kind": "railway=station",
+    "metres": 6996,
+    "east": -5786,
+    "north": -3933
+  },
+  {
+    "name": "Calico Textile Museum",
+    "kind": "tourism=museum",
+    "metres": 7283,
+    "east": -7273,
+    "north": 377
+  },
+  {
+    "name": "Calico Textile Museum",
+    "kind": "tourism=museum",
+    "metres": 7283,
+    "east": -7273,
+    "north": 383
+  },
+  {
+    "name": "Amritavarshini Vav",
+    "kind": "historic=monument",
+    "metres": 7395,
+    "east": -6799,
+    "north": -2908
+  },
+  {
+    "name": "Sardar Patel National Memorial",
+    "kind": "tourism=museum",
+    "metres": 7496,
+    "east": -7404,
+    "north": 1174
+  },
+  {
+    "name": "AEC",
+    "kind": "railway=station",
+    "metres": 7683,
+    "east": -7190,
+    "north": 2707
+  },
+  {
+    "name": "Maninagar",
+    "kind": "railway=station",
+    "metres": 7883,
+    "east": -5335,
+    "north": -5803
+  },
+  {
+    "name": "Raipur Gate",
+    "kind": "historic=city_gate",
+    "metres": 7956,
+    "east": -7037,
+    "north": -3713
+  },
+  {
+    "name": "Kankaria Lake",
+    "kind": "natural=water",
+    "metres": 8078,
+    "east": -6379,
+    "north": -4956
+  },
+  {
+    "name": "Sabarmati Junction",
+    "kind": "railway=station",
+    "metres": 8157,
+    "east": -7832,
+    "north": 2279
+  },
+  {
+    "name": "Sabarmati BG",
+    "kind": "railway=station",
+    "metres": 8165,
+    "east": -7623,
+    "north": 2926
+  },
+  {
+    "name": "Historic City of Ahmadabad",
+    "kind": "place=quarter",
+    "metres": 8212,
+    "east": -7817,
+    "north": -2516
+  },
+  {
+    "name": "Manek Chowk",
+    "kind": "place=quarter",
+    "metres": 8229,
+    "east": -7634,
+    "north": -3073
+  },
+  {
+    "name": "Sabarmati",
+    "kind": "railway=station",
+    "metres": 8267,
+    "east": -7301,
+    "north": 3879
+  },
+  {
+    "name": "Maninagar",
+    "kind": "place=suburb",
+    "metres": 8290,
+    "east": -5815,
+    "north": -5908
+  },
+  {
+    "name": "Astodia Darwaza",
+    "kind": "historic=city_gate",
+    "metres": 8334,
+    "east": -7428,
+    "north": -3779
+  },
+  {
+    "name": "Motera Stadium",
+    "kind": "railway=station",
+    "metres": 8545,
+    "east": -6842,
+    "north": 5119
+  },
+  {
+    "name": "Teen Darwaza",
+    "kind": "historic=city_gate",
+    "metres": 8604,
+    "east": -8085,
+    "north": -2943
+  },
+  {
+    "name": "Sabarmati",
+    "kind": "place=suburb",
+    "metres": 8605,
+    "east": -7771,
+    "north": 3696
+  },
+  {
+    "name": "Overhead Water Tank",
+    "kind": "man_made=water_tower",
+    "metres": 9134,
+    "east": -8680,
+    "north": -2844
+  },
+  {
+    "name": "Ahmedabad",
+    "kind": "place=city",
+    "metres": 9145,
+    "east": -8546,
+    "north": -3256
+  },
+  {
+    "name": "Lal Darwaja AMTS Bus Stop",
+    "kind": "amenity=bus_station",
+    "metres": 9189,
+    "east": -8699,
+    "north": -2961
+  },
+  {
+    "name": "Lokmanya Tilak Garden (Victoria Garden)",
+    "kind": "leisure=park",
+    "metres": 9255,
+    "east": -8647,
+    "north": -3300
+  },
+  {
+    "name": "Jamalpur",
+    "kind": "place=suburb",
+    "metres": 9295,
+    "east": -8340,
+    "north": -4104
+  },
+  {
+    "name": "Ranip",
+    "kind": "place=suburb",
+    "metres": 9370,
+    "east": -8918,
+    "north": 2876
+  },
+  {
+    "name": "Vishwakarma Government Engineering College, Chandkheda",
+    "kind": "amenity=college",
+    "metres": 9373,
+    "east": -7084,
+    "north": 6138
+  },
+  {
+    "name": "Jamalpur Darwaja",
+    "kind": "historic=city_gate",
+    "metres": 9425,
+    "east": -8402,
+    "north": -4271
+  },
+  {
+    "name": "Swami Vivekananda Bridge",
+    "kind": "bridge=yes",
+    "metres": 9561,
+    "east": -9027,
+    "north": -3151
+  },
+  {
+    "name": "Swami Vivekananda Bridge",
+    "kind": "bridge=yes",
+    "metres": 9571,
+    "east": -9031,
+    "north": -3170
+  },
+  {
+    "name": "Patang - The Revolving Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 9740,
+    "east": -9353,
+    "north": -2720
+  },
+  {
+    "name": "Shah E Alam Roza",
+    "kind": "amenity=place_of_worship",
+    "metres": 9856,
+    "east": -7570,
+    "north": -6311
+  },
+  {
+    "name": "Usmanpura",
+    "kind": "place=suburb",
+    "metres": 9857,
+    "east": -9856,
+    "north": -145
+  },
+  {
+    "name": "Maneklal Jethalal Library",
+    "kind": "amenity=library",
+    "metres": 9986,
+    "east": -9505,
+    "north": -3061
+  },
+  {
+    "name": "Ahmedabad Town Hall",
+    "kind": "amenity=townhall",
+    "metres": 10003,
+    "east": -9501,
+    "north": -3130
+  },
+  {
+    "name": "Smt. N.H.L. Municipal Medical College",
+    "kind": "amenity=college",
+    "metres": 10092,
+    "east": -9434,
+    "north": -3585
+  },
+  {
+    "name": "Sardar Bridge",
+    "kind": "bridge=yes",
+    "metres": 10124,
+    "east": -9116,
+    "north": -4405
+  },
+  {
+    "name": "Kali Road",
+    "kind": "railway=station",
+    "metres": 10210,
+    "east": -8747,
+    "north": 5266
+  },
+  {
+    "name": "Villa Shodhan",
+    "kind": "tourism=attraction",
+    "metres": 10258,
+    "east": -9846,
+    "north": -2878
+  },
+  {
+    "name": "Jethabhai's Stepwell",
+    "kind": "historic=monument",
+    "metres": 10494,
+    "east": -6159,
+    "north": -8496
+  },
+  {
+    "name": "Sanskar Kendra",
+    "kind": "tourism=museum",
+    "metres": 10511,
+    "east": -9637,
+    "north": -4196
+  },
+  {
+    "name": "Chandola Lake",
+    "kind": "natural=water",
+    "metres": 10561,
+    "east": -7842,
+    "north": -7074
+  },
+  {
+    "name": "National Institute of Design (NID)",
+    "kind": "amenity=college",
+    "metres": 10571,
+    "east": -9545,
+    "north": -4542
+  },
+  {
+    "name": "Chandkheda",
+    "kind": "place=suburb",
+    "metres": 10711,
+    "east": -8437,
+    "north": 6599
+  },
+  {
+    "name": "Gujarat College",
+    "kind": "amenity=college",
+    "metres": 10737,
+    "east": -10243,
+    "north": -3218
+  },
+  {
+    "name": "Vatva",
+    "kind": "railway=station",
+    "metres": 10785,
+    "east": -3450,
+    "north": -10218
+  },
+  {
+    "name": "Law Garden",
+    "kind": "leisure=park",
+    "metres": 10846,
+    "east": -10502,
+    "north": -2710
+  },
+  {
+    "name": "Paldi",
+    "kind": "place=suburb",
+    "metres": 11003,
+    "east": -10237,
+    "north": -4034
+  },
+  {
+    "name": "Gujarat Law Society Grounds",
+    "kind": "amenity=college",
+    "metres": 11004,
+    "east": -10679,
+    "north": -2656
+  },
+  {
+    "name": "Navchetan School",
+    "kind": "amenity=school",
+    "metres": 11020,
+    "east": -10285,
+    "north": -3957
+  },
+  {
+    "name": "Parimal Garden",
+    "kind": "leisure=park",
+    "metres": 11504,
+    "east": -10996,
+    "north": -3380
+  },
+  {
+    "name": "St. Xavier's College",
+    "kind": "amenity=college",
+    "metres": 11609,
+    "east": -11409,
+    "north": -2144
+  },
+  {
+    "name": "CEPT University",
+    "kind": "amenity=university",
+    "metres": 11737,
+    "east": -11643,
+    "north": -1480
+  },
+  {
+    "name": "Ahmedabad ni Gufa",
+    "kind": "amenity=arts_centre",
+    "metres": 11768,
+    "east": -11656,
+    "north": -1620
+  },
+  {
+    "name": "Lalbhai Dalpatbhai Museum",
+    "kind": "tourism=museum",
+    "metres": 11799,
+    "east": -11635,
+    "north": -1961
+  },
+  {
+    "name": "Vikram A. Sarabhai Community Science Centre",
+    "kind": "amenity=community_centre",
+    "metres": 11810,
+    "east": -11705,
+    "north": -1572
+  },
+  {
+    "name": "Ghatlodiya",
+    "kind": "place=suburb",
+    "metres": 11974,
+    "east": -11652,
+    "north": 2759
+  },
+  {
+    "name": "LD college of Engineering",
+    "kind": "amenity=university",
+    "metres": 12181,
+    "east": -12021,
+    "north": -1966
+  },
+  {
+    "name": "Ambapur",
+    "kind": "place=village",
+    "metres": 12400,
+    "east": -5531,
+    "north": 11098
+  },
+  {
+    "name": "Chandlodiya",
+    "kind": "railway=station",
+    "metres": 12532,
+    "east": -12235,
+    "north": 2713
+  },
+  {
+    "name": "Memnagar",
+    "kind": "place=suburb",
+    "metres": 13143,
+    "east": -13143,
+    "north": 101
+  },
+  {
+    "name": "Gota",
+    "kind": "place=suburb",
+    "metres": 13751,
+    "east": -12563,
+    "north": 5590
+  },
+  {
+    "name": "Vastrapur",
+    "kind": "place=suburb",
+    "metres": 13822,
+    "east": -13771,
+    "north": -1191
+  },
+  {
+    "name": "Bhakt Kavi Narsinh Mehta Sarovar",
+    "kind": "leisure=park",
+    "metres": 13853,
+    "east": -13785,
+    "north": -1368
+  },
+  {
+    "name": "Geratpur",
+    "kind": "railway=station",
+    "metres": 14933,
+    "east": -850,
+    "north": -14909
+  },
+  {
+    "name": "Bodakdev",
+    "kind": "place=suburb",
+    "metres": 14985,
+    "east": -14969,
+    "north": -690
+  },
+  {
+    "name": "Dabhoda",
+    "kind": "railway=station",
+    "metres": 15104,
+    "east": 8204,
+    "north": 12682
+  },
+  {
+    "name": "Thaltej",
+    "kind": "railway=station",
+    "metres": 15105,
+    "east": -15105,
+    "north": -116
+  },
+  {
+    "name": "Adalaj",
+    "kind": "place=town",
+    "metres": 15175,
+    "east": -8336,
+    "north": 12680
+  },
+  {
+    "name": "Juhapura",
+    "kind": "place=locality",
+    "metres": 15233,
+    "east": -14380,
+    "north": -5027
+  },
+  {
+    "name": "Adalaj Ni Vav",
+    "kind": "historic=monument",
+    "metres": 15503,
+    "east": -8535,
+    "north": 12942
+  },
+  {
+    "name": "Thaltej",
+    "kind": "place=suburb",
+    "metres": 15545,
+    "east": -15543,
+    "north": -250
+  },
+  {
+    "name": "Vastrapur",
+    "kind": "railway=station",
+    "metres": 15703,
+    "east": -14960,
+    "north": -4774
+  },
+  {
+    "name": "Indroda Nature Park",
+    "kind": "tourism=zoo",
+    "metres": 15865,
+    "east": -1327,
+    "north": 15809
+  },
+  {
+    "name": "Thaltej Gam",
+    "kind": "railway=station",
+    "metres": 16028,
+    "east": -16028,
+    "north": -65
+  },
+  {
+    "name": "Lambha",
+    "kind": "place=village",
+    "metres": 16056,
+    "east": -9069,
+    "north": -13249
+  },
+  {
+    "name": "Shalby Hospital",
+    "kind": "amenity=hospital",
+    "metres": 16452,
+    "east": -16067,
+    "north": -3537
+  }
+]

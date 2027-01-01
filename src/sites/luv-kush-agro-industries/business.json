@@ -1,0 +1,59 @@
+{
+  "osm": "node/10583688474",
+  "name": "Luv Kush Agro Industries",
+  "country": "IN",
+  "kind": "shop=agrarian",
+  "phone": "+919131128684",
+  "street": "In Front OF Krishi Colony, Vaikunthi Mau Road, Tikamgarh",
+  "city": "Tikamgarh",
+  "state": "Madhya Pradesh",
+  "postcode": "472001",
+  "lat": 24.7524964,
+  "lon": 78.8581365,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ]
+  ]
+}

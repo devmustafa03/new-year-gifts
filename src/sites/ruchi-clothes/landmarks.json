@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Jaora",
+    "kind": "place=town",
+    "metres": 200,
+    "east": -97,
+    "north": -175
+  },
+  {
+    "name": "Jaora",
+    "kind": "place=town",
+    "metres": 342,
+    "east": -168,
+    "north": -298
+  },
+  {
+    "name": "Civil Hospital Jaora",
+    "kind": "amenity=hospital",
+    "metres": 616,
+    "east": -498,
+    "north": -362
+  },
+  {
+    "name": "Jaora",
+    "kind": "place=town",
+    "metres": 200,
+    "east": -97,
+    "north": -175
+  },
+  {
+    "name": "Jaora",
+    "kind": "railway=station",
+    "metres": 1771,
+    "east": -1344,
+    "north": -1153
+  },
+  {
+    "name": "Mundalaram",
+    "kind": "railway=station",
+    "metres": 6847,
+    "east": -1894,
+    "north": 6580
+  },
+  {
+    "name": "Barayla Chaurasi",
+    "kind": "railway=station",
+    "metres": 10094,
+    "east": -3708,
+    "north": -9388
+  },
+  {
+    "name": "Dhodhar",
+    "kind": "railway=station",
+    "metres": 14864,
+    "east": -2603,
+    "north": 14634
+  },
+  {
+    "name": "Namli",
+    "kind": "place=village",
+    "metres": 21201,
+    "east": -7155,
+    "north": -19957
+  },
+  {
+    "name": "Namli",
+    "kind": "railway=station",
+    "metres": 21440,
+    "east": -6337,
+    "north": -20482
+  },
+  {
+    "name": "Kachnara",
+    "kind": "railway=station",
+    "metres": 22477,
+    "east": -2721,
+    "north": 22312
+  },
+  {
+    "name": "Runkhera",
+    "kind": "railway=station",
+    "metres": 25799,
+    "east": 6136,
+    "north": -25059
+  },
+  {
+    "name": "Bangrod",
+    "kind": "railway=station",
+    "metres": 26985,
+    "east": -751,
+    "north": -26975
+  },
+  {
+    "name": "Khachrod",
+    "kind": "railway=station",
+    "metres": 27164,
+    "east": 16036,
+    "north": -21926
+  },
+  {
+    "name": "Berawanya",
+    "kind": "railway=station",
+    "metres": 28596,
+    "east": 21152,
+    "north": -19244
+  },
+  {
+    "name": "Sailana",
+    "kind": "place=town",
+    "metres": 28762,
+    "east": -20959,
+    "north": -19697
+  },
+  {
+    "name": "Khachrod",
+    "kind": "place=town",
+    "metres": 28848,
+    "east": 15861,
+    "north": -24096
+  },
+  {
+    "name": "Chambal",
+    "kind": "waterway=river",
+    "metres": 246115,
+    "east": 217097,
+    "north": 115938
+  }
+]

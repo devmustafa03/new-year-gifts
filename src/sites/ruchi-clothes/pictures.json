@@ -1,0 +1,38 @@
+{
+  "red-lining": {
+    "title": "MET DP278411",
+    "creator": "",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:MET_DP278411.jpg",
+    "width": 1600,
+    "height": 681
+  },
+  "painted-hanging": {
+    "title": "MET DP267936",
+    "creator": "",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:MET_DP267936.jpg",
+    "width": 1600,
+    "height": 1450
+  },
+  "tree-cotton": {
+    "title": "Tree cotton (Gossypium arboreum); flowering and fruiting ste Wellcome V0044339",
+    "creator": "",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tree_cotton_(Gossypium_arboreum);_flowering_and_fruiting_ste_Wellcome_V0044339.jpg",
+    "width": 1600,
+    "height": 1968
+  },
+  "agency-map": {
+    "title": "Central India Agency Map",
+    "creator": "Imperial Gazetteer of India",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Central_India_Agency_Map.jpg",
+    "width": 1600,
+    "height": 1312
+  }
+}

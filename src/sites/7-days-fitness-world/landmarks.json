@@ -1,0 +1,135 @@
+[
+  {
+    "name": "7 days Fitness World",
+    "kind": "leisure=fitness_centre",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Gurwinder Hospital",
+    "kind": "amenity=hospital",
+    "metres": 95,
+    "east": -4,
+    "north": 95
+  },
+  {
+    "name": "Al-Falah Public school",
+    "kind": "amenity=school",
+    "metres": 117,
+    "east": 117,
+    "north": 7
+  },
+  {
+    "name": "Gurvinder Hospital",
+    "kind": "amenity=hospital",
+    "metres": 310,
+    "east": -250,
+    "north": 183
+  },
+  {
+    "name": "Kapoor Homoeo Hospital",
+    "kind": "amenity=hospital",
+    "metres": 343,
+    "east": -25,
+    "north": 342
+  },
+  {
+    "name": "Kakkar Hospital",
+    "kind": "amenity=hospital",
+    "metres": 561,
+    "east": -362,
+    "north": 429
+  },
+  {
+    "name": "Virdi Hospital",
+    "kind": "amenity=hospital",
+    "metres": 563,
+    "east": -483,
+    "north": 289
+  },
+  {
+    "name": "Singla Charitable Dental Hospital",
+    "kind": "amenity=hospital",
+    "metres": 608,
+    "east": -448,
+    "north": 411
+  },
+  {
+    "name": "Abhishek Hospital",
+    "kind": "amenity=hospital",
+    "metres": 628,
+    "east": -487,
+    "north": 396
+  },
+  {
+    "name": "Civil Hospital",
+    "kind": "amenity=hospital",
+    "metres": 669,
+    "east": -403,
+    "north": 534
+  },
+  {
+    "name": "Malerkotla Civil Hospital Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 674,
+    "east": -421,
+    "north": 526
+  },
+  {
+    "name": "SDH Malerkotla",
+    "kind": "amenity=hospital",
+    "metres": 676,
+    "east": -398,
+    "north": 546
+  },
+  {
+    "name": "Malerkotla",
+    "kind": "railway=station",
+    "metres": 719,
+    "east": -703,
+    "north": 150
+  },
+  {
+    "name": "Om hospital",
+    "kind": "amenity=hospital",
+    "metres": 728,
+    "east": -475,
+    "north": 552
+  },
+  {
+    "name": "Patiala Hospital, Sangrur",
+    "kind": "amenity=hospital",
+    "metres": 740,
+    "east": -475,
+    "north": 567
+  },
+  {
+    "name": "Dr. Charanjit Hospital",
+    "kind": "amenity=hospital",
+    "metres": 758,
+    "east": -152,
+    "north": 743
+  },
+  {
+    "name": "Gurmukh Hospital",
+    "kind": "amenity=hospital",
+    "metres": 760,
+    "east": 741,
+    "north": 168
+  },
+  {
+    "name": "Ekjyot Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 761,
+    "east": -520,
+    "north": 556
+  },
+  {
+    "name": "Hunger's Hub",
+    "kind": "amenity=fast_food",
+    "metres": 809,
+    "east": 757,
+    "north": 286
+  }
+]

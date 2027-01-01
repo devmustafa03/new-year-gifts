@@ -1,0 +1,56 @@
+{
+  "keys": {
+    "title": "Hallwylska museet-4",
+    "creator": "Pelle Sten",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hallwylska_museet-4.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "sholes": {
+    "title": "Sholesprogression",
+    "creator": "Unknown author",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Sholesprogression.jpg",
+    "width": 1469,
+    "height": 606
+  },
+  "remington": {
+    "title": "Remington typewriter 1907 (05)",
+    "creator": "Gianni Careddu",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Remington_typewriter_1907_(05).jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "type-bars": {
+    "title": "Jammed Typewriter",
+    "creator": "Alexander Hardin",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jammed_Typewriter.JPG",
+    "width": 1600,
+    "height": 900
+  },
+  "camp-road": {
+    "title": "A roadway in the camp",
+    "creator": "Anonymous Unknown author",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:A_roadway_in_the_camp.jpg",
+    "width": 1444,
+    "height": 1095
+  },
+  "obelisk": {
+    "title": "Coronation Park, Delhi 49",
+    "creator": "Harshanh",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Coronation_Park,_Delhi_49.JPG",
+    "width": 1600,
+    "height": 2133
+  }
+}

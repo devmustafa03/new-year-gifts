@@ -1,0 +1,59 @@
+{
+  "osm": "node/4695589389",
+  "name": "c point furniture",
+  "country": "IN",
+  "kind": "shop=furniture",
+  "phone": "+919375565533",
+  "street": "20 sukan shop Nikol-Naroda Road",
+  "city": "Asarva Taluka",
+  "state": "Gujarat",
+  "postcode": "382350",
+  "lat": 23.0507889,
+  "lon": 72.6634833,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "09:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "19:00"
+      ]
+    ]
+  ]
+}

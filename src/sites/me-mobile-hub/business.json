@@ -1,0 +1,59 @@
+{
+  "osm": "way/1267936614",
+  "name": "Me Mobile Hub",
+  "country": "IN",
+  "kind": "shop=mobile_phone",
+  "phone": "+919915443000",
+  "street": "Meena Bazar, Mullanpur Dakha, LDH",
+  "city": "Mullanpur Dakha",
+  "state": "Punjab",
+  "postcode": "141101",
+  "lat": 30.8437522,
+  "lon": 75.6722465,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,135 @@
+[
+  {
+    "name": "Araul",
+    "kind": "place=village",
+    "metres": 224,
+    "east": -218,
+    "north": 51
+  },
+  {
+    "name": "Aroul",
+    "kind": "railway=station",
+    "metres": 281,
+    "east": -278,
+    "north": -42
+  },
+  {
+    "name": "Aroul",
+    "kind": "railway=station",
+    "metres": 281,
+    "east": -278,
+    "north": -42
+  },
+  {
+    "name": "Mani Mau",
+    "kind": "railway=station",
+    "metres": 9436,
+    "east": -5592,
+    "north": 7600
+  },
+  {
+    "name": "Bilhaur",
+    "kind": "place=town",
+    "metres": 9722,
+    "east": 4251,
+    "north": -8743
+  },
+  {
+    "name": "Bilhaur",
+    "kind": "railway=station",
+    "metres": 9846,
+    "east": 3860,
+    "north": -9058
+  },
+  {
+    "name": "Kannauj",
+    "kind": "railway=station",
+    "metres": 15315,
+    "east": -9612,
+    "north": 11923
+  },
+  {
+    "name": "Kannauj",
+    "kind": "place=town",
+    "metres": 17876,
+    "east": -10082,
+    "north": 14762
+  },
+  {
+    "name": "Mallanwan",
+    "kind": "railway=station",
+    "metres": 18838,
+    "east": 13552,
+    "north": 13085
+  },
+  {
+    "name": "Bangarmau",
+    "kind": "place=town",
+    "metres": 19464,
+    "east": 19187,
+    "north": -3270
+  },
+  {
+    "name": "Bangarmau",
+    "kind": "railway=station",
+    "metres": 20093,
+    "east": 19837,
+    "north": -3199
+  },
+  {
+    "name": "Utripura",
+    "kind": "railway=station",
+    "metres": 21434,
+    "east": 7369,
+    "north": -20127
+  },
+  {
+    "name": "Tirwaganj",
+    "kind": "place=town",
+    "metres": 23439,
+    "east": -23082,
+    "north": 4077
+  },
+  {
+    "name": "Jasoda",
+    "kind": "railway=station",
+    "metres": 27068,
+    "east": -20106,
+    "north": 18122
+  },
+  {
+    "name": "Bilgram",
+    "kind": "place=town",
+    "metres": 28286,
+    "east": 1090,
+    "north": 28265
+  },
+  {
+    "name": "Barrajpur",
+    "kind": "railway=station",
+    "metres": 28648,
+    "east": 11636,
+    "north": -26178
+  },
+  {
+    "name": "Garra",
+    "kind": "waterway=river",
+    "metres": 58952,
+    "east": -12406,
+    "north": 57632
+  },
+  {
+    "name": "Sai",
+    "kind": "waterway=river",
+    "metres": 142717,
+    "east": 137749,
+    "north": -37329
+  },
+  {
+    "name": "Ganga",
+    "kind": "waterway=river",
+    "metres": 309206,
+    "east": 306377,
+    "north": 41733
+  }
+]

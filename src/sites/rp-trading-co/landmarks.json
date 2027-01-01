@@ -1,0 +1,499 @@
+[
+  {
+    "name": "Harsh Adhana Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 76,
+    "east": -76,
+    "north": 3
+  },
+  {
+    "name": "Anjana Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 84,
+    "east": 24,
+    "north": 81
+  },
+  {
+    "name": "Adarsh Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 98,
+    "east": -97,
+    "north": 14
+  },
+  {
+    "name": "Honey Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 117,
+    "east": -117,
+    "north": 0
+  },
+  {
+    "name": "Kavita Medicine Center",
+    "kind": "amenity=pharmacy",
+    "metres": 131,
+    "east": -114,
+    "north": -65
+  },
+  {
+    "name": "Tanu Vaishno Bhojanalaya",
+    "kind": "amenity=restaurant",
+    "metres": 138,
+    "east": -117,
+    "north": -73
+  },
+  {
+    "name": "RK Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 160,
+    "east": -158,
+    "north": -27
+  },
+  {
+    "name": "Jail Chungi Police chowki",
+    "kind": "amenity=police",
+    "metres": 161,
+    "east": -158,
+    "north": -33
+  },
+  {
+    "name": "Masand",
+    "kind": "amenity=music_school",
+    "metres": 171,
+    "east": -171,
+    "north": 2
+  },
+  {
+    "name": "Bhola Dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 176,
+    "east": -171,
+    "north": -41
+  },
+  {
+    "name": "Vikki Shudh Bhojanalaya",
+    "kind": "amenity=restaurant",
+    "metres": 176,
+    "east": -175,
+    "north": 17
+  },
+  {
+    "name": "Sri Bateswar Mahadev Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 183,
+    "east": -178,
+    "north": -43
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 213,
+    "east": -141,
+    "north": -160
+  },
+  {
+    "name": "Oasiss Hospital",
+    "kind": "amenity=hospital",
+    "metres": 239,
+    "east": -64,
+    "north": -230
+  },
+  {
+    "name": "Post Office Savings Bank",
+    "kind": "amenity=bank",
+    "metres": 257,
+    "east": -242,
+    "north": -87
+  },
+  {
+    "name": "Roopali Computers",
+    "kind": "amenity=internet_cafe",
+    "metres": 263,
+    "east": 219,
+    "north": 145
+  },
+  {
+    "name": "Ravi Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 265,
+    "east": 203,
+    "north": 171
+  },
+  {
+    "name": "Mother's Pride Public School",
+    "kind": "amenity=school",
+    "metres": 265,
+    "east": 259,
+    "north": -57
+  },
+  {
+    "name": "Central Bank of India",
+    "kind": "amenity=bank",
+    "metres": 307,
+    "east": -289,
+    "north": -105
+  },
+  {
+    "name": "Urvashi Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 326,
+    "east": 268,
+    "north": 186
+  },
+  {
+    "name": "Dr APJ Abdul Kalam Hostel",
+    "kind": "amenity=student_accommodation",
+    "metres": 330,
+    "east": 199,
+    "north": -263
+  },
+  {
+    "name": "Babulal Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 331,
+    "east": 273,
+    "north": 188
+  },
+  {
+    "name": "Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 340,
+    "east": 32,
+    "north": -338
+  },
+  {
+    "name": "Sir Chhotu Ram Institute of Engineering & Technology",
+    "kind": "amenity=college",
+    "metres": 347,
+    "east": 155,
+    "north": -310
+  },
+  {
+    "name": "Rose Academy",
+    "kind": "amenity=school",
+    "metres": 358,
+    "east": 315,
+    "north": 171
+  },
+  {
+    "name": "Om Juice Corner",
+    "kind": "amenity=fast_food",
+    "metres": 403,
+    "east": 349,
+    "north": 201
+  },
+  {
+    "name": "DTDC",
+    "kind": "amenity=post_office",
+    "metres": 420,
+    "east": 315,
+    "north": 278
+  },
+  {
+    "name": "Cuts n Curves Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 423,
+    "east": 304,
+    "north": 294
+  },
+  {
+    "name": "Shivam Juice Corner",
+    "kind": "amenity=fast_food",
+    "metres": 428,
+    "east": 366,
+    "north": 222
+  },
+  {
+    "name": "St. Xavier School",
+    "kind": "amenity=school",
+    "metres": 429,
+    "east": 349,
+    "north": 250
+  },
+  {
+    "name": "Intel Litots",
+    "kind": "amenity=kindergarten",
+    "metres": 435,
+    "east": -79,
+    "north": -428
+  },
+  {
+    "name": "Fitness Reload",
+    "kind": "leisure=fitness_centre",
+    "metres": 435,
+    "east": 236,
+    "north": 365
+  },
+  {
+    "name": "Sri Kanthi Mata Old Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 441,
+    "east": 218,
+    "north": 383
+  },
+  {
+    "name": "Uday Park",
+    "kind": "leisure=park",
+    "metres": 455,
+    "east": -240,
+    "north": -387
+  },
+  {
+    "name": "Aryan Kashyap Juice Corner",
+    "kind": "amenity=fast_food",
+    "metres": 459,
+    "east": 395,
+    "north": 234
+  },
+  {
+    "name": "Canteen",
+    "kind": "amenity=restaurant",
+    "metres": 462,
+    "east": 106,
+    "north": -450
+  },
+  {
+    "name": "Meerut Kidney Hospital",
+    "kind": "amenity=hospital",
+    "metres": 471,
+    "east": -229,
+    "north": 412
+  },
+  {
+    "name": "Shivshakti Driving School",
+    "kind": "amenity=driving_school",
+    "metres": 489,
+    "east": 196,
+    "north": 448
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 490,
+    "east": -234,
+    "north": 431
+  },
+  {
+    "name": "Hoshiari Devi School",
+    "kind": "amenity=school",
+    "metres": 493,
+    "east": -390,
+    "north": -302
+  },
+  {
+    "name": "Ekta Park",
+    "kind": "leisure=park",
+    "metres": 493,
+    "east": -131,
+    "north": -475
+  },
+  {
+    "name": "Mani Deep Inter College",
+    "kind": "amenity=school",
+    "metres": 506,
+    "east": 433,
+    "north": 261
+  },
+  {
+    "name": "Anjali Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 534,
+    "east": -291,
+    "north": 448
+  },
+  {
+    "name": "Secret Sauce",
+    "kind": "amenity=restaurant",
+    "metres": 548,
+    "east": 475,
+    "north": 274
+  },
+  {
+    "name": "Barkha Cyber Cafe",
+    "kind": "amenity=internet_cafe",
+    "metres": 558,
+    "east": 138,
+    "north": 541
+  },
+  {
+    "name": "Siddharth Public School",
+    "kind": "amenity=school",
+    "metres": 572,
+    "east": -33,
+    "north": 571
+  },
+  {
+    "name": "Shiv Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 582,
+    "east": -357,
+    "north": -460
+  },
+  {
+    "name": "CCS University Road",
+    "kind": "bridge=yes",
+    "metres": 593,
+    "east": -1,
+    "north": -593
+  },
+  {
+    "name": "CCS University Road",
+    "kind": "bridge=yes",
+    "metres": 598,
+    "east": -8,
+    "north": -598
+  },
+  {
+    "name": "Sadbhavna Park",
+    "kind": "leisure=park",
+    "metres": 626,
+    "east": -333,
+    "north": -530
+  },
+  {
+    "name": "Sarvodaya Colony",
+    "kind": "place=neighbourhood",
+    "metres": 634,
+    "east": 196,
+    "north": 603
+  },
+  {
+    "name": "Sadbhavna Park Fountain",
+    "kind": "amenity=fountain",
+    "metres": 638,
+    "east": -312,
+    "north": -556
+  },
+  {
+    "name": "Olvez Pizza",
+    "kind": "amenity=fast_food",
+    "metres": 646,
+    "east": -281,
+    "north": 582
+  },
+  {
+    "name": "St. Win Kids School",
+    "kind": "amenity=school",
+    "metres": 664,
+    "east": 370,
+    "north": 551
+  },
+  {
+    "name": "Sahyog Park",
+    "kind": "leisure=park",
+    "metres": 676,
+    "east": -136,
+    "north": -662
+  },
+  {
+    "name": "Sri Shiv Parvati Maa Naini Devi Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 679,
+    "east": 461,
+    "north": 499
+  },
+  {
+    "name": "Vibha Public School",
+    "kind": "amenity=school",
+    "metres": 679,
+    "east": -39,
+    "north": 678
+  },
+  {
+    "name": "Food on Fire",
+    "kind": "amenity=fast_food",
+    "metres": 699,
+    "east": 38,
+    "north": 698
+  },
+  {
+    "name": "Mahi Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 703,
+    "east": 11,
+    "north": 703
+  },
+  {
+    "name": "Shree Maruti",
+    "kind": "amenity=post_office",
+    "metres": 718,
+    "east": -690,
+    "north": -199
+  },
+  {
+    "name": "DTDC",
+    "kind": "amenity=post_office",
+    "metres": 727,
+    "east": -699,
+    "north": -200
+  },
+  {
+    "name": "Ashok Park",
+    "kind": "leisure=park",
+    "metres": 743,
+    "east": -230,
+    "north": -706
+  },
+  {
+    "name": "Kritika Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 745,
+    "east": 2,
+    "north": 745
+  },
+  {
+    "name": "Mansi Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 748,
+    "east": -17,
+    "north": 748
+  },
+  {
+    "name": "Dream India School",
+    "kind": "amenity=school",
+    "metres": 757,
+    "east": 512,
+    "north": 557
+  },
+  {
+    "name": "St Lukes Hospital",
+    "kind": "amenity=hospital",
+    "metres": 761,
+    "east": -702,
+    "north": 293
+  },
+  {
+    "name": "Madan Mohan Vidya Mandir",
+    "kind": "amenity=school",
+    "metres": 783,
+    "east": 97,
+    "north": -777
+  },
+  {
+    "name": "Chinese Junction",
+    "kind": "amenity=fast_food",
+    "metres": 837,
+    "east": -154,
+    "north": 823
+  },
+  {
+    "name": "District Jail, Meerut",
+    "kind": "amenity=prison",
+    "metres": 861,
+    "east": 707,
+    "north": -492
+  },
+  {
+    "name": "Maternity Home",
+    "kind": "amenity=hospital",
+    "metres": 876,
+    "east": -134,
+    "north": -866
+  },
+  {
+    "name": "BhamaShah Park",
+    "kind": "leisure=pitch",
+    "metres": 909,
+    "east": -897,
+    "north": 148
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "calicut-pepper": {
+    "title": "Calechutischer Pfeffer Leonhart Fuchs 1543",
+    "creator": "Heinrich Füllmaurer",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Calechutischer_Pfeffer_Leonhart_Fuchs_1543.jpg",
+    "width": 1040,
+    "height": 1879
+  },
+  "tomatoes": {
+    "title": "Gc5 tomatoes",
+    "creator": "Hans-Simon Holtzbecker",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Gc5_tomatoes.jpg",
+    "width": 1562,
+    "height": 2120
+  },
+  "potato": {
+    "title": "Kartoffelbild Plantin-Moretus-Museum Antwerpen",
+    "creator": "Hajotthu",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Kartoffelbild_Plantin-Moretus-Museum_Antwerpen.jpg",
+    "width": 1600,
+    "height": 2289
+  },
+  "chaunk": {
+    "title": "Chaunkphoto",
+    "creator": "w:en:User:Badagnani",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chaunkphoto.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "tapas-cadiz": {
+    "title": "Tapas \"Manteca\"-Cádiz",
+    "creator": "Tamorlan",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tapas_%22Manteca%22-C%C3%A1diz.JPG",
+    "width": 1600,
+    "height": 1067
+  }
+}

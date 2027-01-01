@@ -1,0 +1,54 @@
+{
+  "osm": "way/350820114",
+  "name": "Wolf The Fitness Garage",
+  "country": "IN",
+  "kind": "leisure=fitness_centre",
+  "phone": "+918439159954",
+  "street": "A11 Hindon Vihar",
+  "city": "Noida",
+  "state": "Uttar Pradesh",
+  "postcode": "201301",
+  "lat": 28.5564956,
+  "lon": 77.3756724,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "06:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "06:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "06:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "06:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "06:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "06:00",
+        "22:00"
+      ]
+    ]
+  ]
+}
