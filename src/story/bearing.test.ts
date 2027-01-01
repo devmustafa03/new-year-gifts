@@ -14,10 +14,14 @@ describe("bearingOf", () => {
 });
 
 describe("distanceOf", () => {
-  it("gives a walk in minutes and a drive in miles", () => {
-    expect(distanceOf({ east: 30, north: 0 })).toBe("1 minute on foot");
-    expect(distanceOf({ east: 250, north: 0 })).toBe("4 minutes on foot");
-    expect(distanceOf({ east: 11_339, north: 0 })).toBe("7 miles");
-    expect(distanceOf({ east: 1_700, north: 0 })).toBe("1 mile");
+  it("gives a walk in minutes", () => {
+    expect(distanceOf({ east: 30, north: 0 }, "US")).toBe("1 minute on foot");
+    expect(distanceOf({ east: 250, north: 0 }, "IN")).toBe("4 minutes on foot");
+  });
+
+  it("gives a drive in the country's own measure", () => {
+    expect(distanceOf({ east: 11_339, north: 0 }, "US")).toBe("7 miles");
+    expect(distanceOf({ east: 1_700, north: 0 }, "US")).toBe("1 mile");
+    expect(distanceOf({ east: 11_339, north: 0 }, "IN")).toBe("11 kilometres");
   });
 });

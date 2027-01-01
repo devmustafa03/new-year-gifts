@@ -122,6 +122,8 @@ export interface Story {
 export interface Shop {
   story: Story;
   name: string;
+  /** Two letters, as in `US` and `IN`. */
+  country: string;
   /** Address of the shop's folder of pictures. */
   folder: string;
   week: Week | null;

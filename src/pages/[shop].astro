@@ -83,6 +83,7 @@ const destination = encodeURIComponent([name, ...story.address].join(", "));
 const shop: Shop = {
   story,
   name,
+  country,
   timeZone,
   week,
   social: social.startsWith("https://") ? social : "",

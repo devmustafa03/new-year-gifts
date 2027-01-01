@@ -15,7 +15,7 @@ const stops = section.stops.map((stop) => {
   const [listed, shown] = typeof stop === "string" ? [stop, stop] : stop;
   const place = shop.landmarks.find(({ name }) => name === listed);
   if (!place) throw new Error(`${shop.name} has no landmark called ${listed}`);
-  return { shown, ...bearingOf(place), away: distanceOf(place) };
+  return { shown, ...bearingOf(place), away: distanceOf(place, shop.country) };
 });
 ---
 
