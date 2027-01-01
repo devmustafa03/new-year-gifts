@@ -1,0 +1,59 @@
+{
+  "osm": "node/13681970301",
+  "name": "Disha Chemist",
+  "country": "IN",
+  "kind": "amenity=pharmacy",
+  "phone": "9510739077",
+  "street": "1 Laldarwaja Main ROad",
+  "city": "Surat",
+  "state": "Gujarat",
+  "postcode": "395003",
+  "lat": 21.206347,
+  "lon": 72.8372316,
+  "social": "dishachemistsurat",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ]
+  ]
+}

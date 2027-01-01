@@ -1,0 +1,632 @@
+[
+  {
+    "name": "DISHA CHEMIST",
+    "kind": "amenity=pharmacy",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Param Orthopedic Hospital and Joint Replacement Centre",
+    "kind": "amenity=hospital",
+    "metres": 30,
+    "east": 30,
+    "north": 1
+  },
+  {
+    "name": "Param Neonatal and Paediatric Intensive Care Unit",
+    "kind": "amenity=hospital",
+    "metres": 30,
+    "east": 30,
+    "north": -3
+  },
+  {
+    "name": "Dhameliya Kidney Hospital and Lithotripsy Centre",
+    "kind": "amenity=hospital",
+    "metres": 36,
+    "east": 35,
+    "north": -7
+  },
+  {
+    "name": "Jivani Orthopaedic Hospital",
+    "kind": "amenity=hospital",
+    "metres": 37,
+    "east": 37,
+    "north": 4
+  },
+  {
+    "name": "Muscat Hospital",
+    "kind": "amenity=hospital",
+    "metres": 42,
+    "east": -5,
+    "north": 42
+  },
+  {
+    "name": "Suchi Hospital",
+    "kind": "amenity=hospital",
+    "metres": 54,
+    "east": 38,
+    "north": -39
+  },
+  {
+    "name": "Ayushi Icu and Multispeciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 58,
+    "east": 45,
+    "north": -37
+  },
+  {
+    "name": "Jeevandeep Oncosurgical Hospital",
+    "kind": "amenity=hospital",
+    "metres": 60,
+    "east": 52,
+    "north": -30
+  },
+  {
+    "name": "Gopinath Orthopaedic Hospital",
+    "kind": "amenity=hospital",
+    "metres": 92,
+    "east": -89,
+    "north": -23
+  },
+  {
+    "name": "Lal Darwaja Flyover",
+    "kind": "bridge=yes",
+    "metres": 102,
+    "east": -62,
+    "north": -81
+  },
+  {
+    "name": "Nice Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 103,
+    "east": -94,
+    "north": -43
+  },
+  {
+    "name": "Sandhya Hospital and Maternity Home",
+    "kind": "amenity=hospital",
+    "metres": 108,
+    "east": -88,
+    "north": -62
+  },
+  {
+    "name": "Harikrishna Hospital",
+    "kind": "amenity=hospital",
+    "metres": 109,
+    "east": -75,
+    "north": -79
+  },
+  {
+    "name": "Apurva Hospital",
+    "kind": "amenity=hospital",
+    "metres": 110,
+    "east": -49,
+    "north": -98
+  },
+  {
+    "name": "Lal Darwaja Flyover",
+    "kind": "bridge=yes",
+    "metres": 111,
+    "east": -67,
+    "north": -88
+  },
+  {
+    "name": "Yadgar Hotel",
+    "kind": "tourism=hotel",
+    "metres": 113,
+    "east": 94,
+    "north": -63
+  },
+  {
+    "name": "Trinity Test Tube Baby Centre",
+    "kind": "amenity=hospital",
+    "metres": 130,
+    "east": 118,
+    "north": -54
+  },
+  {
+    "name": "Riddhi Siddhi Hospital",
+    "kind": "amenity=hospital",
+    "metres": 136,
+    "east": -15,
+    "north": -135
+  },
+  {
+    "name": "Hotel Sarita",
+    "kind": "tourism=hotel",
+    "metres": 140,
+    "east": 101,
+    "north": -97
+  },
+  {
+    "name": "Gabani Kidney Hospital",
+    "kind": "amenity=hospital",
+    "metres": 153,
+    "east": 138,
+    "north": 66
+  },
+  {
+    "name": "Lal Darwaja Flyover",
+    "kind": "bridge=yes",
+    "metres": 160,
+    "east": -19,
+    "north": -159
+  },
+  {
+    "name": "Navin Orthopaedic And Trauma Centre",
+    "kind": "amenity=hospital",
+    "metres": 161,
+    "east": 133,
+    "north": 90
+  },
+  {
+    "name": "Rachna Womens Hospital",
+    "kind": "amenity=hospital",
+    "metres": 164,
+    "east": -124,
+    "north": -108
+  },
+  {
+    "name": "Jash Hospital",
+    "kind": "amenity=hospital",
+    "metres": 172,
+    "east": -115,
+    "north": -128
+  },
+  {
+    "name": "ESI Hospital",
+    "kind": "amenity=hospital",
+    "metres": 188,
+    "east": -64,
+    "north": 177
+  },
+  {
+    "name": "Hotel Sifat International",
+    "kind": "tourism=hotel",
+    "metres": 206,
+    "east": 148,
+    "north": -144
+  },
+  {
+    "name": "Shreyans Ano-Rectal and Day-Care Hospital",
+    "kind": "amenity=hospital",
+    "metres": 218,
+    "east": 218,
+    "north": -4
+  },
+  {
+    "name": "Ginger Surat (City Center)",
+    "kind": "tourism=hotel",
+    "metres": 237,
+    "east": 186,
+    "north": -147
+  },
+  {
+    "name": "Shri O.H. Nazar Ayurved College",
+    "kind": "amenity=college",
+    "metres": 246,
+    "east": 237,
+    "north": 66
+  },
+  {
+    "name": "Hilton Garden Inn Surat City Centre",
+    "kind": "tourism=hotel",
+    "metres": 276,
+    "east": 150,
+    "north": -232
+  },
+  {
+    "name": "Shree Swami Atmanand Saraswati Ayurved Hospital",
+    "kind": "amenity=hospital",
+    "metres": 277,
+    "east": 232,
+    "north": 152
+  },
+  {
+    "name": "Shani Children HospitalandDental Hospital",
+    "kind": "amenity=hospital",
+    "metres": 302,
+    "east": 265,
+    "north": 144
+  },
+  {
+    "name": "Lal Darwaja Flyover",
+    "kind": "bridge=yes",
+    "metres": 333,
+    "east": 106,
+    "north": -316
+  },
+  {
+    "name": "SIMS Hospital",
+    "kind": "amenity=hospital",
+    "metres": 342,
+    "east": -319,
+    "north": 124
+  },
+  {
+    "name": "Mumbai - Delhi Railway",
+    "kind": "bridge=yes",
+    "metres": 347,
+    "east": 341,
+    "north": 62
+  },
+  {
+    "name": "Rail Ahar",
+    "kind": "amenity=fast_food",
+    "metres": 349,
+    "east": 346,
+    "north": -47
+  },
+  {
+    "name": "Mumbai - Delhi Railway",
+    "kind": "bridge=yes",
+    "metres": 351,
+    "east": 345,
+    "north": 63
+  },
+  {
+    "name": "Surat City Bus Station (Sitilink)",
+    "kind": "amenity=bus_station",
+    "metres": 354,
+    "east": 193,
+    "north": -297
+  },
+  {
+    "name": "Surat",
+    "kind": "railway=platform",
+    "metres": 366,
+    "east": 361,
+    "north": -60
+  },
+  {
+    "name": "Surat",
+    "kind": "railway=platform",
+    "metres": 371,
+    "east": 371,
+    "north": 2
+  },
+  {
+    "name": "Rail Ahar",
+    "kind": "amenity=fast_food",
+    "metres": 377,
+    "east": 375,
+    "north": -43
+  },
+  {
+    "name": "Surat Central Bus Station (GSRTC)",
+    "kind": "amenity=bus_station",
+    "metres": 383,
+    "east": 254,
+    "north": -286
+  },
+  {
+    "name": "Mumbai - Delhi Railway",
+    "kind": "railway=rail",
+    "metres": 392,
+    "east": 374,
+    "north": -116
+  },
+  {
+    "name": "Surat",
+    "kind": "railway=station",
+    "metres": 393,
+    "east": 364,
+    "north": -147
+  },
+  {
+    "name": "Surat",
+    "kind": "railway=stop",
+    "metres": 396,
+    "east": 375,
+    "north": -128
+  },
+  {
+    "name": "Mumbai - Delhi Railway",
+    "kind": "railway=rail",
+    "metres": 396,
+    "east": 379,
+    "north": -115
+  },
+  {
+    "name": "Surat",
+    "kind": "railway=stop",
+    "metres": 402,
+    "east": 381,
+    "north": -127
+  },
+  {
+    "name": "Delhi Gate",
+    "kind": "place=locality",
+    "metres": 408,
+    "east": 159,
+    "north": -376
+  },
+  {
+    "name": "Spandan Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 413,
+    "east": -412,
+    "north": -21
+  },
+  {
+    "name": "Surat",
+    "kind": "railway=stop",
+    "metres": 417,
+    "east": 400,
+    "north": -119
+  },
+  {
+    "name": "Surat",
+    "kind": "railway=platform",
+    "metres": 419,
+    "east": 411,
+    "north": -81
+  },
+  {
+    "name": "M/s Dinesh Associates Tea Stall",
+    "kind": "amenity=fast_food",
+    "metres": 420,
+    "east": 379,
+    "north": -181
+  },
+  {
+    "name": "Hotel Welcome",
+    "kind": "tourism=hostel",
+    "metres": 429,
+    "east": 417,
+    "north": 101
+  },
+  {
+    "name": "Surat",
+    "kind": "railway=stop",
+    "metres": 429,
+    "east": 414,
+    "north": -114
+  },
+  {
+    "name": "Suvidha Maternity Home",
+    "kind": "amenity=hospital",
+    "metres": 482,
+    "east": -482,
+    "north": -13
+  },
+  {
+    "name": "Mumbai - Delhi Railway",
+    "kind": "bridge=yes",
+    "metres": 503,
+    "east": 408,
+    "north": -295
+  },
+  {
+    "name": "Mumbai - Delhi Railway",
+    "kind": "bridge=yes",
+    "metres": 507,
+    "east": 413,
+    "north": -294
+  },
+  {
+    "name": "custom",
+    "kind": "natural=beach",
+    "metres": 536,
+    "east": 169,
+    "north": -509
+  },
+  {
+    "name": "Surat Railway Station",
+    "kind": "railway=station",
+    "metres": 537,
+    "east": 461,
+    "north": -275
+  },
+  {
+    "name": "Surbhi Hospital and Materanity Home",
+    "kind": "amenity=hospital",
+    "metres": 579,
+    "east": 251,
+    "north": 522
+  },
+  {
+    "name": "Lal Darwaja Flyover",
+    "kind": "bridge=yes",
+    "metres": 582,
+    "east": 283,
+    "north": -509
+  },
+  {
+    "name": "Lal Darwaja Flyover",
+    "kind": "bridge=yes",
+    "metres": 585,
+    "east": 292,
+    "north": -507
+  },
+  {
+    "name": "Coach Care Center, Surat",
+    "kind": "railway=workshop",
+    "metres": 622,
+    "east": 336,
+    "north": 523
+  },
+  {
+    "name": "Rainbow Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 625,
+    "east": -23,
+    "north": -625
+  },
+  {
+    "name": "Galaxy Hospital",
+    "kind": "amenity=hospital",
+    "metres": 635,
+    "east": -208,
+    "north": -600
+  },
+  {
+    "name": "Shreeji Hospital",
+    "kind": "amenity=hospital",
+    "metres": 635,
+    "east": 11,
+    "north": -635
+  },
+  {
+    "name": "Laser ENT Hospital",
+    "kind": "amenity=hospital",
+    "metres": 636,
+    "east": 150,
+    "north": -618
+  },
+  {
+    "name": "Dr. Hitendra Shah Child Care Hospital",
+    "kind": "amenity=hospital",
+    "metres": 638,
+    "east": 4,
+    "north": -638
+  },
+  {
+    "name": "Savani Surgical Hospital",
+    "kind": "amenity=hospital",
+    "metres": 638,
+    "east": 127,
+    "north": -625
+  },
+  {
+    "name": "Joshipura Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 641,
+    "east": 6,
+    "north": -641
+  },
+  {
+    "name": "Varun Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 665,
+    "east": -663,
+    "north": 47
+  },
+  {
+    "name": "Mumbai - Delhi Railway",
+    "kind": "railway=rail",
+    "metres": 665,
+    "east": 468,
+    "north": -473
+  },
+  {
+    "name": "Surat",
+    "kind": "place=city",
+    "metres": 671,
+    "east": -573,
+    "north": 350
+  },
+  {
+    "name": "Sai Orthopaedic Hospital",
+    "kind": "amenity=hospital",
+    "metres": 673,
+    "east": -240,
+    "north": -629
+  },
+  {
+    "name": "Perrian.com",
+    "kind": "amenity=place_of_worship",
+    "metres": 702,
+    "east": -657,
+    "north": -247
+  },
+  {
+    "name": "Dr. Anajwala Hospital",
+    "kind": "amenity=hospital",
+    "metres": 703,
+    "east": -637,
+    "north": -297
+  },
+  {
+    "name": "Jariwala Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 706,
+    "east": -360,
+    "north": -607
+  },
+  {
+    "name": "Lords Institute of Management",
+    "kind": "amenity=college",
+    "metres": 721,
+    "east": 350,
+    "north": -630
+  },
+  {
+    "name": "Pinkle Hospital",
+    "kind": "amenity=hospital",
+    "metres": 723,
+    "east": -635,
+    "north": -346
+  },
+  {
+    "name": "Smt. Rasilaben Sevantilal Shah Venus Hospital - Surat",
+    "kind": "amenity=hospital",
+    "metres": 764,
+    "east": -631,
+    "north": 431
+  },
+  {
+    "name": "Akshar Hospital",
+    "kind": "amenity=hospital",
+    "metres": 764,
+    "east": 26,
+    "north": -764
+  },
+  {
+    "name": "Red Line",
+    "kind": "railway=construction",
+    "metres": 787,
+    "east": 787,
+    "north": -24
+  },
+  {
+    "name": "Red Line",
+    "kind": "railway=construction",
+    "metres": 791,
+    "east": 790,
+    "north": -29
+  },
+  {
+    "name": "saiyedpura ground",
+    "kind": "leisure=park",
+    "metres": 797,
+    "east": -735,
+    "north": -308
+  },
+  {
+    "name": "Electronic Interlocking Control Tower, Surat",
+    "kind": "railway=signal_box",
+    "metres": 810,
+    "east": 549,
+    "north": -596
+  },
+  {
+    "name": "Hajee A M Lockhat and Dr A M Moolla Sarvajanik Hospital",
+    "kind": "amenity=hospital",
+    "metres": 847,
+    "east": -833,
+    "north": 153
+  },
+  {
+    "name": "Rajat Hospital",
+    "kind": "amenity=hospital",
+    "metres": 850,
+    "east": -58,
+    "north": -848
+  },
+  {
+    "name": "ARISTRON INSTRUMENTION",
+    "kind": "tourism=viewpoint",
+    "metres": 854,
+    "east": 761,
+    "north": 388
+  },
+  {
+    "name": "Maa Kaamal Hospital",
+    "kind": "amenity=hospital",
+    "metres": 873,
+    "east": -182,
+    "north": -854
+  }
+]

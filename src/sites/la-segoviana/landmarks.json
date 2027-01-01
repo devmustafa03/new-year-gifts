@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Ganske Road",
+    "kind": "bridge=yes",
+    "metres": 243,
+    "east": -241,
+    "north": 31
+  },
+  {
+    "name": "Arby's",
+    "kind": "amenity=fast_food",
+    "metres": 244,
+    "east": 238,
+    "north": 55
+  },
+  {
+    "name": "Ganske Road",
+    "kind": "bridge=yes",
+    "metres": 245,
+    "east": -244,
+    "north": 20
+  },
+  {
+    "name": "YMCA",
+    "kind": "leisure=sports_centre",
+    "metres": 459,
+    "east": -208,
+    "north": -409
+  },
+  {
+    "name": "YMCA Competitve Swimming Pool",
+    "kind": "leisure=swimming_pool",
+    "metres": 480,
+    "east": -197,
+    "north": -438
+  },
+  {
+    "name": "YMCA of Dodge County",
+    "kind": "leisure=sports_centre",
+    "metres": 493,
+    "east": -131,
+    "north": -475
+  },
+  {
+    "name": "YMCA of Dodge County Park",
+    "kind": "leisure=park",
+    "metres": 582,
+    "east": -131,
+    "north": -567
+  },
+  {
+    "name": "Metalcraft of Mayville",
+    "kind": "man_made=works",
+    "metres": 623,
+    "east": -623,
+    "north": 20
+  },
+  {
+    "name": "Beaver Edge",
+    "kind": "place=hamlet",
+    "metres": 1887,
+    "east": -1872,
+    "north": -235
+  },
+  {
+    "name": "Beaver Dam High School",
+    "kind": "amenity=school",
+    "metres": 2663,
+    "east": -635,
+    "north": -2586
+  },
+  {
+    "name": "Wayland Academy",
+    "kind": "amenity=school",
+    "metres": 3599,
+    "east": -1191,
+    "north": -3396
+  },
+  {
+    "name": "Swan House",
+    "kind": "historic=heritage",
+    "metres": 3744,
+    "east": -1638,
+    "north": -3367
+  },
+  {
+    "name": "Beaver Dam",
+    "kind": "place=town",
+    "metres": 3842,
+    "east": -2074,
+    "north": -3234
+  },
+  {
+    "name": "Rogers Cinema",
+    "kind": "amenity=cinema",
+    "metres": 4116,
+    "east": -2364,
+    "north": -3369
+  },
+  {
+    "name": "Beaver Dam Raceway",
+    "kind": "leisure=sports_centre",
+    "metres": 4238,
+    "east": -50,
+    "north": -4238
+  },
+  {
+    "name": "Beaver Bay",
+    "kind": "natural=bay",
+    "metres": 5829,
+    "east": -3809,
+    "north": -4413
+  },
+  {
+    "name": "Budde-Miller Quarries",
+    "kind": "man_made=mine",
+    "metres": 5964,
+    "east": 172,
+    "north": -5962
+  },
+  {
+    "name": "Little Goose Island",
+    "kind": "place=island",
+    "metres": 5974,
+    "east": -3985,
+    "north": -4450
+  },
+  {
+    "name": "Beaver Dam River",
+    "kind": "waterway=river",
+    "metres": 7039,
+    "east": -7037,
+    "north": -158
+  },
+  {
+    "name": "South Beaver Dam",
+    "kind": "place=hamlet",
+    "metres": 7905,
+    "east": -6022,
+    "north": -5121
+  },
+  {
+    "name": "Shaw Marsh Wildlife Area",
+    "kind": "leisure=nature_reserve",
+    "metres": 8062,
+    "east": -1171,
+    "north": -7977
+  },
+  {
+    "name": "Burnett",
+    "kind": "place=village",
+    "metres": 8681,
+    "east": 8449,
+    "north": 1992
+  },
+  {
+    "name": "Moon Island",
+    "kind": "place=island",
+    "metres": 10506,
+    "east": -8908,
+    "north": 5570
+  },
+  {
+    "name": "Clausen Park",
+    "kind": "leisure=park",
+    "metres": 12076,
+    "east": -7901,
+    "north": 9132
+  },
+  {
+    "name": "Sager Island",
+    "kind": "place=island",
+    "metres": 12173,
+    "east": -6897,
+    "north": 10031
+  },
+  {
+    "name": "Oak Grove",
+    "kind": "place=hamlet",
+    "metres": 12407,
+    "east": 5318,
+    "north": -11209
+  },
+  {
+    "name": "Juneau",
+    "kind": "place=village",
+    "metres": 12486,
+    "east": 8606,
+    "north": -9047
+  },
+  {
+    "name": "The Jug",
+    "kind": "natural=bay",
+    "metres": 13474,
+    "east": -9612,
+    "north": 9443
+  },
+  {
+    "name": "McFetridge Island",
+    "kind": "place=island",
+    "metres": 13774,
+    "east": -8707,
+    "north": 10673
+  },
+  {
+    "name": "Brushwood Island",
+    "kind": "place=island",
+    "metres": 13886,
+    "east": -8195,
+    "north": 11210
+  },
+  {
+    "name": "Lyndon Dale",
+    "kind": "place=hamlet",
+    "metres": 13915,
+    "east": -9612,
+    "north": 10062
+  },
+  {
+    "name": "Horicon Marsh Wildlife Area",
+    "kind": "leisure=nature_reserve",
+    "metres": 14074,
+    "east": 14072,
+    "north": 258
+  },
+  {
+    "name": "Elmwood Island",
+    "kind": "place=island",
+    "metres": 14093,
+    "east": -8794,
+    "north": 11013
+  },
+  {
+    "name": "Lone Island",
+    "kind": "place=island",
+    "metres": 14238,
+    "east": -8396,
+    "north": 11499
+  },
+  {
+    "name": "Wedges Bay",
+    "kind": "natural=bay",
+    "metres": 14312,
+    "east": -10644,
+    "north": 9567
+  },
+  {
+    "name": "Dead Island",
+    "kind": "place=island",
+    "metres": 14597,
+    "east": -8977,
+    "north": 11510
+  },
+  {
+    "name": "Fox Lake",
+    "kind": "natural=water",
+    "metres": 14649,
+    "east": -10397,
+    "north": 10320
+  },
+  {
+    "name": "Delbern Acres",
+    "kind": "place=hamlet",
+    "metres": 15093,
+    "east": -8266,
+    "north": 12628
+  },
+  {
+    "name": "Horicon",
+    "kind": "place=village",
+    "metres": 15098,
+    "east": 14574,
+    "north": -3945
+  },
+  {
+    "name": "Devil Island",
+    "kind": "place=island",
+    "metres": 15475,
+    "east": -10903,
+    "north": 10982
+  },
+  {
+    "name": "Town Park",
+    "kind": "leisure=park",
+    "metres": 15812,
+    "east": -11093,
+    "north": 11268
+  },
+  {
+    "name": "Dodge Correctional Institution",
+    "kind": "amenity=prison",
+    "metres": 15966,
+    "east": 5789,
+    "north": 14880
+  },
+  {
+    "name": "Fox Lake Correctional Institution",
+    "kind": "amenity=prison",
+    "metres": 16359,
+    "east": -7862,
+    "north": 14346
+  },
+  {
+    "name": "West Branch Rock River",
+    "kind": "waterway=river",
+    "metres": 16407,
+    "east": 11839,
+    "north": 11359
+  },
+  {
+    "name": "Lowell",
+    "kind": "place=village",
+    "metres": 16420,
+    "east": -673,
+    "north": -16406
+  },
+  {
+    "name": "Horicon National Wildlife Refuge",
+    "kind": "leisure=nature_reserve",
+    "metres": 17537,
+    "east": 13779,
+    "north": 10849
+  },
+  {
+    "name": "Waupun",
+    "kind": "place=town",
+    "metres": 17591,
+    "east": 6624,
+    "north": 16296
+  },
+  {
+    "name": "Waupun Correctional Institution",
+    "kind": "amenity=prison",
+    "metres": 17868,
+    "east": 7847,
+    "north": 16053
+  },
+  {
+    "name": "End of the Trail",
+    "kind": "tourism=artwork",
+    "metres": 18022,
+    "east": 6527,
+    "north": 16799
+  },
+  {
+    "name": "Sinissippi Lake",
+    "kind": "natural=water",
+    "metres": 18429,
+    "east": 15150,
+    "north": -10493
+  },
+  {
+    "name": "South Branch Rock River",
+    "kind": "waterway=river",
+    "metres": 18464,
+    "east": 5849,
+    "north": 17513
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "railway=rail",
+    "metres": 20311,
+    "east": -7073,
+    "north": -19040
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "railway=rail",
+    "metres": 20316,
+    "east": -7076,
+    "north": -19044
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "railway=rail",
+    "metres": 20322,
+    "east": -5115,
+    "north": -19668
+  },
+  {
+    "name": "Reeseville",
+    "kind": "place=village",
+    "metres": 20418,
+    "east": -2679,
+    "north": -20241
+  },
+  {
+    "name": "Kekoskee",
+    "kind": "place=village",
+    "metres": 20722,
+    "east": 20174,
+    "north": 4735
+  },
+  {
+    "name": "Clyman",
+    "kind": "place=village",
+    "metres": 20883,
+    "east": 7394,
+    "north": -19530
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "railway=rail",
+    "metres": 21119,
+    "east": -11476,
+    "north": -17729
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "railway=rail",
+    "metres": 21122,
+    "east": -11529,
+    "north": -17698
+  },
+  {
+    "name": "Alto",
+    "kind": "place=village",
+    "metres": 21221,
+    "east": 1181,
+    "north": 21188
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "railway=rail",
+    "metres": 21265,
+    "east": -4083,
+    "north": -20869
+  },
+  {
+    "name": "Mayville",
+    "kind": "place=town",
+    "metres": 21567,
+    "east": 21551,
+    "north": 821
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "railway=rail",
+    "metres": 21568,
+    "east": -2182,
+    "north": -21457
+  },
+  {
+    "name": "Fall River",
+    "kind": "place=village",
+    "metres": 21804,
+    "east": -18784,
+    "north": -11071
+  },
+  {
+    "name": "Koch Island",
+    "kind": "place=islet",
+    "metres": 22138,
+    "east": 16492,
+    "north": -14769
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "bridge=yes",
+    "metres": 22733,
+    "east": -1090,
+    "north": -22707
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "bridge=yes",
+    "metres": 22736,
+    "east": -1093,
+    "north": -22710
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "bridge=yes",
+    "metres": 22845,
+    "east": -15887,
+    "north": -16416
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "bridge=yes",
+    "metres": 22848,
+    "east": -15888,
+    "north": -16419
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "railway=rail",
+    "metres": 22918,
+    "east": -16710,
+    "north": -15685
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "railway=rail",
+    "metres": 22922,
+    "east": -16712,
+    "north": -15688
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "railway=rail",
+    "metres": 22926,
+    "east": -18837,
+    "north": -13068
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "bridge=yes",
+    "metres": 22927,
+    "east": -18710,
+    "north": -13251
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "bridge=yes",
+    "metres": 22928,
+    "east": -18964,
+    "north": -12887
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "railway=rail",
+    "metres": 22930,
+    "east": -18841,
+    "north": -13069
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "bridge=yes",
+    "metres": 22931,
+    "east": -18713,
+    "north": -13253
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "bridge=yes",
+    "metres": 22932,
+    "east": -18968,
+    "north": -12888
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "railway=rail",
+    "metres": 22932,
+    "east": -19100,
+    "north": -12692
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "railway=rail",
+    "metres": 22936,
+    "east": -19103,
+    "north": -12694
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "bridge=yes",
+    "metres": 22938,
+    "east": -19235,
+    "north": -12496
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "bridge=yes",
+    "metres": 22943,
+    "east": -19239,
+    "north": -12499
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "railway=rail",
+    "metres": 22959,
+    "east": -18113,
+    "north": -14108
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "railway=rail",
+    "metres": 22963,
+    "east": -18117,
+    "north": -14110
+  },
+  {
+    "name": "Columbus",
+    "kind": "railway=station",
+    "metres": 22979,
+    "east": -16231,
+    "north": -16266
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "bridge=yes",
+    "metres": 23037,
+    "east": -17520,
+    "north": -14958
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "bridge=yes",
+    "metres": 23042,
+    "east": -17524,
+    "north": -14961
+  },
+  {
+    "name": "Hustisford",
+    "kind": "place=village",
+    "metres": 23146,
+    "east": 17041,
+    "north": -15664
+  },
+  {
+    "name": "Columbus",
+    "kind": "place=town",
+    "metres": 23273,
+    "east": -16486,
+    "north": -16427
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "railway=rail",
+    "metres": 23407,
+    "east": -626,
+    "north": -23399
+  },
+  {
+    "name": "Watertown Subdivision",
+    "kind": "railway=rail",
+    "metres": 23410,
+    "east": -630,
+    "north": -23402
+  }
+]

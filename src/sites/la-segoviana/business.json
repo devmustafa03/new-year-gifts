@@ -1,0 +1,59 @@
+{
+  "osm": "node/13151898535",
+  "name": "La Segoviana Nicaragüense Grocery",
+  "country": "US",
+  "kind": "shop=supermarket",
+  "phone": "+1-920-342-0160",
+  "street": "106 Frances Lane",
+  "city": "Beaver Dam",
+  "state": "WI",
+  "postcode": "53916",
+  "lat": 43.486823,
+  "lon": -88.8116543,
+  "social": "https://facebook.com/p/La-segoviana-61569305857557",
+  "timeZone": "America/Chicago",
+  "week": [
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ]
+  ]
+}

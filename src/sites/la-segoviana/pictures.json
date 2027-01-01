@@ -1,0 +1,47 @@
+{
+  "ocotal-street": {
+    "title": "Ocotal Street",
+    "creator": "Wilmernica",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ocotal_Street.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "mogoton": {
+    "title": "Divisando el este",
+    "creator": "Cipriano chavarria",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Divisando_el_este.jpg",
+    "width": 1600,
+    "height": 1188
+  },
+  "downtown": {
+    "title": "BeaverDamWisconsinDowntownWIS33",
+    "creator": "Royalbroil",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:BeaverDamWisconsinDowntownWIS33.jpg",
+    "width": 1600,
+    "height": 871
+  },
+  "lake-sunset": {
+    "title": "Blue sunset over Beaver Dam Lake in Wisconsin",
+    "creator": "Good Free Photos",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Blue_sunset_over_Beaver_Dam_Lake_in_Wisconsin.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "jocote-plate": {
+    "title": "Flore médicale des Antilles, ou, Traité des plantes usuelles (Pl. 336) (7795704628)",
+    "creator": "Descourtilz, J. Theodore.; Descourtilz, M. E.; Pichard.",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Flore_m%C3%A9dicale_des_Antilles,_ou,_Trait%C3%A9_des_plantes_usuelles_(Pl._336)_(7795704628).jpg",
+    "width": 1481,
+    "height": 1182
+  }
+}
