@@ -13,9 +13,9 @@ import { join } from "node:path";
 import sharp from "sharp";
 import { mapPool } from "../shops/map-pool.ts";
 import { avifWithin } from "./avif.ts";
-import { creditFor, picturesById, type SavedPicture } from "./commons.ts";
+import { atWidth, creditFor, download, picturesById, type SavedPicture } from "./commons.ts";
 
-const USER_AGENT = "new-year-gifts-picture-finder/0.1 (node)";
+const DOWNLOAD_WIDTH = 1920;
 /** Each saved width, and the most bytes it may take. */
 const SIZES = [
   [1600, 170_000],
@@ -33,15 +33,6 @@ function readChoice(argument: string): Choice {
   const match = /^(\d+)=([a-z0-9-]+)(?:@([\d.]+(?:,[\d.]+){3}))?$/.exec(argument);
   if (!match?.[1] || !match[2]) throw new Error(`Cannot read "${argument}": use id=file-name`);
   return { id: Number(match[1]), file: match[2], crop: match[3]?.split(",").map(Number) ?? null };
-}
-
-async function download(url: string): Promise<Buffer> {
-  const reply = await fetch(url, {
-    headers: { "user-agent": USER_AGENT },
-    signal: AbortSignal.timeout(40_000),
-  });
-  if (!reply.ok) throw new Error(`${url} answered ${reply.status}`);
-  return Buffer.from(await reply.arrayBuffer());
 }
 
 async function cropped(image: Buffer, crop: Choice["crop"]): Promise<Buffer> {
@@ -70,16 +61,15 @@ const creditsFile = join("src/sites", slug, "pictures.json");
 await mkdir(folder, { recursive: true });
 
 const wanted = choices.map(readChoice);
-const ids = wanted.map(({ id }) => id);
-const found = ids.length > 0 ? await picturesById(ids, 1920) : [];
+const found = await picturesById(wanted.map(({ id }) => id));
 
-const credits = await mapPool(wanted, 3, async ({ id, file, crop }) => {
+async function save({ id, file, crop }: Choice): Promise<readonly [string, SavedPicture]> {
   const picture = found.find((candidate) => candidate.id === id);
   if (!picture) throw new Error(`Picture ${id} is missing, too small or not free to use`);
   if (crop && SHARE_ALIKE.test(picture.licence)) {
     throw new Error(`Picture ${id} is ${picture.licence}: use it whole, or pick another`);
   }
-  const image = await cropped(await download(picture.thumb), crop);
+  const image = await cropped(await download(atWidth(picture, DOWNLOAD_WIDTH)), crop);
   const [large] = await Promise.all(
     SIZES.map(async ([width, mostBytes]) => {
       const resized = sharp(image).resize({ width, withoutEnlargement: true });
@@ -89,8 +79,16 @@ const credits = await mapPool(wanted, 3, async ({ id, file, crop }) => {
     }),
   );
   const { width, height } = await sharp(large).metadata();
-  return [file, { ...creditFor(picture), width, height }] as const;
-});
+  return [file, { ...creditFor(picture), width, height }];
+}
+
+const faults: string[] = [];
+const saved = await mapPool(wanted, 2, (choice) =>
+  save(choice).catch((error: unknown) => {
+    faults.push((error as Error).message);
+    return null;
+  }),
+);
 
 const earlier = await readFile(creditsFile, "utf8").then(
   (text) => JSON.parse(text) as Record<string, SavedPicture>,
@@ -99,7 +97,8 @@ const earlier = await readFile(creditsFile, "utf8").then(
 await Promise.all(
   removed.flatMap((file) => SIZES.map(([width]) => rm(join(folder, `${file}-${width}.avif`)))),
 );
-const kept = Object.entries({ ...earlier, ...Object.fromEntries(credits) }).filter(
-  ([file]) => !removed.includes(file),
-);
+const credits = Object.fromEntries(saved.filter((entry) => entry !== null));
+const kept = Object.entries({ ...earlier, ...credits }).filter(([file]) => !removed.includes(file));
 await writeFile(creditsFile, `${JSON.stringify(Object.fromEntries(kept), null, 2)}\n`);
+// After the credits of the others are written, so that one bad picture doesn't cost the rest.
+if (faults.length > 0) throw new Error(faults.join("\n"));

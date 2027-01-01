@@ -1,10 +1,16 @@
+import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { join } from "node:path";
+import { setTimeout as sleep } from "node:timers/promises";
 import type { Coordinates } from "../place/geometry.ts";
+import { takeTurn } from "./turns.ts";
 
 const API = "https://commons.wikimedia.org/w/api.php";
 const USER_AGENT = "new-year-gifts-picture-finder/0.1 (node)";
 /** Free to reuse with a credit. Non-commercial, no-derivatives and GFDL-only pictures stay out. */
 const FREE_LICENCE = /^(cc0|public domain|pd\b|cc by(-sa)? \d)/i;
 const MIN_WIDTH = 1000;
+const THUMB_WIDTH = 500;
+const KNOWN = "data/private/pictures";
 /** Space station photos and iNaturalist species records: near every town, and about none of them. */
 const NOT_THE_PLACE = /^ISS\d+-E-\d+|\s\d{7,}$/;
 
@@ -16,17 +22,21 @@ export interface Picture {
   licenceUrl: string;
   /** Page that describes the picture, for the credit line. */
   page: string;
+  /** The picture itself, as it was uploaded. */
+  original: string;
   thumb: string;
   width: number;
   height: number;
   taken: string;
   about: string;
+  categories: string[];
 }
 
 interface ImageInfo {
   mime: string;
   width: number;
   height: number;
+  url: string;
   descriptionurl: string;
   thumburl: string;
   extmetadata?: Record<string, { value: string | number }>;
@@ -63,11 +73,13 @@ export function toPictures(response: CommonsResponse): Picture[] {
         licence,
         licenceUrl: detail("LicenseUrl"),
         page: info.descriptionurl,
+        original: info.url,
         thumb: info.thumburl,
         width: info.width,
         height: info.height,
         taken: detail("DateTimeOriginal"),
         about: detail("ImageDescription"),
+        categories: detail("Categories").split("|"),
       },
     ];
   });
@@ -81,6 +93,8 @@ export type SavedPicture = Credit & Pick<Picture, "width" | "height">;
 const SURVEY = /^(.+?)\.? - ([^,]+),.* (?:HABS|HAER|HALS) /;
 /** "Boucher, Jack E." or "Lowe, Jet, creator", as libraries name people. */
 const SURNAME_FIRST = /^([\p{L}'-]+), ([\p{L}'. -]+?)(?:, creator)?$/u;
+/** "Unknown author Unknown author": one is a link and the other its label. */
+const SAID_TWICE = /^(.+) \1$/;
 /** The French national library's own number for a picture. */
 const LIBRARY_CODE = / - btv1b\w+$/;
 const LONG_NAME = 60;
@@ -97,7 +111,7 @@ const tidyTitle = (title: string) => {
 const tidyCreator = (creator: string) => {
   const name =
     creator.length > LONG_NAME ? (creator.split(/\. (?=\p{Lu})/u)[0] ?? creator) : creator;
-  return name.replace(SURNAME_FIRST, "$2 $1");
+  return name.replace(SAID_TWICE, "$1").replace(SURNAME_FIRST, "$2 $1");
 };
 
 export const creditFor = ({ title, creator, licence, licenceUrl, page }: Credit): Credit => ({
@@ -108,23 +122,66 @@ export const creditFor = ({ title, creator, licence, licenceUrl, page }: Credit)
   page,
 });
 
-/** Commons asks visitors to slow down when it is busy, so wait longer before each new try. */
-async function ask(url: URL, waits: readonly number[] = [3_000, 8_000, 15_000, 25_000]) {
-  const reply = await fetch(url, {
-    headers: { "user-agent": USER_AGENT },
-    signal: AbortSignal.timeout(25_000),
-  });
-  const body = reply.ok ? ((await reply.json()) as CommonsResponse) : null;
-  if (body && !body.error) return body;
-  const [wait, ...later] = waits;
-  if (wait === undefined) {
-    throw new Error(`Wikimedia Commons: ${body?.error?.info ?? `status ${reply.status}`}`);
+/** Tries again after each wait, because Commons turns visitors away when it is busy. */
+export async function patiently<Result>(
+  attempt: () => Promise<Result>,
+  waits: readonly number[] = [5_000, 10_000, 20_000, 40_000],
+): Promise<Result> {
+  try {
+    return await attempt();
+  } catch (error) {
+    const [wait, ...later] = waits;
+    if (wait === undefined) throw error;
+    await sleep(wait);
+    return patiently(attempt, later);
   }
-  await new Promise((resolve) => setTimeout(resolve, wait));
-  return ask(url, later);
 }
 
-async function query(parameters: Record<string, string>, thumbWidth: number): Promise<Picture[]> {
+const ask = (url: URL) =>
+  patiently(async () => {
+    await takeTurn();
+    const reply = await fetch(url, {
+      headers: { "user-agent": USER_AGENT },
+      signal: AbortSignal.timeout(25_000),
+    });
+    const body = reply.ok ? ((await reply.json()) as CommonsResponse) : null;
+    if (body && !body.error) return body;
+    throw new Error(`Wikimedia Commons: ${body?.error?.info ?? `status ${reply.status}`}`);
+  });
+
+/** The address of a larger copy, or of the picture itself when it is no wider than `width`. */
+export const atWidth = (
+  { original, thumb, width: own }: Pick<Picture, "original" | "thumb" | "width">,
+  width: number,
+) => (own > width ? thumb.replace(/\d+px-(?=[^/]+$)/, `${width}px-`) : original);
+
+export const download = (url: string) =>
+  patiently(async () => {
+    const reply = await fetch(url, {
+      headers: { "user-agent": USER_AGENT },
+      signal: AbortSignal.timeout(40_000),
+    });
+    if (!reply.ok) throw new Error(`${url} answered ${reply.status}`);
+    return Buffer.from(await reply.arrayBuffer());
+  });
+
+const fileOf = (id: number) => join(KNOWN, `${id}.json`);
+
+/** Keeps what Commons said about each picture, so that saving one later costs no question. */
+async function remember(pictures: readonly Picture[]): Promise<void> {
+  await mkdir(KNOWN, { recursive: true });
+  await Promise.all(
+    pictures.map((picture) => writeFile(fileOf(picture.id), JSON.stringify(picture))),
+  );
+}
+
+const recall = (id: number) =>
+  readFile(fileOf(id), "utf8").then(
+    (text) => JSON.parse(text) as Picture,
+    () => null,
+  );
+
+async function query(parameters: Record<string, string>): Promise<Picture[]> {
   const url = new URL(API);
   url.search = new URLSearchParams({
     action: "query",
@@ -132,42 +189,64 @@ async function query(parameters: Record<string, string>, thumbWidth: number): Pr
     formatversion: "2",
     prop: "imageinfo",
     iiprop: "url|size|mime|extmetadata",
-    iiurlwidth: String(thumbWidth),
-    iiextmetadatafilter: "LicenseShortName|LicenseUrl|Artist|DateTimeOriginal|ImageDescription",
+    iiurlwidth: String(THUMB_WIDTH),
+    iiextmetadatafilter:
+      "LicenseShortName|LicenseUrl|Artist|DateTimeOriginal|ImageDescription|Categories",
     ...parameters,
   }).toString();
-  return toPictures(await ask(url));
+  const pictures = toPictures(await ask(url));
+  await remember(pictures);
+  return pictures;
 }
 
 export const picturesNear = ({ lat, lon }: Coordinates, metres: number) =>
-  query(
-    {
-      generator: "geosearch",
-      ggsnamespace: "6",
-      ggscoord: `${lat}|${lon}`,
-      ggsradius: String(metres),
-      ggslimit: "50",
-    },
-    500,
-  );
+  query({
+    generator: "geosearch",
+    ggsnamespace: "6",
+    ggscoord: `${lat}|${lon}`,
+    ggsradius: String(metres),
+    ggslimit: "50",
+  });
 
-/** `name` is a Commons category such as "Elizabethton, Tennessee". Most towns have one. */
-export const picturesInCategory = (name: string) =>
-  query(
-    { generator: "categorymembers", gcmtitle: `Category:${name}`, gcmtype: "file", gcmlimit: "50" },
-    500,
+/** At most `each` pictures of every category, so that a large one doesn't crowd out the others. */
+export function fairShare<Found extends Pick<Picture, "categories">>(
+  found: readonly Found[],
+  names: readonly string[],
+  each: number,
+): Found[] {
+  const groups = Map.groupBy(
+    found,
+    ({ categories }) => names.find((name) => categories.includes(name)) ?? null,
+  );
+  return [...groups.values()].flatMap((group) => group.slice(0, each));
+}
+
+/**
+ * Names are Commons categories such as "Elizabethton, Tennessee". Most towns have one. All of them
+ * are asked for in one question, because Commons answers only a few a minute.
+ */
+export const picturesInCategories = async (names: readonly string[], each: number) =>
+  fairShare(
+    await query({
+      generator: "search",
+      gsrnamespace: "6",
+      gsrsearch: `filetype:bitmap incategory:"${names.join("|").replaceAll('"', "")}"`,
+      gsrlimit: "50",
+    }),
+    names,
+    each,
   );
 
 export const picturesMatching = (words: string) =>
-  query(
-    {
-      generator: "search",
-      gsrnamespace: "6",
-      gsrsearch: `${words} filetype:bitmap`,
-      gsrlimit: "30",
-    },
-    500,
-  );
+  query({
+    generator: "search",
+    gsrnamespace: "6",
+    gsrsearch: `${words} filetype:bitmap`,
+    gsrlimit: "30",
+  });
 
-export const picturesById = (ids: readonly number[], width: number) =>
-  query({ pageids: ids.join("|") }, width);
+export async function picturesById(ids: readonly number[]): Promise<Picture[]> {
+  const known = (await Promise.all(ids.map(recall))).filter((picture) => picture !== null);
+  const unknown = ids.filter((id) => !known.some((picture) => picture.id === id));
+  return unknown.length > 0 ? [...known, ...(await query({ pageids: unknown.join("|") }))] : known;
+}

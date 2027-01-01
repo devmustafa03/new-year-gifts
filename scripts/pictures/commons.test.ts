@@ -1,5 +1,5 @@
-import { describe, expect, it } from "vitest";
-import { creditFor, toPictures } from "./commons.ts";
+import { describe, expect, it, vi } from "vitest";
+import { atWidth, creditFor, fairShare, patiently, toPictures } from "./commons.ts";
 
 const page = (overrides: Record<string, string>, info: object = {}) => ({
   pageid: 7,
@@ -9,6 +9,7 @@ const page = (overrides: Record<string, string>, info: object = {}) => ({
       mime: "image/jpeg",
       width: 2000,
       height: 1500,
+      url: "https://upload.example/Elk.jpg",
       descriptionurl: "https://commons.wikimedia.org/wiki/File:Elk_Avenue,_1940.jpg",
       thumburl: "https://thumb.example/500px-Elk.jpg?utm_source=x",
       extmetadata: Object.fromEntries(
@@ -103,6 +104,13 @@ describe("creditFor", () => {
     ]);
   });
 
+  it("says a name once that Commons gives twice", () => {
+    expect(credit("Sampler, 1813", "Unknown author Unknown author")).toEqual([
+      "Sampler, 1813",
+      "Unknown author",
+    ]);
+  });
+
   it("keeps the first of a long list of agencies", () => {
     expect(
       credit(
@@ -110,5 +118,54 @@ describe("creditFor", () => {
         "Pacific and Atlantic (Agence photographique). Agence photographique pour le document",
       ),
     ).toEqual(["A crowd", "Pacific and Atlantic (Agence photographique)"]);
+  });
+});
+
+describe("patiently", () => {
+  it("tries again after each wait, until it works", async () => {
+    const attempt = vi
+      .fn<() => Promise<string>>()
+      .mockRejectedValueOnce(new Error("status 429"))
+      .mockRejectedValueOnce(new Error("status 429"))
+      .mockResolvedValue("picture");
+    await expect(patiently(attempt, [0, 0])).resolves.toBe("picture");
+    expect(attempt).toHaveBeenCalledTimes(3);
+  });
+
+  it("gives up with the last error once the waits are used up", async () => {
+    const attempt = vi.fn<() => Promise<string>>().mockRejectedValue(new Error("status 429"));
+    await expect(patiently(attempt, [0])).rejects.toThrow("status 429");
+    expect(attempt).toHaveBeenCalledTimes(2);
+  });
+});
+
+describe("atWidth", () => {
+  const original = "https://upload.example/commons/3/3f/Elk.jpg";
+  const thumb = "https://thumb.example/commons/thumb/3/3f/Elk.jpg/500px-Elk.jpg?utm_source=x";
+
+  it("asks for a larger copy of a wide picture", () => {
+    expect(atWidth({ original, thumb, width: 4000 }, 1920)).toBe(
+      "https://thumb.example/commons/thumb/3/3f/Elk.jpg/1920px-Elk.jpg?utm_source=x",
+    );
+  });
+
+  it("asks for the picture itself when it is no wider than that", () => {
+    expect(atWidth({ original, thumb, width: 1200 }, 1920)).toBe(original);
+  });
+});
+
+describe("fairShare", () => {
+  const picture = (id: number, ...categories: string[]) => ({ id, categories });
+
+  it("takes the first few of each category, and of whatever fits none", () => {
+    const found = [
+      picture(1, "Forts"),
+      picture(2, "Forts", "Rivers"),
+      picture(3, "Forts"),
+      picture(4, "Rivers"),
+      picture(5, "Elsewhere"),
+    ];
+    const ids = fairShare(found, ["Forts", "Rivers"], 2).map(({ id }) => id);
+    expect(ids).toEqual([1, 2, 4, 5]);
   });
 });

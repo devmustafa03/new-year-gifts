@@ -11,13 +11,14 @@ import { join } from "node:path";
 import { placeAt, type Coordinates } from "../place/geometry.ts";
 import type { Landmark } from "../place/street-map.ts";
 import { mapPool } from "../shops/map-pool.ts";
-import { picturesInCategory, picturesMatching, picturesNear, type Picture } from "./commons.ts";
+import { picturesInCategories, picturesMatching, picturesNear, type Picture } from "./commons.ts";
 import { listPictures, saveContactSheet } from "./contact-sheet.ts";
 
 const MOST = 48;
 /** Results get less and less to do with the search, so only the first few are worth a look. */
 const PER_SEARCH = 14;
 const NEAR_METRES = 2_500;
+const CATEGORIES_AT_ONCE = 3;
 
 const [slug, ...searches] = process.argv.slice(2);
 if (!slug || searches.length === 0) {
@@ -37,19 +38,40 @@ async function picturesNearLandmark(folder: string, name: string): Promise<Pictu
   return picturesNear(placeAt(shop, [landmark.east, landmark.north]), NEAR_METRES);
 }
 
-function search(folder: string, words: string): Promise<Picture[]> {
-  const [, how, what] = /^(category|near):(.+)$/.exec(words) ?? [];
-  if (how === "category" && what) return picturesInCategory(what);
-  if (how === "near" && what) return picturesNearLandmark(folder, what);
-  return picturesMatching(words);
-}
+const CATEGORY = /^category:\s*/;
+const categories = searches
+  .filter((words) => CATEGORY.test(words))
+  .map((words) => words.replace(CATEGORY, ""));
+const inThrees = Array.from(
+  { length: Math.ceil(categories.length / CATEGORIES_AT_ONCE) },
+  (_, row) => categories.slice(row * CATEGORIES_AT_ONCE, (row + 1) * CATEGORIES_AT_ONCE),
+);
+
+const questions = [
+  ...inThrees.map((names) => ({
+    words: names.join(", "),
+    ask: () => picturesInCategories(names, PER_SEARCH),
+  })),
+  ...searches
+    .filter((words) => !CATEGORY.test(words))
+    .map((words) => ({
+      words,
+      ask: async () => {
+        const near = /^near:\s*(.+)$/.exec(words)?.[1];
+        const found = near ? picturesNearLandmark(slug, near) : picturesMatching(words);
+        return (await found).slice(0, PER_SEARCH);
+      },
+    })),
+];
 
 // One at a time: Commons turns away visitors who ask several things at once.
-const found = await mapPool(searches, 1, async (words) => {
+const found = await mapPool(questions, 1, async ({ words, ask }) => {
   try {
-    return (await search(slug, words)).slice(0, PER_SEARCH);
+    const pictures = await ask();
+    if (pictures.length === 0) process.stdout.write(`! nothing for "${words}"\n`);
+    return pictures;
   } catch (error) {
-    process.stdout.write(`! "${words}" found nothing: ${(error as Error).message}\n`);
+    process.stdout.write(`! "${words}" failed: ${(error as Error).message}\n`);
     return [];
   }
 });
