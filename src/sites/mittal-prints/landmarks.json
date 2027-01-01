@@ -1,0 +1,632 @@
+[
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 19,
+    "east": 16,
+    "north": 11
+  },
+  {
+    "name": "Akash Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 21,
+    "east": 15,
+    "north": 14
+  },
+  {
+    "name": "Cosmedo",
+    "kind": "amenity=pharmacy",
+    "metres": 30,
+    "east": 16,
+    "north": 25
+  },
+  {
+    "name": "A-One Cafe",
+    "kind": "amenity=cafe",
+    "metres": 42,
+    "east": 19,
+    "north": 38
+  },
+  {
+    "name": "Fresh and Healthy Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 49,
+    "east": -35,
+    "north": 34
+  },
+  {
+    "name": "Bengali Sweet Corner",
+    "kind": "amenity=fast_food",
+    "metres": 64,
+    "east": 60,
+    "north": 23
+  },
+  {
+    "name": "Med Square Plus",
+    "kind": "amenity=pharmacy",
+    "metres": 70,
+    "east": 67,
+    "north": 19
+  },
+  {
+    "name": "Sarvodaya Vidyalaya (Rani Durgawati)",
+    "kind": "amenity=school",
+    "metres": 91,
+    "east": 29,
+    "north": 86
+  },
+  {
+    "name": "Atal Adarsh Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 109,
+    "east": 98,
+    "north": 48
+  },
+  {
+    "name": "Geeta Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 117,
+    "east": -84,
+    "north": -82
+  },
+  {
+    "name": "Shri Shiv Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 133,
+    "east": 74,
+    "north": 110
+  },
+  {
+    "name": "Kushak Nallah",
+    "kind": "waterway=drain",
+    "metres": 145,
+    "east": -143,
+    "north": 21
+  },
+  {
+    "name": "Dariya Khan Lohani's Tomb",
+    "kind": "historic=monument",
+    "metres": 149,
+    "east": -29,
+    "north": -146
+  },
+  {
+    "name": "East Kidwai Nagar - Eco Park",
+    "kind": "leisure=park",
+    "metres": 154,
+    "east": -34,
+    "north": -150
+  },
+  {
+    "name": "Atal Adarsh Prathmik Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 155,
+    "east": 148,
+    "north": 47
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 175,
+    "east": -145,
+    "north": 98
+  },
+  {
+    "name": "Badri Narayan Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 188,
+    "east": 108,
+    "north": 154
+  },
+  {
+    "name": "Palika Daytime Secondary School",
+    "kind": "amenity=school",
+    "metres": 200,
+    "east": 133,
+    "north": 149
+  },
+  {
+    "name": "Barapullah Road Flyover",
+    "kind": "bridge=yes",
+    "metres": 232,
+    "east": -162,
+    "north": 166
+  },
+  {
+    "name": "Rajkiya Pratibha Vikas Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 277,
+    "east": -203,
+    "north": 188
+  },
+  {
+    "name": "Bade Khan ka Gumbad",
+    "kind": "historic=archaeological_site",
+    "metres": 312,
+    "east": 306,
+    "north": -61
+  },
+  {
+    "name": "The Box",
+    "kind": "leisure=sports_centre",
+    "metres": 350,
+    "east": 118,
+    "north": -329
+  },
+  {
+    "name": "Chhote Khan ka Gumbad",
+    "kind": "historic=archaeological_site",
+    "metres": 354,
+    "east": 348,
+    "north": -66
+  },
+  {
+    "name": "REPPP Vamoss",
+    "kind": "leisure=sports_centre",
+    "metres": 358,
+    "east": 108,
+    "north": -341
+  },
+  {
+    "name": "Thyagaraj Sports Complex",
+    "kind": "leisure=sports_centre",
+    "metres": 360,
+    "east": 50,
+    "north": 357
+  },
+  {
+    "name": "Shri Sanatan Dharma Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 373,
+    "east": -105,
+    "north": -358
+  },
+  {
+    "name": "Pir Ganj",
+    "kind": "place=neighbourhood",
+    "metres": 382,
+    "east": 328,
+    "north": 195
+  },
+  {
+    "name": "Kendriya Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 383,
+    "east": -262,
+    "north": 280
+  },
+  {
+    "name": "Bhure Khan ka Gumbad",
+    "kind": "historic=archaeological_site",
+    "metres": 402,
+    "east": 377,
+    "north": -139
+  },
+  {
+    "name": "Thyagaraj Stadium",
+    "kind": "leisure=stadium",
+    "metres": 402,
+    "east": -2,
+    "north": 402
+  },
+  {
+    "name": "Arogya Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 423,
+    "east": 262,
+    "north": -332
+  },
+  {
+    "name": "Apollo Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 425,
+    "east": 288,
+    "north": -312
+  },
+  {
+    "name": "Manav Medicare Centre",
+    "kind": "amenity=hospital",
+    "metres": 432,
+    "east": 290,
+    "north": -320
+  },
+  {
+    "name": "Kidwai Nagar East",
+    "kind": "place=neighbourhood",
+    "metres": 435,
+    "east": -376,
+    "north": -218
+  },
+  {
+    "name": "Kale Khan ki Gumbad",
+    "kind": "historic=archaeological_site",
+    "metres": 435,
+    "east": 190,
+    "north": -391
+  },
+  {
+    "name": "Link Drug Store",
+    "kind": "amenity=pharmacy",
+    "metres": 453,
+    "east": 282,
+    "north": -354
+  },
+  {
+    "name": "South Extension I",
+    "kind": "place=neighbourhood",
+    "metres": 470,
+    "east": 331,
+    "north": -334
+  },
+  {
+    "name": "Keventers",
+    "kind": "amenity=ice_cream",
+    "metres": 496,
+    "east": 287,
+    "north": -404
+  },
+  {
+    "name": "Thyagaraj Park",
+    "kind": "leisure=park",
+    "metres": 504,
+    "east": -170,
+    "north": 474
+  },
+  {
+    "name": "Giani's",
+    "kind": "amenity=ice_cream",
+    "metres": 506,
+    "east": 280,
+    "north": -421
+  },
+  {
+    "name": "New Chowringhee Kathi Rolls",
+    "kind": "amenity=fast_food",
+    "metres": 510,
+    "east": 260,
+    "north": -439
+  },
+  {
+    "name": "Tyagraj Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 523,
+    "east": 235,
+    "north": 467
+  },
+  {
+    "name": "Bombay Bhelpuri Wow Sandwiches",
+    "kind": "amenity=fast_food",
+    "metres": 531,
+    "east": 272,
+    "north": -456
+  },
+  {
+    "name": "Bombay Bhel Puri",
+    "kind": "amenity=fast_food",
+    "metres": 534,
+    "east": 276,
+    "north": -457
+  },
+  {
+    "name": "Sai Ram Corner",
+    "kind": "amenity=fast_food",
+    "metres": 535,
+    "east": 279,
+    "north": -457
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 538,
+    "east": 295,
+    "north": -450
+  },
+  {
+    "name": "South Extension",
+    "kind": "railway=subway_entrance",
+    "metres": 547,
+    "east": 184,
+    "north": -515
+  },
+  {
+    "name": "Craving",
+    "kind": "amenity=fast_food",
+    "metres": 564,
+    "east": 402,
+    "north": -396
+  },
+  {
+    "name": "Bapu Park",
+    "kind": "place=neighbourhood",
+    "metres": 572,
+    "east": 561,
+    "north": 112
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 578,
+    "east": 22,
+    "north": -578
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 582,
+    "east": 54,
+    "north": -579
+  },
+  {
+    "name": "National Academy of Medical Sciences (India)",
+    "kind": "amenity=college",
+    "metres": 584,
+    "east": -75,
+    "north": -579
+  },
+  {
+    "name": "RBL Bank",
+    "kind": "amenity=bank",
+    "metres": 584,
+    "east": 63,
+    "north": -581
+  },
+  {
+    "name": "Police Booth",
+    "kind": "amenity=police",
+    "metres": 585,
+    "east": 309,
+    "north": -497
+  },
+  {
+    "name": "Bobachee",
+    "kind": "amenity=restaurant",
+    "metres": 595,
+    "east": 77,
+    "north": -590
+  },
+  {
+    "name": "Prem Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 603,
+    "east": 246,
+    "north": 551
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 604,
+    "east": 169,
+    "north": -580
+  },
+  {
+    "name": "The Belgian Waffle Co.",
+    "kind": "amenity=fast_food",
+    "metres": 606,
+    "east": 400,
+    "north": -455
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 610,
+    "east": 360,
+    "north": -493
+  },
+  {
+    "name": "Classy Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 612,
+    "east": 363,
+    "north": -493
+  },
+  {
+    "name": "Moti Mahal Delux",
+    "kind": "amenity=restaurant",
+    "metres": 613,
+    "east": 213,
+    "north": -575
+  },
+  {
+    "name": "Agroha Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 616,
+    "east": 244,
+    "north": -566
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 619,
+    "east": 375,
+    "north": -492
+  },
+  {
+    "name": "Kotla Mubarak",
+    "kind": "place=neighbourhood",
+    "metres": 620,
+    "east": 607,
+    "north": 124
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 624,
+    "east": 221,
+    "north": -584
+  },
+  {
+    "name": "Food Bus of India",
+    "kind": "amenity=fast_food",
+    "metres": 627,
+    "east": 262,
+    "north": -570
+  },
+  {
+    "name": "Shiv Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 634,
+    "east": -630,
+    "north": -71
+  },
+  {
+    "name": "Rajasthan Hotel",
+    "kind": "amenity=fast_food",
+    "metres": 652,
+    "east": -652,
+    "north": 16
+  },
+  {
+    "name": "Super Chinese Food",
+    "kind": "amenity=fast_food",
+    "metres": 657,
+    "east": -655,
+    "north": 46
+  },
+  {
+    "name": "M. C. Primary School South Extension I",
+    "kind": "amenity=school",
+    "metres": 658,
+    "east": 564,
+    "north": -338
+  },
+  {
+    "name": "General Taxi Service",
+    "kind": "amenity=taxi",
+    "metres": 659,
+    "east": 290,
+    "north": -592
+  },
+  {
+    "name": "Bajaj Forex Private Limited",
+    "kind": "amenity=bureau_de_change",
+    "metres": 661,
+    "east": -657,
+    "north": 73
+  },
+  {
+    "name": "Kerala Hotel",
+    "kind": "amenity=fast_food",
+    "metres": 664,
+    "east": -662,
+    "north": 54
+  },
+  {
+    "name": "Too Mikkii Tapas",
+    "kind": "amenity=cafe",
+    "metres": 667,
+    "east": 227,
+    "north": -627
+  },
+  {
+    "name": "Delhi Metro Pink Line (underground)",
+    "kind": "railway=subway",
+    "metres": 667,
+    "east": -648,
+    "north": -159
+  },
+  {
+    "name": "INA Market",
+    "kind": "place=neighbourhood",
+    "metres": 668,
+    "east": -664,
+    "north": 69
+  },
+  {
+    "name": "Gupta's Restaurant",
+    "kind": "amenity=fast_food",
+    "metres": 668,
+    "east": 210,
+    "north": -634
+  },
+  {
+    "name": "Mubarak Shah Sayyid's Tomb",
+    "kind": "historic=archaeological_site",
+    "metres": 669,
+    "east": 669,
+    "north": 20
+  },
+  {
+    "name": "Lodhi Colony",
+    "kind": "railway=stop",
+    "metres": 673,
+    "east": -20,
+    "north": 673
+  },
+  {
+    "name": "Quredh's Kebab Corner",
+    "kind": "amenity=fast_food",
+    "metres": 673,
+    "east": 210,
+    "north": -639
+  },
+  {
+    "name": "Delhi Metro Pink Line",
+    "kind": "railway=subway",
+    "metres": 674,
+    "east": -654,
+    "north": -164
+  },
+  {
+    "name": "Jamil Paan Shop",
+    "kind": "amenity=betel_quid",
+    "metres": 675,
+    "east": -675,
+    "north": 21
+  },
+  {
+    "name": "Appus Hotel",
+    "kind": "amenity=fast_food",
+    "metres": 677,
+    "east": -674,
+    "north": 60
+  },
+  {
+    "name": "Semwal Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 677,
+    "east": -197,
+    "north": 648
+  },
+  {
+    "name": "Integrated Police Facility",
+    "kind": "amenity=police",
+    "metres": 678,
+    "east": 362,
+    "north": -573
+  },
+  {
+    "name": "Prem Pal Dhaba",
+    "kind": "amenity=fast_food",
+    "metres": 678,
+    "east": -677,
+    "north": 34
+  },
+  {
+    "name": "Starbucks",
+    "kind": "amenity=cafe",
+    "metres": 680,
+    "east": 261,
+    "north": -628
+  },
+  {
+    "name": "Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 681,
+    "east": -678,
+    "north": 66
+  },
+  {
+    "name": "Babu Lal Dhaba",
+    "kind": "amenity=fast_food",
+    "metres": 682,
+    "east": -664,
+    "north": 155
+  },
+  {
+    "name": "Bhutani Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 682,
+    "east": -666,
+    "north": 146
+  }
+]

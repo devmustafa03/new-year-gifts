@@ -1,0 +1,16 @@
+{
+  "osm": "node/13969467575",
+  "name": "Satkar Travel Lines",
+  "country": "IN",
+  "kind": "office=travel_agent",
+  "phone": "+91 98100 64119;+91 98105 28850",
+  "street": "F-22",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "postcode": "110023",
+  "lat": 28.5736665,
+  "lon": 77.2177003,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": null
+}
