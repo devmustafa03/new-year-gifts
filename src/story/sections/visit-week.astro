@@ -67,11 +67,18 @@ const mondayFirst = [1, 2, 3, 4, 5, 6, 0];
       start: number;
       length: number;
     };
-    const { day, minute } = clockIn(timeZone, new Date());
-    const today = list.querySelector<HTMLElement>(`[data-day="${day}"]`);
-    today?.setAttribute("aria-current", "date");
-    const now = (minute - start) / length;
-    if (now >= 0 && now <= 1) today?.style.setProperty("--now", `${now * 100}%`);
+    const mark = () => {
+      const { day, minute } = clockIn(timeZone, new Date());
+      const now = (minute - start) / length;
+      for (const row of list.querySelectorAll<HTMLElement>("[data-day]")) {
+        const isToday = row.dataset["day"] === String(day);
+        if (isToday) row.setAttribute("aria-current", "date");
+        else row.removeAttribute("aria-current");
+        row.style.setProperty("--now", now >= 0 && now <= 1 ? `${now * 100}%` : null);
+      }
+    };
+    mark();
+    setInterval(mark, 60_000);
   }
 </script>
 

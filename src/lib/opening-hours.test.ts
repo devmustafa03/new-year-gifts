@@ -40,6 +40,7 @@ describe("parseOpeningHours", () => {
     ["Mo-Fr 08:00-17:00, Sa 08:00-12:00, Su Closed", "Mo-Fr 08:00-17:00; Sa 08:00-12:00; Su off"],
     ["Mo-Sa 10:00-17:00; Su,PH off", "Mo-Sa 10:00-17:00; Su off"],
     ["Mo-Su,PH 10:00-22:00", "Mo-Su 10:00-22:00"],
+    ["Mo-Su 09:00-18:00; PH,Su off", "Mo-Su 09:00-18:00; Su off"],
   ])("reads %j, as people type it, like %j", (typed, proper) => {
     expect(parseOpeningHours(typed)).toEqual(parseOpeningHours(proper));
     expect(parseOpeningHours(typed)).not.toBeNull();
@@ -93,6 +94,19 @@ describe("shopStatus", () => {
       open: true,
       until: "02:00",
       minutes: 30,
+    });
+  });
+
+  it.each([
+    ["Fr 18:00-24:00; Sa 00:00-02:00", "02:00", 7 * 60],
+    ["Fr 18:00-02:00; Sa 02:00-05:00", "05:00", 10 * 60],
+    ["Fr 09:00-20:00,19:30-22:00", "22:00", 3 * 60],
+  ])("counts on when the next shift starts where this one ends: %s", (hours, until, minutes) => {
+    const friday7pm = new Date("2027-01-02T00:00:00Z");
+    expect(shopStatus(parseOpeningHours(hours) ?? [], friday7pm, "America/New_York")).toEqual({
+      open: true,
+      until,
+      minutes,
     });
   });
 

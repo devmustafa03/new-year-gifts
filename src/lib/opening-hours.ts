@@ -20,7 +20,7 @@ const tidied = (text: string) =>
     .replace(/\b(mo|tu|we|th|fr|sa|su)\b/gi, (day) => day.charAt(0).toUpperCase() + day.slice(1))
     .replace(/\b(off|closed)\b/gi, (word) => word.toLowerCase())
     .replace(/\s*-\s*/g, "-")
-    .replace(/,\s*PH\b/g, "")
+    .replace(/,\s*PH\b|\b(?:PH|SH),\s*/g, "")
     .replace(new RegExp(`(?<=\\d|off|closed),\\s*(?=${DAY}\\b)`, "g"), ";");
 
 const DAY_MINUTES = 24 * 60;
@@ -90,7 +90,12 @@ export function clockIn(timeZone: string, now: Date) {
   };
 }
 
-/** Whether a shop is open now, in its own time zone. Null when it lists no hours at all. */
+/**
+ * Whether a shop is open now, in its own time zone. Null when it lists no hours at all.
+ *
+ * shortcut: counts in the shop's clock time, so in the night the clocks change the minutes left are
+ * an hour out. To be mended when a shop that is open at that hour gets a page.
+ */
 export function shopStatus(week: Week, now: Date, timeZone: string): ShopStatus | null {
   const { day, minute } = clockIn(timeZone, now);
   // Measured from last midnight, so yesterday's late shift and next week's first one line up.
@@ -110,7 +115,14 @@ export function shopStatus(week: Week, now: Date, timeZone: string): ShopStatus 
     });
   });
   const current = shifts.find((shift) => shift.starts <= minute && minute < shift.ends);
-  if (current) return { open: true, until: current.close, minutes: current.ends - minute };
+  if (current) {
+    // A night out is often listed as two shifts that meet at midnight.
+    const last = shifts.reduce(
+      (until, shift) => (shift.starts <= until.ends && shift.ends > until.ends ? shift : until),
+      current,
+    );
+    return { open: true, until: last.close, minutes: last.ends - minute };
+  }
   const next = shifts.find((shift) => shift.starts > minute);
   return next ? { open: false, opens: next.open, daysAway: next.daysAway, day: next.day } : null;
 }
