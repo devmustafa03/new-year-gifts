@@ -1,5 +1,6 @@
 import { Resolver } from "node:dns/promises";
 import { BlockList } from "node:net";
+import { setTimeout as wait } from "node:timers/promises";
 import type { Country, Shop } from "./shop.ts";
 import { mapPool } from "./map-pool.ts";
 
@@ -43,8 +44,11 @@ const DNS_SERVERS = ["1.1.1.1", "8.8.8.8"];
 /** Tells "no such address" from "no connection": this one always exists. */
 const ALWAYS_THERE = "openstreetmap.org";
 const LOOKUPS_AT_ONCE = 40;
-const PAGES_AT_ONCE = 120;
+/** With 120 at once, two in five pages came too late and their shops passed as having no website. */
+const PAGES_AT_ONCE = 30;
 const PAGE_TIMEOUT_MS = 5_000;
+/** For both schemes and the reading. A fetch can hang without ever timing out. */
+const PAGE_DEADLINE_MS = 4 * PAGE_TIMEOUT_MS;
 const MAX_PAGE_LENGTH = 250_000;
 
 const PRIVATE_NETWORKS = new BlockList();
@@ -209,7 +213,7 @@ export async function findWebsites(shops: readonly Shop[]): Promise<ReadonlyMap<
   console.info(`${guessesByDomain.length} addresses tried, ${live.length} exist`);
 
   const matches = await mapPool(live, PAGES_AT_ONCE, async ([domain, owners]) => {
-    const page = await fetchHomePage(domain);
+    const page = await Promise.race([fetchHomePage(domain), wait(PAGE_DEADLINE_MS, null)]);
     if (page === null) return [];
     return owners
       .filter(({ shop }) => belongsTo(page, domain, shop))
