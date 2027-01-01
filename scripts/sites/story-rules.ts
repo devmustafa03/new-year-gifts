@@ -82,9 +82,12 @@ const picturesIn = (value: unknown): string[] =>
         key === "picture" ? [(inside as { name: string }).name] : picturesIn(inside),
       );
 
-function wording(words: readonly Words[], country: string): string[] {
+function wording(words: readonly Words[], country: string, name: Story["name"]): string[] {
   return words.flatMap(([path, text]) => {
-    const own = text.replace(QUOTATION, "");
+    // A shop may be called My Baby Yard, and the name on the first screen comes in two halves.
+    const own = path.startsWith("name.")
+      ? ""
+      : text.replace(QUOTATION, "").replaceAll(name.join(" "), "");
     const found = [
       [AS_THE_SHOP.exec(own), "speaks as the shop"],
       [STOCK_PHRASE.exec(own), "uses a stock phrase"],
@@ -240,7 +243,7 @@ export function problemsIn(story: Story, gathered: Gathered): string[] {
     ...pictures(story, gathered.pictures),
     ...lengths(words),
     ...shouting,
-    ...wording(words, gathered.country),
+    ...wording(words, gathered.country, story.name),
     ...numbers(words, story, gathered),
   ];
 }

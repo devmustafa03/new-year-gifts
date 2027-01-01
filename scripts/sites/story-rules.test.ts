@@ -82,6 +82,18 @@ describe("problemsIn", () => {
     else expect(problems).toEqual([]);
   });
 
+  it("lets a shop's own name say My, and nothing else", () => {
+    const named: Story = {
+      ...story,
+      name: ["My Baby", "Yard"],
+      title: "My Baby Yard, Mill Street",
+    };
+    expect(problemsIn(named, gathered)).toEqual([]);
+    expect(
+      problemsIn({ ...named, intro: "My Baby Yard keeps my paint." }, gathered).join(),
+    ).toMatch(/intro speaks as the shop: "my"/);
+  });
+
   it("wants every saved picture used, once, and every used picture saved", () => {
     expect(problemsIn(story, { ...gathered, pictures: ["door", "shelves"] }).join()).toMatch(
       /street is not saved/,
