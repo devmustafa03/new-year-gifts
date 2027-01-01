@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Anand Parade",
+    "kind": "amenity=theatre",
+    "metres": 243,
+    "east": 147,
+    "north": 194
+  },
+  {
+    "name": "Mariposa",
+    "kind": "amenity=restaurant",
+    "metres": 314,
+    "east": -306,
+    "north": -69
+  },
+  {
+    "name": "Sarveshwara Mahadeva mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 320,
+    "east": -300,
+    "north": -111
+  },
+  {
+    "name": "Kai loundge",
+    "kind": "amenity=bar",
+    "metres": 321,
+    "east": -314,
+    "north": -66
+  },
+  {
+    "name": "Sea shell coral cove",
+    "kind": "tourism=hotel",
+    "metres": 322,
+    "east": -313,
+    "north": -77
+  },
+  {
+    "name": "The New View Homestay",
+    "kind": "tourism=guest_house",
+    "metres": 432,
+    "east": 189,
+    "north": 388
+  },
+  {
+    "name": "Santoshi cafeteria",
+    "kind": "amenity=fast_food",
+    "metres": 470,
+    "east": -469,
+    "north": -30
+  },
+  {
+    "name": "Air kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 477,
+    "east": -476,
+    "north": -27
+  },
+  {
+    "name": "Chakoram",
+    "kind": "tourism=guest_house",
+    "metres": 480,
+    "east": -421,
+    "north": 231
+  },
+  {
+    "name": "Pereira Enclave",
+    "kind": "place=neighbourhood",
+    "metres": 494,
+    "east": -470,
+    "north": -153
+  },
+  {
+    "name": "Tandoor",
+    "kind": "amenity=restaurant",
+    "metres": 566,
+    "east": 381,
+    "north": 419
+  },
+  {
+    "name": "Khana Khazana",
+    "kind": "amenity=restaurant",
+    "metres": 719,
+    "east": -434,
+    "north": -573
+  },
+  {
+    "name": "Central Government Touring Officers Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 766,
+    "east": 9,
+    "north": 766
+  },
+  {
+    "name": "Shiva",
+    "kind": "amenity=place_of_worship",
+    "metres": 856,
+    "east": -173,
+    "north": -838
+  },
+  {
+    "name": "Hotel Horizon Hues",
+    "kind": "tourism=hotel",
+    "metres": 873,
+    "east": -600,
+    "north": -634
+  }
+]

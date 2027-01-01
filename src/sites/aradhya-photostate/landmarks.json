@@ -1,0 +1,282 @@
+[
+  {
+    "name": "Aradhya Photostate & Digital Studio",
+    "kind": "amenity=internet_cafe",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Aditya Chap Pakoda Corner",
+    "kind": "amenity=fast_food",
+    "metres": 121,
+    "east": -48,
+    "north": -111
+  },
+  {
+    "name": "Central Bank of India",
+    "kind": "amenity=bank",
+    "metres": 136,
+    "east": -127,
+    "north": -48
+  },
+  {
+    "name": "Maa Sweets And Chat Corner",
+    "kind": "amenity=fast_food",
+    "metres": 146,
+    "east": -44,
+    "north": -139
+  },
+  {
+    "name": "UCO Bank",
+    "kind": "amenity=bank",
+    "metres": 159,
+    "east": -158,
+    "north": 17
+  },
+  {
+    "name": "Rohit Sweets And Chat Corner",
+    "kind": "amenity=fast_food",
+    "metres": 275,
+    "east": 3,
+    "north": -275
+  },
+  {
+    "name": "Platform no. 2",
+    "kind": "railway=platform",
+    "metres": 330,
+    "east": -60,
+    "north": -324
+  },
+  {
+    "name": "Gupta Sweets And Chat House",
+    "kind": "amenity=fast_food",
+    "metres": 333,
+    "east": 66,
+    "north": -326
+  },
+  {
+    "name": "Ekma Thana",
+    "kind": "amenity=police",
+    "metres": 367,
+    "east": 124,
+    "north": -345
+  },
+  {
+    "name": "Ekma",
+    "kind": "railway=stop",
+    "metres": 368,
+    "east": -57,
+    "north": -364
+  },
+  {
+    "name": "Gorakhpur - Sonepur railway",
+    "kind": "railway=rail",
+    "metres": 377,
+    "east": -44,
+    "north": -374
+  },
+  {
+    "name": "Mukund Vivah Bhawan",
+    "kind": "amenity=events_venue",
+    "metres": 416,
+    "east": 150,
+    "north": 388
+  },
+  {
+    "name": "Anjali Sweets",
+    "kind": "amenity=fast_food",
+    "metres": 473,
+    "east": -75,
+    "north": -467
+  },
+  {
+    "name": "Rasoi Family Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 476,
+    "east": 216,
+    "north": -424
+  },
+  {
+    "name": "Bimal Residency",
+    "kind": "tourism=hotel",
+    "metres": 491,
+    "east": 231,
+    "north": -433
+  },
+  {
+    "name": "Deepak Chaat",
+    "kind": "amenity=fast_food",
+    "metres": 499,
+    "east": -46,
+    "north": -497
+  },
+  {
+    "name": "Shree Krishna Sweets and Chat Corner",
+    "kind": "amenity=fast_food",
+    "metres": 502,
+    "east": -43,
+    "north": -500
+  },
+  {
+    "name": "Milan Family Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 503,
+    "east": 241,
+    "north": -442
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 509,
+    "east": -83,
+    "north": -502
+  },
+  {
+    "name": "Bandhan Vatika Marriage Hall",
+    "kind": "amenity=events_venue",
+    "metres": 516,
+    "east": 310,
+    "north": -412
+  },
+  {
+    "name": "Prem Sagar Hotel",
+    "kind": "amenity=fast_food",
+    "metres": 533,
+    "east": 276,
+    "north": -456
+  },
+  {
+    "name": "Ekma Chatti",
+    "kind": "amenity=marketplace",
+    "metres": 577,
+    "east": 5,
+    "north": -577
+  },
+  {
+    "name": "Patel Hotel",
+    "kind": "amenity=fast_food",
+    "metres": 598,
+    "east": 316,
+    "north": -508
+  },
+  {
+    "name": "Deepak Misthan Bhandar",
+    "kind": "amenity=fast_food",
+    "metres": 599,
+    "east": 90,
+    "north": -592
+  },
+  {
+    "name": "Alpahar Sweets and Chat Corner",
+    "kind": "amenity=fast_food",
+    "metres": 607,
+    "east": 88,
+    "north": -601
+  },
+  {
+    "name": "Rajan Hotel",
+    "kind": "amenity=fast_food",
+    "metres": 609,
+    "east": 326,
+    "north": -514
+  },
+  {
+    "name": "Pandit Palace Vivah Bhawan",
+    "kind": "amenity=events_venue",
+    "metres": 636,
+    "east": -581,
+    "north": -259
+  },
+  {
+    "name": "Rishu Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 654,
+    "east": 127,
+    "north": -642
+  },
+  {
+    "name": "P.M. Shree Alakh Narayan Singh Ucchatar Madhyamik Vidhyala",
+    "kind": "amenity=school",
+    "metres": 713,
+    "east": 394,
+    "north": -594
+  },
+  {
+    "name": "Sweets Corner and Cake House",
+    "kind": "amenity=fast_food",
+    "metres": 720,
+    "east": 145,
+    "north": -705
+  },
+  {
+    "name": "teri meri restro",
+    "kind": "amenity=fast_food",
+    "metres": 733,
+    "east": 330,
+    "north": -654
+  },
+  {
+    "name": "Golu Misthan And Jyoti Cake House",
+    "kind": "amenity=fast_food",
+    "metres": 744,
+    "east": 338,
+    "north": -663
+  },
+  {
+    "name": "Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 775,
+    "east": 283,
+    "north": -721
+  },
+  {
+    "name": "Pappu Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 790,
+    "east": 194,
+    "north": -766
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 802,
+    "east": 230,
+    "north": -768
+  },
+  {
+    "name": "Sonu Momo and Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 818,
+    "east": 158,
+    "north": -803
+  },
+  {
+    "name": "St. Joseph's School",
+    "kind": "amenity=school",
+    "metres": 830,
+    "east": -796,
+    "north": -234
+  },
+  {
+    "name": "Sonu Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 831,
+    "east": 163,
+    "north": -815
+  },
+  {
+    "name": "Super Childcare Hospital",
+    "kind": "amenity=hospital",
+    "metres": 890,
+    "east": 493,
+    "north": -741
+  },
+  {
+    "name": "P.M. Shree Utkramit Madhya Vidhayala",
+    "kind": "amenity=school",
+    "metres": 896,
+    "east": 306,
+    "north": 842
+  }
+]

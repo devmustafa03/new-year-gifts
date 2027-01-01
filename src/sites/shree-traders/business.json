@@ -1,0 +1,54 @@
+{
+  "osm": "node/4629363289",
+  "name": "Shree Traders",
+  "country": "IN",
+  "kind": "shop=hardware",
+  "phone": "+918001239999",
+  "street": "kirpananad colony",
+  "city": "Port Blair",
+  "state": "Andaman and Nicobar Islands",
+  "postcode": "744101",
+  "lat": 11.639782,
+  "lon": 92.726907,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "07:30",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "07:30",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "07:30",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "07:30",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "07:30",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "07:30",
+        "19:00"
+      ]
+    ]
+  ]
+}

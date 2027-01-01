@@ -1,0 +1,149 @@
+[
+  {
+    "name": "Jhitkiya",
+    "kind": "amenity=townhall",
+    "metres": 187,
+    "east": 29,
+    "north": -185
+  },
+  {
+    "name": "Jan Nayak Karpuri Thakur Medical college and Hospital",
+    "kind": "amenity=college",
+    "metres": 1144,
+    "east": 433,
+    "north": -1059
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 5606,
+    "east": -285,
+    "north": -5599
+  },
+  {
+    "name": "Madhepura",
+    "kind": "place=town",
+    "metres": 5731,
+    "east": -214,
+    "north": -5727
+  },
+  {
+    "name": "Dauram Madhepura",
+    "kind": "railway=station",
+    "metres": 6786,
+    "east": -1089,
+    "north": -6698
+  },
+  {
+    "name": "Methai",
+    "kind": "railway=station",
+    "metres": 9745,
+    "east": -6860,
+    "north": -6921
+  },
+  {
+    "name": "Budhma Station",
+    "kind": "railway=station",
+    "metres": 10395,
+    "east": 7115,
+    "north": -7578
+  },
+  {
+    "name": "Bharopatti Station",
+    "kind": "railway=station",
+    "metres": 13020,
+    "east": 10218,
+    "north": -8069
+  },
+  {
+    "name": "Baijnathpur",
+    "kind": "railway=station",
+    "metres": 15929,
+    "east": -14005,
+    "north": -7590
+  },
+  {
+    "name": "Deenapatti",
+    "kind": "railway=station",
+    "metres": 16735,
+    "east": 14609,
+    "north": -8164
+  },
+  {
+    "name": "Panchgachia",
+    "kind": "railway=station",
+    "metres": 19478,
+    "east": -19477,
+    "north": 150
+  },
+  {
+    "name": "Garh Baruari",
+    "kind": "railway=station",
+    "metres": 19650,
+    "east": -18825,
+    "north": 5635
+  },
+  {
+    "name": "Tribeniganj",
+    "kind": "place=town",
+    "metres": 19943,
+    "east": 9363,
+    "north": 17608
+  },
+  {
+    "name": "Karukhirharnagar Halt",
+    "kind": "railway=station",
+    "metres": 20484,
+    "east": -18422,
+    "north": -8957
+  },
+  {
+    "name": "Kapileshwar Mahadev Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 20669,
+    "east": -19160,
+    "north": 7753
+  },
+  {
+    "name": "Murliganj",
+    "kind": "place=village",
+    "metres": 21339,
+    "east": 19798,
+    "north": -7962
+  },
+  {
+    "name": "Murliganj (station)",
+    "kind": "railway=station",
+    "metres": 22511,
+    "east": 20651,
+    "north": -8960
+  },
+  {
+    "name": "Saharsa Junction",
+    "kind": "railway=station",
+    "metres": 22581,
+    "east": -19923,
+    "north": -10628
+  },
+  {
+    "name": "Saharsa",
+    "kind": "place=city",
+    "metres": 22627,
+    "east": -20122,
+    "north": -10349
+  },
+  {
+    "name": "Supaul",
+    "kind": "railway=station",
+    "metres": 25277,
+    "east": -19101,
+    "north": 16556
+  },
+  {
+    "name": "Sonbarsa Kacheri",
+    "kind": "railway=station",
+    "metres": 27767,
+    "east": -19779,
+    "north": -19488
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "name": "The Grand Holiday Family Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "New Shree Ganesh Misthan Bhandar",
+    "kind": "amenity=restaurant",
+    "metres": 106,
+    "east": -8,
+    "north": -106
+  },
+  {
+    "name": "Shri Narayan Sweets",
+    "kind": "amenity=restaurant",
+    "metres": 110,
+    "east": -49,
+    "north": -98
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 199,
+    "east": -186,
+    "north": -72
+  },
+  {
+    "name": "Indian Public School, Hajipur",
+    "kind": "amenity=school",
+    "metres": 234,
+    "east": -91,
+    "north": -216
+  },
+  {
+    "name": "Royal Bawarchi",
+    "kind": "amenity=restaurant",
+    "metres": 252,
+    "east": -229,
+    "north": -104
+  },
+  {
+    "name": "Ram Bharose Hindu Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 499,
+    "east": 460,
+    "north": -193
+  },
+  {
+    "name": "Institute of Hotel Management Catering Technology and Applied Nutrition",
+    "kind": "amenity=college",
+    "metres": 516,
+    "east": -344,
+    "north": 384
+  },
+  {
+    "name": "Indian Post",
+    "kind": "amenity=post_office",
+    "metres": 543,
+    "east": 541,
+    "north": 45
+  },
+  {
+    "name": "Institute of Hotel Management Catering Technology and applied nutrition",
+    "kind": "amenity=college",
+    "metres": 552,
+    "east": -372,
+    "north": 408
+  },
+  {
+    "name": "Marai Pond",
+    "kind": "natural=water",
+    "metres": 714,
+    "east": -702,
+    "north": -132
+  },
+  {
+    "name": "Govt. Primary School",
+    "kind": "amenity=school",
+    "metres": 745,
+    "east": -536,
+    "north": -518
+  },
+  {
+    "name": "Gyan Jyoti Academy",
+    "kind": "amenity=school",
+    "metres": 810,
+    "east": -469,
+    "north": -661
+  },
+  {
+    "name": "Edupark School",
+    "kind": "amenity=school",
+    "metres": 870,
+    "east": -489,
+    "north": -720
+  },
+  {
+    "name": "Edupark",
+    "kind": "amenity=school",
+    "metres": 879,
+    "east": -511,
+    "north": -715
+  }
+]

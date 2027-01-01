@@ -1,0 +1,548 @@
+[
+  {
+    "name": "Gurbax Dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Park",
+    "kind": "tourism=artwork",
+    "metres": 70,
+    "east": 37,
+    "north": 59
+  },
+  {
+    "name": "Hotel Grand View",
+    "kind": "tourism=hotel",
+    "metres": 74,
+    "east": -54,
+    "north": 51
+  },
+  {
+    "name": "3131",
+    "kind": "tourism=attraction",
+    "metres": 79,
+    "east": 30,
+    "north": 73
+  },
+  {
+    "name": "hotel samrat",
+    "kind": "tourism=hotel",
+    "metres": 89,
+    "east": -57,
+    "north": 68
+  },
+  {
+    "name": "Shishu Niketan Model Senior Secondary School",
+    "kind": "amenity=school",
+    "metres": 157,
+    "east": 1,
+    "north": 157
+  },
+  {
+    "name": "3230",
+    "kind": "tourism=artwork",
+    "metres": 161,
+    "east": 144,
+    "north": -72
+  },
+  {
+    "name": "Mandir, Sector 22-C",
+    "kind": "amenity=place_of_worship",
+    "metres": 302,
+    "east": 242,
+    "north": -181
+  },
+  {
+    "name": "Dev Samaj College Of Education",
+    "kind": "amenity=college",
+    "metres": 346,
+    "east": -306,
+    "north": 161
+  },
+  {
+    "name": "Government Model High School",
+    "kind": "amenity=school",
+    "metres": 346,
+    "east": 337,
+    "north": -80
+  },
+  {
+    "name": "Park (attraction)",
+    "kind": "tourism=attraction",
+    "metres": 362,
+    "east": 281,
+    "north": -229
+  },
+  {
+    "name": "Moonlight Park",
+    "kind": "leisure=park",
+    "metres": 367,
+    "east": 364,
+    "north": 49
+  },
+  {
+    "name": "Gurudwara Sahib",
+    "kind": "amenity=place_of_worship",
+    "metres": 369,
+    "east": 295,
+    "north": 221
+  },
+  {
+    "name": "Gurudwara, Sector 22-C",
+    "kind": "amenity=Gurudwara",
+    "metres": 372,
+    "east": 298,
+    "north": 223
+  },
+  {
+    "name": "Country cafe",
+    "kind": "amenity=internet_cafe",
+    "metres": 380,
+    "east": 93,
+    "north": -368
+  },
+  {
+    "name": "Sunshine Meadows",
+    "kind": "amenity=kindergarten",
+    "metres": 415,
+    "east": -355,
+    "north": -214
+  },
+  {
+    "name": "Hotel Diamond Plaza",
+    "kind": "tourism=hotel",
+    "metres": 426,
+    "east": 218,
+    "north": -366
+  },
+  {
+    "name": "PUBLIC PARK",
+    "kind": "leisure=park",
+    "metres": 460,
+    "east": 372,
+    "north": 270
+  },
+  {
+    "name": "Grover Eye Laser and E.N.T Hospital",
+    "kind": "amenity=hospital",
+    "metres": 464,
+    "east": -432,
+    "north": -169
+  },
+  {
+    "name": "2620",
+    "kind": "tourism=attraction",
+    "metres": 468,
+    "east": 380,
+    "north": -274
+  },
+  {
+    "name": "Isckon temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 487,
+    "east": -388,
+    "north": 295
+  },
+  {
+    "name": "2624",
+    "kind": "tourism=attraction",
+    "metres": 494,
+    "east": 409,
+    "north": -277
+  },
+  {
+    "name": "House No. 2625",
+    "kind": "tourism=guest_house",
+    "metres": 500,
+    "east": 417,
+    "north": -276
+  },
+  {
+    "name": "Shastri Market",
+    "kind": "amenity=marketplace",
+    "metres": 542,
+    "east": 539,
+    "north": 52
+  },
+  {
+    "name": "Jai Shiv Triveni Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 546,
+    "east": 413,
+    "north": 357
+  },
+  {
+    "name": "Softy Corner",
+    "kind": "amenity=ice_cream",
+    "metres": 565,
+    "east": 486,
+    "north": 288
+  },
+  {
+    "name": "Verma Medical Hall",
+    "kind": "amenity=pharmacy",
+    "metres": 590,
+    "east": 506,
+    "north": 303
+  },
+  {
+    "name": "Sur Sangam Film Studio",
+    "kind": "amenity=studio",
+    "metres": 599,
+    "east": 341,
+    "north": -493
+  },
+  {
+    "name": "JW Marriott Chandigarh",
+    "kind": "tourism=hotel",
+    "metres": 599,
+    "east": 200,
+    "north": -565
+  },
+  {
+    "name": "VERKA BOOTH",
+    "kind": "amenity=ice_cream",
+    "metres": 601,
+    "east": 558,
+    "north": 222
+  },
+  {
+    "name": "Churi House",
+    "kind": "amenity=restaurant",
+    "metres": 601,
+    "east": 359,
+    "north": 482
+  },
+  {
+    "name": "pg",
+    "kind": "tourism=hostel",
+    "metres": 612,
+    "east": 439,
+    "north": -426
+  },
+  {
+    "name": "Sri Guru Gobind Singh Senior Secondary School",
+    "kind": "amenity=school",
+    "metres": 617,
+    "east": -203,
+    "north": -583
+  },
+  {
+    "name": "Bawa milk bar",
+    "kind": "amenity=bar",
+    "metres": 625,
+    "east": 359,
+    "north": 511
+  },
+  {
+    "name": "Hotel Landmark",
+    "kind": "tourism=hotel",
+    "metres": 627,
+    "east": 379,
+    "north": -500
+  },
+  {
+    "name": "Dr. Ashok Sharma's Cornea Centre",
+    "kind": "amenity=hospital",
+    "metres": 634,
+    "east": 442,
+    "north": -455
+  },
+  {
+    "name": "South Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 635,
+    "east": 401,
+    "north": -492
+  },
+  {
+    "name": "Topiary Garden",
+    "kind": "leisure=park",
+    "metres": 637,
+    "east": -343,
+    "north": -537
+  },
+  {
+    "name": "Mat makers Market Bamboo",
+    "kind": "amenity=marketplace",
+    "metres": 640,
+    "east": 624,
+    "north": -140
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 645,
+    "east": 468,
+    "north": -444
+  },
+  {
+    "name": "Government Pet Hospital",
+    "kind": "amenity=hospital",
+    "metres": 651,
+    "east": 635,
+    "north": 142
+  },
+  {
+    "name": "Sector 22",
+    "kind": "place=suburb",
+    "metres": 652,
+    "east": 623,
+    "north": 193
+  },
+  {
+    "name": "Kiran Cinema",
+    "kind": "amenity=cinema",
+    "metres": 653,
+    "east": 617,
+    "north": 214
+  },
+  {
+    "name": "Civil Hospital-Sector 22",
+    "kind": "amenity=hospital",
+    "metres": 658,
+    "east": 653,
+    "north": 82
+  },
+  {
+    "name": "Abhilasha Hospital",
+    "kind": "amenity=hospital",
+    "metres": 660,
+    "east": -511,
+    "north": -417
+  },
+  {
+    "name": "Hibiscus Garden",
+    "kind": "leisure=park",
+    "metres": 664,
+    "east": -505,
+    "north": 431
+  },
+  {
+    "name": "Nukkar dabba",
+    "kind": "amenity=fast_food",
+    "metres": 665,
+    "east": 459,
+    "north": -481
+  },
+  {
+    "name": "Dialogue cafe",
+    "kind": "amenity=cafe",
+    "metres": 681,
+    "east": 195,
+    "north": -652
+  },
+  {
+    "name": "Hotel Orange-35 Open house",
+    "kind": "tourism=hotel",
+    "metres": 685,
+    "east": 187,
+    "north": -659
+  },
+  {
+    "name": "Kaptain's retreat",
+    "kind": "tourism=hotel",
+    "metres": 688,
+    "east": 178,
+    "north": -665
+  },
+  {
+    "name": "Guru Nanak Multispeciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 727,
+    "east": -244,
+    "north": -685
+  },
+  {
+    "name": "Maya Hotel",
+    "kind": "tourism=hotel",
+    "metres": 735,
+    "east": 87,
+    "north": -730
+  },
+  {
+    "name": "Government Model Middle School",
+    "kind": "amenity=school",
+    "metres": 755,
+    "east": -337,
+    "north": 676
+  },
+  {
+    "name": "Dakshin Marg",
+    "kind": "bridge=yes",
+    "metres": 756,
+    "east": -485,
+    "north": 580
+  },
+  {
+    "name": "Garden of Fragrance",
+    "kind": "leisure=park",
+    "metres": 760,
+    "east": -751,
+    "north": 119
+  },
+  {
+    "name": "Sector 35",
+    "kind": "place=suburb",
+    "metres": 780,
+    "east": -474,
+    "north": -620
+  },
+  {
+    "name": "Pizza Hut",
+    "kind": "amenity=restaurant",
+    "metres": 787,
+    "east": -8,
+    "north": -787
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 796,
+    "east": 789,
+    "north": -104
+  },
+  {
+    "name": "Aroma Taxi Stand",
+    "kind": "amenity=taxi",
+    "metres": 805,
+    "east": 768,
+    "north": -240
+  },
+  {
+    "name": "Central Bank of India",
+    "kind": "amenity=bank",
+    "metres": 808,
+    "east": 799,
+    "north": -123
+  },
+  {
+    "name": "BSNL Regional Office, Sector 34-A",
+    "kind": "amenity=telephone",
+    "metres": 811,
+    "east": 224,
+    "north": -779
+  },
+  {
+    "name": "Hotel Aquamarine",
+    "kind": "tourism=hotel",
+    "metres": 812,
+    "east": 787,
+    "north": -201
+  },
+  {
+    "name": "Avinav Gambhir",
+    "kind": "tourism=hostel",
+    "metres": 820,
+    "east": -758,
+    "north": 313
+  },
+  {
+    "name": "Keventers - Aroma Hotel, Chandigarh",
+    "kind": "amenity=fast_food",
+    "metres": 835,
+    "east": 821,
+    "north": -154
+  },
+  {
+    "name": "Hotel Aroma Complex,Sector 22-C",
+    "kind": "tourism=hotel",
+    "metres": 836,
+    "east": 817,
+    "north": -177
+  },
+  {
+    "name": "Giani's Ice Cream (Aroma ) Chandigarh",
+    "kind": "amenity=ice_cream",
+    "metres": 842,
+    "east": 827,
+    "north": -160
+  },
+  {
+    "name": "Grapewine",
+    "kind": "amenity=cafe",
+    "metres": 845,
+    "east": 829,
+    "north": -165
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 849,
+    "east": 832,
+    "north": -167
+  },
+  {
+    "name": "Chaayos",
+    "kind": "amenity=cafe",
+    "metres": 850,
+    "east": 833,
+    "north": -169
+  },
+  {
+    "name": "Barista",
+    "kind": "amenity=cafe",
+    "metres": 851,
+    "east": 833,
+    "north": -174
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 853,
+    "east": 835,
+    "north": -172
+  },
+  {
+    "name": "Inscol Tertiary Care Hospital",
+    "kind": "amenity=hospital",
+    "metres": 867,
+    "east": 81,
+    "north": -863
+  },
+  {
+    "name": "KD Cosmetic Surgery Centre,Sector 34-A",
+    "kind": "amenity=hospital",
+    "metres": 891,
+    "east": 397,
+    "north": -798
+  },
+  {
+    "name": "IndusInd Bank",
+    "kind": "amenity=bank",
+    "metres": 891,
+    "east": -129,
+    "north": -882
+  },
+  {
+    "name": "Mehr Chand Mahajan DAV College for Women",
+    "kind": "amenity=college",
+    "metres": 894,
+    "east": -848,
+    "north": 284
+  },
+  {
+    "name": "MDAV School",
+    "kind": "amenity=school",
+    "metres": 930,
+    "east": 680,
+    "north": 634
+  },
+  {
+    "name": "Government Model Senior Secondary School",
+    "kind": "amenity=school",
+    "metres": 967,
+    "east": 891,
+    "north": 377
+  },
+  {
+    "name": "Choe",
+    "kind": "waterway=stream",
+    "metres": 2752,
+    "east": -1374,
+    "north": -2385
+  }
+]

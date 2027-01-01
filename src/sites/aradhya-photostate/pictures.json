@@ -1,0 +1,38 @@
+{
+  "machine": {
+    "title": "Photostat pic2",
+    "creator": "Alf van Beem",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Photostat_pic2.JPG",
+    "width": 1600,
+    "height": 1202
+  },
+  "plate": {
+    "title": "Photostat pic4",
+    "creator": "Alf van Beem",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Photostat_pic4.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "camera": {
+    "title": "Kodak No1 unfolded 0a",
+    "creator": "Adamantios",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Kodak-No1-unfolded-0a.jpg",
+    "width": 1600,
+    "height": 1468
+  },
+  "field": {
+    "title": "An agricultural field in Saran district of Bihar",
+    "creator": "Heba Aisha",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:An_agricultural_field_in_Saran_district_of_Bihar.jpg",
+    "width": 1600,
+    "height": 1082
+  }
+}

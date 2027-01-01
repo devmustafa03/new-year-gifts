@@ -1,0 +1,56 @@
+{
+  "lorries": {
+    "title": "Grand Trunk Road",
+    "creator": "Nagesh Kamath",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_Trunk_Road.jpg",
+    "width": 1600,
+    "height": 1179
+  },
+  "cot": {
+    "title": "Cot-rope,traditional -Tamil Nadu52",
+    "creator": "த*உழவன்",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Cot-rope,traditional_-Tamil_Nadu52.JPG",
+    "width": 1600,
+    "height": 1493
+  },
+  "station": {
+    "title": "New Delhi Railway Station Ajmeri Gate side, India. 01",
+    "creator": "Ravi Dwivedi",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:New_Delhi_Railway_Station_Ajmeri_Gate_side,_India._01.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "spinach": {
+    "title": "Illustration Spinacia oleracea0",
+    "creator": "Otto Wilhelm Thomé",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Illustration_Spinacia_oleracea0.jpg",
+    "width": 1280,
+    "height": 2053
+  },
+  "coriander": {
+    "title": "Illustration Coriandrum sativum0",
+    "creator": "Prof. Dr. Otto Wilhelm Thomé",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Illustration_Coriandrum_sativum0.jpg",
+    "width": 1280,
+    "height": 2015
+  },
+  "ajmeri-gate": {
+    "title": "The Seven Cities of Delhi - Ajmere Gate",
+    "creator": "Gordon Risley Hearn",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Seven_Cities_of_Delhi_-_Ajmere_Gate.jpg",
+    "width": 1280,
+    "height": 944
+  }
+}

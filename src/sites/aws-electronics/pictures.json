@@ -1,0 +1,47 @@
+{
+  "temple": {
+    "title": "Singheshwar Sthan Madhepura - panoramio",
+    "creator": "Camaal",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Singheshwar_Sthan_Madhepura_-_panoramio.jpg",
+    "width": 960,
+    "height": 640
+  },
+  "board": {
+    "title": "Platine-hitachi-monitor-1995 hg",
+    "creator": "Hannes Grobe",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Platine-hitachi-monitor-1995_hg.jpg",
+    "width": 1600,
+    "height": 1179
+  },
+  "iron": {
+    "title": "Lötkolben Elektro Soldering irons 01",
+    "creator": "Iswoar",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:L%C3%B6tkolben_Elektro_Soldering_irons_01.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "cloud": {
+    "title": "Blue afternoon",
+    "creator": "HitroMilanese",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Blue_afternoon.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "meters": {
+    "title": "Unimer 2 photo Moma SM",
+    "creator": "Momcilo Stokanovic",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Unimer_2_photo_Moma_SM.jpg",
+    "width": 1280,
+    "height": 960
+  }
+}

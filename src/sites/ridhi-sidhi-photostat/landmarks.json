@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Bikaner Sweets & Snacks",
+    "kind": "amenity=fast_food",
+    "metres": 28,
+    "east": 20,
+    "north": -19
+  },
+  {
+    "name": "Karur Vysya Bank",
+    "kind": "amenity=bank",
+    "metres": 33,
+    "east": 31,
+    "north": 11
+  },
+  {
+    "name": "City Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 35,
+    "east": 5,
+    "north": 35
+  },
+  {
+    "name": "Sheetla Mata Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 38,
+    "east": -7,
+    "north": -37
+  },
+  {
+    "name": "Vishnu Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 43,
+    "east": 1,
+    "north": 43
+  },
+  {
+    "name": "The Inferno Fitness Club",
+    "kind": "leisure=fitness_centre",
+    "metres": 58,
+    "east": 35,
+    "north": -46
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 80,
+    "east": 65,
+    "north": -46
+  },
+  {
+    "name": "School of Dance and Music",
+    "kind": "amenity=music_school",
+    "metres": 85,
+    "east": -27,
+    "north": 81
+  },
+  {
+    "name": "Baba Balak Nath Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 89,
+    "east": 47,
+    "north": -76
+  },
+  {
+    "name": "Graduate Chinese Hut",
+    "kind": "amenity=fast_food",
+    "metres": 100,
+    "east": -40,
+    "north": 92
+  },
+  {
+    "name": "Faraz Foods",
+    "kind": "amenity=fast_food",
+    "metres": 109,
+    "east": -69,
+    "north": 85
+  },
+  {
+    "name": "Keshav Sehkari Bank Limited",
+    "kind": "amenity=bank",
+    "metres": 111,
+    "east": -47,
+    "north": 101
+  },
+  {
+    "name": "Shakarpur",
+    "kind": "place=suburb",
+    "metres": 117,
+    "east": 116,
+    "north": -12
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 120,
+    "east": 99,
+    "north": -67
+  },
+  {
+    "name": "Focus Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 150,
+    "east": -140,
+    "north": 55
+  },
+  {
+    "name": "Zeelab Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 167,
+    "east": 131,
+    "north": -103
+  },
+  {
+    "name": "Mukesh Bhojanalay",
+    "kind": "amenity=fast_food",
+    "metres": 169,
+    "east": -158,
+    "north": 61
+  },
+  {
+    "name": "Al-Kadeer Chicken Corner",
+    "kind": "amenity=fast_food",
+    "metres": 174,
+    "east": -80,
+    "north": 155
+  },
+  {
+    "name": "Yes Bank",
+    "kind": "amenity=bank",
+    "metres": 176,
+    "east": -117,
+    "north": 132
+  },
+  {
+    "name": "Vishal Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 177,
+    "east": 138,
+    "north": -111
+  },
+  {
+    "name": "Street Juice Shop",
+    "kind": "amenity=fast_food",
+    "metres": 178,
+    "east": -178,
+    "north": 3
+  },
+  {
+    "name": "Manokamana Siddh Durga Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 178,
+    "east": -175,
+    "north": 34
+  },
+  {
+    "name": "Radha Krishna Dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 181,
+    "east": -181,
+    "north": 7
+  },
+  {
+    "name": "Top Cafe",
+    "kind": "amenity=fast_food",
+    "metres": 189,
+    "east": -88,
+    "north": 167
+  },
+  {
+    "name": "Karnataka Bank",
+    "kind": "amenity=bank",
+    "metres": 191,
+    "east": -88,
+    "north": 170
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 196,
+    "east": -93,
+    "north": 173
+  },
+  {
+    "name": "Mediways Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 197,
+    "east": 153,
+    "north": -124
+  },
+  {
+    "name": "Somdatt Medical",
+    "kind": "amenity=hospital",
+    "metres": 201,
+    "east": -153,
+    "north": 131
+  },
+  {
+    "name": "Shree Ganesh Corner",
+    "kind": "amenity=fast_food",
+    "metres": 203,
+    "east": -97,
+    "north": 178
+  },
+  {
+    "name": "Aggarwal",
+    "kind": "amenity=fast_food",
+    "metres": 207,
+    "east": 159,
+    "north": -133
+  },
+  {
+    "name": "Special Chhole Bhature Paneer Wale",
+    "kind": "amenity=fast_food",
+    "metres": 209,
+    "east": -101,
+    "north": 183
+  },
+  {
+    "name": "Pyari Kachaudi",
+    "kind": "amenity=fast_food",
+    "metres": 215,
+    "east": -138,
+    "north": 165
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 216,
+    "east": -167,
+    "north": 137
+  },
+  {
+    "name": "Laxmi Nagar",
+    "kind": "railway=subway_entrance",
+    "metres": 220,
+    "east": -108,
+    "north": 192
+  },
+  {
+    "name": "Gurudwara",
+    "kind": "amenity=place_of_worship",
+    "metres": 220,
+    "east": 213,
+    "north": -57
+  },
+  {
+    "name": "Karim’s",
+    "kind": "amenity=restaurant",
+    "metres": 223,
+    "east": -181,
+    "north": 130
+  },
+  {
+    "name": "Pracheen Durga Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 224,
+    "east": -218,
+    "north": 50
+  },
+  {
+    "name": "Community Center",
+    "kind": "amenity=community_centre",
+    "metres": 227,
+    "east": 95,
+    "north": -206
+  },
+  {
+    "name": "DTDC",
+    "kind": "amenity=post_office",
+    "metres": 228,
+    "east": -64,
+    "north": 219
+  },
+  {
+    "name": "Rominus Pizza and Burger",
+    "kind": "amenity=fast_food",
+    "metres": 234,
+    "east": -66,
+    "north": 224
+  },
+  {
+    "name": "Rohit Motors",
+    "kind": "amenity=car_rental",
+    "metres": 235,
+    "east": -207,
+    "north": 111
+  },
+  {
+    "name": "Primary School",
+    "kind": "amenity=school",
+    "metres": 246,
+    "east": 135,
+    "north": -206
+  },
+  {
+    "name": "House of Anna",
+    "kind": "amenity=restaurant",
+    "metres": 247,
+    "east": -57,
+    "north": 240
+  },
+  {
+    "name": "Rom's Pizza",
+    "kind": "amenity=fast_food",
+    "metres": 250,
+    "east": -54,
+    "north": 244
+  },
+  {
+    "name": "Standard Juice Centre",
+    "kind": "amenity=fast_food",
+    "metres": 258,
+    "east": -45,
+    "north": 254
+  },
+  {
+    "name": "Baba Juice and Shakes",
+    "kind": "amenity=fast_food",
+    "metres": 261,
+    "east": -36,
+    "north": 259
+  },
+  {
+    "name": "Central Public School",
+    "kind": "amenity=school",
+    "metres": 261,
+    "east": 71,
+    "north": -251
+  },
+  {
+    "name": "Fiza Juice and Shakes",
+    "kind": "amenity=fast_food",
+    "metres": 266,
+    "east": -23,
+    "north": 265
+  },
+  {
+    "name": "DDA Park",
+    "kind": "leisure=park",
+    "metres": 274,
+    "east": -270,
+    "north": -49
+  },
+  {
+    "name": "Yadav Ji Ki Lassi",
+    "kind": "amenity=fast_food",
+    "metres": 281,
+    "east": -106,
+    "north": 260
+  },
+  {
+    "name": "Delhi Metro Blue Line",
+    "kind": "bridge=yes",
+    "metres": 281,
+    "east": 82,
+    "north": 269
+  },
+  {
+    "name": "City hearts sweets & restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 288,
+    "east": -243,
+    "north": 155
+  },
+  {
+    "name": "MCD Primary School",
+    "kind": "amenity=school",
+    "metres": 295,
+    "east": -148,
+    "north": 255
+  },
+  {
+    "name": "Shri Shiv Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 297,
+    "east": -251,
+    "north": 158
+  },
+  {
+    "name": "Patel Hospital",
+    "kind": "amenity=hospital",
+    "metres": 298,
+    "east": 14,
+    "north": 298
+  },
+  {
+    "name": "Eagle Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 300,
+    "east": -77,
+    "north": 290
+  },
+  {
+    "name": "Al Zaika Chicken Corner",
+    "kind": "amenity=fast_food",
+    "metres": 300,
+    "east": -72,
+    "north": 291
+  },
+  {
+    "name": "Parichai",
+    "kind": "amenity=cafe",
+    "metres": 300,
+    "east": -70,
+    "north": 292
+  },
+  {
+    "name": "Fruit Power",
+    "kind": "amenity=fast_food",
+    "metres": 303,
+    "east": -65,
+    "north": 296
+  },
+  {
+    "name": "Foodie Beach",
+    "kind": "amenity=restaurant",
+    "metres": 306,
+    "east": -58,
+    "north": 300
+  },
+  {
+    "name": "CSB Bank",
+    "kind": "amenity=bank",
+    "metres": 306,
+    "east": 19,
+    "north": 305
+  },
+  {
+    "name": "DCB Bank",
+    "kind": "amenity=bank",
+    "metres": 308,
+    "east": 24,
+    "north": 307
+  },
+  {
+    "name": "Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 309,
+    "east": -58,
+    "north": -304
+  },
+  {
+    "name": "The mb cafe",
+    "kind": "amenity=restaurant",
+    "metres": 313,
+    "east": -47,
+    "north": 309
+  },
+  {
+    "name": "Southvala",
+    "kind": "amenity=restaurant",
+    "metres": 314,
+    "east": -40,
+    "north": 311
+  },
+  {
+    "name": "Bank of Maharashtra",
+    "kind": "amenity=bank",
+    "metres": 314,
+    "east": -42,
+    "north": 311
+  },
+  {
+    "name": "MA Unisex Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 317,
+    "east": -38,
+    "north": 315
+  },
+  {
+    "name": "Muradabadi Chicken Biriyani And Chicken Corner",
+    "kind": "amenity=fast_food",
+    "metres": 317,
+    "east": -35,
+    "north": 315
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "kind": "amenity=bank",
+    "metres": 317,
+    "east": 41,
+    "north": 314
+  },
+  {
+    "name": "Burnout Rolles & Shawarma",
+    "kind": "amenity=fast_food",
+    "metres": 321,
+    "east": -26,
+    "north": 320
+  },
+  {
+    "name": "Chai Chulha",
+    "kind": "amenity=cafe",
+    "metres": 322,
+    "east": -7,
+    "north": 322
+  },
+  {
+    "name": "Babusha Kathi Rolls & More",
+    "kind": "amenity=fast_food",
+    "metres": 322,
+    "east": -24,
+    "north": 321
+  },
+  {
+    "name": "Burnout",
+    "kind": "amenity=fast_food",
+    "metres": 327,
+    "east": -14,
+    "north": 327
+  },
+  {
+    "name": "Pharmaville",
+    "kind": "amenity=pharmacy",
+    "metres": 329,
+    "east": 47,
+    "north": 326
+  },
+  {
+    "name": "Prudent Library",
+    "kind": "amenity=library",
+    "metres": 331,
+    "east": 56,
+    "north": 326
+  },
+  {
+    "name": "City Union Bank",
+    "kind": "amenity=bank",
+    "metres": 353,
+    "east": 69,
+    "north": 346
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 357,
+    "east": 92,
+    "north": 345
+  },
+  {
+    "name": "Fairdeal enterprises",
+    "kind": "amenity=pharmacy",
+    "metres": 358,
+    "east": -168,
+    "north": 316
+  },
+  {
+    "name": "Shiv medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 362,
+    "east": -167,
+    "north": 321
+  },
+  {
+    "name": "Ramleela Ground",
+    "kind": "leisure=park",
+    "metres": 362,
+    "east": -185,
+    "north": -311
+  },
+  {
+    "name": "Joey's Hostel",
+    "kind": "tourism=hostel",
+    "metres": 370,
+    "east": -356,
+    "north": 101
+  },
+  {
+    "name": "Kali Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 389,
+    "east": -8,
+    "north": -389
+  },
+  {
+    "name": "Pracheen Shiv Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 390,
+    "east": -289,
+    "north": -262
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 391,
+    "east": 59,
+    "north": 387
+  },
+  {
+    "name": "Mother Dairy Road",
+    "kind": "bridge=yes",
+    "metres": 393,
+    "east": 270,
+    "north": -285
+  },
+  {
+    "name": "Tikona Park",
+    "kind": "leisure=park",
+    "metres": 401,
+    "east": 294,
+    "north": -273
+  },
+  {
+    "name": "Durga Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 405,
+    "east": 170,
+    "north": -368
+  },
+  {
+    "name": "Om Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 406,
+    "east": -39,
+    "north": 404
+  },
+  {
+    "name": "SBI e-corner",
+    "kind": "amenity=payment_centre",
+    "metres": 415,
+    "east": 148,
+    "north": 388
+  },
+  {
+    "name": "Shri Omkareshvar Mahadev Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 418,
+    "east": 265,
+    "north": 323
+  }
+]
