@@ -70,9 +70,11 @@ export async function visit<Result>(
     await page.evaluate(() => document.fonts.ready.then(() => undefined));
     // A page behind another one never gets to the end of a fade, and would measure as see-through.
     await page.evaluate(() => {
-      for (const animation of document.getAnimations()) {
-        if (animation.effect?.getComputedTiming().iterations !== Infinity) animation.finish();
-      }
+      const fades = document
+        .getAnimations()
+        .filter(({ timeline }) => timeline === document.timeline)
+        .filter(({ effect }) => effect?.getComputedTiming().iterations !== Infinity);
+      fades.forEach((fade) => fade.finish());
     });
     return { result: await look(page), problems };
   } finally {
