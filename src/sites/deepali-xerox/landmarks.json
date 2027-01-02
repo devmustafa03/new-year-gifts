@@ -1,0 +1,611 @@
+[
+  {
+    "name": "Valentine Square",
+    "kind": "amenity=bar",
+    "metres": 30,
+    "east": -19,
+    "north": -23
+  },
+  {
+    "name": "Reddy's Biryani Zone",
+    "kind": "amenity=restaurant",
+    "metres": 42,
+    "east": -41,
+    "north": 7
+  },
+  {
+    "name": "मारूती मंदिर",
+    "kind": "amenity=place_of_worship",
+    "metres": 89,
+    "east": -88,
+    "north": -15
+  },
+  {
+    "name": "Badhai Sweets",
+    "kind": "amenity=fast_food",
+    "metres": 96,
+    "east": -92,
+    "north": 26
+  },
+  {
+    "name": "Chakhna Point",
+    "kind": "amenity=fast_food",
+    "metres": 100,
+    "east": -92,
+    "north": -39
+  },
+  {
+    "name": "Chakhna Express",
+    "kind": "amenity=fast_food",
+    "metres": 100,
+    "east": -93,
+    "north": -38
+  },
+  {
+    "name": "Durga Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 110,
+    "east": -110,
+    "north": -6
+  },
+  {
+    "name": "Ganesh Bhel",
+    "kind": "amenity=fast_food",
+    "metres": 131,
+    "east": -120,
+    "north": -53
+  },
+  {
+    "name": "Akshat Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 142,
+    "east": -142,
+    "north": -1
+  },
+  {
+    "name": "Airtel Payment Bank",
+    "kind": "amenity=bank",
+    "metres": 143,
+    "east": -129,
+    "north": -62
+  },
+  {
+    "name": "Karve Ice-cream",
+    "kind": "amenity=ice_cream",
+    "metres": 144,
+    "east": -128,
+    "north": -66
+  },
+  {
+    "name": "Danish Darbar",
+    "kind": "amenity=fast_food",
+    "metres": 155,
+    "east": -151,
+    "north": -34
+  },
+  {
+    "name": "Juice shop",
+    "kind": "amenity=fast_food",
+    "metres": 159,
+    "east": -131,
+    "north": -90
+  },
+  {
+    "name": "Sugarcane juice",
+    "kind": "amenity=fast_food",
+    "metres": 162,
+    "east": -142,
+    "north": -79
+  },
+  {
+    "name": "गणपती मंदिर",
+    "kind": "amenity=place_of_worship",
+    "metres": 169,
+    "east": -145,
+    "north": -86
+  },
+  {
+    "name": "शीव मंदीर",
+    "kind": "amenity=place_of_worship",
+    "metres": 188,
+    "east": -75,
+    "north": -172
+  },
+  {
+    "name": "Chinese Square",
+    "kind": "amenity=fast_food",
+    "metres": 194,
+    "east": -184,
+    "north": -60
+  },
+  {
+    "name": "Shantiniketan Society",
+    "kind": "place=neighbourhood",
+    "metres": 218,
+    "east": -22,
+    "north": 217
+  },
+  {
+    "name": "गोकुळ",
+    "kind": "amenity=restaurant",
+    "metres": 219,
+    "east": -217,
+    "north": 32
+  },
+  {
+    "name": "Vidya Vinay Niketan",
+    "kind": "amenity=school",
+    "metres": 227,
+    "east": -190,
+    "north": -124
+  },
+  {
+    "name": "Baskin-Robbins",
+    "kind": "amenity=ice_cream",
+    "metres": 268,
+    "east": -268,
+    "north": -4
+  },
+  {
+    "name": "Paan shop",
+    "kind": "amenity=fast_food",
+    "metres": 274,
+    "east": -272,
+    "north": 35
+  },
+  {
+    "name": "Copa Cabana",
+    "kind": "amenity=restaurant",
+    "metres": 280,
+    "east": -271,
+    "north": 72
+  },
+  {
+    "name": "Cradle maternity and women care",
+    "kind": "amenity=hospital",
+    "metres": 283,
+    "east": -14,
+    "north": 283
+  },
+  {
+    "name": "Shifa medical",
+    "kind": "amenity=pharmacy",
+    "metres": 301,
+    "east": -301,
+    "north": 8
+  },
+  {
+    "name": "फेमस स्पेशल चहा",
+    "kind": "amenity=cafe",
+    "metres": 310,
+    "east": -307,
+    "north": 41
+  },
+  {
+    "name": "आनंद मेडिकल",
+    "kind": "amenity=pharmacy",
+    "metres": 317,
+    "east": -314,
+    "north": 42
+  },
+  {
+    "name": "Apollo pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 329,
+    "east": -326,
+    "north": 43
+  },
+  {
+    "name": "मेडप्लस",
+    "kind": "amenity=pharmacy",
+    "metres": 337,
+    "east": -337,
+    "north": 9
+  },
+  {
+    "name": "Thopte colony",
+    "kind": "place=neighbourhood",
+    "metres": 339,
+    "east": -331,
+    "north": -75
+  },
+  {
+    "name": "Urvashi Kala Shrishti",
+    "kind": "leisure=dance",
+    "metres": 340,
+    "east": -340,
+    "north": 9
+  },
+  {
+    "name": "Durga ji Bhel",
+    "kind": "amenity=fast_food",
+    "metres": 341,
+    "east": -319,
+    "north": -120
+  },
+  {
+    "name": "सारयोग",
+    "kind": "leisure=fitness_centre",
+    "metres": 350,
+    "east": -326,
+    "north": -128
+  },
+  {
+    "name": "विशाल मेडिकल",
+    "kind": "amenity=pharmacy",
+    "metres": 353,
+    "east": -350,
+    "north": 46
+  },
+  {
+    "name": "Shri sai temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 353,
+    "east": -214,
+    "north": -281
+  },
+  {
+    "name": "Raj Chinese House",
+    "kind": "amenity=fast_food",
+    "metres": 366,
+    "east": -341,
+    "north": -132
+  },
+  {
+    "name": "प्रेरणा कॉ ऑप बँक",
+    "kind": "amenity=bank",
+    "metres": 367,
+    "east": -367,
+    "north": 12
+  },
+  {
+    "name": "दक्षिणमुखी मारूती मंदिर",
+    "kind": "amenity=place_of_worship",
+    "metres": 382,
+    "east": -379,
+    "north": 48
+  },
+  {
+    "name": "Vishal Nagar",
+    "kind": "place=suburb",
+    "metres": 395,
+    "east": -226,
+    "north": -324
+  },
+  {
+    "name": "Gulmohar colony",
+    "kind": "place=neighbourhood",
+    "metres": 395,
+    "east": -392,
+    "north": -51
+  },
+  {
+    "name": "DTDC",
+    "kind": "amenity=post_office",
+    "metres": 397,
+    "east": -367,
+    "north": -151
+  },
+  {
+    "name": "The Breakfast Box",
+    "kind": "amenity=restaurant",
+    "metres": 418,
+    "east": -62,
+    "north": 413
+  },
+  {
+    "name": "Al Zaika",
+    "kind": "amenity=restaurant",
+    "metres": 427,
+    "east": -43,
+    "north": 425
+  },
+  {
+    "name": "Jagtap Dairy Flyover",
+    "kind": "bridge=yes",
+    "metres": 429,
+    "east": 44,
+    "north": 427
+  },
+  {
+    "name": "Balle Balle Punjabi",
+    "kind": "amenity=restaurant",
+    "metres": 433,
+    "east": -40,
+    "north": 431
+  },
+  {
+    "name": "Mule Hospital and Chikitsalay diagnostics",
+    "kind": "amenity=hospital",
+    "metres": 464,
+    "east": -433,
+    "north": -167
+  },
+  {
+    "name": "दत्त मंदिर",
+    "kind": "amenity=place_of_worship",
+    "metres": 465,
+    "east": -463,
+    "north": -46
+  },
+  {
+    "name": "Mad Momos",
+    "kind": "amenity=restaurant",
+    "metres": 467,
+    "east": -85,
+    "north": 459
+  },
+  {
+    "name": "श्रीजी आईस्क्रीम",
+    "kind": "amenity=ice_cream",
+    "metres": 468,
+    "east": -363,
+    "north": -296
+  },
+  {
+    "name": "Bajirao",
+    "kind": "amenity=restaurant",
+    "metres": 480,
+    "east": -464,
+    "north": -122
+  },
+  {
+    "name": "औषधाचे दुकान",
+    "kind": "amenity=pharmacy",
+    "metres": 480,
+    "east": -355,
+    "north": -323
+  },
+  {
+    "name": "Copa villa",
+    "kind": "amenity=restaurant",
+    "metres": 481,
+    "east": -137,
+    "north": 461
+  },
+  {
+    "name": "The Chinese Wok",
+    "kind": "amenity=restaurant",
+    "metres": 497,
+    "east": -490,
+    "north": -84
+  },
+  {
+    "name": "Apple Hospital",
+    "kind": "amenity=hospital",
+    "metres": 515,
+    "east": -514,
+    "north": 28
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=restaurant",
+    "metres": 521,
+    "east": -503,
+    "north": -135
+  },
+  {
+    "name": "वक्रतुंड",
+    "kind": "amenity=restaurant",
+    "metres": 535,
+    "east": -534,
+    "north": 28
+  },
+  {
+    "name": "Cafe Durga",
+    "kind": "amenity=cafe",
+    "metres": 551,
+    "east": -550,
+    "north": -40
+  },
+  {
+    "name": "अस्सल अमरावती",
+    "kind": "amenity=restaurant",
+    "metres": 553,
+    "east": -552,
+    "north": -36
+  },
+  {
+    "name": "Laxmibai Nandagude School",
+    "kind": "amenity=school",
+    "metres": 572,
+    "east": -341,
+    "north": -459
+  },
+  {
+    "name": "Azzuro",
+    "kind": "amenity=pub",
+    "metres": 587,
+    "east": -587,
+    "north": 7
+  },
+  {
+    "name": "ज्ञानज्योती सावित्रीबाई फुले उद्यान",
+    "kind": "leisure=park",
+    "metres": 614,
+    "east": -455,
+    "north": 413
+  },
+  {
+    "name": "Rangla Punjab",
+    "kind": "amenity=restaurant",
+    "metres": 622,
+    "east": -297,
+    "north": -546
+  },
+  {
+    "name": "Soundtrack Cafe",
+    "kind": "amenity=cafe",
+    "metres": 674,
+    "east": -148,
+    "north": -658
+  },
+  {
+    "name": "चोंधे क्रीडांगण",
+    "kind": "leisure=sports_centre",
+    "metres": 689,
+    "east": -553,
+    "north": -411
+  },
+  {
+    "name": "ICEANO Natural ice cream",
+    "kind": "amenity=ice_cream",
+    "metres": 746,
+    "east": -138,
+    "north": -733
+  },
+  {
+    "name": "कलाश्री संगीत विद्यालय",
+    "kind": "amenity=music_school",
+    "metres": 753,
+    "east": -142,
+    "north": -739
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 767,
+    "east": -128,
+    "north": -756
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 778,
+    "east": -120,
+    "north": -769
+  },
+  {
+    "name": "Shivar Garden",
+    "kind": "amenity=restaurant",
+    "metres": 798,
+    "east": 261,
+    "north": 754
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 802,
+    "east": -104,
+    "north": -795
+  },
+  {
+    "name": "IndusInd Bank",
+    "kind": "amenity=bank",
+    "metres": 809,
+    "east": -98,
+    "north": -803
+  },
+  {
+    "name": "Cafe Peter",
+    "kind": "amenity=cafe",
+    "metres": 819,
+    "east": -91,
+    "north": -814
+  },
+  {
+    "name": "Bank of Maharashtra",
+    "kind": "amenity=bank",
+    "metres": 822,
+    "east": 430,
+    "north": 701
+  },
+  {
+    "name": "A taste of Indore",
+    "kind": "amenity=fast_food",
+    "metres": 824,
+    "east": 421,
+    "north": 708
+  },
+  {
+    "name": "ICEANO natural ice cream",
+    "kind": "amenity=ice_cream",
+    "metres": 825,
+    "east": 475,
+    "north": 675
+  },
+  {
+    "name": "Saudagar",
+    "kind": "amenity=restaurant",
+    "metres": 827,
+    "east": 498,
+    "north": 660
+  },
+  {
+    "name": "Saraswat Bank",
+    "kind": "amenity=bank",
+    "metres": 832,
+    "east": 336,
+    "north": 761
+  },
+  {
+    "name": "गणेश भेळ",
+    "kind": "amenity=fast_food",
+    "metres": 852,
+    "east": 419,
+    "north": 742
+  },
+  {
+    "name": "Five Gardens Housing Society Rose Garden",
+    "kind": "leisure=garden",
+    "metres": 869,
+    "east": 22,
+    "north": 869
+  },
+  {
+    "name": "Five Garden Housing Society Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 871,
+    "east": -66,
+    "north": 868
+  },
+  {
+    "name": "Jumpstart",
+    "kind": "amenity=kindergarten",
+    "metres": 879,
+    "east": 589,
+    "north": 653
+  },
+  {
+    "name": "Five Garden Housing Society Club House",
+    "kind": "amenity=community_centre",
+    "metres": 879,
+    "east": -83,
+    "north": 875
+  },
+  {
+    "name": "Five Garden Housing Society Swimming Pool 1",
+    "kind": "leisure=swimming_pool",
+    "metres": 881,
+    "east": -67,
+    "north": 878
+  },
+  {
+    "name": "Taco Bell",
+    "kind": "amenity=fast_food",
+    "metres": 884,
+    "east": 321,
+    "north": 824
+  },
+  {
+    "name": "Tic Tac Toe",
+    "kind": "amenity=kindergarten",
+    "metres": 896,
+    "east": 23,
+    "north": -896
+  },
+  {
+    "name": "वैकुंठधाम",
+    "kind": "amenity=crematorium",
+    "metres": 917,
+    "east": -916,
+    "north": 51
+  },
+  {
+    "name": "Mula",
+    "kind": "waterway=river",
+    "metres": 10375,
+    "east": -9776,
+    "north": -3473
+  }
+]

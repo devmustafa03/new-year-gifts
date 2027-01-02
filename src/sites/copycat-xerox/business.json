@@ -1,0 +1,54 @@
+{
+  "osm": "node/13968353894",
+  "name": "Copycat Xerox",
+  "country": "IN",
+  "kind": "shop=copyshop",
+  "phone": "+91 95959 67387",
+  "street": "Ashok Nagar Road",
+  "city": "Tathawade",
+  "state": "Maharashtra",
+  "postcode": "410005",
+  "lat": 18.6221055,
+  "lon": 73.747375,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "10:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "22:00"
+      ]
+    ]
+  ]
+}

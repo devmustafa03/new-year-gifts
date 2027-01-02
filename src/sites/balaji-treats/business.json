@@ -1,0 +1,59 @@
+{
+  "osm": "node/6265665728",
+  "name": "Balaji Treats",
+  "country": "IN",
+  "kind": "amenity=restaurant",
+  "phone": "+91 94230 60606",
+  "street": "S NO 71/9B NEAR PRAYEJA CITY, SINHAGAD ROAD",
+  "city": "WADGAON BK, PUNE",
+  "state": "Maharashtra",
+  "postcode": "411041",
+  "lat": 18.4669249,
+  "lon": 73.8146529,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "10:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "22:00"
+      ]
+    ]
+  ]
+}

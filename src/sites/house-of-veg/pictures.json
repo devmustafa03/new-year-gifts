@@ -1,0 +1,65 @@
+{
+  "lighthouse": {
+    "title": "Anjanvel Lighthouse Guhagar",
+    "creator": "Pradeep717",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Anjanvel_Lighthouse_Guhagar.jpg",
+    "width": 1600,
+    "height": 2133
+  },
+  "tomato": {
+    "title": "Flore médicale des Antilles, ou, Traité des plantes usuelles (10420969506)",
+    "creator": "Descourtilz, J. Theodore.; Descourtilz, M. E.; Pichard.",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Flore_m%C3%A9dicale_des_Antilles,_ou,_Trait%C3%A9_des_plantes_usuelles_(10420969506).jpg",
+    "width": 1280,
+    "height": 2130
+  },
+  "potato": {
+    "title": "Deyrolle 421981",
+    "creator": "Émile Deyrolle (1838-1917)",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Deyrolle_421981.jpg",
+    "width": 1600,
+    "height": 2118
+  },
+  "chilli": {
+    "title": "Chilli or pepper plant (Capsicum annuum); fruiting stem. Wat Wellcome V0043446",
+    "creator": "",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chilli_or_pepper_plant_(Capsicum_annuum);_fruiting_stem._Wat_Wellcome_V0043446.jpg",
+    "width": 1600,
+    "height": 2132
+  },
+  "river": {
+    "title": "View of Mutha River from Mhatre Pul in Pune",
+    "creator": "DesiBoy101",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Mutha_River_from_Mhatre_Pul_in_Pune.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "okayama": {
+    "title": "Pune-Okayama Friendship Garden",
+    "creator": "Rohit8105",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pune-Okayama_Friendship_Garden.jpg",
+    "width": 1600,
+    "height": 2133
+  },
+  "kalagram": {
+    "title": "Entrance gate to Kalagram, P. L. Deshpande Udyan, Pune",
+    "creator": "DesiBoy101",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Entrance_gate_to_Kalagram,_P._L._Deshpande_Udyan,_Pune.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

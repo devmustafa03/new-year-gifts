@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Vivero International",
+    "kind": "amenity=kindergarten",
+    "metres": 24,
+    "east": 20,
+    "north": 14
+  },
+  {
+    "name": "Old Mumbai ice cream",
+    "kind": "amenity=ice_cream",
+    "metres": 31,
+    "east": 6,
+    "north": -30
+  },
+  {
+    "name": "Colours preschool",
+    "kind": "amenity=kindergarten",
+    "metres": 32,
+    "east": -32,
+    "north": -5
+  },
+  {
+    "name": "साई दर्शिनी कॅफे",
+    "kind": "amenity=cafe",
+    "metres": 32,
+    "east": 17,
+    "north": -27
+  },
+  {
+    "name": "Zad studio",
+    "kind": "leisure=dance",
+    "metres": 34,
+    "east": 16,
+    "north": 30
+  },
+  {
+    "name": "Snehalay",
+    "kind": "amenity=kindergarten",
+    "metres": 36,
+    "east": 24,
+    "north": -27
+  },
+  {
+    "name": "दत्त मंदिर",
+    "kind": "amenity=place_of_worship",
+    "metres": 40,
+    "east": 5,
+    "north": -40
+  },
+  {
+    "name": "परमहंस",
+    "kind": "amenity=restaurant",
+    "metres": 50,
+    "east": -32,
+    "north": -39
+  },
+  {
+    "name": "तत्व",
+    "kind": "amenity=restaurant",
+    "metres": 63,
+    "east": 25,
+    "north": 58
+  },
+  {
+    "name": "The Learning Curve",
+    "kind": "amenity=kindergarten",
+    "metres": 70,
+    "east": -65,
+    "north": -25
+  },
+  {
+    "name": "Shanti juniors",
+    "kind": "amenity=kindergarten",
+    "metres": 78,
+    "east": 71,
+    "north": 33
+  },
+  {
+    "name": "Smita PG",
+    "kind": "tourism=hostel",
+    "metres": 81,
+    "east": 8,
+    "north": -81
+  },
+  {
+    "name": "Early nest best preschool in wakad",
+    "kind": "amenity=school",
+    "metres": 92,
+    "east": 15,
+    "north": 91
+  },
+  {
+    "name": "Mayur Farsan and paper plates",
+    "kind": "amenity=fast_food",
+    "metres": 100,
+    "east": -36,
+    "north": -93
+  },
+  {
+    "name": "Saraswat Bank",
+    "kind": "amenity=bank",
+    "metres": 100,
+    "east": 15,
+    "north": 99
+  },
+  {
+    "name": "सुर्वे मिसळ",
+    "kind": "amenity=fast_food",
+    "metres": 106,
+    "east": -12,
+    "north": -105
+  },
+  {
+    "name": "Gaarva Family restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 129,
+    "east": -13,
+    "north": -128
+  },
+  {
+    "name": "House of Parathas",
+    "kind": "amenity=restaurant",
+    "metres": 133,
+    "east": -18,
+    "north": -132
+  },
+  {
+    "name": "Mauli PG",
+    "kind": "tourism=hostel",
+    "metres": 147,
+    "east": 29,
+    "north": 144
+  },
+  {
+    "name": "Sigdi",
+    "kind": "amenity=restaurant",
+    "metres": 153,
+    "east": -60,
+    "north": -141
+  },
+  {
+    "name": "balle balle",
+    "kind": "amenity=restaurant",
+    "metres": 157,
+    "east": -58,
+    "north": -146
+  },
+  {
+    "name": "Up South",
+    "kind": "amenity=restaurant",
+    "metres": 160,
+    "east": -59,
+    "north": -149
+  },
+  {
+    "name": "Om Shiv Sai PG",
+    "kind": "tourism=hostel",
+    "metres": 162,
+    "east": 39,
+    "north": 157
+  },
+  {
+    "name": "Gurudatta PG",
+    "kind": "tourism=hostel",
+    "metres": 167,
+    "east": 57,
+    "north": 157
+  },
+  {
+    "name": "Fab chaupati",
+    "kind": "amenity=food_court",
+    "metres": 174,
+    "east": 26,
+    "north": -172
+  },
+  {
+    "name": "Green ways",
+    "kind": "amenity=restaurant",
+    "metres": 175,
+    "east": -36,
+    "north": 171
+  },
+  {
+    "name": "Suvarna Juice Centre",
+    "kind": "amenity=fast_food",
+    "metres": 176,
+    "east": -24,
+    "north": -174
+  },
+  {
+    "name": "Any One Fitness",
+    "kind": "leisure=fitness_centre",
+    "metres": 176,
+    "east": -42,
+    "north": 171
+  },
+  {
+    "name": "Chirayu hospital",
+    "kind": "amenity=hospital",
+    "metres": 177,
+    "east": 13,
+    "north": 177
+  },
+  {
+    "name": "Shreyash Rolls",
+    "kind": "amenity=fast_food",
+    "metres": 179,
+    "east": -24,
+    "north": -177
+  },
+  {
+    "name": "राधाकृष्ण कोलोनी",
+    "kind": "place=neighbourhood",
+    "metres": 179,
+    "east": 97,
+    "north": 151
+  },
+  {
+    "name": "Talaf Paan",
+    "kind": "amenity=fast_food",
+    "metres": 180,
+    "east": 1,
+    "north": -180
+  },
+  {
+    "name": "खानदेशी",
+    "kind": "amenity=fast_food",
+    "metres": 185,
+    "east": 19,
+    "north": -184
+  },
+  {
+    "name": "The Irish coffee",
+    "kind": "amenity=cafe",
+    "metres": 194,
+    "east": -4,
+    "north": 194
+  },
+  {
+    "name": "Aptech Montana",
+    "kind": "amenity=kindergarten",
+    "metres": 198,
+    "east": 4,
+    "north": 198
+  },
+  {
+    "name": "Robotics paathshala",
+    "kind": "amenity=school",
+    "metres": 198,
+    "east": 9,
+    "north": 198
+  },
+  {
+    "name": "Sainath colony",
+    "kind": "place=neighbourhood",
+    "metres": 199,
+    "east": 92,
+    "north": 177
+  },
+  {
+    "name": "Chaichaska",
+    "kind": "amenity=cafe",
+    "metres": 199,
+    "east": 85,
+    "north": -180
+  },
+  {
+    "name": "Balaji PG",
+    "kind": "tourism=hostel",
+    "metres": 200,
+    "east": 55,
+    "north": 192
+  },
+  {
+    "name": "MedPlus",
+    "kind": "amenity=pharmacy",
+    "metres": 202,
+    "east": -124,
+    "north": 160
+  },
+  {
+    "name": "रोहीत वडेवाले",
+    "kind": "amenity=fast_food",
+    "metres": 210,
+    "east": -7,
+    "north": -210
+  },
+  {
+    "name": "इंदौरी स्ट्रीट",
+    "kind": "amenity=fast_food",
+    "metres": 210,
+    "east": -14,
+    "north": -210
+  },
+  {
+    "name": "येवले अमृततुल्य",
+    "kind": "amenity=cafe",
+    "metres": 210,
+    "east": -1,
+    "north": -210
+  },
+  {
+    "name": "Haldiram's",
+    "kind": "amenity=fast_food",
+    "metres": 211,
+    "east": 18,
+    "north": -210
+  },
+  {
+    "name": "Big bean cafe",
+    "kind": "amenity=cafe",
+    "metres": 212,
+    "east": 5,
+    "north": 212
+  },
+  {
+    "name": "Dilli swaad",
+    "kind": "amenity=fast_food",
+    "metres": 212,
+    "east": 15,
+    "north": -211
+  },
+  {
+    "name": "Taste of Indore",
+    "kind": "amenity=restaurant",
+    "metres": 216,
+    "east": -59,
+    "north": -208
+  },
+  {
+    "name": "Alpha hospital",
+    "kind": "amenity=hospital",
+    "metres": 218,
+    "east": 21,
+    "north": 217
+  },
+  {
+    "name": "Pizza Hut",
+    "kind": "amenity=restaurant",
+    "metres": 221,
+    "east": -22,
+    "north": -220
+  },
+  {
+    "name": "वऱ्हाडी",
+    "kind": "amenity=restaurant",
+    "metres": 221,
+    "east": 90,
+    "north": -202
+  },
+  {
+    "name": "कानिफनाथ रसवांतीगृह",
+    "kind": "amenity=fast_food",
+    "metres": 230,
+    "east": -4,
+    "north": 230
+  },
+  {
+    "name": "Royal music",
+    "kind": "amenity=music_school",
+    "metres": 234,
+    "east": 86,
+    "north": 218
+  },
+  {
+    "name": "मालवण समुद्र",
+    "kind": "amenity=restaurant",
+    "metres": 236,
+    "east": 91,
+    "north": 218
+  },
+  {
+    "name": "Hobbit",
+    "kind": "amenity=restaurant",
+    "metres": 248,
+    "east": 118,
+    "north": 218
+  },
+  {
+    "name": "श्रीराम वडापाव",
+    "kind": "amenity=fast_food",
+    "metres": 249,
+    "east": -1,
+    "north": 249
+  },
+  {
+    "name": "Flechazo",
+    "kind": "amenity=restaurant",
+    "metres": 257,
+    "east": -9,
+    "north": -257
+  },
+  {
+    "name": "Robusta",
+    "kind": "amenity=cafe",
+    "metres": 271,
+    "east": 200,
+    "north": -183
+  },
+  {
+    "name": "Fish on dish",
+    "kind": "amenity=restaurant",
+    "metres": 273,
+    "east": 198,
+    "north": -188
+  },
+  {
+    "name": "Bird Valley",
+    "kind": "amenity=restaurant",
+    "metres": 285,
+    "east": 21,
+    "north": -284
+  },
+  {
+    "name": "Coffee Lounge",
+    "kind": "amenity=cafe",
+    "metres": 290,
+    "east": 230,
+    "north": -177
+  },
+  {
+    "name": "Operi curry point",
+    "kind": "amenity=restaurant",
+    "metres": 301,
+    "east": 244,
+    "north": -176
+  },
+  {
+    "name": "Omkar motor driving school",
+    "kind": "amenity=driving_school",
+    "metres": 326,
+    "east": 271,
+    "north": -181
+  },
+  {
+    "name": "Polaris Health Care",
+    "kind": "amenity=hospital",
+    "metres": 331,
+    "east": -24,
+    "north": 330
+  },
+  {
+    "name": "Dragon tales",
+    "kind": "amenity=restaurant",
+    "metres": 331,
+    "east": 277,
+    "north": -181
+  },
+  {
+    "name": "Momo panda",
+    "kind": "amenity=restaurant",
+    "metres": 339,
+    "east": 314,
+    "north": -129
+  },
+  {
+    "name": "Mayuri footwear and tyres",
+    "kind": "amenity=compressed_air",
+    "metres": 350,
+    "east": 309,
+    "north": -165
+  },
+  {
+    "name": "Cafe Durga",
+    "kind": "amenity=cafe",
+    "metres": 351,
+    "east": -320,
+    "north": 144
+  },
+  {
+    "name": "Bhujbal Chowk",
+    "kind": "place=suburb",
+    "metres": 356,
+    "east": -326,
+    "north": 142
+  },
+  {
+    "name": "Bombay culture",
+    "kind": "amenity=cafe",
+    "metres": 358,
+    "east": 290,
+    "north": 210
+  },
+  {
+    "name": "Nakshatra eye hospital",
+    "kind": "amenity=hospital",
+    "metres": 380,
+    "east": -43,
+    "north": 378
+  },
+  {
+    "name": "Drushti Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 380,
+    "east": -26,
+    "north": 379
+  },
+  {
+    "name": "Champaran Handi Junction",
+    "kind": "amenity=restaurant",
+    "metres": 398,
+    "east": -368,
+    "north": -152
+  },
+  {
+    "name": "Podar jumbo kids",
+    "kind": "amenity=kindergarten",
+    "metres": 402,
+    "east": -254,
+    "north": -312
+  },
+  {
+    "name": "Orion hospital",
+    "kind": "amenity=hospital",
+    "metres": 402,
+    "east": -45,
+    "north": 399
+  },
+  {
+    "name": "Fly 16",
+    "kind": "leisure=sports_centre",
+    "metres": 413,
+    "east": 413,
+    "north": -12
+  },
+  {
+    "name": "Foundree preschool and daycare",
+    "kind": "amenity=kindergarten",
+    "metres": 413,
+    "east": -27,
+    "north": 412
+  },
+  {
+    "name": "Wellness healthcare",
+    "kind": "amenity=pharmacy",
+    "metres": 426,
+    "east": -20,
+    "north": 426
+  },
+  {
+    "name": "Euro kids",
+    "kind": "amenity=kindergarten",
+    "metres": 452,
+    "east": 452,
+    "north": -12
+  },
+  {
+    "name": "चाय डेस्टिनेशन",
+    "kind": "amenity=cafe",
+    "metres": 465,
+    "east": -15,
+    "north": 465
+  },
+  {
+    "name": "Cafe Peter",
+    "kind": "amenity=restaurant",
+    "metres": 468,
+    "east": 452,
+    "north": -120
+  },
+  {
+    "name": "V K Cafe",
+    "kind": "amenity=cafe",
+    "metres": 471,
+    "east": 424,
+    "north": 206
+  },
+  {
+    "name": "The Learning Nest",
+    "kind": "amenity=kindergarten",
+    "metres": 473,
+    "east": 184,
+    "north": -436
+  },
+  {
+    "name": "अमूल",
+    "kind": "amenity=cafe",
+    "metres": 484,
+    "east": 438,
+    "north": 207
+  },
+  {
+    "name": "Wakad post office",
+    "kind": "amenity=post_office",
+    "metres": 486,
+    "east": -220,
+    "north": -433
+  },
+  {
+    "name": "Mhatoba Chowk",
+    "kind": "tourism=information",
+    "metres": 488,
+    "east": 463,
+    "north": -154
+  },
+  {
+    "name": "पूर्णानंद योग",
+    "kind": "leisure=fitness_centre",
+    "metres": 491,
+    "east": 449,
+    "north": 199
+  },
+  {
+    "name": "Krishna",
+    "kind": "amenity=restaurant",
+    "metres": 499,
+    "east": -462,
+    "north": -188
+  },
+  {
+    "name": "Irani cafe",
+    "kind": "amenity=cafe",
+    "metres": 509,
+    "east": -461,
+    "north": -215
+  },
+  {
+    "name": "म्हसोबा देऊळ",
+    "kind": "amenity=place_of_worship",
+    "metres": 514,
+    "east": 481,
+    "north": -181
+  },
+  {
+    "name": "Sea food",
+    "kind": "amenity=fast_food",
+    "metres": 515,
+    "east": 513,
+    "north": 47
+  }
+]

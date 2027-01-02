@@ -1,0 +1,170 @@
+[
+  {
+    "name": "Rudraksh Mess",
+    "kind": "amenity=restaurant",
+    "metres": 129,
+    "east": -58,
+    "north": -115
+  },
+  {
+    "name": "Aura Cafe",
+    "kind": "amenity=cafe",
+    "metres": 131,
+    "east": -70,
+    "north": -111
+  },
+  {
+    "name": "Dalcha_rice Shop",
+    "kind": "amenity=fast_food",
+    "metres": 141,
+    "east": -97,
+    "north": -102
+  },
+  {
+    "name": "Hotel Omkar Dining Hall",
+    "kind": "amenity=restaurant",
+    "metres": 162,
+    "east": -80,
+    "north": -141
+  },
+  {
+    "name": "Katraj - Dehu Road Bypass",
+    "kind": "bridge=yes",
+    "metres": 168,
+    "east": -124,
+    "north": -113
+  },
+  {
+    "name": "Jai Mata Di Snacks Centre",
+    "kind": "amenity=restaurant",
+    "metres": 177,
+    "east": -65,
+    "north": -165
+  },
+  {
+    "name": "JSPM RSCOE",
+    "kind": "amenity=university",
+    "metres": 217,
+    "east": -21,
+    "north": -216
+  },
+  {
+    "name": "Malvan Tadka hotel",
+    "kind": "tourism=hotel",
+    "metres": 271,
+    "east": -17,
+    "north": -270
+  },
+  {
+    "name": "Malvan Tadka( Resturant and Bar)",
+    "kind": "amenity=bar",
+    "metres": 272,
+    "east": -16,
+    "north": -272
+  },
+  {
+    "name": "IIF",
+    "kind": "amenity=college",
+    "metres": 324,
+    "east": 187,
+    "north": -265
+  },
+  {
+    "name": "Rangabhumi Hall",
+    "kind": "amenity=community_centre",
+    "metres": 354,
+    "east": 222,
+    "north": -276
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 371,
+    "east": -87,
+    "north": -361
+  },
+  {
+    "name": "Girls Hostel JSPM RSCOE",
+    "kind": "tourism=hostel",
+    "metres": 389,
+    "east": 318,
+    "north": -224
+  },
+  {
+    "name": "GMK banquet Hall",
+    "kind": "amenity=events_venue",
+    "metres": 399,
+    "east": 77,
+    "north": -391
+  },
+  {
+    "name": "Canteen",
+    "kind": "amenity=food_court",
+    "metres": 399,
+    "east": 286,
+    "north": -278
+  },
+  {
+    "name": "California Burrito",
+    "kind": "amenity=restaurant",
+    "metres": 410,
+    "east": -72,
+    "north": -404
+  },
+  {
+    "name": "Delhi Chat",
+    "kind": "amenity=food_court",
+    "metres": 411,
+    "east": 318,
+    "north": -261
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 447,
+    "east": -344,
+    "north": 286
+  },
+  {
+    "name": "Shronika Boys Hostel",
+    "kind": "tourism=hostel",
+    "metres": 484,
+    "east": 400,
+    "north": -273
+  },
+  {
+    "name": "JSPM Institute",
+    "kind": "amenity=college",
+    "metres": 484,
+    "east": 153,
+    "north": -459
+  },
+  {
+    "name": "Hotel The Luxe",
+    "kind": "tourism=hotel",
+    "metres": 612,
+    "east": 108,
+    "north": -602
+  },
+  {
+    "name": "Burger King",
+    "kind": "amenity=fast_food",
+    "metres": 634,
+    "east": 7,
+    "north": -634
+  },
+  {
+    "name": "Tathawade",
+    "kind": "place=village",
+    "metres": 803,
+    "east": 297,
+    "north": -746
+  },
+  {
+    "name": "D.Y. Patil",
+    "kind": "amenity=college",
+    "metres": 850,
+    "east": 237,
+    "north": -816
+  }
+]

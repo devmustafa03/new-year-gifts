@@ -1,0 +1,59 @@
+{
+  "osm": "node/11368893618",
+  "name": "Ram Shyam Hardware",
+  "country": "IN",
+  "kind": "shop=hardware",
+  "phone": "+91 88058 38880; +91 97677 17216",
+  "street": "Shri Chatrapati Shivaji Maharaj Road",
+  "city": "Mulshi Subdistrict",
+  "state": "Maharashtra",
+  "postcode": "",
+  "lat": 18.5983623,
+  "lon": 73.7698198,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "08:30",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "22:00"
+      ]
+    ]
+  ]
+}

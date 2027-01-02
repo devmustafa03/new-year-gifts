@@ -1,0 +1,632 @@
+[
+  {
+    "name": "साई बाबा देऊळ",
+    "kind": "amenity=place_of_worship",
+    "metres": 26,
+    "east": 1,
+    "north": 26
+  },
+  {
+    "name": "श्री स्वामी समर्थ अमृततुल्य",
+    "kind": "amenity=cafe",
+    "metres": 36,
+    "east": 2,
+    "north": 36
+  },
+  {
+    "name": "Ganesh Bhel",
+    "kind": "amenity=fast_food",
+    "metres": 38,
+    "east": -8,
+    "north": -37
+  },
+  {
+    "name": "Tea villa cafe",
+    "kind": "amenity=restaurant",
+    "metres": 40,
+    "east": -40,
+    "north": 1
+  },
+  {
+    "name": "माधव पान शॉप",
+    "kind": "amenity=fast_food",
+    "metres": 49,
+    "east": -10,
+    "north": -48
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 57,
+    "east": 9,
+    "north": 56
+  },
+  {
+    "name": "गजब",
+    "kind": "amenity=restaurant",
+    "metres": 78,
+    "east": 0,
+    "north": -78
+  },
+  {
+    "name": "Chouk-Modur",
+    "kind": "amenity=restaurant",
+    "metres": 80,
+    "east": 22,
+    "north": 77
+  },
+  {
+    "name": "कन्नू की चा",
+    "kind": "amenity=fast_food",
+    "metres": 84,
+    "east": -10,
+    "north": -83
+  },
+  {
+    "name": "Fluffy egg",
+    "kind": "amenity=fast_food",
+    "metres": 90,
+    "east": -12,
+    "north": -89
+  },
+  {
+    "name": "Euro School",
+    "kind": "amenity=school",
+    "metres": 104,
+    "east": -83,
+    "north": 63
+  },
+  {
+    "name": "Mount Litera School",
+    "kind": "amenity=school",
+    "metres": 118,
+    "east": 66,
+    "north": 98
+  },
+  {
+    "name": "न्यू महाराष्ट्र स्क्रॅप सेंटर",
+    "kind": "amenity=recycling",
+    "metres": 140,
+    "east": -60,
+    "north": -126
+  },
+  {
+    "name": "Crunch",
+    "kind": "leisure=fitness_centre",
+    "metres": 172,
+    "east": 29,
+    "north": 170
+  },
+  {
+    "name": "गोल्डन टी अँड कॉफी",
+    "kind": "amenity=fast_food",
+    "metres": 172,
+    "east": -78,
+    "north": -153
+  },
+  {
+    "name": "Misal house",
+    "kind": "amenity=fast_food",
+    "metres": 173,
+    "east": -80,
+    "north": -153
+  },
+  {
+    "name": "आपला अड्डा",
+    "kind": "amenity=fast_food",
+    "metres": 174,
+    "east": -82,
+    "north": -154
+  },
+  {
+    "name": "Chilled affair",
+    "kind": "amenity=ice_cream",
+    "metres": 176,
+    "east": -85,
+    "north": -154
+  },
+  {
+    "name": "Kranti Bhel",
+    "kind": "amenity=fast_food",
+    "metres": 177,
+    "east": -88,
+    "north": -154
+  },
+  {
+    "name": "Caffeine addict",
+    "kind": "amenity=fast_food",
+    "metres": 180,
+    "east": -77,
+    "north": -163
+  },
+  {
+    "name": "Just chaap",
+    "kind": "amenity=fast_food",
+    "metres": 181,
+    "east": -79,
+    "north": -163
+  },
+  {
+    "name": "Rolls N sandwich",
+    "kind": "amenity=fast_food",
+    "metres": 182,
+    "east": -81,
+    "north": -163
+  },
+  {
+    "name": "पूर्णानंद योग",
+    "kind": "leisure=fitness_centre",
+    "metres": 182,
+    "east": -182,
+    "north": -5
+  },
+  {
+    "name": "The curry leaf",
+    "kind": "amenity=fast_food",
+    "metres": 183,
+    "east": -84,
+    "north": -163
+  },
+  {
+    "name": "Nectar & nature",
+    "kind": "amenity=fast_food",
+    "metres": 184,
+    "east": -86,
+    "north": -163
+  },
+  {
+    "name": "North Indies",
+    "kind": "amenity=fast_food",
+    "metres": 186,
+    "east": -89,
+    "north": -163
+  },
+  {
+    "name": "Swami's Pav Bhaji",
+    "kind": "amenity=fast_food",
+    "metres": 188,
+    "east": -91,
+    "north": -164
+  },
+  {
+    "name": "D for dosa",
+    "kind": "amenity=fast_food",
+    "metres": 189,
+    "east": -94,
+    "north": -164
+  },
+  {
+    "name": "Global Shawarma",
+    "kind": "amenity=fast_food",
+    "metres": 190,
+    "east": -96,
+    "north": -164
+  },
+  {
+    "name": "अमूल",
+    "kind": "amenity=cafe",
+    "metres": 193,
+    "east": -193,
+    "north": 2
+  },
+  {
+    "name": "Charcoal chiken",
+    "kind": "amenity=fast_food",
+    "metres": 193,
+    "east": -101,
+    "north": -164
+  },
+  {
+    "name": "Euro kids",
+    "kind": "amenity=kindergarten",
+    "metres": 193,
+    "east": -72,
+    "north": -179
+  },
+  {
+    "name": "Asian panda",
+    "kind": "amenity=fast_food",
+    "metres": 194,
+    "east": -103,
+    "north": -164
+  },
+  {
+    "name": "Mighty momos",
+    "kind": "amenity=fast_food",
+    "metres": 195,
+    "east": -106,
+    "north": -164
+  },
+  {
+    "name": "Sea food",
+    "kind": "amenity=fast_food",
+    "metres": 196,
+    "east": -117,
+    "north": -157
+  },
+  {
+    "name": "Burgerita",
+    "kind": "amenity=fast_food",
+    "metres": 196,
+    "east": -108,
+    "north": -164
+  },
+  {
+    "name": "Slice factory",
+    "kind": "amenity=fast_food",
+    "metres": 198,
+    "east": -111,
+    "north": -164
+  },
+  {
+    "name": "अंडा वंडा",
+    "kind": "amenity=fast_food",
+    "metres": 199,
+    "east": -113,
+    "north": -164
+  },
+  {
+    "name": "राजधानी",
+    "kind": "amenity=fast_food",
+    "metres": 200,
+    "east": -115,
+    "north": -164
+  },
+  {
+    "name": "The crazy taco",
+    "kind": "amenity=fast_food",
+    "metres": 202,
+    "east": -118,
+    "north": -164
+  },
+  {
+    "name": "V K Cafe",
+    "kind": "amenity=cafe",
+    "metres": 207,
+    "east": -207,
+    "north": 2
+  },
+  {
+    "name": "Sukhkarta",
+    "kind": "amenity=restaurant",
+    "metres": 208,
+    "east": -12,
+    "north": 208
+  },
+  {
+    "name": "Gold's Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 213,
+    "east": -22,
+    "north": 212
+  },
+  {
+    "name": "फळाहार",
+    "kind": "amenity=fast_food",
+    "metres": 218,
+    "east": -12,
+    "north": 218
+  },
+  {
+    "name": "Nasir Tires",
+    "kind": "amenity=compressed_air",
+    "metres": 278,
+    "east": 3,
+    "north": 278
+  },
+  {
+    "name": "Read and brew",
+    "kind": "amenity=cafe",
+    "metres": 286,
+    "east": -80,
+    "north": -275
+  },
+  {
+    "name": "Cricket Academy",
+    "kind": "leisure=sports_centre",
+    "metres": 286,
+    "east": 116,
+    "north": 261
+  },
+  {
+    "name": "Taaareef",
+    "kind": "amenity=restaurant",
+    "metres": 300,
+    "east": 35,
+    "north": 298
+  },
+  {
+    "name": "बालाजी भेळ",
+    "kind": "amenity=fast_food",
+    "metres": 303,
+    "east": 124,
+    "north": -277
+  },
+  {
+    "name": "Fly 16",
+    "kind": "leisure=sports_centre",
+    "metres": 307,
+    "east": -217,
+    "north": -217
+  },
+  {
+    "name": "ग्लोबल पंजाब",
+    "kind": "amenity=restaurant",
+    "metres": 321,
+    "east": -88,
+    "north": -309
+  },
+  {
+    "name": "Wellness Forever",
+    "kind": "amenity=pharmacy",
+    "metres": 327,
+    "east": -99,
+    "north": -312
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 335,
+    "east": -114,
+    "north": -315
+  },
+  {
+    "name": "Amritsari",
+    "kind": "amenity=restaurant",
+    "metres": 338,
+    "east": -119,
+    "north": -316
+  },
+  {
+    "name": "Apollo Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 339,
+    "east": 239,
+    "north": -241
+  },
+  {
+    "name": "Bombay culture",
+    "kind": "amenity=cafe",
+    "metres": 341,
+    "east": -341,
+    "north": 6
+  },
+  {
+    "name": "Meridian ice cream",
+    "kind": "amenity=ice_cream",
+    "metres": 342,
+    "east": -38,
+    "north": -340
+  },
+  {
+    "name": "MedPlus",
+    "kind": "amenity=pharmacy",
+    "metres": 346,
+    "east": -55,
+    "north": -342
+  },
+  {
+    "name": "Ganesh medical",
+    "kind": "amenity=pharmacy",
+    "metres": 351,
+    "east": 194,
+    "north": -293
+  },
+  {
+    "name": "Iceano",
+    "kind": "amenity=ice_cream",
+    "metres": 353,
+    "east": 41,
+    "north": 351
+  },
+  {
+    "name": "Sweet Bengal",
+    "kind": "amenity=cafe",
+    "metres": 360,
+    "east": 41,
+    "north": 358
+  },
+  {
+    "name": "साई मेडिको",
+    "kind": "amenity=pharmacy",
+    "metres": 361,
+    "east": 222,
+    "north": -285
+  },
+  {
+    "name": "Mystic cafe",
+    "kind": "amenity=cafe",
+    "metres": 362,
+    "east": 301,
+    "north": -202
+  },
+  {
+    "name": "कॅफे दुर्गा",
+    "kind": "amenity=cafe",
+    "metres": 364,
+    "east": 301,
+    "north": -205
+  },
+  {
+    "name": "शिव पिंड",
+    "kind": "amenity=place_of_worship",
+    "metres": 364,
+    "east": 356,
+    "north": 77
+  },
+  {
+    "name": "राधा",
+    "kind": "amenity=restaurant",
+    "metres": 366,
+    "east": 235,
+    "north": -281
+  },
+  {
+    "name": "महा खवय्ये",
+    "kind": "amenity=restaurant",
+    "metres": 366,
+    "east": 300,
+    "north": -210
+  },
+  {
+    "name": "Cafe Peter",
+    "kind": "amenity=restaurant",
+    "metres": 370,
+    "east": -179,
+    "north": -324
+  },
+  {
+    "name": "Chouk Modur",
+    "kind": "amenity=restaurant",
+    "metres": 370,
+    "east": 299,
+    "north": -218
+  },
+  {
+    "name": "नायट्रो जीम",
+    "kind": "leisure=fitness_centre",
+    "metres": 373,
+    "east": -103,
+    "north": -359
+  },
+  {
+    "name": "Dhaniraj school",
+    "kind": "amenity=school",
+    "metres": 374,
+    "east": 298,
+    "north": 226
+  },
+  {
+    "name": "Cheesy Crazy Cafe",
+    "kind": "amenity=cafe",
+    "metres": 377,
+    "east": 44,
+    "north": 374
+  },
+  {
+    "name": "Mhatoba Chowk",
+    "kind": "tourism=information",
+    "metres": 395,
+    "east": -168,
+    "north": -358
+  },
+  {
+    "name": "Oh Deli",
+    "kind": "amenity=restaurant",
+    "metres": 397,
+    "east": -139,
+    "north": -372
+  },
+  {
+    "name": "राजधानी (restaurant)",
+    "kind": "amenity=restaurant",
+    "metres": 397,
+    "east": 327,
+    "north": -225
+  },
+  {
+    "name": "म्हसोबा देऊळ",
+    "kind": "amenity=place_of_worship",
+    "metres": 413,
+    "east": -150,
+    "north": -385
+  },
+  {
+    "name": "Big burp cafe",
+    "kind": "amenity=cafe",
+    "metres": 416,
+    "east": 49,
+    "north": 413
+  },
+  {
+    "name": "Sandwich con",
+    "kind": "amenity=fast_food",
+    "metres": 423,
+    "east": -97,
+    "north": -412
+  },
+  {
+    "name": "Chicago pizza",
+    "kind": "amenity=restaurant",
+    "metres": 428,
+    "east": -123,
+    "north": -410
+  },
+  {
+    "name": "Opera House",
+    "kind": "amenity=cafe",
+    "metres": 428,
+    "east": 50,
+    "north": 425
+  },
+  {
+    "name": "शब्दा",
+    "kind": "amenity=library",
+    "metres": 431,
+    "east": 342,
+    "north": -263
+  },
+  {
+    "name": "Sai Darshini",
+    "kind": "amenity=restaurant",
+    "metres": 431,
+    "east": -25,
+    "north": 430
+  },
+  {
+    "name": "Little miracle childrens hospital",
+    "kind": "amenity=hospital",
+    "metres": 435,
+    "east": -110,
+    "north": -421
+  },
+  {
+    "name": "Leafy green cafe",
+    "kind": "amenity=cafe",
+    "metres": 437,
+    "east": -105,
+    "north": -424
+  },
+  {
+    "name": "बालाजी वडेवाले",
+    "kind": "amenity=fast_food",
+    "metres": 441,
+    "east": 375,
+    "north": -232
+  },
+  {
+    "name": "शिव गणेश दुर्गा मंदिर",
+    "kind": "amenity=place_of_worship",
+    "metres": 442,
+    "east": 427,
+    "north": -114
+  },
+  {
+    "name": "Proswim",
+    "kind": "leisure=sports_centre",
+    "metres": 444,
+    "east": -318,
+    "north": 310
+  },
+  {
+    "name": "हॉट चिप्स",
+    "kind": "amenity=fast_food",
+    "metres": 453,
+    "east": 451,
+    "north": -37
+  },
+  {
+    "name": "माय ऊर्जा",
+    "kind": "amenity=fast_food",
+    "metres": 455,
+    "east": 373,
+    "north": -261
+  },
+  {
+    "name": "Just books",
+    "kind": "amenity=library",
+    "metres": 459,
+    "east": 378,
+    "north": -261
+  }
+]

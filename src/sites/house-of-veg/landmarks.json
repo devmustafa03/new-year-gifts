@@ -1,0 +1,632 @@
+[
+  {
+    "name": "HOUSE OF VEG",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Oliva Pure Veg",
+    "kind": "amenity=restaurant",
+    "metres": 9,
+    "east": 4,
+    "north": 8
+  },
+  {
+    "name": "V G alias Abasaheb Patwardhan Road",
+    "kind": "bridge=yes",
+    "metres": 152,
+    "east": -140,
+    "north": -60
+  },
+  {
+    "name": "ROOTS 9 KITCHEN & BAR",
+    "kind": "amenity=restaurant",
+    "metres": 217,
+    "east": 144,
+    "north": 163
+  },
+  {
+    "name": "Pahunchar Swayampak Ghar",
+    "kind": "amenity=restaurant",
+    "metres": 227,
+    "east": -218,
+    "north": 65
+  },
+  {
+    "name": "Sports Ground",
+    "kind": "leisure=park",
+    "metres": 275,
+    "east": -137,
+    "north": 239
+  },
+  {
+    "name": "Sevasadan English Medium School",
+    "kind": "amenity=school",
+    "metres": 300,
+    "east": -132,
+    "north": 269
+  },
+  {
+    "name": "Maurya Multi Cuisine Restaurant And Bar",
+    "kind": "amenity=restaurant",
+    "metres": 323,
+    "east": 96,
+    "north": 308
+  },
+  {
+    "name": "Multi Spice",
+    "kind": "amenity=restaurant",
+    "metres": 341,
+    "east": 95,
+    "north": 328
+  },
+  {
+    "name": "Vishnuji Ki Rasoi",
+    "kind": "amenity=restaurant",
+    "metres": 362,
+    "east": 185,
+    "north": 311
+  },
+  {
+    "name": "Deenanath Mangeshkar Hospital",
+    "kind": "amenity=hospital",
+    "metres": 379,
+    "east": -51,
+    "north": 376
+  },
+  {
+    "name": "Deenanath Mangeshkar Hospital Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 391,
+    "east": -108,
+    "north": 376
+  },
+  {
+    "name": "Shyama Prasad Mukherjee Udyan",
+    "kind": "leisure=park",
+    "metres": 403,
+    "east": -372,
+    "north": 154
+  },
+  {
+    "name": "Cafe House of Bamboo - HOB",
+    "kind": "amenity=cafe",
+    "metres": 426,
+    "east": 241,
+    "north": 351
+  },
+  {
+    "name": "Amrut Mrutyunjay Ganesh mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 441,
+    "east": -119,
+    "north": 425
+  },
+  {
+    "name": "Banyan",
+    "kind": "natural=tree",
+    "metres": 444,
+    "east": -363,
+    "north": 256
+  },
+  {
+    "name": "Wadacha Ganpati",
+    "kind": "amenity=place_of_worship",
+    "metres": 459,
+    "east": 449,
+    "north": -93
+  },
+  {
+    "name": "My Citi Library",
+    "kind": "amenity=library",
+    "metres": 470,
+    "east": 96,
+    "north": -460
+  },
+  {
+    "name": "Himali Society Gym",
+    "kind": "leisure=sports_centre",
+    "metres": 483,
+    "east": -140,
+    "north": 462
+  },
+  {
+    "name": "Neha Music Studios",
+    "kind": "amenity=cafe",
+    "metres": 523,
+    "east": 523,
+    "north": 12
+  },
+  {
+    "name": "Navasahyadri Society",
+    "kind": "place=neighbourhood",
+    "metres": 526,
+    "east": -362,
+    "north": -382
+  },
+  {
+    "name": "Anup Hospital",
+    "kind": "amenity=hospital",
+    "metres": 527,
+    "east": 527,
+    "north": 12
+  },
+  {
+    "name": "Himali Canteen",
+    "kind": "amenity=cafe",
+    "metres": 534,
+    "east": -98,
+    "north": 525
+  },
+  {
+    "name": "Chhatrapati Shivaji Maharaj",
+    "kind": "leisure=playground",
+    "metres": 538,
+    "east": 531,
+    "north": 86
+  },
+  {
+    "name": "Deshpande Udyan",
+    "kind": "railway=proposed",
+    "metres": 574,
+    "east": 393,
+    "north": -418
+  },
+  {
+    "name": "Chetan Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 590,
+    "east": 590,
+    "north": 12
+  },
+  {
+    "name": "P. L. Deshpande Kalagram",
+    "kind": "leisure=park",
+    "metres": 596,
+    "east": 408,
+    "north": -434
+  },
+  {
+    "name": "Navshya Maruti",
+    "kind": "amenity=place_of_worship",
+    "metres": 599,
+    "east": 220,
+    "north": -557
+  },
+  {
+    "name": "Madar Teresa Garden",
+    "kind": "leisure=park",
+    "metres": 612,
+    "east": 471,
+    "north": 390
+  },
+  {
+    "name": "Gunjarav School of Music",
+    "kind": "amenity=music_school",
+    "metres": 618,
+    "east": -588,
+    "north": -189
+  },
+  {
+    "name": "Swami samarth temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 639,
+    "east": 623,
+    "north": 141
+  },
+  {
+    "name": "Abhishek Veg",
+    "kind": "amenity=restaurant",
+    "metres": 640,
+    "east": -283,
+    "north": 574
+  },
+  {
+    "name": "Tulja Bhavani Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 642,
+    "east": 608,
+    "north": 205
+  },
+  {
+    "name": "Surya Veg/Non Veg",
+    "kind": "amenity=restaurant",
+    "metres": 647,
+    "east": -248,
+    "north": 598
+  },
+  {
+    "name": "Shri Vitthal Rukmini Mandir Dattawadi",
+    "kind": "amenity=place_of_worship",
+    "metres": 650,
+    "east": 606,
+    "north": 234
+  },
+  {
+    "name": "Coffee and Bread Art Cafe",
+    "kind": "amenity=cafe",
+    "metres": 654,
+    "east": -265,
+    "north": 598
+  },
+  {
+    "name": "Justbooks Kothrud",
+    "kind": "amenity=library",
+    "metres": 654,
+    "east": -615,
+    "north": 223
+  },
+  {
+    "name": "Manali",
+    "kind": "amenity=restaurant",
+    "metres": 658,
+    "east": -471,
+    "north": 460
+  },
+  {
+    "name": "Shree Gramdaivat Mhasoba Pratishthan Trust",
+    "kind": "amenity=place_of_worship",
+    "metres": 669,
+    "east": 625,
+    "north": 239
+  },
+  {
+    "name": "Raveendra Mhatre Bridge",
+    "kind": "bridge=yes",
+    "metres": 670,
+    "east": 155,
+    "north": 652
+  },
+  {
+    "name": "Appasaheb Kulkarni Path",
+    "kind": "bridge=yes",
+    "metres": 673,
+    "east": -673,
+    "north": -12
+  },
+  {
+    "name": "Abhishek Non-Veg",
+    "kind": "amenity=restaurant",
+    "metres": 674,
+    "east": -292,
+    "north": 607
+  },
+  {
+    "name": "Late Anandibai Narhar Gadgil Hospital",
+    "kind": "amenity=hospital",
+    "metres": 704,
+    "east": 565,
+    "north": 420
+  },
+  {
+    "name": "Vishwas Medico",
+    "kind": "amenity=pharmacy",
+    "metres": 707,
+    "east": -235,
+    "north": 667
+  },
+  {
+    "name": "Ganeshnagar",
+    "kind": "place=locality",
+    "metres": 708,
+    "east": 233,
+    "north": 669
+  },
+  {
+    "name": "Bharatkunj Society",
+    "kind": "amenity=community_centre",
+    "metres": 708,
+    "east": -705,
+    "north": 68
+  },
+  {
+    "name": "One way Food",
+    "kind": "amenity=restaurant",
+    "metres": 709,
+    "east": 47,
+    "north": -707
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 716,
+    "east": -715,
+    "north": -42
+  },
+  {
+    "name": "Paprika",
+    "kind": "amenity=restaurant",
+    "metres": 720,
+    "east": -719,
+    "north": -41
+  },
+  {
+    "name": "Bharat Vihar",
+    "kind": "tourism=apartment",
+    "metres": 724,
+    "east": -653,
+    "north": 312
+  },
+  {
+    "name": "Kalinga",
+    "kind": "amenity=restaurant",
+    "metres": 726,
+    "east": -133,
+    "north": 714
+  },
+  {
+    "name": "Mankar Dosa Centre",
+    "kind": "amenity=fast_food",
+    "metres": 727,
+    "east": -722,
+    "north": 81
+  },
+  {
+    "name": "Saumitra",
+    "kind": "tourism=apartment",
+    "metres": 730,
+    "east": -684,
+    "north": 254
+  },
+  {
+    "name": "The Verandah",
+    "kind": "amenity=restaurant",
+    "metres": 731,
+    "east": -195,
+    "north": 705
+  },
+  {
+    "name": "Kridaniketan Shala",
+    "kind": "amenity=school",
+    "metres": 735,
+    "east": -123,
+    "north": -725
+  },
+  {
+    "name": "Mantri Hospital",
+    "kind": "amenity=hospital",
+    "metres": 736,
+    "east": 89,
+    "north": 731
+  },
+  {
+    "name": "mylibrary.in",
+    "kind": "amenity=library",
+    "metres": 740,
+    "east": 171,
+    "north": 720
+  },
+  {
+    "name": "Ganesh Bhel",
+    "kind": "amenity=fast_food",
+    "metres": 746,
+    "east": -717,
+    "north": 205
+  },
+  {
+    "name": "Alankar Police Chowki",
+    "kind": "amenity=police",
+    "metres": 751,
+    "east": -751,
+    "north": -22
+  },
+  {
+    "name": "Manohar Mangal Karyalay",
+    "kind": "amenity=community_centre",
+    "metres": 751,
+    "east": -206,
+    "north": 722
+  },
+  {
+    "name": "CDSS",
+    "kind": "man_made=works",
+    "metres": 752,
+    "east": -567,
+    "north": 494
+  },
+  {
+    "name": "Pavitra",
+    "kind": "amenity=restaurant",
+    "metres": 756,
+    "east": -687,
+    "north": 315
+  },
+  {
+    "name": "Ace Hospital",
+    "kind": "amenity=hospital",
+    "metres": 768,
+    "east": -313,
+    "north": 701
+  },
+  {
+    "name": "P L Deshpande Garden",
+    "kind": "leisure=park",
+    "metres": 768,
+    "east": 388,
+    "north": -663
+  },
+  {
+    "name": "Kantilal Garudkar Path",
+    "kind": "bridge=yes",
+    "metres": 770,
+    "east": -770,
+    "north": -2
+  },
+  {
+    "name": "Shree Vighnaharta Maruti Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 774,
+    "east": 604,
+    "north": 484
+  },
+  {
+    "name": "Dattawadi Police Chowki",
+    "kind": "amenity=police",
+    "metres": 779,
+    "east": 733,
+    "north": 264
+  },
+  {
+    "name": "Ishaan Pure Veg",
+    "kind": "amenity=restaurant",
+    "metres": 781,
+    "east": 778,
+    "north": -68
+  },
+  {
+    "name": "Pandit Farms",
+    "kind": "amenity=events_venue",
+    "metres": 781,
+    "east": -394,
+    "north": -674
+  },
+  {
+    "name": "Toastmasters Club of Pune-West",
+    "kind": "amenity=community_centre",
+    "metres": 799,
+    "east": -686,
+    "north": 409
+  },
+  {
+    "name": "Dr. Kalmadi Shamarao High School",
+    "kind": "amenity=school",
+    "metres": 808,
+    "east": -694,
+    "north": 414
+  },
+  {
+    "name": "Rajbaug Tarun Mandal",
+    "kind": "amenity=place_of_worship",
+    "metres": 811,
+    "east": -794,
+    "north": 165
+  },
+  {
+    "name": "Jana Small Finance Bank",
+    "kind": "amenity=bank",
+    "metres": 813,
+    "east": -80,
+    "north": 809
+  },
+  {
+    "name": "Nana Nani park",
+    "kind": "leisure=park",
+    "metres": 814,
+    "east": -170,
+    "north": -796
+  },
+  {
+    "name": "Bal Shivaji Mitra Mandal",
+    "kind": "amenity=place_of_worship",
+    "metres": 848,
+    "east": 558,
+    "north": 638
+  },
+  {
+    "name": "Banyan Tree",
+    "kind": "amenity=restaurant",
+    "metres": 852,
+    "east": -449,
+    "north": -724
+  },
+  {
+    "name": "Bank of Maharashtra",
+    "kind": "amenity=bank",
+    "metres": 852,
+    "east": -771,
+    "north": -363
+  },
+  {
+    "name": "Raja Mantri Udyan",
+    "kind": "leisure=park",
+    "metres": 854,
+    "east": -3,
+    "north": 854
+  },
+  {
+    "name": "Janta Road",
+    "kind": "bridge=yes",
+    "metres": 858,
+    "east": 671,
+    "north": -534
+  },
+  {
+    "name": "GLOBAL HOSPITAL & RESEARCH",
+    "kind": "amenity=hospital",
+    "metres": 863,
+    "east": 811,
+    "north": 295
+  },
+  {
+    "name": "Global Hospital & Research Institute",
+    "kind": "amenity=hospital",
+    "metres": 865,
+    "east": 812,
+    "north": 299
+  },
+  {
+    "name": "Major Tathawade Udyan",
+    "kind": "leisure=park",
+    "metres": 866,
+    "east": -634,
+    "north": -590
+  },
+  {
+    "name": "Parvati Water Treatment Plant",
+    "kind": "man_made=water_works",
+    "metres": 866,
+    "east": 838,
+    "north": -217
+  },
+  {
+    "name": "Amruteshwar Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 867,
+    "east": -40,
+    "north": 866
+  },
+  {
+    "name": "Sveekar",
+    "kind": "amenity=restaurant",
+    "metres": 872,
+    "east": -102,
+    "north": 866
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 885,
+    "east": -776,
+    "north": -426
+  },
+  {
+    "name": "Nal Stop Air Quality Meter (MPCB)",
+    "kind": "man_made=monitoring_station",
+    "metres": 890,
+    "east": 57,
+    "north": 888
+  },
+  {
+    "name": "Anusayabai Khilare Shala",
+    "kind": "amenity=school",
+    "metres": 894,
+    "east": -17,
+    "north": 894
+  },
+  {
+    "name": "canal 4",
+    "kind": "waterway=canal",
+    "metres": 900,
+    "east": 691,
+    "north": -576
+  },
+  {
+    "name": "Erandvana Fire Station",
+    "kind": "amenity=fire_station",
+    "metres": 902,
+    "east": -55,
+    "north": 900
+  }
+]
