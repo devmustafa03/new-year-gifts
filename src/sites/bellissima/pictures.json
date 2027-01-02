@@ -1,0 +1,56 @@
+{
+  "bastions": {
+    "title": "Bastions of Jaisalmer Fort",
+    "creator": "Kanad Sanyal",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bastions_of_Jaisalmer_Fort.jpg",
+    "width": 1600,
+    "height": 981
+  },
+  "lane": {
+    "title": "Khejer Para, Manak Chowk, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India - panoramio (4)",
+    "creator": "chirayumistry",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Khejer_Para,_Manak_Chowk,_Amar_Sagar_Pol,_Jaisalmer,_Rajasthan_345001,_India_-_panoramio_(4).jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "temples": {
+    "title": "A side view of Jain Temples in the Jaisalmer Fort",
+    "creator": "BOMBMAN from Mumbai, India",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_side_view_of_Jain_Temples_in_the_Jaisalmer_Fort.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "palace": {
+    "title": "Jaisalmer fort 01",
+    "creator": "Anahgem",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jaisalmer_fort_01.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "balcony": {
+    "title": "Rajmahal Palace 0001",
+    "creator": "Gwen Fran",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rajmahal_Palace_0001.jpg",
+    "width": 1600,
+    "height": 2401
+  },
+  "carving": {
+    "title": "Rajmahal Palace",
+    "creator": "Gwen Fran",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rajmahal_Palace.jpg",
+    "width": 1600,
+    "height": 1067
+  }
+}

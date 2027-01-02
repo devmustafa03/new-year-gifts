@@ -1,0 +1,632 @@
+[
+  {
+    "name": "La Purezza",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Desert Boys Guesthouse",
+    "kind": "tourism=hotel",
+    "metres": 13,
+    "east": 9,
+    "north": 10
+  },
+  {
+    "name": "Saffron Guest house",
+    "kind": "tourism=guest_house",
+    "metres": 14,
+    "east": 11,
+    "north": 8
+  },
+  {
+    "name": "Hotel Midfort",
+    "kind": "tourism=hotel",
+    "metres": 27,
+    "east": 26,
+    "north": -7
+  },
+  {
+    "name": "Zostel Jaisalmer",
+    "kind": "tourism=hostel",
+    "metres": 32,
+    "east": 17,
+    "north": -27
+  },
+  {
+    "name": "Ristorante Italian Om",
+    "kind": "amenity=restaurant",
+    "metres": 40,
+    "east": 33,
+    "north": 23
+  },
+  {
+    "name": "Deepak Rest House",
+    "kind": "tourism=hotel",
+    "metres": 46,
+    "east": 14,
+    "north": -44
+  },
+  {
+    "name": "Fatanstar Palaces",
+    "kind": "amenity=restaurant",
+    "metres": 51,
+    "east": 21,
+    "north": -46
+  },
+  {
+    "name": "Ganesh",
+    "kind": "tourism=guest_house",
+    "metres": 53,
+    "east": 12,
+    "north": -52
+  },
+  {
+    "name": "Fort Oasis Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 56,
+    "east": 11,
+    "north": -55
+  },
+  {
+    "name": "Diamond Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 57,
+    "east": 7,
+    "north": -57
+  },
+  {
+    "name": "Ritratti iperrealistici",
+    "kind": "tourism=artwork",
+    "metres": 63,
+    "east": 62,
+    "north": -10
+  },
+  {
+    "name": "Sitelnath temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 68,
+    "east": 39,
+    "north": -56
+  },
+  {
+    "name": "Parshvanath temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 72,
+    "east": 32,
+    "north": -64
+  },
+  {
+    "name": "Heaven in Desert",
+    "kind": "tourism=hotel",
+    "metres": 75,
+    "east": -67,
+    "north": 33
+  },
+  {
+    "name": "Chandraprabhu temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 80,
+    "east": 60,
+    "north": -53
+  },
+  {
+    "name": "Adinath temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 80,
+    "east": 66,
+    "north": -46
+  },
+  {
+    "name": "Hotel Desert",
+    "kind": "tourism=hotel",
+    "metres": 89,
+    "east": 50,
+    "north": 74
+  },
+  {
+    "name": "Sunset Palace Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 100,
+    "east": -21,
+    "north": -98
+  },
+  {
+    "name": "Sonee art gallery",
+    "kind": "tourism=artwork",
+    "metres": 101,
+    "east": 0,
+    "north": -101
+  },
+  {
+    "name": "Ratneshwar Mahadev Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 105,
+    "east": 88,
+    "north": 57
+  },
+  {
+    "name": "Navodaya",
+    "kind": "tourism=hotel",
+    "metres": 106,
+    "east": -84,
+    "north": 64
+  },
+  {
+    "name": "Mirage Hotel",
+    "kind": "tourism=hotel",
+    "metres": 108,
+    "east": 65,
+    "north": 86
+  },
+  {
+    "name": "Krishna Boulangerie",
+    "kind": "amenity=restaurant",
+    "metres": 109,
+    "east": 78,
+    "north": -76
+  },
+  {
+    "name": "Mud Mirror Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 109,
+    "east": 78,
+    "north": -76
+  },
+  {
+    "name": "Ashols general store",
+    "kind": "tourism=museum",
+    "metres": 109,
+    "east": 100,
+    "north": -44
+  },
+  {
+    "name": "Oasis Haveli",
+    "kind": "tourism=hotel",
+    "metres": 110,
+    "east": -81,
+    "north": 74
+  },
+  {
+    "name": "Laxmi Narayan Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 116,
+    "east": 106,
+    "north": 46
+  },
+  {
+    "name": "Ideal Guesthouse",
+    "kind": "tourism=hotel",
+    "metres": 116,
+    "east": 73,
+    "north": 90
+  },
+  {
+    "name": "Open Road",
+    "kind": "tourism=hostel",
+    "metres": 117,
+    "east": -101,
+    "north": -59
+  },
+  {
+    "name": "Titanic",
+    "kind": "tourism=hotel",
+    "metres": 120,
+    "east": -105,
+    "north": -58
+  },
+  {
+    "name": "Roop Mahal",
+    "kind": "tourism=hotel",
+    "metres": 121,
+    "east": -97,
+    "north": 72
+  },
+  {
+    "name": "Hostel La Vie",
+    "kind": "tourism=hostel",
+    "metres": 123,
+    "east": -106,
+    "north": -63
+  },
+  {
+    "name": "JK Café & Restaurant",
+    "kind": "amenity=cafe",
+    "metres": 132,
+    "east": 132,
+    "north": 5
+  },
+  {
+    "name": "Jaisalmer Fort",
+    "kind": "historic=castle",
+    "metres": 132,
+    "east": 131,
+    "north": 13
+  },
+  {
+    "name": "Jai laxmi",
+    "kind": "tourism=hostel",
+    "metres": 137,
+    "east": -1,
+    "north": -137
+  },
+  {
+    "name": "l",
+    "kind": "natural=sand",
+    "metres": 137,
+    "east": 137,
+    "north": 2
+  },
+  {
+    "name": "Shiva Cafe",
+    "kind": "amenity=cafe",
+    "metres": 142,
+    "east": 93,
+    "north": 107
+  },
+  {
+    "name": "Shahi Palace",
+    "kind": "tourism=hotel",
+    "metres": 145,
+    "east": -137,
+    "north": -49
+  },
+  {
+    "name": "Shiva",
+    "kind": "tourism=hotel",
+    "metres": 146,
+    "east": 103,
+    "north": 103
+  },
+  {
+    "name": "Jaisalmer",
+    "kind": "place=city",
+    "metres": 147,
+    "east": 98,
+    "north": -110
+  },
+  {
+    "name": "Desert haveli",
+    "kind": "tourism=guest_house",
+    "metres": 152,
+    "east": 146,
+    "north": -41
+  },
+  {
+    "name": "Mirvana",
+    "kind": "tourism=guest_house",
+    "metres": 154,
+    "east": -142,
+    "north": -59
+  },
+  {
+    "name": "The big tree",
+    "kind": "amenity=restaurant",
+    "metres": 155,
+    "east": -27,
+    "north": -153
+  },
+  {
+    "name": "Nomad Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 160,
+    "east": -147,
+    "north": -64
+  },
+  {
+    "name": "Paradise",
+    "kind": "tourism=hotel",
+    "metres": 167,
+    "east": 161,
+    "north": -46
+  },
+  {
+    "name": "Main Chowk",
+    "kind": "place=square",
+    "metres": 170,
+    "east": 170,
+    "north": -11
+  },
+  {
+    "name": "Chai Shop",
+    "kind": "amenity=fast_food",
+    "metres": 174,
+    "east": 173,
+    "north": -14
+  },
+  {
+    "name": "Kuku Coffee Shop",
+    "kind": "amenity=cafe",
+    "metres": 178,
+    "east": 67,
+    "north": 165
+  },
+  {
+    "name": "Hotel Moti Palace",
+    "kind": "tourism=hotel",
+    "metres": 179,
+    "east": 141,
+    "north": 111
+  },
+  {
+    "name": "Hawa Pol",
+    "kind": "historic=city_gate",
+    "metres": 180,
+    "east": 178,
+    "north": 25
+  },
+  {
+    "name": "Fort Palace Museum",
+    "kind": "historic=castle",
+    "metres": 183,
+    "east": 182,
+    "north": 19
+  },
+  {
+    "name": "Friends and Family",
+    "kind": "amenity=restaurant",
+    "metres": 190,
+    "east": 73,
+    "north": -175
+  },
+  {
+    "name": "Karma Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 192,
+    "east": 187,
+    "north": 42
+  },
+  {
+    "name": "Sunrise Fort",
+    "kind": "tourism=hotel",
+    "metres": 192,
+    "east": 58,
+    "north": -183
+  },
+  {
+    "name": "German Bakery",
+    "kind": "amenity=cafe",
+    "metres": 193,
+    "east": 187,
+    "north": 47
+  },
+  {
+    "name": "Ganesh Pol",
+    "kind": "historic=city_gate",
+    "metres": 193,
+    "east": 169,
+    "north": 93
+  },
+  {
+    "name": "Daa",
+    "kind": "amenity=cafe",
+    "metres": 195,
+    "east": 188,
+    "north": 52
+  },
+  {
+    "name": "Ganga",
+    "kind": "amenity=restaurant",
+    "metres": 198,
+    "east": 40,
+    "north": -194
+  },
+  {
+    "name": "Dada Palace",
+    "kind": "tourism=hotel",
+    "metres": 199,
+    "east": 31,
+    "north": -197
+  },
+  {
+    "name": "Suraj Pol",
+    "kind": "historic=city_gate",
+    "metres": 202,
+    "east": 184,
+    "north": 83
+  },
+  {
+    "name": "Wonbin Safari Hostel;Abu Safari Hotel",
+    "kind": "tourism=hotel",
+    "metres": 204,
+    "east": 27,
+    "north": -202
+  },
+  {
+    "name": "Desert Spa",
+    "kind": "tourism=hotel",
+    "metres": 210,
+    "east": -69,
+    "north": -198
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 213,
+    "east": 46,
+    "north": 208
+  },
+  {
+    "name": "Utkarsh Small Finance Bank",
+    "kind": "amenity=bank",
+    "metres": 216,
+    "east": 53,
+    "north": 209
+  },
+  {
+    "name": "Vrinda Palace",
+    "kind": "tourism=hotel",
+    "metres": 223,
+    "east": 51,
+    "north": 217
+  },
+  {
+    "name": "Shree Hari",
+    "kind": "amenity=restaurant",
+    "metres": 223,
+    "east": -100,
+    "north": -199
+  },
+  {
+    "name": "Mariyan Safari",
+    "kind": "tourism=hotel",
+    "metres": 224,
+    "east": 51,
+    "north": -218
+  },
+  {
+    "name": "Royal Bhumi",
+    "kind": "tourism=hotel",
+    "metres": 227,
+    "east": 45,
+    "north": -223
+  },
+  {
+    "name": "Wonbin Safari",
+    "kind": "tourism=hotel",
+    "metres": 230,
+    "east": 58,
+    "north": -223
+  },
+  {
+    "name": "Pakwan",
+    "kind": "amenity=restaurant",
+    "metres": 232,
+    "east": -34,
+    "north": -230
+  },
+  {
+    "name": "Little Tibet",
+    "kind": "amenity=restaurant",
+    "metres": 234,
+    "east": 234,
+    "north": -7
+  },
+  {
+    "name": "Abu Safari Hotel & Hostel",
+    "kind": "tourism=hotel",
+    "metres": 237,
+    "east": 62,
+    "north": -229
+  },
+  {
+    "name": "Darsh Safari",
+    "kind": "tourism=hotel",
+    "metres": 238,
+    "east": 126,
+    "north": -202
+  },
+  {
+    "name": "Shree Giriraj",
+    "kind": "tourism=hotel",
+    "metres": 244,
+    "east": 174,
+    "north": 171
+  },
+  {
+    "name": "Restaurant Abu Safari - Rooftop",
+    "kind": "amenity=restaurant",
+    "metres": 246,
+    "east": 60,
+    "north": -239
+  },
+  {
+    "name": "punjab national bank",
+    "kind": "amenity=bank",
+    "metres": 247,
+    "east": -18,
+    "north": 246
+  },
+  {
+    "name": "Gujarati Palace",
+    "kind": "tourism=hotel",
+    "metres": 247,
+    "east": -34,
+    "north": -245
+  },
+  {
+    "name": "Gunjan Palace",
+    "kind": "tourism=hotel",
+    "metres": 253,
+    "east": 192,
+    "north": -165
+  },
+  {
+    "name": "Relax Inn",
+    "kind": "tourism=hotel",
+    "metres": 253,
+    "east": -22,
+    "north": -252
+  },
+  {
+    "name": "Dosa Corner",
+    "kind": "amenity=restaurant",
+    "metres": 256,
+    "east": 233,
+    "north": 105
+  },
+  {
+    "name": "Bhang Shop",
+    "kind": "amenity=cafe",
+    "metres": 259,
+    "east": 238,
+    "north": 101
+  },
+  {
+    "name": "fast food stands",
+    "kind": "amenity=fast_food",
+    "metres": 264,
+    "east": 229,
+    "north": 132
+  },
+  {
+    "name": "Kachori",
+    "kind": "amenity=fast_food",
+    "metres": 272,
+    "east": 238,
+    "north": 131
+  },
+  {
+    "name": "Swagatam",
+    "kind": "amenity=restaurant",
+    "metres": 273,
+    "east": -161,
+    "north": -220
+  },
+  {
+    "name": "Jaisal Italy",
+    "kind": "amenity=restaurant",
+    "metres": 275,
+    "east": 265,
+    "north": 74
+  },
+  {
+    "name": "Akhai Pol",
+    "kind": "historic=city_gate",
+    "metres": 275,
+    "east": 266,
+    "north": 69
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 276,
+    "east": -108,
+    "north": -254
+  },
+  {
+    "name": "Garh Jaisal Haveli Jaisalmer",
+    "kind": "tourism=hotel",
+    "metres": 276,
+    "east": 275,
+    "north": 20
+  },
+  {
+    "name": "Surja",
+    "kind": "tourism=guest_house",
+    "metres": 279,
+    "east": 279,
+    "north": 10
+  }
+]

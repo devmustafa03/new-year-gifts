@@ -1,0 +1,632 @@
+[
+  {
+    "name": "New Bharathi Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 13,
+    "east": 13,
+    "north": -2
+  },
+  {
+    "name": "Rani Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 35,
+    "east": -29,
+    "north": -19
+  },
+  {
+    "name": "Anjana Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 40,
+    "east": -40,
+    "north": -2
+  },
+  {
+    "name": "Ozhukarai",
+    "kind": "place=town",
+    "metres": 81,
+    "east": 74,
+    "north": -34
+  },
+  {
+    "name": "Navasakthi Amman Kovil",
+    "kind": "amenity=place_of_worship",
+    "metres": 99,
+    "east": 99,
+    "north": -7
+  },
+  {
+    "name": "Eva Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 117,
+    "east": -117,
+    "north": 7
+  },
+  {
+    "name": "Takshan pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 135,
+    "east": 135,
+    "north": 0
+  },
+  {
+    "name": "Bits & Bytes",
+    "kind": "amenity=internet_cafe",
+    "metres": 177,
+    "east": -177,
+    "north": -13
+  },
+  {
+    "name": "Cakeadelic",
+    "kind": "amenity=cafe",
+    "metres": 187,
+    "east": -6,
+    "north": -187
+  },
+  {
+    "name": "Puduvai Barathiyar Grama Bank",
+    "kind": "amenity=bank",
+    "metres": 192,
+    "east": -192,
+    "north": -5
+  },
+  {
+    "name": "Hotel Vijay Bhavan",
+    "kind": "amenity=restaurant",
+    "metres": 192,
+    "east": -192,
+    "north": 13
+  },
+  {
+    "name": "VVP Nagar",
+    "kind": "place=quarter",
+    "metres": 196,
+    "east": -182,
+    "north": 73
+  },
+  {
+    "name": "Kalki Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 205,
+    "east": -136,
+    "north": 154
+  },
+  {
+    "name": "Muruga Theatre",
+    "kind": "amenity=cinema",
+    "metres": 216,
+    "east": 209,
+    "north": 54
+  },
+  {
+    "name": "Hotel Accord International",
+    "kind": "tourism=hotel",
+    "metres": 222,
+    "east": 216,
+    "north": -52
+  },
+  {
+    "name": "Kalki Medicals Enterprises",
+    "kind": "amenity=pharmacy",
+    "metres": 236,
+    "east": -171,
+    "north": 162
+  },
+  {
+    "name": "Sri Saravana Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 237,
+    "east": -236,
+    "north": 18
+  },
+  {
+    "name": "Eden Park",
+    "kind": "tourism=hotel",
+    "metres": 246,
+    "east": 229,
+    "north": -89
+  },
+  {
+    "name": "Ashwini Hospital Auto Stand",
+    "kind": "amenity=taxi",
+    "metres": 247,
+    "east": -247,
+    "north": 13
+  },
+  {
+    "name": "Ashwini Maternity Hospital",
+    "kind": "amenity=hospital",
+    "metres": 257,
+    "east": -255,
+    "north": 28
+  },
+  {
+    "name": "Rajiv Gandhi Statue",
+    "kind": "historic=memorial",
+    "metres": 277,
+    "east": 276,
+    "north": -18
+  },
+  {
+    "name": "Varma Aqua point",
+    "kind": "tourism=aquarium",
+    "metres": 306,
+    "east": 305,
+    "north": 24
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 310,
+    "east": 302,
+    "north": -68
+  },
+  {
+    "name": "NR Tennis Ground",
+    "kind": "leisure=pitch",
+    "metres": 329,
+    "east": -305,
+    "north": 123
+  },
+  {
+    "name": "BSNL Office - Thattanchavady",
+    "kind": "amenity=telephone",
+    "metres": 338,
+    "east": -165,
+    "north": 295
+  },
+  {
+    "name": "Muthumariamman Kovil",
+    "kind": "amenity=place_of_worship",
+    "metres": 341,
+    "east": -331,
+    "north": -81
+  },
+  {
+    "name": "Ajantha Steel Plant",
+    "kind": "man_made=works",
+    "metres": 355,
+    "east": -194,
+    "north": 297
+  },
+  {
+    "name": "Thesamuthu Mariamman Koil",
+    "kind": "amenity=place_of_worship",
+    "metres": 375,
+    "east": 355,
+    "north": -120
+  },
+  {
+    "name": "Thesamuthu Mariamman Koil3",
+    "kind": "amenity=place_of_worship",
+    "metres": 376,
+    "east": 356,
+    "north": -121
+  },
+  {
+    "name": "Kaushik Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 379,
+    "east": 378,
+    "north": -32
+  },
+  {
+    "name": "Periyar Nagar",
+    "kind": "place=quarter",
+    "metres": 381,
+    "east": -59,
+    "north": -376
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 387,
+    "east": 273,
+    "north": -275
+  },
+  {
+    "name": "Rani Crane Service",
+    "kind": "man_made=crane",
+    "metres": 388,
+    "east": -114,
+    "north": 371
+  },
+  {
+    "name": "Arulmangai Medicals & Surgicals",
+    "kind": "amenity=pharmacy",
+    "metres": 388,
+    "east": 227,
+    "north": -315
+  },
+  {
+    "name": "Government Primary School (CBSE)",
+    "kind": "amenity=school",
+    "metres": 393,
+    "east": -293,
+    "north": -262
+  },
+  {
+    "name": "Tower Light",
+    "kind": "man_made=mast",
+    "metres": 397,
+    "east": -397,
+    "north": 9
+  },
+  {
+    "name": "Ramana Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 409,
+    "east": 223,
+    "north": -343
+  },
+  {
+    "name": "Rathinaa Iron Industries",
+    "kind": "man_made=works",
+    "metres": 410,
+    "east": -409,
+    "north": -28
+  },
+  {
+    "name": "Tanish Cafe",
+    "kind": "amenity=cafe",
+    "metres": 411,
+    "east": -331,
+    "north": 243
+  },
+  {
+    "name": "Dakshin Women Care Hospital and Fertility Center",
+    "kind": "amenity=hospital",
+    "metres": 417,
+    "east": 372,
+    "north": 188
+  },
+  {
+    "name": "SI Medicals and Clinic",
+    "kind": "amenity=pharmacy",
+    "metres": 426,
+    "east": -425,
+    "north": 21
+  },
+  {
+    "name": "Vallalar Auto Stand",
+    "kind": "amenity=taxi",
+    "metres": 430,
+    "east": -349,
+    "north": 252
+  },
+  {
+    "name": "World Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 435,
+    "east": 340,
+    "north": 272
+  },
+  {
+    "name": "Gevika Agro Pvt. Ltd.",
+    "kind": "man_made=works",
+    "metres": 443,
+    "east": -22,
+    "north": 442
+  },
+  {
+    "name": "Govt Primary School",
+    "kind": "amenity=school",
+    "metres": 443,
+    "east": 437,
+    "north": -75
+  },
+  {
+    "name": "Community Hall",
+    "kind": "amenity=community_centre",
+    "metres": 446,
+    "east": 444,
+    "north": -46
+  },
+  {
+    "name": "Kaveri Veg Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 452,
+    "east": -370,
+    "north": 260
+  },
+  {
+    "name": "Vidya Ganapathi Alayam",
+    "kind": "historic=wayside_shrine",
+    "metres": 454,
+    "east": -114,
+    "north": 439
+  },
+  {
+    "name": "Cooperative modern rice mill",
+    "kind": "man_made=works",
+    "metres": 454,
+    "east": 133,
+    "north": 434
+  },
+  {
+    "name": "Sri Muthumariamman Kovil",
+    "kind": "amenity=place_of_worship",
+    "metres": 466,
+    "east": -460,
+    "north": -76
+  },
+  {
+    "name": "Rajiv Gandhi Government Women And Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 469,
+    "east": 125,
+    "north": -452
+  },
+  {
+    "name": "Manatec Electronics",
+    "kind": "man_made=works",
+    "metres": 471,
+    "east": -100,
+    "north": 460
+  },
+  {
+    "name": "Muthu Rathina Arangam School",
+    "kind": "amenity=school",
+    "metres": 485,
+    "east": -481,
+    "north": -59
+  },
+  {
+    "name": "Rajiv Gandhi Government Women and Child Hospital Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 492,
+    "east": 150,
+    "north": -469
+  },
+  {
+    "name": "Aditya Vidyashram",
+    "kind": "amenity=school",
+    "metres": 541,
+    "east": 435,
+    "north": -321
+  },
+  {
+    "name": "St. Patrick Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 541,
+    "east": -133,
+    "north": -524
+  },
+  {
+    "name": "Masil biryani",
+    "kind": "amenity=fast_food",
+    "metres": 550,
+    "east": -445,
+    "north": 323
+  },
+  {
+    "name": "Ayyanarappan Kovil",
+    "kind": "amenity=place_of_worship",
+    "metres": 566,
+    "east": 258,
+    "north": -504
+  },
+  {
+    "name": "Sparkling kids",
+    "kind": "amenity=music_school",
+    "metres": 567,
+    "east": -461,
+    "north": 330
+  },
+  {
+    "name": "Devi Karumariamman Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 569,
+    "east": -504,
+    "north": -264
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 580,
+    "east": 573,
+    "north": -93
+  },
+  {
+    "name": "Hotel King Park",
+    "kind": "tourism=hotel",
+    "metres": 590,
+    "east": 580,
+    "north": -109
+  },
+  {
+    "name": "Keerthana Veetu Samayal",
+    "kind": "amenity=restaurant",
+    "metres": 593,
+    "east": 586,
+    "north": -92
+  },
+  {
+    "name": "Sivakavi Iconic",
+    "kind": "tourism=hotel",
+    "metres": 603,
+    "east": 594,
+    "north": -104
+  },
+  {
+    "name": "Immaculate College of Education for Women",
+    "kind": "amenity=college",
+    "metres": 607,
+    "east": 236,
+    "north": 559
+  },
+  {
+    "name": "Temple Auto Stand",
+    "kind": "amenity=taxi",
+    "metres": 619,
+    "east": 245,
+    "north": -568
+  },
+  {
+    "name": "Hotel Jai Paradise",
+    "kind": "tourism=hotel",
+    "metres": 621,
+    "east": -507,
+    "north": 359
+  },
+  {
+    "name": "Guruvalaya Sports Center",
+    "kind": "leisure=sports_centre",
+    "metres": 626,
+    "east": -496,
+    "north": -382
+  },
+  {
+    "name": "Sri Parvathi wedding hall",
+    "kind": "amenity=community_centre",
+    "metres": 627,
+    "east": 373,
+    "north": 504
+  },
+  {
+    "name": "Commons",
+    "kind": "leisure=common",
+    "metres": 628,
+    "east": -102,
+    "north": 620
+  },
+  {
+    "name": "Buddies Solution",
+    "kind": "amenity=community_centre",
+    "metres": 634,
+    "east": 307,
+    "north": -555
+  },
+  {
+    "name": "Thilaspet",
+    "kind": "place=suburb",
+    "metres": 639,
+    "east": -638,
+    "north": 27
+  },
+  {
+    "name": "Discount pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 644,
+    "east": 211,
+    "north": -608
+  },
+  {
+    "name": "Subbaiya nagar ayyapan temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 645,
+    "east": -125,
+    "north": 633
+  },
+  {
+    "name": "Saradambal Kovil",
+    "kind": "amenity=place_of_worship",
+    "metres": 646,
+    "east": 263,
+    "north": -590
+  },
+  {
+    "name": "Vinayagar Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 648,
+    "east": -200,
+    "north": -616
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 651,
+    "east": 207,
+    "north": -617
+  },
+  {
+    "name": "Ellapillaichavadi",
+    "kind": "place=locality",
+    "metres": 659,
+    "east": 143,
+    "north": -643
+  },
+  {
+    "name": "Patrick School Playground",
+    "kind": "leisure=playground",
+    "metres": 663,
+    "east": -589,
+    "north": -305
+  },
+  {
+    "name": "Sub-divisional Magistrate Court",
+    "kind": "amenity=courthouse",
+    "metres": 663,
+    "east": 654,
+    "north": -106
+  },
+  {
+    "name": "Aaruthra Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 667,
+    "east": -525,
+    "north": -411
+  },
+  {
+    "name": "Sekkizhar government high school",
+    "kind": "amenity=school",
+    "metres": 676,
+    "east": -151,
+    "north": 659
+  },
+  {
+    "name": "Pakkamudayampet",
+    "kind": "place=quarter",
+    "metres": 679,
+    "east": 340,
+    "north": 588
+  },
+  {
+    "name": "Idhaya College Playground",
+    "kind": "leisure=playground",
+    "metres": 685,
+    "east": 182,
+    "north": 660
+  },
+  {
+    "name": "Government high school annexure",
+    "kind": "amenity=school",
+    "metres": 686,
+    "east": -136,
+    "north": 672
+  },
+  {
+    "name": "7th Borewell Pump House",
+    "kind": "man_made=pumping_station",
+    "metres": 690,
+    "east": -503,
+    "north": 472
+  },
+  {
+    "name": "Hotel D'Europe",
+    "kind": "tourism=hotel",
+    "metres": 692,
+    "east": 269,
+    "north": -638
+  },
+  {
+    "name": "Hotel D' Europe",
+    "kind": "tourism=hotel",
+    "metres": 698,
+    "east": 229,
+    "north": -659
+  },
+  {
+    "name": "Idhaya College of Arts & Science for Women",
+    "kind": "amenity=college",
+    "metres": 706,
+    "east": 230,
+    "north": 668
+  },
+  {
+    "name": "Government primary school Thattanchavady",
+    "kind": "amenity=school",
+    "metres": 719,
+    "east": -399,
+    "north": 598
+  }
+]
