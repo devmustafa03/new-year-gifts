@@ -59,6 +59,9 @@ const TO_THE_OWNER =
   /(?<!\bto )\b[Yy]our (?:door|doorstep|shop|store|counter|sign|signboard|customers|shutters?)\b/;
 const STOCK_PHRASE =
   /hidden gem|nestled|bustling|vibrant|charming|quaint|passion|journey|tapestry|testament|elevates?\b|unforgettable|timeless|iconic|beloved|one-stop|state-of-the-art|more than (?:just )?an? |(?:not|isn't|wasn't) just|step (?:inside|into|back)|\bwhere \w+ meets|taste of|heart of|look no further|whether you|world-class|second to none|friendly faces|something for everyone|best-kept secret|rich history|(?:stands|serves) as|boasts|must-visit|memory lane|time stands still/i;
+/** A caption says what its picture is. */
+const NOT_THE_SHOPS =
+  /\bnot (?:\w+ )?(?:the|this) (?:shop|store|cafe|studio|restaurant|hotel|salon|clinic|firm)\b/i;
 const DASH = /[—–]| - /;
 const BRITISH =
   /\b\w*(?:colour|flavour|favour|neighbour|harbour|centre|theatre|jeweller|storey|kerb|tyre|metre|grey|travell|organis|realis|recognis)\w*/i;
@@ -97,6 +100,7 @@ function wording(words: readonly Words[], country: string, name: Story["name"]):
       [STOCK_PHRASE.exec(own), "uses a stock phrase"],
       [DASH.exec(own), "uses a dash"],
       [/!/.exec(own), "shouts"],
+      [path.endsWith(".caption") ? NOT_THE_SHOPS.exec(own) : null, "says what its picture isn't"],
       [country === "US" && !path.includes("stops") ? BRITISH.exec(own) : null, "isn't US spelling"],
     ] as const;
     return found.flatMap(([match, fault]) => (match ? [`${path} ${fault}: "${match[0]}"`] : []));

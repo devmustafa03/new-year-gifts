@@ -105,6 +105,15 @@ describe("problemsIn", () => {
     ).toMatch(/intro speaks as the shop: "my"/);
   });
 
+  it.each([
+    ["A can of red paint, not the shop's own", true],
+    ["Brushes, not from this shop", true],
+    ["A red door in Salem. Not for sale", false],
+  ])("lets a caption say what its picture is, not what it isn't: %s", (caption, isWrong) => {
+    const told = withSection(1, { picture: { ...picture("shelves"), caption } });
+    expect(/what its picture isn't/.test(problemsIn(told, gathered).join())).toBe(isWrong);
+  });
+
   it("wants every saved picture used, once, and every used picture saved", () => {
     expect(problemsIn(story, { ...gathered, pictures: ["door", "shelves"] }).join()).toMatch(
       /street is not saved/,
