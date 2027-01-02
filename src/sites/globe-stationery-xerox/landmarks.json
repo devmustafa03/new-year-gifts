@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Foo",
+    "kind": "amenity=restaurant",
+    "metres": 10,
+    "east": -1,
+    "north": -10
+  },
+  {
+    "name": "Shiv Sagar",
+    "kind": "amenity=restaurant",
+    "metres": 14,
+    "east": 8,
+    "north": -11
+  },
+  {
+    "name": "Mezcalita",
+    "kind": "amenity=restaurant",
+    "metres": 22,
+    "east": 19,
+    "north": -12
+  },
+  {
+    "name": "Union Bank of India",
+    "kind": "amenity=bank",
+    "metres": 42,
+    "east": -42,
+    "north": -5
+  },
+  {
+    "name": "Mockingbird Café Bar",
+    "kind": "amenity=restaurant",
+    "metres": 45,
+    "east": 42,
+    "north": -17
+  },
+  {
+    "name": "Wordell",
+    "kind": "amenity=pharmacy",
+    "metres": 61,
+    "east": -29,
+    "north": -54
+  },
+  {
+    "name": "Chateau Windsor Hotel",
+    "kind": "tourism=hotel",
+    "metres": 69,
+    "east": -68,
+    "north": 13
+  },
+  {
+    "name": "Gaylord",
+    "kind": "amenity=restaurant",
+    "metres": 76,
+    "east": 28,
+    "north": -71
+  },
+  {
+    "name": "Churchgate Post Ofice",
+    "kind": "amenity=post_office",
+    "metres": 82,
+    "east": 70,
+    "north": 43
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 82,
+    "east": 29,
+    "north": 77
+  },
+  {
+    "name": "K. Rustom & Co. Ice Cream Parlour",
+    "kind": "amenity=ice_cream",
+    "metres": 100,
+    "east": -88,
+    "north": -48
+  },
+  {
+    "name": "The Ambassador",
+    "kind": "tourism=hotel",
+    "metres": 109,
+    "east": -107,
+    "north": 18
+  },
+  {
+    "name": "Stadium Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 113,
+    "east": 110,
+    "north": -27
+  },
+  {
+    "name": "TÓA 66",
+    "kind": "amenity=restaurant",
+    "metres": 129,
+    "east": 103,
+    "north": -78
+  },
+  {
+    "name": "Burger King",
+    "kind": "amenity=fast_food",
+    "metres": 131,
+    "east": 127,
+    "north": 34
+  },
+  {
+    "name": "Chaayos",
+    "kind": "amenity=cafe",
+    "metres": 131,
+    "east": 129,
+    "north": 20
+  },
+  {
+    "name": "Cafe Bharat",
+    "kind": "amenity=cafe",
+    "metres": 133,
+    "east": 133,
+    "north": -8
+  },
+  {
+    "name": "Nksha",
+    "kind": "amenity=restaurant",
+    "metres": 136,
+    "east": 109,
+    "north": -81
+  },
+  {
+    "name": "Jai Hind College",
+    "kind": "amenity=university",
+    "metres": 142,
+    "east": -70,
+    "north": 124
+  },
+  {
+    "name": "Churchgate",
+    "kind": "railway=stop",
+    "metres": 170,
+    "east": 146,
+    "north": 88
+  },
+  {
+    "name": "Brabourne Stadium",
+    "kind": "leisure=stadium",
+    "metres": 186,
+    "east": -72,
+    "north": -172
+  },
+  {
+    "name": "Sydenham College",
+    "kind": "amenity=college",
+    "metres": 187,
+    "east": 16,
+    "north": 186
+  },
+  {
+    "name": "New York Ice Cream",
+    "kind": "amenity=ice_cream",
+    "metres": 193,
+    "east": -192,
+    "north": 20
+  },
+  {
+    "name": "Hotel Astoria",
+    "kind": "tourism=hotel",
+    "metres": 197,
+    "east": 138,
+    "north": -141
+  },
+  {
+    "name": "26/11 Peace Memorial",
+    "kind": "tourism=artwork",
+    "metres": 198,
+    "east": 191,
+    "north": -52
+  },
+  {
+    "name": "Pizza By The Bay",
+    "kind": "amenity=restaurant",
+    "metres": 207,
+    "east": -204,
+    "north": -35
+  },
+  {
+    "name": "Natural Ice Cream",
+    "kind": "amenity=fast_food",
+    "metres": 211,
+    "east": -181,
+    "north": 109
+  },
+  {
+    "name": "Platform 1",
+    "kind": "railway=platform",
+    "metres": 221,
+    "east": 130,
+    "north": 179
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 223,
+    "east": -217,
+    "north": -50
+  },
+  {
+    "name": "InterContinental Marine Drive, Mumbai",
+    "kind": "tourism=hotel",
+    "metres": 223,
+    "east": -157,
+    "north": 159
+  },
+  {
+    "name": "The Dome",
+    "kind": "amenity=bar",
+    "metres": 230,
+    "east": -162,
+    "north": 163
+  },
+  {
+    "name": "Western Railway (Slow)",
+    "kind": "railway=rail",
+    "metres": 232,
+    "east": 134,
+    "north": 189
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 234,
+    "east": 97,
+    "north": -213
+  },
+  {
+    "name": "Sea Green Hotel",
+    "kind": "tourism=hotel",
+    "metres": 241,
+    "east": -218,
+    "north": -103
+  },
+  {
+    "name": "InterContinental Hotel",
+    "kind": "tourism=hotel",
+    "metres": 241,
+    "east": -177,
+    "north": 164
+  },
+  {
+    "name": "Platform 1,2",
+    "kind": "railway=platform",
+    "metres": 243,
+    "east": 141,
+    "north": 198
+  },
+  {
+    "name": "WesternRailway(Fast)",
+    "kind": "railway=rail",
+    "metres": 248,
+    "east": 157,
+    "north": 192
+  },
+  {
+    "name": "Western Railway 585",
+    "kind": "historic=locomotive",
+    "metres": 249,
+    "east": 249,
+    "north": 2
+  },
+  {
+    "name": "Cafe Coffee Day",
+    "kind": "amenity=cafe",
+    "metres": 253,
+    "east": -232,
+    "north": -100
+  },
+  {
+    "name": "Platform 3,4",
+    "kind": "railway=platform",
+    "metres": 266,
+    "east": 162,
+    "north": 211
+  },
+  {
+    "name": "Eros Cinema",
+    "kind": "amenity=cinema",
+    "metres": 270,
+    "east": 223,
+    "north": -152
+  },
+  {
+    "name": "Gate No 4",
+    "kind": "railway=subway_entrance",
+    "metres": 274,
+    "east": 266,
+    "north": -67
+  },
+  {
+    "name": "Western Railways Headquarters",
+    "kind": "historic=heritage",
+    "metres": 274,
+    "east": 274,
+    "north": -4
+  },
+  {
+    "name": "Platform 2,3",
+    "kind": "railway=platform",
+    "metres": 277,
+    "east": 149,
+    "north": 234
+  },
+  {
+    "name": "The Beer Cafe",
+    "kind": "amenity=cafe",
+    "metres": 283,
+    "east": 232,
+    "north": -162
+  },
+  {
+    "name": "Third Wave Coffee Roasters",
+    "kind": "amenity=cafe",
+    "metres": 286,
+    "east": 137,
+    "north": -251
+  },
+  {
+    "name": "Platform 4",
+    "kind": "railway=platform",
+    "metres": 292,
+    "east": 166,
+    "north": 240
+  },
+  {
+    "name": "Churchgate Bus Station",
+    "kind": "amenity=bus_station",
+    "metres": 295,
+    "east": 290,
+    "north": -52
+  },
+  {
+    "name": "Bank of India",
+    "kind": "amenity=bank",
+    "metres": 299,
+    "east": 183,
+    "north": 236
+  },
+  {
+    "name": "Noble Plus",
+    "kind": "amenity=pharmacy",
+    "metres": 317,
+    "east": -14,
+    "north": -317
+  },
+  {
+    "name": "RBL Bank",
+    "kind": "amenity=bank",
+    "metres": 326,
+    "east": 1,
+    "north": -326
+  },
+  {
+    "name": "Yashodhan;The Cricket Club of India Ltd (CCI)",
+    "kind": "railway=subway_entrance",
+    "metres": 328,
+    "east": -18,
+    "north": -328
+  },
+  {
+    "name": "Bombay International School (Junior)",
+    "kind": "amenity=school",
+    "metres": 338,
+    "east": 273,
+    "north": 200
+  },
+  {
+    "name": "Saint Xavier's Boys Academy",
+    "kind": "amenity=school",
+    "metres": 343,
+    "east": 234,
+    "north": 251
+  },
+  {
+    "name": "210 C",
+    "kind": "amenity=cafe",
+    "metres": 357,
+    "east": 69,
+    "north": -350
+  },
+  {
+    "name": "Samrat",
+    "kind": "amenity=restaurant",
+    "metres": 361,
+    "east": 80,
+    "north": -352
+  },
+  {
+    "name": "Relish",
+    "kind": "amenity=restaurant",
+    "metres": 368,
+    "east": 73,
+    "north": -361
+  },
+  {
+    "name": "Gopal Krishna Gokhale C.I.E.",
+    "kind": "tourism=artwork",
+    "metres": 376,
+    "east": 368,
+    "north": -75
+  },
+  {
+    "name": "Cross Maidan Garden",
+    "kind": "leisure=park",
+    "metres": 390,
+    "east": 390,
+    "north": 10
+  },
+  {
+    "name": "BMC Churchgate Sewage Water Pumping Station",
+    "kind": "man_made=pumping_station",
+    "metres": 395,
+    "east": -149,
+    "north": -366
+  },
+  {
+    "name": "Hotel Marine Plaza",
+    "kind": "tourism=hotel",
+    "metres": 395,
+    "east": -287,
+    "north": -272
+  },
+  {
+    "name": "Starbucks",
+    "kind": "amenity=cafe",
+    "metres": 397,
+    "east": 39,
+    "north": -395
+  },
+  {
+    "name": "College of Social Works",
+    "kind": "amenity=college",
+    "metres": 404,
+    "east": 277,
+    "north": 294
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 407,
+    "east": 134,
+    "north": -384
+  },
+  {
+    "name": "Sir Hormusjee Cowasjee Dinshaw of Aden",
+    "kind": "tourism=artwork",
+    "metres": 410,
+    "east": 402,
+    "north": -80
+  },
+  {
+    "name": "Mahindra Hockey Stadium",
+    "kind": "leisure=stadium",
+    "metres": 429,
+    "east": 50,
+    "north": 426
+  },
+  {
+    "name": "Garware Club House",
+    "kind": "leisure=sports_centre",
+    "metres": 433,
+    "east": -40,
+    "north": 431
+  },
+  {
+    "name": "Bhikha Behram Well",
+    "kind": "amenity=place_of_worship",
+    "metres": 433,
+    "east": 427,
+    "north": -74
+  },
+  {
+    "name": "H R College",
+    "kind": "amenity=college",
+    "metres": 442,
+    "east": 100,
+    "north": -431
+  },
+  {
+    "name": "K C College",
+    "kind": "amenity=college",
+    "metres": 468,
+    "east": 133,
+    "north": -449
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 474,
+    "east": 170,
+    "north": -442
+  },
+  {
+    "name": "LIC",
+    "kind": "bridge=yes",
+    "metres": 501,
+    "east": -210,
+    "north": -455
+  },
+  {
+    "name": "Colaba Traffic Police Division",
+    "kind": "amenity=police",
+    "metres": 503,
+    "east": 476,
+    "north": 164
+  },
+  {
+    "name": "New Yogakshema",
+    "kind": "amenity=post_office",
+    "metres": 509,
+    "east": -260,
+    "north": -438
+  },
+  {
+    "name": "Raju Rolls",
+    "kind": "amenity=fast_food",
+    "metres": 509,
+    "east": 93,
+    "north": -500
+  },
+  {
+    "name": "Central Telegraph Office",
+    "kind": "historic=building",
+    "metres": 510,
+    "east": 507,
+    "north": -58
+  },
+  {
+    "name": "All India Radio Broadcasting House",
+    "kind": "amenity=studio",
+    "metres": 513,
+    "east": 42,
+    "north": -511
+  },
+  {
+    "name": "SNDT Women's University",
+    "kind": "amenity=college",
+    "metres": 515,
+    "east": 245,
+    "north": 453
+  },
+  {
+    "name": "Public Works Department",
+    "kind": "historic=public",
+    "metres": 529,
+    "east": 503,
+    "north": -163
+  },
+  {
+    "name": "Wankhede Stadium",
+    "kind": "leisure=stadium",
+    "metres": 550,
+    "east": -10,
+    "north": 550
+  },
+  {
+    "name": "Mumbai High Court",
+    "kind": "amenity=courthouse",
+    "metres": 551,
+    "east": 474,
+    "north": -280
+  },
+  {
+    "name": "Mantralaya",
+    "kind": "place=neighbourhood",
+    "metres": 560,
+    "east": -41,
+    "north": -558
+  },
+  {
+    "name": "Shri Sunderbai Hall",
+    "kind": "amenity=events_venue",
+    "metres": 568,
+    "east": 227,
+    "north": 521
+  },
+  {
+    "name": "The Blossom English Primary School",
+    "kind": "amenity=school",
+    "metres": 576,
+    "east": 244,
+    "north": 522
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 576,
+    "east": 124,
+    "north": -563
+  },
+  {
+    "name": "Central Government Touring Officers Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 581,
+    "east": 168,
+    "north": 556
+  },
+  {
+    "name": "Leelabai Thackersey College of Nursing",
+    "kind": "amenity=college",
+    "metres": 584,
+    "east": 257,
+    "north": 524
+  },
+  {
+    "name": "bhelwala",
+    "kind": "amenity=fast_food",
+    "metres": 589,
+    "east": 559,
+    "north": 184
+  },
+  {
+    "name": "Mahatma Gandhi",
+    "kind": "historic=memorial",
+    "metres": 591,
+    "east": -90,
+    "north": -584
+  },
+  {
+    "name": "Wankhede stadium",
+    "kind": "leisure=pitch",
+    "metres": 592,
+    "east": -8,
+    "north": 592
+  }
+]

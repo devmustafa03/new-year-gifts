@@ -1,0 +1,373 @@
+[
+  {
+    "name": "Gaadylo Enterprises",
+    "kind": "amenity=car_rental",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Carona Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 23,
+    "east": 23,
+    "north": -3
+  },
+  {
+    "name": "Oshiwara River",
+    "kind": "waterway=drain",
+    "metres": 46,
+    "east": 42,
+    "north": 18
+  },
+  {
+    "name": "Nahori Chaya Katta",
+    "kind": "amenity=cafe",
+    "metres": 49,
+    "east": -42,
+    "north": -25
+  },
+  {
+    "name": "Baba Seekh Paratha",
+    "kind": "amenity=fast_food",
+    "metres": 72,
+    "east": -42,
+    "north": -59
+  },
+  {
+    "name": "Nagori Chai Adda",
+    "kind": "amenity=cafe",
+    "metres": 81,
+    "east": -35,
+    "north": -73
+  },
+  {
+    "name": "F S Tasty Food",
+    "kind": "amenity=fast_food",
+    "metres": 83,
+    "east": -35,
+    "north": -75
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 85,
+    "east": 73,
+    "north": 43
+  },
+  {
+    "name": "Bharat Ratan Maulana Abul Kalam Azad Udyan",
+    "kind": "leisure=park",
+    "metres": 92,
+    "east": -27,
+    "north": 88
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 111,
+    "east": 104,
+    "north": 40
+  },
+  {
+    "name": "DTDC",
+    "kind": "amenity=post_office",
+    "metres": 116,
+    "east": 108,
+    "north": 41
+  },
+  {
+    "name": "Reliable Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 121,
+    "east": 62,
+    "north": -104
+  },
+  {
+    "name": "Miya & Banos Cafe",
+    "kind": "amenity=cafe",
+    "metres": 145,
+    "east": 145,
+    "north": -4
+  },
+  {
+    "name": "Fathima Children Hospital & Criticare Centre",
+    "kind": "amenity=hospital",
+    "metres": 262,
+    "east": -225,
+    "north": -134
+  },
+  {
+    "name": "Ruby Hospital",
+    "kind": "amenity=hospital",
+    "metres": 326,
+    "east": -281,
+    "north": -165
+  },
+  {
+    "name": "shawarma",
+    "kind": "amenity=restaurant",
+    "metres": 329,
+    "east": -300,
+    "north": -134
+  },
+  {
+    "name": "Tashkend Cafe",
+    "kind": "amenity=cafe",
+    "metres": 355,
+    "east": -310,
+    "north": -172
+  },
+  {
+    "name": "Shivam Netram Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 387,
+    "east": -287,
+    "north": -260
+  },
+  {
+    "name": "City Hospital",
+    "kind": "amenity=hospital",
+    "metres": 430,
+    "east": -279,
+    "north": -327
+  },
+  {
+    "name": "Sweet Corner",
+    "kind": "amenity=restaurant",
+    "metres": 432,
+    "east": -335,
+    "north": -272
+  },
+  {
+    "name": "Noor Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 435,
+    "east": -331,
+    "north": -283
+  },
+  {
+    "name": "BMC Park",
+    "kind": "leisure=park",
+    "metres": 448,
+    "east": 126,
+    "north": -430
+  },
+  {
+    "name": "Orbit Eye Hospital, Mumbai",
+    "kind": "amenity=hospital",
+    "metres": 459,
+    "east": -323,
+    "north": -326
+  },
+  {
+    "name": "Union Bank of India",
+    "kind": "amenity=bank",
+    "metres": 471,
+    "east": -282,
+    "north": -377
+  },
+  {
+    "name": "Nana Nani Park",
+    "kind": "leisure=park",
+    "metres": 471,
+    "east": 170,
+    "north": -439
+  },
+  {
+    "name": "Swami Vivekanand Road",
+    "kind": "bridge=yes",
+    "metres": 511,
+    "east": -247,
+    "north": 447
+  },
+  {
+    "name": "ramraj park",
+    "kind": "leisure=park",
+    "metres": 521,
+    "east": 224,
+    "north": -470
+  },
+  {
+    "name": "Central Railway (Harbour Line)",
+    "kind": "railway=rail",
+    "metres": 537,
+    "east": 427,
+    "north": 326
+  },
+  {
+    "name": "Western Railway (Slow)",
+    "kind": "railway=rail",
+    "metres": 546,
+    "east": 437,
+    "north": 328
+  },
+  {
+    "name": "Western Railway (Fast)",
+    "kind": "railway=rail",
+    "metres": 556,
+    "east": 449,
+    "north": 328
+  },
+  {
+    "name": "Central Railway (Harbour Line) (yes)",
+    "kind": "bridge=yes",
+    "metres": 571,
+    "east": 401,
+    "north": -407
+  },
+  {
+    "name": "Western Railway (Slow) (yes)",
+    "kind": "bridge=yes",
+    "metres": 580,
+    "east": 411,
+    "north": -409
+  },
+  {
+    "name": "Western Railway (Fast) (yes)",
+    "kind": "bridge=yes",
+    "metres": 588,
+    "east": 422,
+    "north": -410
+  },
+  {
+    "name": "Ram Mandir Road",
+    "kind": "bridge=yes",
+    "metres": 645,
+    "east": -32,
+    "north": 644
+  },
+  {
+    "name": "Shree Ram Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 648,
+    "east": 212,
+    "north": 612
+  },
+  {
+    "name": "New Bharat",
+    "kind": "amenity=restaurant",
+    "metres": 649,
+    "east": -119,
+    "north": 638
+  },
+  {
+    "name": "Madni high school",
+    "kind": "amenity=school",
+    "metres": 654,
+    "east": 62,
+    "north": -651
+  },
+  {
+    "name": "Jogeshwari (Harbour Line)",
+    "kind": "railway=stop",
+    "metres": 683,
+    "east": 380,
+    "north": -568
+  },
+  {
+    "name": "Ram Mandir",
+    "kind": "railway=station",
+    "metres": 701,
+    "east": 458,
+    "north": 531
+  },
+  {
+    "name": "Momin Nagar Station",
+    "kind": "railway=construction",
+    "metres": 715,
+    "east": 19,
+    "north": -715
+  },
+  {
+    "name": "Naturals",
+    "kind": "amenity=ice_cream",
+    "metres": 727,
+    "east": -198,
+    "north": -700
+  },
+  {
+    "name": "Janata Tawa and Grill",
+    "kind": "amenity=restaurant",
+    "metres": 735,
+    "east": -149,
+    "north": -720
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 745,
+    "east": -76,
+    "north": 741
+  },
+  {
+    "name": "Millat Dialysis Center",
+    "kind": "amenity=hospital",
+    "metres": 746,
+    "east": -316,
+    "north": -676
+  },
+  {
+    "name": "Relief Road",
+    "kind": "bridge=yes",
+    "metres": 772,
+    "east": -697,
+    "north": 331
+  },
+  {
+    "name": "Diamond Hospital",
+    "kind": "amenity=hospital",
+    "metres": 774,
+    "east": -240,
+    "north": -736
+  },
+  {
+    "name": "Motilal Nagar I",
+    "kind": "place=neighbourhood",
+    "metres": 874,
+    "east": -834,
+    "north": 260
+  },
+  {
+    "name": "Mrunaltai Gore Flyover",
+    "kind": "bridge=yes",
+    "metres": 879,
+    "east": 453,
+    "north": 753
+  },
+  {
+    "name": "Balasaheb Thackeray Flyover",
+    "kind": "man_made=bridge",
+    "metres": 888,
+    "east": 382,
+    "north": -802
+  },
+  {
+    "name": "Mrinaltai Gore Flyover",
+    "kind": "man_made=bridge",
+    "metres": 908,
+    "east": 510,
+    "north": 751
+  },
+  {
+    "name": "Bombay Exhibition Center",
+    "kind": "amenity=events_venue",
+    "metres": 943,
+    "east": 881,
+    "north": 336
+  },
+  {
+    "name": "Oshiwara River (river)",
+    "kind": "waterway=river",
+    "metres": 1802,
+    "east": -1155,
+    "north": 1383
+  },
+  {
+    "name": "Line 6",
+    "kind": "bridge=viaduct",
+    "metres": 4013,
+    "east": 3664,
+    "north": -1638
+  }
+]

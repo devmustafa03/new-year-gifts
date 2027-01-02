@@ -1,0 +1,38 @@
+{
+  "cart": {
+    "title": "Bullock Cart",
+    "creator": "Diganta Talukdar",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bullock_Cart.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "flora-fountain": {
+    "title": "Flora fountain Bombay",
+    "creator": "Unknown author",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Flora_fountain_Bombay.jpg",
+    "width": 1600,
+    "height": 1023
+  },
+  "ram-mandir-station": {
+    "title": "Ram Mandir Station",
+    "creator": "Superfast1111",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ram_Mandir_Station.jpg",
+    "width": 1600,
+    "height": 897
+  },
+  "padmini": {
+    "title": "PadminiPatna2",
+    "creator": "OnkelFordTaunus",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:PadminiPatna2.JPG",
+    "width": 1600,
+    "height": 1200
+  }
+}

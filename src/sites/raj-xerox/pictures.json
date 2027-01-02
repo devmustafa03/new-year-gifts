@@ -1,0 +1,38 @@
+{
+  "instruments": {
+    "title": "Zeichenwerkzeuge",
+    "creator": "FriedeWie",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Zeichenwerkzeuge.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "mulund-from-above": {
+    "title": "Mulund Top view - panoramio (1)",
+    "creator": "Saurabh Shetty",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mulund_Top_view_-_panoramio_(1).jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "station-sign": {
+    "title": "Mulund Station (3)",
+    "creator": "Superfast1111",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mulund_Station_(3).jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "ruler-desk": {
+    "title": "Ruler and laptop on a desk (Unsplash)",
+    "creator": "Oli Dale olidale",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Ruler_and_laptop_on_a_desk_(Unsplash).jpg",
+    "width": 1600,
+    "height": 1067
+  }
+}

@@ -1,0 +1,632 @@
+[
+  {
+    "name": "SiddhiVinayak Temple, Mulund",
+    "kind": "amenity=place_of_worship",
+    "metres": 13,
+    "east": 12,
+    "north": -6
+  },
+  {
+    "name": "Sri Siddhivinayak Ganesh Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 14,
+    "east": 3,
+    "north": 14
+  },
+  {
+    "name": "Navnath Sugarcane Juice",
+    "kind": "amenity=fast_food",
+    "metres": 16,
+    "east": 2,
+    "north": -16
+  },
+  {
+    "name": "Maruti Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 21,
+    "east": 12,
+    "north": -17
+  },
+  {
+    "name": "Rasoi Thali",
+    "kind": "amenity=cafe",
+    "metres": 25,
+    "east": 24,
+    "north": 7
+  },
+  {
+    "name": "Vishva Bharti Pure Veg Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 40,
+    "east": -11,
+    "north": -38
+  },
+  {
+    "name": "Mulund Police Chowky",
+    "kind": "amenity=police",
+    "metres": 42,
+    "east": 15,
+    "north": -39
+  },
+  {
+    "name": "Mulund Railway Station (W)",
+    "kind": "amenity=bus_station",
+    "metres": 42,
+    "east": 41,
+    "north": 9
+  },
+  {
+    "name": "MG",
+    "kind": "amenity=fast_food",
+    "metres": 46,
+    "east": 40,
+    "north": 23
+  },
+  {
+    "name": "ATVM",
+    "kind": "amenity=vending_machine",
+    "metres": 53,
+    "east": 41,
+    "north": -34
+  },
+  {
+    "name": "Rickshaw Stand",
+    "kind": "amenity=taxi",
+    "metres": 60,
+    "east": -8,
+    "north": -59
+  },
+  {
+    "name": "Deepak Bar And Restaurant",
+    "kind": "amenity=bar",
+    "metres": 64,
+    "east": -28,
+    "north": -57
+  },
+  {
+    "name": "Water Station",
+    "kind": "amenity=drinking_water",
+    "metres": 65,
+    "east": 29,
+    "north": -58
+  },
+  {
+    "name": "Mamledar missal",
+    "kind": "amenity=fast_food",
+    "metres": 70,
+    "east": 64,
+    "north": 29
+  },
+  {
+    "name": "Shree Gajanan Vadapav Snacks",
+    "kind": "amenity=fast_food",
+    "metres": 72,
+    "east": 44,
+    "north": 57
+  },
+  {
+    "name": "PF1 Slow Towards Thane",
+    "kind": "railway=platform",
+    "metres": 72,
+    "east": 43,
+    "north": -58
+  },
+  {
+    "name": "Mulund Elevated Circulating Area (Under Construction)",
+    "kind": "man_made=bridge",
+    "metres": 74,
+    "east": 72,
+    "north": -17
+  },
+  {
+    "name": "Wall Of Kindness",
+    "kind": "amenity=give_box",
+    "metres": 75,
+    "east": 12,
+    "north": -74
+  },
+  {
+    "name": "Mulund West Market",
+    "kind": "amenity=marketplace",
+    "metres": 81,
+    "east": -72,
+    "north": -38
+  },
+  {
+    "name": "Share Rickshaw To Amar Nagar",
+    "kind": "amenity=taxi",
+    "metres": 84,
+    "east": 37,
+    "north": 75
+  },
+  {
+    "name": "Mulund",
+    "kind": "railway=stop",
+    "metres": 87,
+    "east": 84,
+    "north": -23
+  },
+  {
+    "name": "Foot Bridge 2",
+    "kind": "man_made=bridge",
+    "metres": 89,
+    "east": 68,
+    "north": -58
+  },
+  {
+    "name": "PF2 Slow Towards CSMT;PF3 Towards Kalyan",
+    "kind": "railway=platform",
+    "metres": 94,
+    "east": 46,
+    "north": -82
+  },
+  {
+    "name": "Bhau vadapav",
+    "kind": "amenity=fast_food",
+    "metres": 99,
+    "east": -3,
+    "north": 99
+  },
+  {
+    "name": "Foot Bridge 1",
+    "kind": "man_made=bridge",
+    "metres": 103,
+    "east": 41,
+    "north": -94
+  },
+  {
+    "name": "Mahadev Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 104,
+    "east": 44,
+    "north": 94
+  },
+  {
+    "name": "PF4 Fast Towards CSMT",
+    "kind": "railway=platform",
+    "metres": 111,
+    "east": 52,
+    "north": -98
+  },
+  {
+    "name": "Gokul Nursing Home and ICCU",
+    "kind": "amenity=hospital",
+    "metres": 112,
+    "east": -82,
+    "north": 76
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 114,
+    "east": 96,
+    "north": 61
+  },
+  {
+    "name": "Closed For Construction",
+    "kind": "bridge=yes",
+    "metres": 118,
+    "east": 117,
+    "north": -16
+  },
+  {
+    "name": "Foot Bridge 3",
+    "kind": "man_made=bridge",
+    "metres": 121,
+    "east": 119,
+    "north": -20
+  },
+  {
+    "name": "Dhanamabhuvan Post Office",
+    "kind": "amenity=post_office",
+    "metres": 123,
+    "east": 18,
+    "north": 122
+  },
+  {
+    "name": "Om Guru Bhelpuri Center",
+    "kind": "amenity=fast_food",
+    "metres": 133,
+    "east": 116,
+    "north": -66
+  },
+  {
+    "name": "Apoorva Bar & Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 142,
+    "east": 117,
+    "north": -80
+  },
+  {
+    "name": "Parth Forex Pvt Ltd",
+    "kind": "amenity=bureau_de_change",
+    "metres": 143,
+    "east": -142,
+    "north": 20
+  },
+  {
+    "name": "Auto Stand",
+    "kind": "amenity=taxi",
+    "metres": 143,
+    "east": -100,
+    "north": -102
+  },
+  {
+    "name": "Jhulelal Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 154,
+    "east": -142,
+    "north": -60
+  },
+  {
+    "name": "Upasani Maternity and Surgical Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 155,
+    "east": -144,
+    "north": 58
+  },
+  {
+    "name": "Office Of The Inspector Incharge, Mulund East",
+    "kind": "amenity=police",
+    "metres": 158,
+    "east": 145,
+    "north": -62
+  },
+  {
+    "name": "Sant Jalaram Bappa Market",
+    "kind": "amenity=marketplace",
+    "metres": 159,
+    "east": -158,
+    "north": 21
+  },
+  {
+    "name": "Mahajan Wadi",
+    "kind": "amenity=community_centre",
+    "metres": 163,
+    "east": -147,
+    "north": -70
+  },
+  {
+    "name": "Bank of India",
+    "kind": "amenity=bank",
+    "metres": 166,
+    "east": -166,
+    "north": 9
+  },
+  {
+    "name": "Thane Bharat  Sahkari Bank",
+    "kind": "amenity=bank",
+    "metres": 167,
+    "east": -128,
+    "north": 108
+  },
+  {
+    "name": "Vegetable Market",
+    "kind": "amenity=marketplace",
+    "metres": 167,
+    "east": 127,
+    "north": -109
+  },
+  {
+    "name": "Nav Drishti Netralaya",
+    "kind": "amenity=hospital",
+    "metres": 170,
+    "east": 99,
+    "north": 138
+  },
+  {
+    "name": "Swaminarayan Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 174,
+    "east": 80,
+    "north": -154
+  },
+  {
+    "name": "Netra Jyot Eye Care Centre",
+    "kind": "amenity=hospital",
+    "metres": 176,
+    "east": -111,
+    "north": 136
+  },
+  {
+    "name": "Vithaldas Mandvi Dabeli Since 1984",
+    "kind": "amenity=fast_food",
+    "metres": 181,
+    "east": -139,
+    "north": 116
+  },
+  {
+    "name": "TMT Mulund Bus Station",
+    "kind": "amenity=bus_station",
+    "metres": 189,
+    "east": 167,
+    "north": 88
+  },
+  {
+    "name": "Ganesh Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 193,
+    "east": 193,
+    "north": 4
+  },
+  {
+    "name": "Wild Wonders",
+    "kind": "leisure=indoor_play",
+    "metres": 206,
+    "east": 148,
+    "north": 143
+  },
+  {
+    "name": "Mulund Market",
+    "kind": "amenity=marketplace",
+    "metres": 209,
+    "east": -207,
+    "north": 29
+  },
+  {
+    "name": "Sandeep Restaurant and Bar",
+    "kind": "amenity=restaurant",
+    "metres": 212,
+    "east": 183,
+    "north": -107
+  },
+  {
+    "name": "Atithi",
+    "kind": "amenity=restaurant",
+    "metres": 218,
+    "east": 177,
+    "north": 127
+  },
+  {
+    "name": "Mulund East Market",
+    "kind": "amenity=marketplace",
+    "metres": 218,
+    "east": 183,
+    "north": -118
+  },
+  {
+    "name": "Symphoney",
+    "kind": "amenity=townhall",
+    "metres": 229,
+    "east": 214,
+    "north": -82
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 231,
+    "east": -231,
+    "north": 15
+  },
+  {
+    "name": "Prashant Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 242,
+    "east": 200,
+    "north": -136
+  },
+  {
+    "name": "Shushrusha Hospital and Icu",
+    "kind": "amenity=hospital",
+    "metres": 258,
+    "east": 202,
+    "north": -161
+  },
+  {
+    "name": "Saraswat Wadi",
+    "kind": "amenity=community_centre",
+    "metres": 261,
+    "east": -218,
+    "north": -144
+  },
+  {
+    "name": "Sri Jalaram Ice Bhel",
+    "kind": "amenity=fast_food",
+    "metres": 271,
+    "east": -216,
+    "north": 164
+  },
+  {
+    "name": "Apex Kidney Care (Dialysisnetworks)",
+    "kind": "amenity=hospital",
+    "metres": 277,
+    "east": -251,
+    "north": 118
+  },
+  {
+    "name": "Sitara",
+    "kind": "amenity=restaurant",
+    "metres": 280,
+    "east": 175,
+    "north": 218
+  },
+  {
+    "name": "Bhanushali Dabeli",
+    "kind": "amenity=fast_food",
+    "metres": 280,
+    "east": -278,
+    "north": -36
+  },
+  {
+    "name": "SITARA",
+    "kind": "amenity=restaurant",
+    "metres": 280,
+    "east": 180,
+    "north": 215
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 283,
+    "east": 272,
+    "north": -77
+  },
+  {
+    "name": "State Bank of India, Mulund E",
+    "kind": "amenity=bank",
+    "metres": 285,
+    "east": -40,
+    "north": -282
+  },
+  {
+    "name": "The Laughter Chapter",
+    "kind": "amenity=cafe",
+    "metres": 288,
+    "east": 182,
+    "north": 223
+  },
+  {
+    "name": "Santosh Vada Pav",
+    "kind": "amenity=fast_food",
+    "metres": 288,
+    "east": -287,
+    "north": -27
+  },
+  {
+    "name": "Bansuri",
+    "kind": "amenity=restaurant",
+    "metres": 295,
+    "east": 285,
+    "north": -76
+  },
+  {
+    "name": "Subham",
+    "kind": "amenity=restaurant",
+    "metres": 295,
+    "east": 184,
+    "north": 231
+  },
+  {
+    "name": "Omkar Eye Care Center",
+    "kind": "amenity=hospital",
+    "metres": 298,
+    "east": -213,
+    "north": -209
+  },
+  {
+    "name": "Jai Jalram Farsan Mart",
+    "kind": "amenity=fast_food",
+    "metres": 303,
+    "east": -227,
+    "north": 200
+  },
+  {
+    "name": "Meher Ambe Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 310,
+    "east": 91,
+    "north": 296
+  },
+  {
+    "name": "Ashirwad Critical Care Unit & Multi speciality",
+    "kind": "amenity=hospital",
+    "metres": 318,
+    "east": 260,
+    "north": -183
+  },
+  {
+    "name": "Ficus religiosa (peepal)",
+    "kind": "natural=tree",
+    "metres": 319,
+    "east": 231,
+    "north": 220
+  },
+  {
+    "name": "Jain Derasar",
+    "kind": "amenity=place_of_worship",
+    "metres": 320,
+    "east": -319,
+    "north": 20
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 323,
+    "east": -321,
+    "north": -32
+  },
+  {
+    "name": "Muktai Annadata Kendra",
+    "kind": "amenity=fast_food",
+    "metres": 338,
+    "east": 337,
+    "north": -30
+  },
+  {
+    "name": "Wellness Forever",
+    "kind": "amenity=pharmacy",
+    "metres": 341,
+    "east": -317,
+    "north": -125
+  },
+  {
+    "name": "Sarswat Bank",
+    "kind": "amenity=bank",
+    "metres": 342,
+    "east": -174,
+    "north": 294
+  },
+  {
+    "name": "Cyndicate Bank",
+    "kind": "amenity=bank",
+    "metres": 346,
+    "east": -180,
+    "north": 296
+  },
+  {
+    "name": "Mani's Cafe",
+    "kind": "amenity=cafe",
+    "metres": 346,
+    "east": -321,
+    "north": -128
+  },
+  {
+    "name": "Open Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 351,
+    "east": 351,
+    "north": -8
+  },
+  {
+    "name": "Dena Bank",
+    "kind": "amenity=bank",
+    "metres": 354,
+    "east": -278,
+    "north": 219
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 361,
+    "east": 350,
+    "north": -89
+  },
+  {
+    "name": "State Bank Of India",
+    "kind": "amenity=bank",
+    "metres": 361,
+    "east": -361,
+    "north": 15
+  },
+  {
+    "name": "Mulund College of Commerce - MCC",
+    "kind": "amenity=college",
+    "metres": 361,
+    "east": 214,
+    "north": 291
+  },
+  {
+    "name": "Nehru Road Sub Post Office",
+    "kind": "amenity=post_office",
+    "metres": 366,
+    "east": -258,
+    "north": -260
+  },
+  {
+    "name": "IDBI Bank",
+    "kind": "amenity=bank",
+    "metres": 370,
+    "east": 119,
+    "north": -350
+  }
+]
