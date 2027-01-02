@@ -1,0 +1,345 @@
+[
+  {
+    "name": "Legends Cafe & Restro",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Capsule",
+    "kind": "amenity=pharmacy",
+    "metres": 55,
+    "east": 14,
+    "north": 53
+  },
+  {
+    "name": "Food Island",
+    "kind": "amenity=restaurant",
+    "metres": 240,
+    "east": -145,
+    "north": 191
+  },
+  {
+    "name": "Bishnupur - Seoraphuli Railway Line",
+    "kind": "bridge=yes",
+    "metres": 350,
+    "east": -237,
+    "north": 257
+  },
+  {
+    "name": "Sadiya Institute of Nursing",
+    "kind": "amenity=college",
+    "metres": 694,
+    "east": -489,
+    "north": 492
+  },
+  {
+    "name": "Dwarakeshwar",
+    "kind": "waterway=river",
+    "metres": 56290,
+    "east": -55368,
+    "north": 10149
+  },
+  {
+    "name": "Netaji Mahavidyalaya",
+    "kind": "amenity=college",
+    "metres": 1194,
+    "east": 926,
+    "north": -754
+  },
+  {
+    "name": "Arambagh Girls' High School",
+    "kind": "amenity=school",
+    "metres": 1614,
+    "east": 1496,
+    "north": -605
+  },
+  {
+    "name": "Prafulla Chandra Sen Government Medical College and Hospital",
+    "kind": "amenity=college",
+    "metres": 2006,
+    "east": 2006,
+    "north": -26
+  },
+  {
+    "name": "Arambagh Government Polytechnic",
+    "kind": "amenity=college",
+    "metres": 2164,
+    "east": 276,
+    "north": 2146
+  },
+  {
+    "name": "Arambag",
+    "kind": "railway=station",
+    "metres": 2373,
+    "east": 2371,
+    "north": 107
+  },
+  {
+    "name": "Arambagh",
+    "kind": "place=town",
+    "metres": 2586,
+    "east": 2298,
+    "north": -1185
+  },
+  {
+    "name": "Chandur High School",
+    "kind": "amenity=school",
+    "metres": 3521,
+    "east": 143,
+    "north": 3518
+  },
+  {
+    "name": "Goghat",
+    "kind": "railway=station",
+    "metres": 6336,
+    "east": -6206,
+    "north": 1279
+  },
+  {
+    "name": "Goghat (village)",
+    "kind": "place=village",
+    "metres": 6385,
+    "east": -6381,
+    "north": 231
+  },
+  {
+    "name": "Mayapur",
+    "kind": "railway=station",
+    "metres": 10327,
+    "east": 10126,
+    "north": -2027
+  },
+  {
+    "name": "Kamarpukur",
+    "kind": "place=village",
+    "metres": 11454,
+    "east": -11385,
+    "north": 1255
+  },
+  {
+    "name": "West Bengal",
+    "kind": "place=state",
+    "metres": 14838,
+    "east": -8499,
+    "north": 12163
+  },
+  {
+    "name": "Takipur Halt",
+    "kind": "railway=station",
+    "metres": 16512,
+    "east": 16335,
+    "north": -2413
+  },
+  {
+    "name": "Jayrambati",
+    "kind": "place=village",
+    "metres": 16701,
+    "east": -16195,
+    "north": 4078
+  },
+  {
+    "name": "Mundeswari",
+    "kind": "waterway=river",
+    "metres": 16952,
+    "east": 14072,
+    "north": -9452
+  },
+  {
+    "name": "Krishnanagar Rammohun Balika Bidyalaya",
+    "kind": "amenity=school",
+    "metres": 19872,
+    "east": 9581,
+    "north": -17410
+  },
+  {
+    "name": "Gopalnagar Majaffar Sishu Siksha Kendra",
+    "kind": "amenity=school",
+    "metres": 19878,
+    "east": 8503,
+    "north": -17968
+  },
+  {
+    "name": "Gopalnagar",
+    "kind": "place=village",
+    "metres": 20190,
+    "east": 9038,
+    "north": -18054
+  },
+  {
+    "name": "Raja Rammohun Roy Mahavidyalaya",
+    "kind": "amenity=college",
+    "metres": 20240,
+    "east": 9842,
+    "north": -17686
+  },
+  {
+    "name": "Nowdanarayanpur Harijan Primary School",
+    "kind": "amenity=school",
+    "metres": 20256,
+    "east": 8720,
+    "north": -18283
+  },
+  {
+    "name": "Khanakul Krishnanagar Jnanada Institution",
+    "kind": "amenity=school",
+    "metres": 20392,
+    "east": 9136,
+    "north": -18231
+  },
+  {
+    "name": "Gopalnagar Primary School",
+    "kind": "amenity=school",
+    "metres": 20426,
+    "east": 9134,
+    "north": -18270
+  },
+  {
+    "name": "Radhanagar Ashram Bidyapith",
+    "kind": "amenity=school",
+    "metres": 20589,
+    "east": 9801,
+    "north": -18107
+  },
+  {
+    "name": "Birloke Primary School",
+    "kind": "amenity=school",
+    "metres": 20865,
+    "east": 8624,
+    "north": -18999
+  },
+  {
+    "name": "Talpur Halt",
+    "kind": "railway=station",
+    "metres": 21188,
+    "east": 21146,
+    "north": -1331
+  },
+  {
+    "name": "Khanakul",
+    "kind": "place=village",
+    "metres": 21259,
+    "east": 8615,
+    "north": -19435
+  },
+  {
+    "name": "Sahanpur Primary School",
+    "kind": "amenity=school",
+    "metres": 21287,
+    "east": 10012,
+    "north": -18785
+  },
+  {
+    "name": "Kotulpur",
+    "kind": "place=town",
+    "metres": 22430,
+    "east": -17681,
+    "north": 13802
+  },
+  {
+    "name": "Rainagar",
+    "kind": "railway=station",
+    "metres": 23516,
+    "east": 12076,
+    "north": 20178
+  },
+  {
+    "name": "Shyamsundar",
+    "kind": "railway=station",
+    "metres": 23592,
+    "east": 9454,
+    "north": 21615
+  },
+  {
+    "name": "Gopinathpur",
+    "kind": "railway=station",
+    "metres": 23779,
+    "east": 8121,
+    "north": 22349
+  },
+  {
+    "name": "Kotulpur Rural Hospital",
+    "kind": "amenity=hospital",
+    "metres": 24334,
+    "east": -19361,
+    "north": 14741
+  },
+  {
+    "name": "Khirpai Rural Hospital",
+    "kind": "amenity=hospital",
+    "metres": 24783,
+    "east": -16239,
+    "north": -18721
+  },
+  {
+    "name": "Ghatal",
+    "kind": "place=village",
+    "metres": 25044,
+    "east": -3549,
+    "north": -24791
+  },
+  {
+    "name": "Seharabazar",
+    "kind": "railway=station",
+    "metres": 25060,
+    "east": 3690,
+    "north": 24787
+  },
+  {
+    "name": "Tarakeswar",
+    "kind": "railway=station",
+    "metres": 25208,
+    "east": 25202,
+    "north": -538
+  },
+  {
+    "name": "Tarkeshwar",
+    "kind": "place=town",
+    "metres": 25241,
+    "east": 25231,
+    "north": -699
+  },
+  {
+    "name": "Ghatal Sub Divisional Hospital",
+    "kind": "amenity=hospital",
+    "metres": 25826,
+    "east": -3141,
+    "north": -25634
+  },
+  {
+    "name": "Guir Saranga",
+    "kind": "railway=station",
+    "metres": 26657,
+    "east": -1549,
+    "north": 26612
+  },
+  {
+    "name": "Loknath",
+    "kind": "railway=station",
+    "metres": 27214,
+    "east": 27161,
+    "north": -1693
+  },
+  {
+    "name": "Bovaichandi",
+    "kind": "railway=station",
+    "metres": 27542,
+    "east": -4292,
+    "north": 27206
+  },
+  {
+    "name": "Sahaspur Road",
+    "kind": "railway=station",
+    "metres": 28905,
+    "east": -9481,
+    "north": 27306
+  },
+  {
+    "name": "Damodar",
+    "kind": "waterway=river",
+    "metres": 141952,
+    "east": -140644,
+    "north": 19225
+  }
+]

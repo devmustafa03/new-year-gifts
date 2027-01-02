@@ -1,0 +1,16 @@
+{
+  "osm": "node/13512479139",
+  "name": "Dalcheni",
+  "country": "IN",
+  "kind": "amenity=restaurant",
+  "phone": "+91 92391 17078",
+  "street": "185/B Link Road",
+  "city": "Arambagh",
+  "state": "West Bengal",
+  "postcode": "712601",
+  "lat": 22.8846526,
+  "lon": 87.7858657,
+  "social": "dalcheniambg",
+  "timeZone": "Asia/Kolkata",
+  "week": null
+}

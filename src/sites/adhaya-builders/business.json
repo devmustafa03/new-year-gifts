@@ -1,0 +1,54 @@
+{
+  "osm": "way/1550357992",
+  "name": "Adhaya Builders",
+  "country": "IN",
+  "kind": "shop=hardware",
+  "phone": "+91 7908704260",
+  "street": "BDO ROAD, WARD NO. 10",
+  "city": "Dhupguri",
+  "state": "West Bengal",
+  "postcode": "735210",
+  "lat": 26.5772302,
+  "lon": 89.0079094,
+  "social": "https://www.facebook.com/adhayabuilder",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "08:00",
+        "20:30"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "20:30"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "20:30"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "20:30"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "20:30"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "20:30"
+      ]
+    ]
+  ]
+}

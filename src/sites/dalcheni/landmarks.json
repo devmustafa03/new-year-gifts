@@ -1,0 +1,422 @@
+[
+  {
+    "name": "Dalcheni",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "A.B. Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 19,
+    "east": -11,
+    "north": 15
+  },
+  {
+    "name": "Madina Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 32,
+    "east": -18,
+    "north": 26
+  },
+  {
+    "name": "Davaindia Generic Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 44,
+    "east": -29,
+    "north": 33
+  },
+  {
+    "name": "Dawat",
+    "kind": "amenity=restaurant",
+    "metres": 54,
+    "east": 3,
+    "north": 54
+  },
+  {
+    "name": "Romania",
+    "kind": "amenity=restaurant",
+    "metres": 57,
+    "east": -1,
+    "north": 57
+  },
+  {
+    "name": "Bandhan Bank",
+    "kind": "amenity=bank",
+    "metres": 59,
+    "east": -5,
+    "north": 59
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 63,
+    "east": -12,
+    "north": 62
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 70,
+    "east": -18,
+    "north": 68
+  },
+  {
+    "name": "Jana Small Finance Bank",
+    "kind": "amenity=bank",
+    "metres": 71,
+    "east": 67,
+    "north": 24
+  },
+  {
+    "name": "Hotel Anandamoyee",
+    "kind": "amenity=restaurant",
+    "metres": 76,
+    "east": 75,
+    "north": 10
+  },
+  {
+    "name": "M/S Genu Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 120,
+    "east": -86,
+    "north": 84
+  },
+  {
+    "name": "Ujjivan Small Finance Bank",
+    "kind": "amenity=bank",
+    "metres": 134,
+    "east": 128,
+    "north": -41
+  },
+  {
+    "name": "আরামবাগ কবরস্থান",
+    "kind": "amenity=grave_yard",
+    "metres": 148,
+    "east": -6,
+    "north": 148
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 164,
+    "east": 132,
+    "north": -97
+  },
+  {
+    "name": "The Lassi & Shakes",
+    "kind": "amenity=fast_food",
+    "metres": 210,
+    "east": 197,
+    "north": -73
+  },
+  {
+    "name": "দক্ষিণ বঙ্গ রাষ্ট্রীয় পরিবহন সংস্থা আরামবাগ ডিপো",
+    "kind": "amenity=bus_station",
+    "metres": 253,
+    "east": -152,
+    "north": 202
+  },
+  {
+    "name": "Arambagh Sub Divisional Hospital",
+    "kind": "amenity=hospital",
+    "metres": 256,
+    "east": 37,
+    "north": 253
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 264,
+    "east": 231,
+    "north": -128
+  },
+  {
+    "name": "সাহিন রেস্টুরেন্ট",
+    "kind": "amenity=restaurant",
+    "metres": 274,
+    "east": 237,
+    "north": -137
+  },
+  {
+    "name": "রবীন্দ্রভবন",
+    "kind": "amenity=conference_centre",
+    "metres": 275,
+    "east": -91,
+    "north": 259
+  },
+  {
+    "name": "Disha Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 282,
+    "east": 249,
+    "north": -133
+  },
+  {
+    "name": "Kidzee",
+    "kind": "amenity=school",
+    "metres": 293,
+    "east": -286,
+    "north": -64
+  },
+  {
+    "name": "Arambagh Children's Park",
+    "kind": "leisure=park",
+    "metres": 310,
+    "east": -144,
+    "north": -275
+  },
+  {
+    "name": "Arambagh Sub Divisional Hospital Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 316,
+    "east": 12,
+    "north": 316
+  },
+  {
+    "name": "বিদ্যাসাগর বাস টার্মিনাস",
+    "kind": "amenity=bus_station",
+    "metres": 326,
+    "east": -218,
+    "north": 242
+  },
+  {
+    "name": "Federal Bank",
+    "kind": "amenity=bank",
+    "metres": 340,
+    "east": 287,
+    "north": -183
+  },
+  {
+    "name": "Prafulla Chandra Sen Government Medical College and Hospital",
+    "kind": "amenity=college",
+    "metres": 342,
+    "east": 221,
+    "north": 261
+  },
+  {
+    "name": "Jan Aushadhi",
+    "kind": "amenity=pharmacy",
+    "metres": 344,
+    "east": 334,
+    "north": -84
+  },
+  {
+    "name": "Najrul Park",
+    "kind": "leisure=park",
+    "metres": 363,
+    "east": -339,
+    "north": -129
+  },
+  {
+    "name": "HFC",
+    "kind": "amenity=fast_food",
+    "metres": 392,
+    "east": 316,
+    "north": -232
+  },
+  {
+    "name": "R S Hotel",
+    "kind": "tourism=hotel",
+    "metres": 406,
+    "east": 298,
+    "north": -276
+  },
+  {
+    "name": "R S Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 406,
+    "east": 299,
+    "north": -274
+  },
+  {
+    "name": "Sub-Divisional Court",
+    "kind": "amenity=courthouse",
+    "metres": 417,
+    "east": -364,
+    "north": -203
+  },
+  {
+    "name": "Arambagh Subsidiary Correctional Home",
+    "kind": "amenity=prison",
+    "metres": 422,
+    "east": -400,
+    "north": -136
+  },
+  {
+    "name": "Arambagh Girls' High School",
+    "kind": "amenity=school",
+    "metres": 430,
+    "east": -289,
+    "north": -318
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 463,
+    "east": 367,
+    "north": -283
+  },
+  {
+    "name": "Wow! Momo",
+    "kind": "amenity=fast_food",
+    "metres": 492,
+    "east": 355,
+    "north": -340
+  },
+  {
+    "name": "Arambagh Head Post Office",
+    "kind": "amenity=post_office",
+    "metres": 505,
+    "east": -210,
+    "north": -459
+  },
+  {
+    "name": "আরামবাগ মহকুমা গ্রন্থ্যাগার",
+    "kind": "amenity=library",
+    "metres": 553,
+    "east": -385,
+    "north": 397
+  },
+  {
+    "name": "Bong Pizza",
+    "kind": "amenity=restaurant",
+    "metres": 570,
+    "east": 396,
+    "north": -410
+  },
+  {
+    "name": "Arambagh Girls' College",
+    "kind": "amenity=university",
+    "metres": 596,
+    "east": -564,
+    "north": 194
+  },
+  {
+    "name": "Bank of India",
+    "kind": "amenity=bank",
+    "metres": 598,
+    "east": 422,
+    "north": -424
+  },
+  {
+    "name": "IndusInd Bank",
+    "kind": "amenity=bank",
+    "metres": 601,
+    "east": 421,
+    "north": -429
+  },
+  {
+    "name": "Arambagh Boys' Primary School",
+    "kind": "amenity=school",
+    "metres": 683,
+    "east": 32,
+    "north": -682
+  },
+  {
+    "name": "Aambagan",
+    "kind": "tourism=chalet",
+    "metres": 684,
+    "east": -674,
+    "north": 119
+  },
+  {
+    "name": "Arambag",
+    "kind": "railway=station",
+    "metres": 705,
+    "east": 585,
+    "north": 394
+  },
+  {
+    "name": "ব্লু ভিউ নার্সিংহোম",
+    "kind": "amenity=hospital",
+    "metres": 738,
+    "east": -519,
+    "north": 525
+  },
+  {
+    "name": "SSR Fitness",
+    "kind": "leisure=fitness_centre",
+    "metres": 763,
+    "east": 463,
+    "north": -607
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 767,
+    "east": 471,
+    "north": -605
+  },
+  {
+    "name": "Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 785,
+    "east": 473,
+    "north": -627
+  },
+  {
+    "name": "Anjali Grand",
+    "kind": "tourism=hotel",
+    "metres": 825,
+    "east": 478,
+    "north": -672
+  },
+  {
+    "name": "Arambagh High School",
+    "kind": "amenity=school",
+    "metres": 844,
+    "east": 67,
+    "north": -841
+  },
+  {
+    "name": "Apollo Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 863,
+    "east": 279,
+    "north": -817
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 877,
+    "east": 523,
+    "north": -704
+  },
+  {
+    "name": "Arambagh Oxy Gases",
+    "kind": "man_made=works",
+    "metres": 890,
+    "east": -739,
+    "north": 496
+  },
+  {
+    "name": "Gita Seva Sadan, Arambagh",
+    "kind": "amenity=hospital",
+    "metres": 897,
+    "east": -707,
+    "north": 552
+  },
+  {
+    "name": "Bishnupur - Seoraphuli Railway Line",
+    "kind": "railway=rail",
+    "metres": 912,
+    "east": -197,
+    "north": 890
+  },
+  {
+    "name": "Arambagh Police Station",
+    "kind": "amenity=police",
+    "metres": 930,
+    "east": 421,
+    "north": -829
+  },
+  {
+    "name": "Dwarakeshwar",
+    "kind": "waterway=river",
+    "metres": 58099,
+    "east": -57154,
+    "north": 10437
+  }
+]

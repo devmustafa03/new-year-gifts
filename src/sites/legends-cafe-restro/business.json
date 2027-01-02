@@ -1,0 +1,59 @@
+{
+  "osm": "way/1504079968",
+  "name": "Legends Cafe & Restro",
+  "country": "IN",
+  "kind": "amenity=restaurant",
+  "phone": "+91 80015 48876",
+  "street": "SH2",
+  "city": "Goghat - I",
+  "state": "West Bengal",
+  "postcode": "712602",
+  "lat": 22.8872331,
+  "lon": 87.7684603,
+  "social": "legendsarambagh",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ]
+  ]
+}

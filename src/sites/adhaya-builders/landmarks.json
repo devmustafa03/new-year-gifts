@@ -1,0 +1,65 @@
+[
+  {
+    "name": "HIMALAYAN PUBLIC SCHOOL",
+    "kind": "amenity=school",
+    "metres": 230,
+    "east": -138,
+    "north": 184
+  },
+  {
+    "name": "Dakshinayan Club",
+    "kind": "amenity=community_centre",
+    "metres": 384,
+    "east": 66,
+    "north": 378
+  },
+  {
+    "name": "Dhupguri Marriage Hall",
+    "kind": "amenity=events_venue",
+    "metres": 446,
+    "east": 440,
+    "north": -74
+  },
+  {
+    "name": "New Jalpaiguri Road - Alipurduar railway",
+    "kind": "bridge=yes",
+    "metres": 521,
+    "east": -378,
+    "north": -359
+  },
+  {
+    "name": "Thana Road Stand",
+    "kind": "amenity=taxi",
+    "metres": 868,
+    "east": -10,
+    "north": 868
+  },
+  {
+    "name": "Dhupguri Police Station",
+    "kind": "amenity=police",
+    "metres": 944,
+    "east": 17,
+    "north": 944
+  },
+  {
+    "name": "Dhupguri",
+    "kind": "place=town",
+    "metres": 1082,
+    "east": 462,
+    "north": 978
+  },
+  {
+    "name": "New Jalpaiguri Road - Alipurduar railway (rail)",
+    "kind": "railway=rail",
+    "metres": 3130,
+    "east": -2907,
+    "north": 1161
+  },
+  {
+    "name": "Komlai River",
+    "kind": "waterway=river",
+    "metres": 6528,
+    "east": -3931,
+    "north": 5212
+  }
+]

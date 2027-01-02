@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Pan Card Centre",
+    "kind": "amenity=internet_cafe",
+    "metres": 1,
+    "east": -1,
+    "north": -1
+  },
+  {
+    "name": "Amarnath Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 19,
+    "east": 16,
+    "north": 10
+  },
+  {
+    "name": "Raja Ram Mohan Roy Children’s Academy",
+    "kind": "amenity=school",
+    "metres": 44,
+    "east": 36,
+    "north": -26
+  },
+  {
+    "name": "Islampur",
+    "kind": "place=town",
+    "metres": 65,
+    "east": 3,
+    "north": -65
+  },
+  {
+    "name": "Islampur Sub-Divisional Hospital",
+    "kind": "amenity=hospital",
+    "metres": 66,
+    "east": -53,
+    "north": 40
+  },
+  {
+    "name": "Municipality Dormitory",
+    "kind": "amenity=events_venue",
+    "metres": 73,
+    "east": 33,
+    "north": -65
+  },
+  {
+    "name": "Hospital Para",
+    "kind": "place=suburb",
+    "metres": 76,
+    "east": -15,
+    "north": 74
+  },
+  {
+    "name": "Public Hall",
+    "kind": "amenity=events_venue",
+    "metres": 90,
+    "east": 64,
+    "north": -63
+  },
+  {
+    "name": "Bharti Tea Stall",
+    "kind": "amenity=cafe",
+    "metres": 92,
+    "east": 13,
+    "north": -91
+  },
+  {
+    "name": "Majumdar Pharmaceuticals",
+    "kind": "amenity=pharmacy",
+    "metres": 93,
+    "east": -14,
+    "north": -92
+  },
+  {
+    "name": "Neha Enterprise",
+    "kind": "amenity=internet_cafe",
+    "metres": 93,
+    "east": -4,
+    "north": -93
+  },
+  {
+    "name": "Sub Divisional Hospital Blood Bank Islampur",
+    "kind": "amenity=blood_bank",
+    "metres": 103,
+    "east": -48,
+    "north": 91
+  },
+  {
+    "name": "Sharda Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 112,
+    "east": -35,
+    "north": -106
+  },
+  {
+    "name": "Islampur Girls High School",
+    "kind": "amenity=school",
+    "metres": 118,
+    "east": -91,
+    "north": -75
+  },
+  {
+    "name": "Hasina Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 122,
+    "east": -114,
+    "north": 43
+  },
+  {
+    "name": "Hotel Badruddin",
+    "kind": "amenity=restaurant",
+    "metres": 124,
+    "east": -45,
+    "north": -116
+  },
+  {
+    "name": "Islampur Bazar F. P School",
+    "kind": "amenity=school",
+    "metres": 125,
+    "east": 13,
+    "north": 124
+  },
+  {
+    "name": "Puspa Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 129,
+    "east": -120,
+    "north": 47
+  },
+  {
+    "name": "Atithi Niwas",
+    "kind": "tourism=hotel",
+    "metres": 133,
+    "east": -129,
+    "north": 32
+  },
+  {
+    "name": "Atithi Niwas Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 135,
+    "east": -131,
+    "north": 34
+  },
+  {
+    "name": "Iron Elimination Plant Pressure Filter (3)",
+    "kind": "man_made=storage_tank",
+    "metres": 142,
+    "east": 29,
+    "north": -139
+  },
+  {
+    "name": "Ramkrishna Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 143,
+    "east": -55,
+    "north": -132
+  },
+  {
+    "name": "Newtown",
+    "kind": "place=suburb",
+    "metres": 145,
+    "east": 79,
+    "north": -121
+  },
+  {
+    "name": "Iron Elimination Plant Pressure Filter (2)",
+    "kind": "man_made=storage_tank",
+    "metres": 146,
+    "east": 40,
+    "north": -140
+  },
+  {
+    "name": "Oxidation Chamber",
+    "kind": "man_made=storage_tank",
+    "metres": 147,
+    "east": 49,
+    "north": -139
+  },
+  {
+    "name": "Ramkrishna Computer Centre",
+    "kind": "amenity=internet_cafe",
+    "metres": 148,
+    "east": -58,
+    "north": -136
+  },
+  {
+    "name": "School Para",
+    "kind": "place=suburb",
+    "metres": 148,
+    "east": -136,
+    "north": -58
+  },
+  {
+    "name": "Iron Elimination Plant Pressure Filter (1)",
+    "kind": "man_made=storage_tank",
+    "metres": 148,
+    "east": 46,
+    "north": -141
+  },
+  {
+    "name": "Raiganj Central Co-Operative Bank",
+    "kind": "amenity=bank",
+    "metres": 157,
+    "east": -149,
+    "north": 51
+  },
+  {
+    "name": "Bidhan Medical Hall",
+    "kind": "amenity=pharmacy",
+    "metres": 161,
+    "east": -67,
+    "north": 146
+  },
+  {
+    "name": "Shri Shri Siddeswari Kali Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 162,
+    "east": -132,
+    "north": 94
+  },
+  {
+    "name": "Niva Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 164,
+    "east": -103,
+    "north": 128
+  },
+  {
+    "name": "Roy Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 164,
+    "east": -125,
+    "north": 106
+  },
+  {
+    "name": "Hotel Dada Boudi",
+    "kind": "amenity=restaurant",
+    "metres": 165,
+    "east": -118,
+    "north": 115
+  },
+  {
+    "name": "Basana Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 166,
+    "east": -93,
+    "north": 137
+  },
+  {
+    "name": "Maa Durga Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 166,
+    "east": -122,
+    "north": 112
+  },
+  {
+    "name": "Hotel Kaushal",
+    "kind": "amenity=restaurant",
+    "metres": 173,
+    "east": -69,
+    "north": 159
+  },
+  {
+    "name": "Haldar Medicals Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 174,
+    "east": -149,
+    "north": 89
+  },
+  {
+    "name": "Bikrampur Medical Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 174,
+    "east": -147,
+    "north": 93
+  },
+  {
+    "name": "Islampur Court Post Office",
+    "kind": "amenity=post_office",
+    "metres": 177,
+    "east": -49,
+    "north": -170
+  },
+  {
+    "name": "Biswa Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 188,
+    "east": -40,
+    "north": 184
+  },
+  {
+    "name": "Cup Canteen",
+    "kind": "amenity=cafe",
+    "metres": 191,
+    "east": -182,
+    "north": 59
+  },
+  {
+    "name": "Chowdhury Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 191,
+    "east": -145,
+    "north": 125
+  },
+  {
+    "name": "Aajkal Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 193,
+    "east": -39,
+    "north": 189
+  },
+  {
+    "name": "Arya Bakery",
+    "kind": "amenity=fast_food",
+    "metres": 195,
+    "east": -157,
+    "north": 116
+  },
+  {
+    "name": "Balaji Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 197,
+    "east": -166,
+    "north": 107
+  },
+  {
+    "name": "Hotel Juboraj",
+    "kind": "tourism=hotel",
+    "metres": 199,
+    "east": 15,
+    "north": 198
+  },
+  {
+    "name": "Sanjib Online Services",
+    "kind": "amenity=internet_cafe",
+    "metres": 204,
+    "east": -180,
+    "north": 96
+  },
+  {
+    "name": "Chalantika Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 206,
+    "east": -201,
+    "north": 47
+  },
+  {
+    "name": "Haldiram's",
+    "kind": "amenity=fast_food",
+    "metres": 210,
+    "east": -192,
+    "north": 86
+  },
+  {
+    "name": "Samir Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 211,
+    "east": -12,
+    "north": 211
+  },
+  {
+    "name": "State Bank Of India, Islampur",
+    "kind": "amenity=bank",
+    "metres": 216,
+    "east": -187,
+    "north": 109
+  },
+  {
+    "name": "New Saha Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 219,
+    "east": -216,
+    "north": 33
+  },
+  {
+    "name": "Zaika Chicken Biryani",
+    "kind": "amenity=restaurant",
+    "metres": 221,
+    "east": -209,
+    "north": 72
+  },
+  {
+    "name": "Usha Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 233,
+    "east": -232,
+    "north": 17
+  },
+  {
+    "name": "Maa Durga Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 237,
+    "east": -212,
+    "north": 107
+  },
+  {
+    "name": "Ashirwad Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 239,
+    "east": -234,
+    "north": 51
+  },
+  {
+    "name": "Hotel Aahar",
+    "kind": "amenity=restaurant",
+    "metres": 241,
+    "east": -236,
+    "north": 49
+  },
+  {
+    "name": "Islampur Court",
+    "kind": "amenity=courthouse",
+    "metres": 243,
+    "east": -51,
+    "north": -238
+  },
+  {
+    "name": "The New Medico Debjani",
+    "kind": "amenity=pharmacy",
+    "metres": 243,
+    "east": 24,
+    "north": 242
+  },
+  {
+    "name": "Western Union",
+    "kind": "amenity=money_transfer",
+    "metres": 243,
+    "east": -56,
+    "north": 236
+  },
+  {
+    "name": "New Sathi Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 244,
+    "east": -239,
+    "north": 47
+  },
+  {
+    "name": "Islampur Police Station",
+    "kind": "amenity=police",
+    "metres": 244,
+    "east": -129,
+    "north": 207
+  },
+  {
+    "name": "Anima Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 245,
+    "east": -11,
+    "north": 245
+  },
+  {
+    "name": "Genius Computers",
+    "kind": "amenity=internet_cafe",
+    "metres": 246,
+    "east": -242,
+    "north": 44
+  },
+  {
+    "name": "New Arsalan Biryani",
+    "kind": "amenity=restaurant",
+    "metres": 246,
+    "east": -246,
+    "north": 4
+  },
+  {
+    "name": "Islampur High School",
+    "kind": "amenity=school",
+    "metres": 246,
+    "east": -190,
+    "north": -156
+  },
+  {
+    "name": "Sambhu Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 250,
+    "east": -5,
+    "north": 250
+  },
+  {
+    "name": "Keya Nag Ice Cream Parlour",
+    "kind": "amenity=ice_cream",
+    "metres": 259,
+    "east": -259,
+    "north": -8
+  },
+  {
+    "name": "Yadgar Biryani",
+    "kind": "amenity=restaurant",
+    "metres": 259,
+    "east": 40,
+    "north": 256
+  },
+  {
+    "name": "The Online Zone",
+    "kind": "amenity=internet_cafe",
+    "metres": 263,
+    "east": -263,
+    "north": -11
+  },
+  {
+    "name": "Shri Shri Ma Karunamoyee Kali Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 267,
+    "east": 260,
+    "north": 61
+  },
+  {
+    "name": "Vegetable Market",
+    "kind": "amenity=marketplace",
+    "metres": 268,
+    "east": 222,
+    "north": 151
+  },
+  {
+    "name": "Hatkhola Bazar",
+    "kind": "place=suburb",
+    "metres": 269,
+    "east": 243,
+    "north": 115
+  },
+  {
+    "name": "Kundu Lodge",
+    "kind": "tourism=guest_house",
+    "metres": 272,
+    "east": -268,
+    "north": 46
+  },
+  {
+    "name": "Bengal Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 273,
+    "east": 55,
+    "north": 267
+  },
+  {
+    "name": "Hotel Amar",
+    "kind": "amenity=restaurant",
+    "metres": 277,
+    "east": 26,
+    "north": 276
+  },
+  {
+    "name": "M/S Drugs Emporium",
+    "kind": "amenity=pharmacy",
+    "metres": 282,
+    "east": 31,
+    "north": 280
+  },
+  {
+    "name": "Islampur Health Point Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 285,
+    "east": -4,
+    "north": 285
+  },
+  {
+    "name": "Medicine Point",
+    "kind": "amenity=pharmacy",
+    "metres": 285,
+    "east": -33,
+    "north": 283
+  },
+  {
+    "name": "Arati Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 288,
+    "east": -83,
+    "north": -276
+  },
+  {
+    "name": "M. S. Drugs India",
+    "kind": "amenity=pharmacy",
+    "metres": 288,
+    "east": -46,
+    "north": 284
+  },
+  {
+    "name": "Hotel Renuka",
+    "kind": "amenity=restaurant",
+    "metres": 295,
+    "east": -100,
+    "north": -278
+  },
+  {
+    "name": "Destination Tea",
+    "kind": "amenity=cafe",
+    "metres": 297,
+    "east": -294,
+    "north": -39
+  },
+  {
+    "name": "View Studio",
+    "kind": "amenity=ice_cream",
+    "metres": 300,
+    "east": -101,
+    "north": -282
+  },
+  {
+    "name": "Ishwar Chandra Vidyasagar Statue",
+    "kind": "tourism=artwork",
+    "metres": 304,
+    "east": 6,
+    "north": -304
+  },
+  {
+    "name": "Circuit House",
+    "kind": "tourism=guest_house",
+    "metres": 310,
+    "east": -39,
+    "north": -308
+  },
+  {
+    "name": "Hotel Bablu",
+    "kind": "amenity=restaurant",
+    "metres": 311,
+    "east": 88,
+    "north": 298
+  },
+  {
+    "name": "Hungry Fast Food & South Indian Parlour",
+    "kind": "amenity=fast_food",
+    "metres": 314,
+    "east": 91,
+    "north": 301
+  },
+  {
+    "name": "Islampur High School Garden",
+    "kind": "leisure=garden",
+    "metres": 314,
+    "east": -293,
+    "north": -113
+  }
+]

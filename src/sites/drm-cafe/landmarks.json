@@ -1,0 +1,184 @@
+[
+  {
+    "name": "DRM Cafe",
+    "kind": "amenity=fast_food",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Davaindia Generic Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 93,
+    "east": 91,
+    "north": -21
+  },
+  {
+    "name": "Ramnagar Atul Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 161,
+    "east": -154,
+    "north": 46
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 164,
+    "east": -164,
+    "north": 7
+  },
+  {
+    "name": "Central Bank of India",
+    "kind": "amenity=bank",
+    "metres": 224,
+    "east": -216,
+    "north": 58
+  },
+  {
+    "name": "Mamoni Cinema",
+    "kind": "amenity=cinema",
+    "metres": 226,
+    "east": -156,
+    "north": 164
+  },
+  {
+    "name": "শ্রীচেতা আইস এন্ড স্ন্যাক্স",
+    "kind": "amenity=ice_cream",
+    "metres": 271,
+    "east": 221,
+    "north": -157
+  },
+  {
+    "name": "আরোগ্য মেডিসিন সেন্টার",
+    "kind": "amenity=pharmacy",
+    "metres": 303,
+    "east": -221,
+    "north": -207
+  },
+  {
+    "name": "Milan Kunja",
+    "kind": "amenity=events_venue",
+    "metres": 311,
+    "east": 217,
+    "north": -223
+  },
+  {
+    "name": "Multi Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 324,
+    "east": 297,
+    "north": -129
+  },
+  {
+    "name": "Bipin Bihari Singh Public Library",
+    "kind": "amenity=library",
+    "metres": 330,
+    "east": 307,
+    "north": -122
+  },
+  {
+    "name": "Kole Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 341,
+    "east": 242,
+    "north": -240
+  },
+  {
+    "name": "Gurukul Public Model School",
+    "kind": "amenity=school",
+    "metres": 347,
+    "east": -308,
+    "north": -160
+  },
+  {
+    "name": "Jan Aushadhi",
+    "kind": "amenity=pharmacy",
+    "metres": 358,
+    "east": -304,
+    "north": -189
+  },
+  {
+    "name": "খানাকুল শিশুমঙ্গল শিক্ষা নিকেতন",
+    "kind": "amenity=school",
+    "metres": 364,
+    "east": 325,
+    "north": 163
+  },
+  {
+    "name": "Birloke Primary School",
+    "kind": "amenity=school",
+    "metres": 371,
+    "east": 308,
+    "north": 207
+  },
+  {
+    "name": "Khanakul",
+    "kind": "place=village",
+    "metres": 376,
+    "east": 298,
+    "north": -229
+  },
+  {
+    "name": "চোখের খিদে",
+    "kind": "amenity=restaurant",
+    "metres": 376,
+    "east": -310,
+    "north": -213
+  },
+  {
+    "name": "New Basantapur Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 436,
+    "east": -214,
+    "north": -380
+  },
+  {
+    "name": "Khanakul Krishna Vamini Primary School",
+    "kind": "amenity=school",
+    "metres": 519,
+    "east": 118,
+    "north": -505
+  },
+  {
+    "name": "Khankul Krishnavamini Balika Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 534,
+    "east": 124,
+    "north": -519
+  },
+  {
+    "name": "Khanakul (post_office)",
+    "kind": "amenity=post_office",
+    "metres": 620,
+    "east": 8,
+    "north": -620
+  },
+  {
+    "name": "Khanakul Police Station",
+    "kind": "amenity=police",
+    "metres": 766,
+    "east": -76,
+    "north": -762
+  },
+  {
+    "name": "The Pariseba Medicin Shop",
+    "kind": "amenity=pharmacy",
+    "metres": 791,
+    "east": -281,
+    "north": -739
+  },
+  {
+    "name": "Khanakul Hazi Biriyani",
+    "kind": "amenity=restaurant",
+    "metres": 822,
+    "east": -197,
+    "north": -798
+  },
+  {
+    "name": "Kana Nadi",
+    "kind": "natural=water",
+    "metres": 1904,
+    "east": 158,
+    "north": 1897
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "osm": "node/12698086051",
+  "name": "DRM Cafe",
+  "country": "IN",
+  "kind": "amenity=fast_food",
+  "phone": "+91 62971 16768",
+  "street": "Pursura-Radhanagar Road",
+  "city": "Khanakul",
+  "state": "West Bengal",
+  "postcode": "712406",
+  "lat": 22.7147035,
+  "lon": 87.8495588,
+  "social": "drmcaferamnagar",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "12:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "12:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "12:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "12:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "12:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "12:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "12:00",
+        "22:00"
+      ]
+    ]
+  ]
+}

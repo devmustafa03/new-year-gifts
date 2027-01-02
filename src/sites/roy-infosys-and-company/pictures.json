@@ -1,0 +1,29 @@
+{
+  "soda": {
+    "title": "Codd-neck Soda Bottles",
+    "creator": "Siju",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Codd-neck_Soda_Bottles.jpg",
+    "width": 1600,
+    "height": 1063
+  },
+  "necks": {
+    "title": "Codd-bottle necks",
+    "creator": "Liz West",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Codd-bottle_necks.jpg",
+    "width": 1600,
+    "height": 1122
+  },
+  "tracks": {
+    "title": "Railways(1)",
+    "creator": "Kollol Ghosh",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Railways(1).jpg",
+    "width": 1152,
+    "height": 908
+  }
+}

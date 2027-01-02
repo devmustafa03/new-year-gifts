@@ -1,0 +1,47 @@
+{
+  "kangchenjunga": {
+    "title": "The Kangchenjunga",
+    "creator": "Sudipto2cool",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Kangchenjunga.jpg",
+    "width": 1600,
+    "height": 623
+  },
+  "august-morning": {
+    "title": "Early August morning in Siliguri",
+    "creator": "Climate of Siliguri",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Early_August_morning_in_Siliguri.jpg",
+    "width": 1600,
+    "height": 869
+  },
+  "clock-tower": {
+    "title": "Lions Clock Tower Siliguri",
+    "creator": "Christopher J. Fynn",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lions_Clock_Tower_Siliguri.jpg",
+    "width": 1600,
+    "height": 2533
+  },
+  "teesta": {
+    "title": "The River Teesta (8679035291)",
+    "creator": "Abhijit Kar Gupta from Kolkata, India",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_River_Teesta_(8679035291).jpg",
+    "width": 1600,
+    "height": 1063
+  },
+  "coronation-bridge": {
+    "title": "Coronation Bridge at Sevoke 01",
+    "creator": "Pinakpani",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Coronation_Bridge_at_Sevoke_01.jpg",
+    "width": 1600,
+    "height": 900
+  }
+}
