@@ -1,0 +1,156 @@
+[
+  {
+    "name": "St. Josephs Hospital, Rampur",
+    "kind": "amenity=hospital",
+    "metres": 345,
+    "east": -338,
+    "north": -69
+  },
+  {
+    "name": "J. R .Hospital",
+    "kind": "amenity=hospital",
+    "metres": 396,
+    "east": -55,
+    "north": 392
+  },
+  {
+    "name": "Snehdeep Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 435,
+    "east": 404,
+    "north": -162
+  },
+  {
+    "name": "GreenWood Public School",
+    "kind": "amenity=school",
+    "metres": 442,
+    "east": 17,
+    "north": 442
+  },
+  {
+    "name": "Rama Singhal Maternity Hospital",
+    "kind": "amenity=hospital",
+    "metres": 449,
+    "east": 356,
+    "north": -274
+  },
+  {
+    "name": "GreenWood Puplic School",
+    "kind": "amenity=school",
+    "metres": 470,
+    "east": -75,
+    "north": 464
+  },
+  {
+    "name": "St. Paul's School",
+    "kind": "amenity=school",
+    "metres": 481,
+    "east": 70,
+    "north": -476
+  },
+  {
+    "name": "Shivi Cinema",
+    "kind": "amenity=cinema",
+    "metres": 495,
+    "east": 484,
+    "north": 103
+  },
+  {
+    "name": "Hotel Lords",
+    "kind": "tourism=hotel",
+    "metres": 510,
+    "east": -121,
+    "north": 495
+  },
+  {
+    "name": "Hotel Delite",
+    "kind": "tourism=hotel",
+    "metres": 524,
+    "east": -126,
+    "north": 509
+  },
+  {
+    "name": "Jamea tus Salehat",
+    "kind": "amenity=school",
+    "metres": 582,
+    "east": 434,
+    "north": 388
+  },
+  {
+    "name": "Bombay Palace",
+    "kind": "tourism=hotel",
+    "metres": 594,
+    "east": -108,
+    "north": 584
+  },
+  {
+    "name": "Bank Of Badoda",
+    "kind": "amenity=bank",
+    "metres": 594,
+    "east": 109,
+    "north": -584
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 635,
+    "east": 36,
+    "north": 634
+  },
+  {
+    "name": "Ambedkar Park",
+    "kind": "leisure=playground",
+    "metres": 641,
+    "east": 59,
+    "north": -638
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 724,
+    "east": 302,
+    "north": -658
+  },
+  {
+    "name": "Public Hospital",
+    "kind": "amenity=hospital",
+    "metres": 724,
+    "east": 243,
+    "north": 682
+  },
+  {
+    "name": "RamLila Ground",
+    "kind": "leisure=playground",
+    "metres": 765,
+    "east": 525,
+    "north": -557
+  },
+  {
+    "name": "Taxi Stand",
+    "kind": "amenity=car_rental",
+    "metres": 790,
+    "east": 394,
+    "north": -685
+  },
+  {
+    "name": "St. Mary's",
+    "kind": "amenity=school",
+    "metres": 813,
+    "east": -103,
+    "north": 806
+  },
+  {
+    "name": "Civil Lines Police Station, Rampur",
+    "kind": "amenity=police",
+    "metres": 817,
+    "east": 280,
+    "north": -767
+  },
+  {
+    "name": "Lucknow–Moradabad line",
+    "kind": "railway=rail",
+    "metres": 1222,
+    "east": -1154,
+    "north": -401
+  }
+]

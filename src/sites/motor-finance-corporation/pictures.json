@@ -1,0 +1,38 @@
+{
+  "mount-road": {
+    "title": "Mount Road, Madras",
+    "creator": "TuckDB",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Road,_Madras.jpg",
+    "width": 1280,
+    "height": 841
+  },
+  "gears": {
+    "title": "Rock crusher gears",
+    "creator": "Les Chatfield from Brighton, England",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rock_crusher_gears.jpg",
+    "width": 960,
+    "height": 720
+  },
+  "ambassador": {
+    "title": "Ambassador(1958 - 2014)",
+    "creator": "রবিরশ্মি রায়",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ambassador(1958_-_2014).jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "egmore-station": {
+    "title": "Railway Station of Chennai Egmore",
+    "creator": "Thamizhpparithi Maari",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Railway_Station_of_Chennai_Egmore.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

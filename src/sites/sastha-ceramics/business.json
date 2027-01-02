@@ -1,0 +1,59 @@
+{
+  "osm": "node/14286925101",
+  "name": "Sastha Ceramics",
+  "country": "IN",
+  "kind": "shop=interior_decoration",
+  "phone": "7639667721",
+  "street": "30 & 31 Jawaharlal Nehru Road (100 Feet Road)",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "postcode": "6000107",
+  "lat": 13.0752429,
+  "lon": 80.1989884,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "09:30",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "19:00"
+      ]
+    ]
+  ]
+}

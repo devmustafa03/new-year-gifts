@@ -1,0 +1,29 @@
+{
+  "bolts": {
+    "title": "Different Thread Types Update",
+    "creator": "ChristophRoser ",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Different_Thread_Types_Update.jpg",
+    "width": 1600,
+    "height": 703
+  },
+  "thread-gauge": {
+    "title": "Keermekamm",
+    "creator": "Tanelhaak",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Keermekamm.jpg",
+    "width": 1600,
+    "height": 1074
+  },
+  "pens": {
+    "title": "Qalam1",
+    "creator": "No machine-readable author provided",
+    "licence": "CC BY 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Qalam1.jpg",
+    "width": 1280,
+    "height": 870
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "osm": "node/13719823701",
+  "name": "Soldier Fitness Zone",
+  "country": "IN",
+  "kind": "leisure=fitness_centre",
+  "phone": "9963246791",
+  "street": "3-9 Gajwel pregnapur road",
+  "city": "Gajwel mandal",
+  "state": "Telangana",
+  "postcode": "502278",
+  "lat": 17.8390877,
+  "lon": 78.6924,
+  "social": "ashokashuunav",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "05:00",
+        "09:00"
+      ]
+    ],
+    [
+      [
+        "05:00",
+        "09:00"
+      ]
+    ],
+    [
+      [
+        "05:00",
+        "09:00"
+      ]
+    ],
+    [
+      [
+        "05:00",
+        "09:00"
+      ]
+    ],
+    [
+      [
+        "05:00",
+        "09:00"
+      ]
+    ],
+    [
+      [
+        "05:00",
+        "09:00"
+      ]
+    ],
+    [
+      [
+        "05:00",
+        "09:00"
+      ]
+    ]
+  ]
+}

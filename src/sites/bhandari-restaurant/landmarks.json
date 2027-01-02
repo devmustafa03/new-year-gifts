@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Bhandari restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Ganga Jamuna",
+    "kind": "amenity=fast_food",
+    "metres": 7,
+    "east": -6,
+    "north": 3
+  },
+  {
+    "name": "Rawat Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 8,
+    "east": 7,
+    "north": -3
+  },
+  {
+    "name": "Mamta Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 14,
+    "east": 11,
+    "north": 8
+  },
+  {
+    "name": "Laxman Jhula Taxi Stand",
+    "kind": "amenity=taxi",
+    "metres": 34,
+    "east": 11,
+    "north": 32
+  },
+  {
+    "name": "Lotus Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 52,
+    "east": -50,
+    "north": 15
+  },
+  {
+    "name": "Tat",
+    "kind": "amenity=cafe",
+    "metres": 81,
+    "east": -75,
+    "north": 30
+  },
+  {
+    "name": "Shambala",
+    "kind": "amenity=cafe",
+    "metres": 84,
+    "east": -76,
+    "north": 36
+  },
+  {
+    "name": "Hotel Devaaya Palace",
+    "kind": "tourism=hotel",
+    "metres": 85,
+    "east": 80,
+    "north": -29
+  },
+  {
+    "name": "Happy Buddha Café",
+    "kind": "amenity=bar",
+    "metres": 88,
+    "east": -84,
+    "north": 27
+  },
+  {
+    "name": "Indian Culture Hostel",
+    "kind": "tourism=hostel",
+    "metres": 89,
+    "east": 47,
+    "north": 75
+  },
+  {
+    "name": "Beatles Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 90,
+    "east": -82,
+    "north": 38
+  },
+  {
+    "name": "Tat cafe",
+    "kind": "amenity=cafe",
+    "metres": 97,
+    "east": -87,
+    "north": 44
+  },
+  {
+    "name": "Saccha Dam Shiva Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 149,
+    "east": 147,
+    "north": -25
+  },
+  {
+    "name": "Sita Ram Dham",
+    "kind": "amenity=place_of_worship",
+    "metres": 171,
+    "east": -171,
+    "north": 4
+  },
+  {
+    "name": "Laxman Jhula",
+    "kind": "place=neighbourhood",
+    "metres": 175,
+    "east": 151,
+    "north": -88
+  },
+  {
+    "name": "Laxman",
+    "kind": "amenity=place_of_worship",
+    "metres": 179,
+    "east": 173,
+    "north": -46
+  },
+  {
+    "name": "Hotel Ishan",
+    "kind": "tourism=hotel",
+    "metres": 189,
+    "east": 183,
+    "north": -46
+  },
+  {
+    "name": "Divine Resort",
+    "kind": "tourism=hotel",
+    "metres": 190,
+    "east": -190,
+    "north": -8
+  },
+  {
+    "name": "Sri Sitaramdham temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 196,
+    "east": -175,
+    "north": 89
+  },
+  {
+    "name": "The Archers",
+    "kind": "amenity=cafe",
+    "metres": 196,
+    "east": 189,
+    "north": -52
+  },
+  {
+    "name": "Live Free Hostel",
+    "kind": "tourism=hostel",
+    "metres": 203,
+    "east": -157,
+    "north": 128
+  },
+  {
+    "name": "World peace yoga school",
+    "kind": "amenity=school",
+    "metres": 211,
+    "east": 11,
+    "north": 211
+  },
+  {
+    "name": "Devaraj Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 219,
+    "east": 219,
+    "north": 9
+  },
+  {
+    "name": "Divine cafe and bakery",
+    "kind": "amenity=cafe",
+    "metres": 220,
+    "east": -210,
+    "north": 67
+  },
+  {
+    "name": "Chabad House - בית חב\"ד",
+    "kind": "amenity=community_centre",
+    "metres": 229,
+    "east": -3,
+    "north": 229
+  },
+  {
+    "name": "Valluvar",
+    "kind": "amenity=restaurant",
+    "metres": 269,
+    "east": 4,
+    "north": 269
+  },
+  {
+    "name": "Prithvipal Sadan",
+    "kind": "amenity=place_of_worship",
+    "metres": 270,
+    "east": -251,
+    "north": 99
+  },
+  {
+    "name": "Dostel",
+    "kind": "tourism=guest_house",
+    "metres": 272,
+    "east": -4,
+    "north": 272
+  },
+  {
+    "name": "Lakshman Jhula bridge",
+    "kind": "bridge=yes",
+    "metres": 294,
+    "east": 292,
+    "north": -34
+  },
+  {
+    "name": "Bhumi",
+    "kind": "amenity=cafe",
+    "metres": 296,
+    "east": -103,
+    "north": 277
+  },
+  {
+    "name": "Bhumi Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 304,
+    "east": -101,
+    "north": 287
+  },
+  {
+    "name": "Ghat",
+    "kind": "amenity=place_of_worship",
+    "metres": 310,
+    "east": 276,
+    "north": 142
+  },
+  {
+    "name": "Vegan Shala",
+    "kind": "amenity=restaurant",
+    "metres": 327,
+    "east": -105,
+    "north": 310
+  },
+  {
+    "name": "Uttar Dakshin",
+    "kind": "amenity=restaurant",
+    "metres": 352,
+    "east": -299,
+    "north": 185
+  },
+  {
+    "name": "Anna's mess",
+    "kind": "amenity=restaurant",
+    "metres": 353,
+    "east": -139,
+    "north": 324
+  },
+  {
+    "name": "pure soul",
+    "kind": "amenity=cafe",
+    "metres": 357,
+    "east": -53,
+    "north": 353
+  },
+  {
+    "name": "Khana Khazana",
+    "kind": "amenity=restaurant",
+    "metres": 357,
+    "east": -302,
+    "north": 190
+  },
+  {
+    "name": "Anna's Mess",
+    "kind": "amenity=cafe",
+    "metres": 358,
+    "east": -148,
+    "north": 326
+  },
+  {
+    "name": "Nainital Bank",
+    "kind": "amenity=bank",
+    "metres": 361,
+    "east": -264,
+    "north": 246
+  },
+  {
+    "name": "Giani",
+    "kind": "amenity=ice_cream",
+    "metres": 361,
+    "east": -278,
+    "north": 231
+  },
+  {
+    "name": "Ganga Beach cafe",
+    "kind": "amenity=restaurant",
+    "metres": 362,
+    "east": 353,
+    "north": -81
+  },
+  {
+    "name": "Holy Shivana",
+    "kind": "tourism=hotel",
+    "metres": 362,
+    "east": -273,
+    "north": 238
+  },
+  {
+    "name": "Lucky Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 363,
+    "east": 346,
+    "north": -109
+  },
+  {
+    "name": "Yoga essence ashram",
+    "kind": "amenity=school",
+    "metres": 364,
+    "east": -162,
+    "north": 326
+  },
+  {
+    "name": "Royal Cafe",
+    "kind": "amenity=cafe",
+    "metres": 366,
+    "east": 177,
+    "north": -320
+  },
+  {
+    "name": "Organic",
+    "kind": "amenity=cafe",
+    "metres": 370,
+    "east": 135,
+    "north": 344
+  },
+  {
+    "name": "Freedom Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 371,
+    "east": 215,
+    "north": -302
+  },
+  {
+    "name": "Yogkulam Yoga School",
+    "kind": "amenity=school",
+    "metres": 374,
+    "east": -241,
+    "north": 286
+  },
+  {
+    "name": "Punjabi",
+    "kind": "amenity=restaurant",
+    "metres": 374,
+    "east": -310,
+    "north": 210
+  },
+  {
+    "name": "Chill out Ganga cafe",
+    "kind": "amenity=restaurant",
+    "metres": 375,
+    "east": 234,
+    "north": -293
+  },
+  {
+    "name": "Little Buddha Café",
+    "kind": "amenity=restaurant",
+    "metres": 376,
+    "east": 198,
+    "north": -320
+  },
+  {
+    "name": "Om Shanti Om Yoga",
+    "kind": "leisure=fitness_centre",
+    "metres": 377,
+    "east": 183,
+    "north": -330
+  },
+  {
+    "name": "Chai Sutta Bar",
+    "kind": "amenity=fast_food",
+    "metres": 378,
+    "east": -318,
+    "north": 204
+  },
+  {
+    "name": "Punjabi Dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 379,
+    "east": -283,
+    "north": 252
+  },
+  {
+    "name": "Purple Dhaba",
+    "kind": "amenity=cafe",
+    "metres": 381,
+    "east": 363,
+    "north": -115
+  },
+  {
+    "name": "Ganga Ambience",
+    "kind": "tourism=hotel",
+    "metres": 381,
+    "east": -280,
+    "north": 258
+  },
+  {
+    "name": "Kanaan cafe",
+    "kind": "amenity=cafe",
+    "metres": 382,
+    "east": 255,
+    "north": -285
+  },
+  {
+    "name": "Ganga Yatri Niwas Yoga",
+    "kind": "leisure=fitness_centre",
+    "metres": 382,
+    "east": 353,
+    "north": -145
+  },
+  {
+    "name": "chakrah",
+    "kind": "tourism=hotel",
+    "metres": 384,
+    "east": -130,
+    "north": 361
+  },
+  {
+    "name": "Harry Cafe",
+    "kind": "amenity=cafe",
+    "metres": 385,
+    "east": 249,
+    "north": -294
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 385,
+    "east": -237,
+    "north": 304
+  },
+  {
+    "name": "Delhi Chaat Wala",
+    "kind": "amenity=fast_food",
+    "metres": 386,
+    "east": -328,
+    "north": 203
+  },
+  {
+    "name": "Hari om",
+    "kind": "amenity=fast_food",
+    "metres": 387,
+    "east": 384,
+    "north": -47
+  },
+  {
+    "name": "Shiva Statue",
+    "kind": "amenity=place_of_worship",
+    "metres": 388,
+    "east": 382,
+    "north": -66
+  },
+  {
+    "name": "W.inn",
+    "kind": "tourism=hotel",
+    "metres": 388,
+    "east": -182,
+    "north": 343
+  },
+  {
+    "name": "Laxman Jhula Post Office",
+    "kind": "amenity=post_office",
+    "metres": 391,
+    "east": 148,
+    "north": -362
+  },
+  {
+    "name": "Pumpernickel German Bakery",
+    "kind": "amenity=cafe",
+    "metres": 391,
+    "east": 158,
+    "north": -358
+  },
+  {
+    "name": "Cyber World",
+    "kind": "amenity=bureau_de_change",
+    "metres": 391,
+    "east": 154,
+    "north": -359
+  },
+  {
+    "name": "Hotel Surya",
+    "kind": "tourism=hotel",
+    "metres": 392,
+    "east": 357,
+    "north": -163
+  },
+  {
+    "name": "Joey's by the Ganges",
+    "kind": "tourism=hostel",
+    "metres": 393,
+    "east": 163,
+    "north": -358
+  },
+  {
+    "name": "Coffee Day",
+    "kind": "amenity=cafe",
+    "metres": 394,
+    "east": 361,
+    "north": -158
+  },
+  {
+    "name": "Anand Prakash Yoga",
+    "kind": "tourism=guest_house",
+    "metres": 394,
+    "east": -159,
+    "north": 360
+  },
+  {
+    "name": "Sunset Cafe",
+    "kind": "amenity=cafe",
+    "metres": 394,
+    "east": 216,
+    "north": -329
+  },
+  {
+    "name": "LA-SO-VA Fresh Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 395,
+    "east": 357,
+    "north": -168
+  },
+  {
+    "name": "Rishikesh Hostel",
+    "kind": "tourism=hostel",
+    "metres": 395,
+    "east": -115,
+    "north": 378
+  },
+  {
+    "name": "Ayurpak Restaurant and Homestay",
+    "kind": "amenity=restaurant",
+    "metres": 395,
+    "east": -170,
+    "north": 357
+  },
+  {
+    "name": "Ganesha Inn",
+    "kind": "tourism=hotel",
+    "metres": 396,
+    "east": -388,
+    "north": 78
+  },
+  {
+    "name": "Trayambakeshwar Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 396,
+    "east": 396,
+    "north": -18
+  },
+  {
+    "name": "Namaste Tapovan",
+    "kind": "amenity=restaurant",
+    "metres": 396,
+    "east": -306,
+    "north": 251
+  },
+  {
+    "name": "Namaste",
+    "kind": "amenity=restaurant",
+    "metres": 397,
+    "east": 223,
+    "north": -328
+  },
+  {
+    "name": "Sarai",
+    "kind": "tourism=hotel",
+    "metres": 398,
+    "east": -338,
+    "north": 210
+  },
+  {
+    "name": "Mango Tree Guesthouse",
+    "kind": "tourism=hostel",
+    "metres": 399,
+    "east": 390,
+    "north": -84
+  },
+  {
+    "name": "Darjeeling Momo",
+    "kind": "amenity=cafe",
+    "metres": 399,
+    "east": 142,
+    "north": -373
+  },
+  {
+    "name": "Om Anand Swami ashram",
+    "kind": "amenity=place_of_worship",
+    "metres": 399,
+    "east": -282,
+    "north": -282
+  },
+  {
+    "name": "Syndicate Bank",
+    "kind": "amenity=bank",
+    "metres": 400,
+    "east": -234,
+    "north": 324
+  },
+  {
+    "name": "Maayaa International Healing School ",
+    "kind": "amenity=school",
+    "metres": 402,
+    "east": 228,
+    "north": -331
+  },
+  {
+    "name": "Royal cafe",
+    "kind": "amenity=cafe",
+    "metres": 402,
+    "east": 230,
+    "north": -330
+  },
+  {
+    "name": "Sivanta",
+    "kind": "tourism=hotel",
+    "metres": 402,
+    "east": -368,
+    "north": 163
+  },
+  {
+    "name": "Zorba Organic Restaurant and Cafe",
+    "kind": "amenity=cafe",
+    "metres": 404,
+    "east": 222,
+    "north": -338
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "horses": {
+    "title": "WLANL - mchangsp - Aiyanar-Paarden",
+    "creator": "Marc Chang Sing Pang",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:WLANL_-_mchangsp_-_Aiyanar-Paarden.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "tile-colour": {
+    "title": "Fabrication des carreaux de Chettinad (Inde) (14112580192)",
+    "creator": "Jean-Pierre Dalbéra from Paris, France",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fabrication_des_carreaux_de_Chettinad_(Inde)_(14112580192).jpg",
+    "width": 1280,
+    "height": 996
+  },
+  "tile-making": {
+    "title": "Fabrication des carreaux de Chettinad (Inde) (14115645225)",
+    "creator": "Jean-Pierre Dalbéra from Paris, France",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fabrication_des_carreaux_de_Chettinad_(Inde)_(14115645225).jpg",
+    "width": 1280,
+    "height": 956
+  },
+  "flowers": {
+    "title": "Flowers in Koyambedu Flower market (53769)",
+    "creator": "Kaartic",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Flowers_in_Koyambedu_Flower_market_(53769).jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

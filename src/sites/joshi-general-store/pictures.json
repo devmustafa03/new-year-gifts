@@ -1,0 +1,38 @@
+{
+  "peaks": {
+    "title": "Himalayas From Ranikhet",
+    "creator": "Harshit SR",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Himalayas_From_Ranikhet.jpg",
+    "width": 1600,
+    "height": 811
+  },
+  "pines": {
+    "title": "Ranikhet photo shot by Ravi",
+    "creator": "Ravi Dwivedi",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ranikhet_photo_shot_by_Ravi.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "rani-jheel": {
+    "title": "Rani Jheel, Ranikhet",
+    "creator": "Mrneutrino",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rani_Jheel,_Ranikhet.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  "rhododendron": {
+    "title": "Tree Rhododendron flowering by N. A. Naseer",
+    "creator": "N.A.Nazeer",
+    "licence": "CC BY-SA 2.5 in",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/in/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Tree_Rhododendron_flowering_by_N._A._Naseer.jpg",
+    "width": 1600,
+    "height": 1067
+  }
+}

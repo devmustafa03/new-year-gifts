@@ -1,0 +1,54 @@
+{
+  "osm": "node/10783618645",
+  "name": "Classic Fashionair",
+  "country": "IN",
+  "kind": "shop=clothes",
+  "phone": "8077418218",
+  "street": "A-208, New Avas Vikas, Opposite Collectorate Rah-e-Raza Road",
+  "city": "Rampur",
+  "state": "Uttar Pradesh",
+  "postcode": "244901",
+  "lat": 28.7886345,
+  "lon": 79.0167561,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "10:30",
+        "20:30"
+      ]
+    ],
+    [],
+    [
+      [
+        "10:30",
+        "20:30"
+      ]
+    ],
+    [
+      [
+        "10:30",
+        "20:30"
+      ]
+    ],
+    [
+      [
+        "10:30",
+        "20:30"
+      ]
+    ],
+    [
+      [
+        "10:30",
+        "20:30"
+      ]
+    ],
+    [
+      [
+        "10:30",
+        "20:30"
+      ]
+    ]
+  ]
+}

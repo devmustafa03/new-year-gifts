@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Hotel Hempi",
+    "kind": "tourism=hotel",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Diphu River",
+    "kind": "waterway=river",
+    "metres": 894,
+    "east": 181,
+    "north": -875
+  },
+  {
+    "name": "Diphu",
+    "kind": "place=town",
+    "metres": 3420,
+    "east": -322,
+    "north": -3405
+  },
+  {
+    "name": "Diphu (station)",
+    "kind": "railway=station",
+    "metres": 4358,
+    "east": -298,
+    "north": -4348
+  },
+  {
+    "name": "East Karbi Anglong WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 7075,
+    "east": -6116,
+    "north": 3556
+  },
+  {
+    "name": "Daldali",
+    "kind": "railway=station",
+    "metres": 9827,
+    "east": 7593,
+    "north": -6238
+  },
+  {
+    "name": "Manja",
+    "kind": "place=town",
+    "metres": 10391,
+    "east": -402,
+    "north": 10383
+  },
+  {
+    "name": "Amlakhi",
+    "kind": "place=village",
+    "metres": 11003,
+    "east": 4915,
+    "north": 9844
+  },
+  {
+    "name": "Nailalung railway station",
+    "kind": "railway=station",
+    "metres": 12726,
+    "east": -5441,
+    "north": -11504
+  },
+  {
+    "name": "Marat Longri WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 15505,
+    "east": -15263,
+    "north": 2726
+  },
+  {
+    "name": "Dhansiri",
+    "kind": "railway=station",
+    "metres": 17652,
+    "east": 16109,
+    "north": -7218
+  },
+  {
+    "name": "Langcholiet railway station",
+    "kind": "railway=station",
+    "metres": 18755,
+    "east": -13393,
+    "north": -13129
+  },
+  {
+    "name": "Bar Langfer S railway station",
+    "kind": "railway=station",
+    "metres": 23968,
+    "east": -19800,
+    "north": -13507
+  },
+  {
+    "name": "Rangapahar WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 27932,
+    "east": 27850,
+    "north": -2136
+  },
+  {
+    "name": "Dimapur",
+    "kind": "place=city",
+    "metres": 28358,
+    "east": 28081,
+    "north": 3951
+  },
+  {
+    "name": "Dimapur (station)",
+    "kind": "railway=station",
+    "metres": 28959,
+    "east": 28758,
+    "north": 3408
+  },
+  {
+    "name": "Lumding Junction",
+    "kind": "railway=station",
+    "metres": 29998,
+    "east": -26515,
+    "north": -14029
+  },
+  {
+    "name": "Intangki National Park",
+    "kind": "leisure=nature_reserve",
+    "metres": 31772,
+    "east": 1990,
+    "north": -31710
+  }
+]

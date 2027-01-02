@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Soldier fitness zone(mahaveer gym)",
+    "kind": "leisure=fitness_centre",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Yadagiri Theatre",
+    "kind": "amenity=theatre",
+    "metres": 48,
+    "east": -27,
+    "north": -40
+  },
+  {
+    "name": "Sontosh Teatre",
+    "kind": "amenity=theatre",
+    "metres": 89,
+    "east": 50,
+    "north": 74
+  },
+  {
+    "name": "Sri sainagar community hall",
+    "kind": "amenity=health_post",
+    "metres": 105,
+    "east": -36,
+    "north": 99
+  },
+  {
+    "name": "Union Bank",
+    "kind": "amenity=bank",
+    "metres": 190,
+    "east": 169,
+    "north": -87
+  },
+  {
+    "name": "TYR Gardens",
+    "kind": "amenity=community_centre",
+    "metres": 273,
+    "east": 199,
+    "north": 187
+  },
+  {
+    "name": "Gajwel Magistrate Court",
+    "kind": "amenity=courthouse",
+    "metres": 397,
+    "east": -305,
+    "north": 254
+  },
+  {
+    "name": "Sai GDR School",
+    "kind": "amenity=school",
+    "metres": 422,
+    "east": 286,
+    "north": 310
+  },
+  {
+    "name": "Pregna Gardens",
+    "kind": "amenity=community_centre",
+    "metres": 462,
+    "east": 447,
+    "north": -115
+  },
+  {
+    "name": "Rajiv Gandhi Park",
+    "kind": "leisure=park",
+    "metres": 462,
+    "east": -7,
+    "north": 462
+  },
+  {
+    "name": "St.Joseph's School",
+    "kind": "amenity=school",
+    "metres": 477,
+    "east": -383,
+    "north": 285
+  },
+  {
+    "name": "Eshwara Sai Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 479,
+    "east": -291,
+    "north": 380
+  },
+  {
+    "name": "SubCentre, Gajwel-C",
+    "kind": "amenity=health_post",
+    "metres": 874,
+    "east": -795,
+    "north": 363
+  }
+]

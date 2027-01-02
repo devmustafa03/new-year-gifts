@@ -1,0 +1,212 @@
+[
+  {
+    "name": "Abeli Resort",
+    "kind": "leisure=resort",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "MohKhuti",
+    "kind": "railway=station",
+    "metres": 3061,
+    "east": 1584,
+    "north": -2619
+  },
+  {
+    "name": "Sepon",
+    "kind": "railway=station",
+    "metres": 6417,
+    "east": 6195,
+    "north": -1673
+  },
+  {
+    "name": "Moran",
+    "kind": "railway=station",
+    "metres": 9893,
+    "east": 9694,
+    "north": 1976
+  },
+  {
+    "name": "Desang",
+    "kind": "railway=station",
+    "metres": 12379,
+    "east": -9726,
+    "north": -7658
+  },
+  {
+    "name": "Morān",
+    "kind": "place=town",
+    "metres": 13413,
+    "east": 11860,
+    "north": 6265
+  },
+  {
+    "name": "Moranhat",
+    "kind": "place=suburb",
+    "metres": 13637,
+    "east": 12418,
+    "north": 5636
+  },
+  {
+    "name": "Moranhat (station)",
+    "kind": "railway=station",
+    "metres": 14055,
+    "east": 12741,
+    "north": 5934
+  },
+  {
+    "name": "Lakswa",
+    "kind": "railway=station",
+    "metres": 14823,
+    "east": 5334,
+    "north": -13830
+  },
+  {
+    "name": "Pani-Dihing Bird WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 16856,
+    "east": -16778,
+    "north": -1619
+  },
+  {
+    "name": "Mahutgaon",
+    "kind": "railway=station",
+    "metres": 18384,
+    "east": 334,
+    "north": -18381
+  },
+  {
+    "name": "Khowang",
+    "kind": "railway=station",
+    "metres": 20313,
+    "east": 11082,
+    "north": 17024
+  },
+  {
+    "name": "Sibsagar Town",
+    "kind": "railway=station",
+    "metres": 21298,
+    "east": -14611,
+    "north": -15496
+  },
+  {
+    "name": "Sivasagar",
+    "kind": "place=city",
+    "metres": 22107,
+    "east": -14989,
+    "north": -16249
+  },
+  {
+    "name": "Shiv Dol",
+    "kind": "amenity=place_of_worship",
+    "metres": 22116,
+    "east": -15612,
+    "north": -15664
+  },
+  {
+    "name": "Garhgaon",
+    "kind": "place=suburb",
+    "metres": 22450,
+    "east": -4941,
+    "north": -21900
+  },
+  {
+    "name": "Charaideo Maidams",
+    "kind": "tourism=attraction",
+    "metres": 22643,
+    "east": 8424,
+    "north": -21018
+  },
+  {
+    "name": "Simaluguri",
+    "kind": "place=village",
+    "metres": 23549,
+    "east": -3478,
+    "north": -23291
+  },
+  {
+    "name": "Simaluguri Junction",
+    "kind": "railway=station",
+    "metres": 23854,
+    "east": -3441,
+    "north": -23605
+  },
+  {
+    "name": "Nazira",
+    "kind": "place=town",
+    "metres": 24318,
+    "east": -5416,
+    "north": -23707
+  },
+  {
+    "name": "Talatal Ghar",
+    "kind": "historic=fort",
+    "metres": 24593,
+    "east": -16451,
+    "north": -18281
+  },
+  {
+    "name": "Rang Ghar",
+    "kind": "historic=monument",
+    "metres": 24815,
+    "east": -17006,
+    "north": -18071
+  },
+  {
+    "name": "Bhojo",
+    "kind": "railway=station",
+    "metres": 25037,
+    "east": 23939,
+    "north": -7333
+  },
+  {
+    "name": "Sonari",
+    "kind": "place=town",
+    "metres": 25285,
+    "east": 22550,
+    "north": -11439
+  },
+  {
+    "name": "Joysagar Pukhuri",
+    "kind": "natural=water",
+    "metres": 25773,
+    "east": -16601,
+    "north": -19714
+  },
+  {
+    "name": "Mezenga",
+    "kind": "railway=station",
+    "metres": 28909,
+    "east": -10077,
+    "north": -27096
+  },
+  {
+    "name": "Dhamalgaon Junction",
+    "kind": "railway=station",
+    "metres": 29091,
+    "east": 4640,
+    "north": 28719
+  },
+  {
+    "name": "বগীবিল দলং",
+    "kind": "man_made=bridge",
+    "metres": 31172,
+    "east": -2993,
+    "north": 31028
+  },
+  {
+    "name": "Brahmaputra",
+    "kind": "waterway=river",
+    "metres": 47436,
+    "east": -47306,
+    "north": 3512
+  },
+  {
+    "name": "雅鲁藏布江 ཡར་ཀླུངས་གཙང་པོ། Brahmaputra যমুনা নদী",
+    "kind": "waterway=river",
+    "metres": 585595,
+    "east": -585593,
+    "north": -1630
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "name": "Tourist Rest House, Chilliyanaula",
+    "kind": "tourism=hotel",
+    "metres": 392,
+    "east": 379,
+    "north": -100
+  },
+  {
+    "name": "Chilyanaula",
+    "kind": "place=village",
+    "metres": 412,
+    "east": 198,
+    "north": -361
+  },
+  {
+    "name": "Haidakhan Babaji Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 464,
+    "east": 443,
+    "north": -137
+  },
+  {
+    "name": "शिव मंदिर",
+    "kind": "amenity=place_of_worship",
+    "metres": 559,
+    "east": 322,
+    "north": -457
+  },
+  {
+    "name": "Harda Devi Temple ",
+    "kind": "amenity=place_of_worship",
+    "metres": 705,
+    "east": -107,
+    "north": -697
+  },
+  {
+    "name": "Badhan",
+    "kind": "place=hamlet",
+    "metres": 706,
+    "east": 318,
+    "north": 630
+  },
+  {
+    "name": "Dwārāhāt",
+    "kind": "place=village",
+    "metres": 12671,
+    "east": 2190,
+    "north": 12480
+  },
+  {
+    "name": "Khairna",
+    "kind": "place=village",
+    "metres": 19969,
+    "east": 6847,
+    "north": -18758
+  },
+  {
+    "name": "Katarmal",
+    "kind": "place=village",
+    "metres": 20287,
+    "east": 20028,
+    "north": -3230
+  },
+  {
+    "name": "G.B. Pant Institute of Himalayan Environment and Development",
+    "kind": "amenity=research_institute",
+    "metres": 20910,
+    "east": 20742,
+    "north": -2645
+  },
+  {
+    "name": "Masi",
+    "kind": "place=village",
+    "metres": 21155,
+    "east": -12289,
+    "north": 17219
+  },
+  {
+    "name": "Someshwar",
+    "kind": "place=village",
+    "metres": 22923,
+    "east": 18848,
+    "north": 13047
+  },
+  {
+    "name": "ICAR- Vivekananda Parvatiya Krishi Anusandhan Sansthan",
+    "kind": "amenity=research_institute",
+    "metres": 24294,
+    "east": 22845,
+    "north": -8265
+  },
+  {
+    "name": "Kasar Devi",
+    "kind": "place=village",
+    "metres": 24842,
+    "east": 24802,
+    "north": -1416
+  },
+  {
+    "name": "Hartola",
+    "kind": "place=village",
+    "metres": 24905,
+    "east": 13913,
+    "north": -20656
+  },
+  {
+    "name": "Chaukhutia",
+    "kind": "place=village",
+    "metres": 25314,
+    "east": -5478,
+    "north": 24714
+  },
+  {
+    "name": "Almora",
+    "kind": "place=city",
+    "metres": 25587,
+    "east": 24642,
+    "north": -6889
+  },
+  {
+    "name": "Pangot",
+    "kind": "place=village",
+    "metres": 26716,
+    "east": 1792,
+    "north": -26656
+  },
+  {
+    "name": "Kausani",
+    "kind": "leisure=resort",
+    "metres": 27791,
+    "east": 17978,
+    "north": 21193
+  },
+  {
+    "name": "Dana Golu Devta Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 28342,
+    "east": 27837,
+    "north": -5329
+  },
+  {
+    "name": "Golu Devta Temple, Chitai",
+    "kind": "amenity=place_of_worship",
+    "metres": 28810,
+    "east": 28338,
+    "north": -5192
+  },
+  {
+    "name": "Binsar WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 33610,
+    "east": 33327,
+    "north": 4350
+  },
+  {
+    "name": "Kosi",
+    "kind": "waterway=river",
+    "metres": 47525,
+    "east": -10759,
+    "north": -46291
+  },
+  {
+    "name": "Ramganga River",
+    "kind": "waterway=river",
+    "metres": 116253,
+    "east": -16492,
+    "north": -115077
+  }
+]

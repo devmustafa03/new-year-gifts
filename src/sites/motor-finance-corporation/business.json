@@ -1,0 +1,59 @@
+{
+  "osm": "node/4324801889",
+  "name": "Motor Finance Corporation",
+  "country": "IN",
+  "kind": "office=company",
+  "phone": "+91 44 2852 1868",
+  "street": "55 Adithanar Road",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "postcode": "600002",
+  "lat": 13.0724579,
+  "lon": 80.2620643,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "10:00",
+        "18:30"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "18:30"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "18:30"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "18:30"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "18:30"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "18:30"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "18:30"
+      ]
+    ]
+  ]
+}

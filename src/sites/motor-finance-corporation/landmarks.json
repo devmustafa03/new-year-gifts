@@ -1,0 +1,632 @@
+[
+  {
+    "name": "St Anthony's Anglo Indian HSS",
+    "kind": "amenity=school",
+    "metres": 40,
+    "east": -40,
+    "north": 6
+  },
+  {
+    "name": "Tune 32 Hospital",
+    "kind": "amenity=hospital",
+    "metres": 104,
+    "east": 22,
+    "north": -102
+  },
+  {
+    "name": "Judicial Officers Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 104,
+    "east": 102,
+    "north": -19
+  },
+  {
+    "name": "St Anthony's Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 105,
+    "east": -62,
+    "north": -85
+  },
+  {
+    "name": "Overhead Water Tank",
+    "kind": "man_made=water_tower",
+    "metres": 131,
+    "east": -124,
+    "north": 43
+  },
+  {
+    "name": "Neuro Hospital",
+    "kind": "amenity=hospital",
+    "metres": 137,
+    "east": 58,
+    "north": -124
+  },
+  {
+    "name": "Si. Balasubramania Athithan \"Adithanar\"",
+    "kind": "tourism=artwork",
+    "metres": 152,
+    "east": -127,
+    "north": 84
+  },
+  {
+    "name": "Chief Metropolitan Magistrate Court",
+    "kind": "amenity=courthouse",
+    "metres": 157,
+    "east": 142,
+    "north": 68
+  },
+  {
+    "name": "Hotel ashoka",
+    "kind": "tourism=hotel",
+    "metres": 162,
+    "east": -162,
+    "north": -2
+  },
+  {
+    "name": "Tamilnadu Police Museum",
+    "kind": "tourism=museum",
+    "metres": 192,
+    "east": 103,
+    "north": 162
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 193,
+    "east": 6,
+    "north": 193
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 218,
+    "east": -216,
+    "north": -28
+  },
+  {
+    "name": "Mercury Hospital",
+    "kind": "amenity=hospital",
+    "metres": 230,
+    "east": -219,
+    "north": -70
+  },
+  {
+    "name": "Annapurna",
+    "kind": "amenity=restaurant",
+    "metres": 260,
+    "east": 61,
+    "north": 253
+  },
+  {
+    "name": "Karur Vysya Bank",
+    "kind": "amenity=bank",
+    "metres": 271,
+    "east": -259,
+    "north": -80
+  },
+  {
+    "name": "Madras Egmore Lions Blood Bank and Research Foundation",
+    "kind": "amenity=blood_bank",
+    "metres": 284,
+    "east": -153,
+    "north": -239
+  },
+  {
+    "name": "School of Optometry",
+    "kind": "amenity=college",
+    "metres": 307,
+    "east": -40,
+    "north": -304
+  },
+  {
+    "name": "Jesus Christ",
+    "kind": "tourism=artwork",
+    "metres": 323,
+    "east": 151,
+    "north": 286
+  },
+  {
+    "name": "Sacred Heart Shrine",
+    "kind": "amenity=place_of_worship",
+    "metres": 327,
+    "east": 173,
+    "north": 278
+  },
+  {
+    "name": "Govt Maternity Hospital",
+    "kind": "amenity=hospital",
+    "metres": 336,
+    "east": -334,
+    "north": -40
+  },
+  {
+    "name": "Egmore Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 336,
+    "east": -226,
+    "north": -249
+  },
+  {
+    "name": "Mayor Radhakrishnan Stadium",
+    "kind": "leisure=stadium",
+    "metres": 337,
+    "east": -147,
+    "north": 303
+  },
+  {
+    "name": "Institute of Obstetrics and Gynaecology dd",
+    "kind": "amenity=hospital",
+    "metres": 338,
+    "east": -316,
+    "north": 121
+  },
+  {
+    "name": "Institute of Obstetrics and Gynaecology Government Hospital for Women and Children's Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 340,
+    "east": -314,
+    "north": 130
+  },
+  {
+    "name": "Hotel Pandian",
+    "kind": "tourism=hotel",
+    "metres": 353,
+    "east": 71,
+    "north": 346
+  },
+  {
+    "name": "Blue Dart",
+    "kind": "amenity=post_office",
+    "metres": 356,
+    "east": -322,
+    "north": -151
+  },
+  {
+    "name": "Hotel Masa",
+    "kind": "tourism=hotel",
+    "metres": 366,
+    "east": 37,
+    "north": 364
+  },
+  {
+    "name": "Police Hospital",
+    "kind": "amenity=hospital",
+    "metres": 370,
+    "east": -300,
+    "north": 217
+  },
+  {
+    "name": "St. John the Baptist Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 419,
+    "east": 186,
+    "north": 376
+  },
+  {
+    "name": "Sri Lankan Buddhist Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 425,
+    "east": 30,
+    "north": 424
+  },
+  {
+    "name": "Office of the Deputy Commissioner of Police, Pudupet",
+    "kind": "amenity=police",
+    "metres": 425,
+    "east": -1,
+    "north": -425
+  },
+  {
+    "name": "Tamil Nadu Police Canteen, Pudupet",
+    "kind": "amenity=restaurant",
+    "metres": 426,
+    "east": 20,
+    "north": -426
+  },
+  {
+    "name": "Chennai Port–Maduravoyal Expressway",
+    "kind": "bridge=yes",
+    "metres": 427,
+    "east": 383,
+    "north": 189
+  },
+  {
+    "name": "Sri Lankan Maha Bodhi Society",
+    "kind": "amenity=place_of_worship",
+    "metres": 428,
+    "east": 38,
+    "north": 426
+  },
+  {
+    "name": "Egmore fire and Rescue station",
+    "kind": "amenity=fire_station",
+    "metres": 433,
+    "east": -79,
+    "north": -426
+  },
+  {
+    "name": "Pantheon Road",
+    "kind": "bridge=yes",
+    "metres": 450,
+    "east": -413,
+    "north": -178
+  },
+  {
+    "name": "Albert Theatres",
+    "kind": "amenity=cinema",
+    "metres": 460,
+    "east": 191,
+    "north": 419
+  },
+  {
+    "name": "VIJAYA BANK & DUGAR FINANCE INDIA LTD",
+    "kind": "amenity=bank",
+    "metres": 467,
+    "east": -159,
+    "north": -439
+  },
+  {
+    "name": "VIJAYA BANK",
+    "kind": "amenity=bank",
+    "metres": 467,
+    "east": -130,
+    "north": -449
+  },
+  {
+    "name": "DUGAR GROUP OF COMPANY",
+    "kind": "tourism=attraction",
+    "metres": 469,
+    "east": -161,
+    "north": -441
+  },
+  {
+    "name": "Tropicana Bar",
+    "kind": "amenity=bar",
+    "metres": 475,
+    "east": 51,
+    "north": 472
+  },
+  {
+    "name": "Egmore",
+    "kind": "place=suburb",
+    "metres": 476,
+    "east": -474,
+    "north": 42
+  },
+  {
+    "name": "Psychedelic Hues - Art house and Cafe",
+    "kind": "amenity=cafe",
+    "metres": 481,
+    "east": -343,
+    "north": 337
+  },
+  {
+    "name": "Saravana Bhavan",
+    "kind": "amenity=fast_food",
+    "metres": 491,
+    "east": 25,
+    "north": 490
+  },
+  {
+    "name": "Hotel Victoria",
+    "kind": "tourism=hotel",
+    "metres": 497,
+    "east": 50,
+    "north": 494
+  },
+  {
+    "name": "Mathsya",
+    "kind": "amenity=restaurant",
+    "metres": 511,
+    "east": -423,
+    "north": 287
+  },
+  {
+    "name": "Konar Kadai",
+    "kind": "amenity=restaurant",
+    "metres": 513,
+    "east": 249,
+    "north": 448
+  },
+  {
+    "name": "Hotel Park Plaza",
+    "kind": "tourism=hotel",
+    "metres": 516,
+    "east": 260,
+    "north": 446
+  },
+  {
+    "name": "Main Building",
+    "kind": "tourism=museum",
+    "metres": 520,
+    "east": -507,
+    "north": -117
+  },
+  {
+    "name": "வசந்த பவன்",
+    "kind": "amenity=restaurant",
+    "metres": 524,
+    "east": -101,
+    "north": 514
+  },
+  {
+    "name": "சங்கீதா",
+    "kind": "amenity=restaurant",
+    "metres": 524,
+    "east": -77,
+    "north": 518
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 528,
+    "east": -455,
+    "north": 267
+  },
+  {
+    "name": "Adyar Ananda Bhavan",
+    "kind": "amenity=restaurant",
+    "metres": 529,
+    "east": -123,
+    "north": 515
+  },
+  {
+    "name": "Hotel Imperial Plaza",
+    "kind": "tourism=hotel",
+    "metres": 540,
+    "east": 96,
+    "north": 531
+  },
+  {
+    "name": "Pudupet",
+    "kind": "place=neighbourhood",
+    "metres": 549,
+    "east": 531,
+    "north": -140
+  },
+  {
+    "name": "Langs Garden Park",
+    "kind": "leisure=park",
+    "metres": 552,
+    "east": 551,
+    "north": -29
+  },
+  {
+    "name": "Namma Veedu Vasanta Bhavan",
+    "kind": "amenity=restaurant",
+    "metres": 554,
+    "east": -38,
+    "north": 553
+  },
+  {
+    "name": "The Institute of Child Health and Hospital for Children's Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 556,
+    "east": -542,
+    "north": 125
+  },
+  {
+    "name": "Rajarathinam Stadium",
+    "kind": "leisure=sports_centre",
+    "metres": 557,
+    "east": -53,
+    "north": -554
+  },
+  {
+    "name": "Institute of Child Health",
+    "kind": "amenity=hospital",
+    "metres": 559,
+    "east": -546,
+    "north": 122
+  },
+  {
+    "name": "Impala Food center",
+    "kind": "amenity=cafe",
+    "metres": 566,
+    "east": -7,
+    "north": 566
+  },
+  {
+    "name": "Thamarapakkam Sundara Rao Naidu",
+    "kind": "tourism=artwork",
+    "metres": 566,
+    "east": 357,
+    "north": 439
+  },
+  {
+    "name": "Adhi Ponniyamman temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 567,
+    "east": 260,
+    "north": 504
+  },
+  {
+    "name": "புஹாரி",
+    "kind": "amenity=restaurant",
+    "metres": 589,
+    "east": -58,
+    "north": 586
+  },
+  {
+    "name": "சென்னை அரசு அருங்காட்சியகம்",
+    "kind": "tourism=museum",
+    "metres": 591,
+    "east": -576,
+    "north": -131
+  },
+  {
+    "name": "Chennai Egmore",
+    "kind": "railway=station",
+    "metres": 596,
+    "east": -88,
+    "north": 589
+  },
+  {
+    "name": "St. Andrews Bridge",
+    "kind": "bridge=yes",
+    "metres": 598,
+    "east": 419,
+    "north": 426
+  },
+  {
+    "name": "Egmore Government Museum",
+    "kind": "tourism=museum",
+    "metres": 598,
+    "east": -567,
+    "north": -191
+  },
+  {
+    "name": "Karl Marx",
+    "kind": "tourism=artwork",
+    "metres": 604,
+    "east": -547,
+    "north": -257
+  },
+  {
+    "name": "Palmshore",
+    "kind": "amenity=restaurant",
+    "metres": 616,
+    "east": -526,
+    "north": -320
+  },
+  {
+    "name": "Komaleshwaran temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 616,
+    "east": 479,
+    "north": -387
+  },
+  {
+    "name": "Alihaja biriyani",
+    "kind": "amenity=food_court",
+    "metres": 620,
+    "east": 96,
+    "north": 613
+  },
+  {
+    "name": "F2 Egmore Police Station",
+    "kind": "amenity=police",
+    "metres": 620,
+    "east": -548,
+    "north": 291
+  },
+  {
+    "name": "Connemera Public Library",
+    "kind": "amenity=library",
+    "metres": 621,
+    "east": -583,
+    "north": -215
+  },
+  {
+    "name": "Dr. A. Ramachandran's Diabetes Hospital",
+    "kind": "amenity=hospital",
+    "metres": 622,
+    "east": -442,
+    "north": -437
+  },
+  {
+    "name": "Splendour - Vestin Park",
+    "kind": "amenity=restaurant",
+    "metres": 623,
+    "east": -327,
+    "north": -530
+  },
+  {
+    "name": "Vestin Park Hotel",
+    "kind": "tourism=hotel",
+    "metres": 625,
+    "east": -320,
+    "north": -537
+  },
+  {
+    "name": "Red Cross Hospital",
+    "kind": "amenity=hospital",
+    "metres": 631,
+    "east": 597,
+    "north": 205
+  },
+  {
+    "name": "platform 5",
+    "kind": "railway=platform",
+    "metres": 633,
+    "east": -157,
+    "north": 613
+  },
+  {
+    "name": "Shanti Gurudev Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 636,
+    "east": 515,
+    "north": 374
+  },
+  {
+    "name": "Chintadripet Middle School",
+    "kind": "amenity=school",
+    "metres": 640,
+    "east": 627,
+    "north": 129
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 641,
+    "east": -577,
+    "north": 279
+  },
+  {
+    "name": "platform 7",
+    "kind": "railway=platform",
+    "metres": 641,
+    "east": -146,
+    "north": 624
+  },
+  {
+    "name": "platform 4",
+    "kind": "railway=platform",
+    "metres": 642,
+    "east": -264,
+    "north": 585
+  },
+  {
+    "name": "platform 6",
+    "kind": "railway=platform",
+    "metres": 642,
+    "east": -205,
+    "north": 608
+  },
+  {
+    "name": "Pantheon Road Flyover",
+    "kind": "man_made=bridge",
+    "metres": 644,
+    "east": -555,
+    "north": -326
+  },
+  {
+    "name": "platform 8",
+    "kind": "railway=platform",
+    "metres": 645,
+    "east": -147,
+    "north": 628
+  },
+  {
+    "name": "Maveeran Alagumuthu Kone",
+    "kind": "tourism=artwork",
+    "metres": 654,
+    "east": 138,
+    "north": 639
+  },
+  {
+    "name": "Cafe Caffee Day",
+    "kind": "amenity=cafe",
+    "metres": 660,
+    "east": -524,
+    "north": -401
+  },
+  {
+    "name": "platform 9",
+    "kind": "railway=platform",
+    "metres": 660,
+    "east": -174,
+    "north": 637
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "mud-house": {
+    "title": "A Karbi Mudhouse",
+    "creator": "Pallaveearora",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Karbi_Mudhouse.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "station": {
+    "title": "Diphu Train Station",
+    "creator": "Jor Teron",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Diphu_Train_Station.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "landscape": {
+    "title": "A view of landscape in Karbi Anglong",
+    "creator": "Pranabnlp",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_view_of_landscape_in_Karbi_Anglong.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "waterfall": {
+    "title": "Langkovku waterfall in Manjha, Karbi Anglong",
+    "creator": "Pranabnlp",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Langkovku_waterfall_in_Manjha,_Karbi_Anglong.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "diphu-hills": {
+    "title": "Diphu hills",
+    "creator": "Sardar Hironjyoti Beshra",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Diphu_hills.JPG",
+    "width": 1600,
+    "height": 760
+  }
+}

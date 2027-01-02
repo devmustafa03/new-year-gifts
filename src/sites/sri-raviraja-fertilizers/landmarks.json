@@ -1,0 +1,205 @@
+[
+  {
+    "name": "Pebbair",
+    "kind": "place=town",
+    "metres": 192,
+    "east": -108,
+    "north": 159
+  },
+  {
+    "name": "Subcentre, Pebbair-A",
+    "kind": "amenity=health_post",
+    "metres": 452,
+    "east": -217,
+    "north": 397
+  },
+  {
+    "name": "Subcentre, Pebbair-B",
+    "kind": "amenity=health_post",
+    "metres": 456,
+    "east": -218,
+    "north": 400
+  },
+  {
+    "name": "TGSRTC Bus Station , Pebbair",
+    "kind": "amenity=bus_station",
+    "metres": 590,
+    "east": -361,
+    "north": 467
+  },
+  {
+    "name": "GOVT HOSPITAL",
+    "kind": "amenity=hospital",
+    "metres": 726,
+    "east": -517,
+    "north": 510
+  },
+  {
+    "name": "Jurala Left Main Canal (LMC)",
+    "kind": "waterway=canal",
+    "metres": 10390,
+    "east": -10201,
+    "north": 1974
+  },
+  {
+    "name": "Sri Rangapur",
+    "kind": "place=village",
+    "metres": 6131,
+    "east": 5973,
+    "north": -1382
+  },
+  {
+    "name": "Beechupally",
+    "kind": "place=village",
+    "metres": 8685,
+    "east": -7113,
+    "north": -4983
+  },
+  {
+    "name": "Arepalli",
+    "kind": "railway=halt",
+    "metres": 16126,
+    "east": -14538,
+    "north": 6977
+  },
+  {
+    "name": "Sriramnagar",
+    "kind": "railway=station",
+    "metres": 17620,
+    "east": -13630,
+    "north": 11166
+  },
+  {
+    "name": "Yaparla",
+    "kind": "place=village",
+    "metres": 18361,
+    "east": 7667,
+    "north": -16684
+  },
+  {
+    "name": "Wanaparthy",
+    "kind": "place=town",
+    "metres": 18939,
+    "east": 7042,
+    "north": 17581
+  },
+  {
+    "name": "Ajjakollu",
+    "kind": "railway=halt",
+    "metres": 19304,
+    "east": -13269,
+    "north": 14021
+  },
+  {
+    "name": "Poodoor",
+    "kind": "railway=station",
+    "metres": 19381,
+    "east": -18592,
+    "north": -5473
+  },
+  {
+    "name": "Gadwal",
+    "kind": "railway=station",
+    "metres": 19995,
+    "east": -19853,
+    "north": 2377
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 20374,
+    "east": -5765,
+    "north": 19541
+  },
+  {
+    "name": "Kothakota",
+    "kind": "place=town",
+    "metres": 20547,
+    "east": -5916,
+    "north": 19677
+  },
+  {
+    "name": "Peddadinne",
+    "kind": "railway=halt",
+    "metres": 20728,
+    "east": -17185,
+    "north": -11590
+  },
+  {
+    "name": "Itikyala",
+    "kind": "railway=station",
+    "metres": 21013,
+    "east": -15231,
+    "north": -14476
+  },
+  {
+    "name": "Gadwal (town)",
+    "kind": "place=town",
+    "metres": 21714,
+    "east": -21441,
+    "north": 3435
+  },
+  {
+    "name": "Madanapur",
+    "kind": "place=village",
+    "metres": 23017,
+    "east": -11217,
+    "north": 20099
+  },
+  {
+    "name": "Wanparti Road",
+    "kind": "railway=station",
+    "metres": 23051,
+    "east": -11729,
+    "north": 19844
+  },
+  {
+    "name": "Manopad",
+    "kind": "railway=station",
+    "metres": 24096,
+    "east": -5673,
+    "north": -23419
+  },
+  {
+    "name": "Atmakur",
+    "kind": "place=village",
+    "metres": 25144,
+    "east": -20284,
+    "north": 14859
+  },
+  {
+    "name": "Manopadu",
+    "kind": "place=village",
+    "metres": 27190,
+    "east": -5602,
+    "north": -26607
+  },
+  {
+    "name": "Konnur",
+    "kind": "railway=halt",
+    "metres": 27455,
+    "east": -11928,
+    "north": 24728
+  },
+  {
+    "name": "Amaravai",
+    "kind": "place=village",
+    "metres": 27469,
+    "east": -6645,
+    "north": -26653
+  },
+  {
+    "name": "Chintalapalle",
+    "kind": "place=village",
+    "metres": 28865,
+    "east": 27028,
+    "north": -10134
+  },
+  {
+    "name": "Krishna",
+    "kind": "waterway=river",
+    "metres": 97161,
+    "east": -65143,
+    "north": 72088
+  }
+]

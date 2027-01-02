@@ -1,0 +1,492 @@
+[
+  {
+    "name": "St. Joseph's Cathedral",
+    "kind": "amenity=place_of_worship",
+    "metres": 124,
+    "east": -123,
+    "north": 15
+  },
+  {
+    "name": "Mont Fort High School",
+    "kind": "amenity=school",
+    "metres": 181,
+    "east": -165,
+    "north": 75
+  },
+  {
+    "name": "Rajendra Nagar UPS",
+    "kind": "amenity=school",
+    "metres": 191,
+    "east": 40,
+    "north": 187
+  },
+  {
+    "name": "Ravi Chandra Gas Agency",
+    "kind": "amenity=LPG",
+    "metres": 214,
+    "east": 165,
+    "north": 137
+  },
+  {
+    "name": "St. Joseph's High School",
+    "kind": "amenity=school",
+    "metres": 258,
+    "east": -252,
+    "north": -56
+  },
+  {
+    "name": "Ayyappa Swami Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 293,
+    "east": 287,
+    "north": 58
+  },
+  {
+    "name": "Infant Jesus Auditorium",
+    "kind": "amenity=school",
+    "metres": 295,
+    "east": -295,
+    "north": 0
+  },
+  {
+    "name": "Bethany Evangelical Church Prayer Hall",
+    "kind": "amenity=place_of_worship",
+    "metres": 351,
+    "east": 223,
+    "north": 271
+  },
+  {
+    "name": "Subhash chandra bose statue",
+    "kind": "historic=memorial",
+    "metres": 382,
+    "east": -161,
+    "north": 346
+  },
+  {
+    "name": "Jamapuram Kesava Rao Park",
+    "kind": "leisure=park",
+    "metres": 398,
+    "east": -11,
+    "north": 398
+  },
+  {
+    "name": "Sri Paarvathee sametha Shivanagarajeshwara Swamywari Panchayathanam",
+    "kind": "amenity=place_of_worship",
+    "metres": 468,
+    "east": -113,
+    "north": -454
+  },
+  {
+    "name": "Saibaba Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 533,
+    "east": 393,
+    "north": 360
+  },
+  {
+    "name": "Srinivasa Nagar",
+    "kind": "place=suburb",
+    "metres": 541,
+    "east": -22,
+    "north": -541
+  },
+  {
+    "name": "Praja vaidyasala (YRK)",
+    "kind": "amenity=hospital",
+    "metres": 563,
+    "east": 86,
+    "north": 556
+  },
+  {
+    "name": "Srinivasanagar Library",
+    "kind": "amenity=library",
+    "metres": 599,
+    "east": -51,
+    "north": -597
+  },
+  {
+    "name": "Prakas Ngr Ward1",
+    "kind": "amenity=vehicle_inspection",
+    "metres": 622,
+    "east": -291,
+    "north": 550
+  },
+  {
+    "name": "Shivalayam",
+    "kind": "amenity=place_of_worship",
+    "metres": 634,
+    "east": 625,
+    "north": 105
+  },
+  {
+    "name": "Gandhi statue",
+    "kind": "historic=memorial",
+    "metres": 636,
+    "east": -238,
+    "north": 590
+  },
+  {
+    "name": "Kanyaka Parameswari Gudi",
+    "kind": "amenity=place_of_worship",
+    "metres": 638,
+    "east": 163,
+    "north": 617
+  },
+  {
+    "name": "police hospital",
+    "kind": "amenity=hospital",
+    "metres": 647,
+    "east": 582,
+    "north": -283
+  },
+  {
+    "name": "Ramadevi Hospital",
+    "kind": "amenity=hospital",
+    "metres": 648,
+    "east": 84,
+    "north": 643
+  },
+  {
+    "name": "Police Kalyana Mandapam",
+    "kind": "amenity=community_centre",
+    "metres": 649,
+    "east": 648,
+    "north": -35
+  },
+  {
+    "name": "Muralikrishna",
+    "kind": "amenity=place_of_worship",
+    "metres": 657,
+    "east": 220,
+    "north": 619
+  },
+  {
+    "name": "Municipal Library",
+    "kind": "amenity=library",
+    "metres": 676,
+    "east": 457,
+    "north": 498
+  },
+  {
+    "name": "St. Mary's Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 680,
+    "east": 532,
+    "north": 424
+  },
+  {
+    "name": "MG park",
+    "kind": "man_made=water_tower",
+    "metres": 682,
+    "east": 484,
+    "north": 480
+  },
+  {
+    "name": "Iron Merchants Function Hall",
+    "kind": "amenity=community_centre",
+    "metres": 687,
+    "east": 191,
+    "north": 660
+  },
+  {
+    "name": "Kinnerasani Theatre",
+    "kind": "amenity=theatre",
+    "metres": 691,
+    "east": 21,
+    "north": 691
+  },
+  {
+    "name": "Geetanjali",
+    "kind": "amenity=school",
+    "metres": 692,
+    "east": 45,
+    "north": -691
+  },
+  {
+    "name": "Mahatma Gandhi Park",
+    "kind": "leisure=park",
+    "metres": 697,
+    "east": 487,
+    "north": 498
+  },
+  {
+    "name": "Pakabanda Park",
+    "kind": "leisure=park",
+    "metres": 700,
+    "east": 698,
+    "north": 49
+  },
+  {
+    "name": "Sai Sri",
+    "kind": "amenity=bar",
+    "metres": 713,
+    "east": 476,
+    "north": 531
+  },
+  {
+    "name": "Police Quarters",
+    "kind": "place=quarter",
+    "metres": 715,
+    "east": 592,
+    "north": -401
+  },
+  {
+    "name": "St Mary's Community Center",
+    "kind": "amenity=community_centre",
+    "metres": 725,
+    "east": 594,
+    "north": 416
+  },
+  {
+    "name": "Grain Market Rd",
+    "kind": "amenity=vehicle_inspection",
+    "metres": 728,
+    "east": -115,
+    "north": 719
+  },
+  {
+    "name": "Kiranam & Jaggery Merchants Function Hall",
+    "kind": "amenity=community_centre",
+    "metres": 728,
+    "east": 95,
+    "north": 722
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 732,
+    "east": 561,
+    "north": 470
+  },
+  {
+    "name": "Nartaki Theatre",
+    "kind": "amenity=theatre",
+    "metres": 736,
+    "east": 230,
+    "north": 699
+  },
+  {
+    "name": "ayyagaru hotel",
+    "kind": "tourism=hotel",
+    "metres": 738,
+    "east": 79,
+    "north": 734
+  },
+  {
+    "name": "Police Parade Ground",
+    "kind": "leisure=sports_centre",
+    "metres": 738,
+    "east": 708,
+    "north": -210
+  },
+  {
+    "name": "Muthyalamma Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 755,
+    "east": 637,
+    "north": 406
+  },
+  {
+    "name": "PSR Function Hall",
+    "kind": "amenity=community_centre",
+    "metres": 755,
+    "east": 203,
+    "north": 727
+  },
+  {
+    "name": "Sri  Krishna",
+    "kind": "amenity=place_of_worship",
+    "metres": 756,
+    "east": -458,
+    "north": -602
+  },
+  {
+    "name": "SAI Lakshmi",
+    "kind": "amenity=pharmacy",
+    "metres": 775,
+    "east": 719,
+    "north": 289
+  },
+  {
+    "name": "Muthyalamma gudi",
+    "kind": "amenity=place_of_worship",
+    "metres": 798,
+    "east": -638,
+    "north": -479
+  },
+  {
+    "name": "shanthi nagar",
+    "kind": "place=suburb",
+    "metres": 801,
+    "east": 785,
+    "north": 158
+  },
+  {
+    "name": "Renduchintala Radhakrishna Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 818,
+    "east": -33,
+    "north": 817
+  },
+  {
+    "name": "Church Rd",
+    "kind": "amenity=post_office",
+    "metres": 821,
+    "east": 801,
+    "north": 181
+  },
+  {
+    "name": "Pumping Well Road",
+    "kind": "bridge=yes",
+    "metres": 822,
+    "east": -576,
+    "north": 586
+  },
+  {
+    "name": "Vidyaniketan",
+    "kind": "amenity=school",
+    "metres": 823,
+    "east": -155,
+    "north": 808
+  },
+  {
+    "name": "Sundaraiah Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 826,
+    "east": -801,
+    "north": 200
+  },
+  {
+    "name": "Karur Vysya Bank",
+    "kind": "amenity=bank",
+    "metres": 828,
+    "east": 154,
+    "north": 814
+  },
+  {
+    "name": "crazy cafe",
+    "kind": "amenity=cafe",
+    "metres": 833,
+    "east": 126,
+    "north": 823
+  },
+  {
+    "name": "Prakash Nagar",
+    "kind": "place=suburb",
+    "metres": 834,
+    "east": -477,
+    "north": -684
+  },
+  {
+    "name": "graveyard",
+    "kind": "amenity=grave_yard",
+    "metres": 844,
+    "east": 825,
+    "north": -178
+  },
+  {
+    "name": "Krishna Prasad Memorial High School",
+    "kind": "amenity=school",
+    "metres": 856,
+    "east": 839,
+    "north": -171
+  },
+  {
+    "name": "Central Crime Station",
+    "kind": "amenity=police",
+    "metres": 869,
+    "east": 339,
+    "north": 800
+  },
+  {
+    "name": "Kuchavalal UPS",
+    "kind": "amenity=school",
+    "metres": 876,
+    "east": 876,
+    "north": 18
+  },
+  {
+    "name": "Vegitable Market",
+    "kind": "amenity=marketplace",
+    "metres": 880,
+    "east": -134,
+    "north": 870
+  },
+  {
+    "name": "Sri Sundhar",
+    "kind": "amenity=cinema",
+    "metres": 880,
+    "east": 126,
+    "north": 871
+  },
+  {
+    "name": "Shanti Nagar Junior College",
+    "kind": "amenity=college",
+    "metres": 881,
+    "east": 878,
+    "north": 77
+  },
+  {
+    "name": "St Mary's Hospital",
+    "kind": "amenity=hospital",
+    "metres": 882,
+    "east": 863,
+    "north": 183
+  },
+  {
+    "name": "3 Town police station",
+    "kind": "amenity=police",
+    "metres": 889,
+    "east": -188,
+    "north": 869
+  },
+  {
+    "name": "Rajiv Gandhi Statue",
+    "kind": "historic=memorial",
+    "metres": 891,
+    "east": 348,
+    "north": 820
+  },
+  {
+    "name": "police park",
+    "kind": "leisure=park",
+    "metres": 893,
+    "east": 808,
+    "north": -381
+  },
+  {
+    "name": "apgvb",
+    "kind": "amenity=bank",
+    "metres": 895,
+    "east": 762,
+    "north": 470
+  },
+  {
+    "name": "Lord Ganesh Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 899,
+    "east": 30,
+    "north": 898
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 899,
+    "east": 51,
+    "north": 898
+  },
+  {
+    "name": "Open Ground",
+    "kind": "leisure=playground",
+    "metres": 900,
+    "east": 772,
+    "north": -462
+  },
+  {
+    "name": "Police grounds",
+    "kind": "leisure=sports_centre",
+    "metres": 906,
+    "east": 776,
+    "north": -468
+  }
+]

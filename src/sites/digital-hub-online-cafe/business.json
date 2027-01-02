@@ -1,0 +1,59 @@
+{
+  "osm": "node/14354961701",
+  "name": "Digital Hub Online Cafe",
+  "country": "IN",
+  "kind": "amenity=internet_cafe",
+  "phone": "",
+  "street": "Begri Muslim Para",
+  "city": "Domjur",
+  "state": "West Bengal",
+  "postcode": "711411",
+  "lat": 22.616073,
+  "lon": 88.212709,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "11:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "22:00"
+      ]
+    ]
+  ]
+}

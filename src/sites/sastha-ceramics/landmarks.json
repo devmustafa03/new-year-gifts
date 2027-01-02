@@ -1,0 +1,562 @@
+[
+  {
+    "name": "EVR Periyar Salai Flyover Ramp",
+    "kind": "bridge=yes",
+    "metres": 30,
+    "east": 21,
+    "north": 22
+  },
+  {
+    "name": "EVR Periyar Salai Flyover",
+    "kind": "bridge=yes",
+    "metres": 88,
+    "east": 15,
+    "north": 87
+  },
+  {
+    "name": "Siranjeevi Hall",
+    "kind": "amenity=events_venue",
+    "metres": 168,
+    "east": 97,
+    "north": -137
+  },
+  {
+    "name": "Aanjaneya Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 221,
+    "east": -155,
+    "north": -158
+  },
+  {
+    "name": "Koyambedu Flyover",
+    "kind": "bridge=yes",
+    "metres": 225,
+    "east": 156,
+    "north": -162
+  },
+  {
+    "name": "Koyambedu Bridge",
+    "kind": "bridge=yes",
+    "metres": 282,
+    "east": -13,
+    "north": 282
+  },
+  {
+    "name": "St. Peter & St.Paul's Orthodox Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 284,
+    "east": -169,
+    "north": 228
+  },
+  {
+    "name": "Kurungaleswarar Shiva Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 289,
+    "east": -171,
+    "north": -233
+  },
+  {
+    "name": "Emirates Residency",
+    "kind": "tourism=hotel",
+    "metres": 316,
+    "east": 199,
+    "north": -246
+  },
+  {
+    "name": "Malabar Chips",
+    "kind": "amenity=fast_food",
+    "metres": 323,
+    "east": 211,
+    "north": -245
+  },
+  {
+    "name": "Yes Bank",
+    "kind": "amenity=bank",
+    "metres": 328,
+    "east": 212,
+    "north": -250
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "kind": "amenity=bank",
+    "metres": 332,
+    "east": 212,
+    "north": -255
+  },
+  {
+    "name": "Chennai Port-Maduravoyal Expressway",
+    "kind": "bridge=yes",
+    "metres": 336,
+    "east": -73,
+    "north": 328
+  },
+  {
+    "name": "Rohini Silver Screens",
+    "kind": "amenity=cinema",
+    "metres": 344,
+    "east": -339,
+    "north": 61
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 353,
+    "east": 228,
+    "north": -270
+  },
+  {
+    "name": "அருள்மிகு ஸ்ரீ சேமாத்தம்மன் திருக்கோயில்",
+    "kind": "amenity=place_of_worship",
+    "metres": 375,
+    "east": -373,
+    "north": -35
+  },
+  {
+    "name": "Chennai Metro Line 2",
+    "kind": "bridge=yes",
+    "metres": 396,
+    "east": -246,
+    "north": 310
+  },
+  {
+    "name": "Koyambedu",
+    "kind": "place=suburb",
+    "metres": 424,
+    "east": 89,
+    "north": -415
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 449,
+    "east": 304,
+    "north": -330
+  },
+  {
+    "name": "Be Well Hospitals",
+    "kind": "amenity=hospital",
+    "metres": 474,
+    "east": -72,
+    "north": 468
+  },
+  {
+    "name": "கோயம்பேடு",
+    "kind": "railway=stop",
+    "metres": 488,
+    "east": -445,
+    "north": -200
+  },
+  {
+    "name": "Koyambedu (station)",
+    "kind": "railway=station",
+    "metres": 492,
+    "east": -450,
+    "north": -200
+  },
+  {
+    "name": "Repco Bank",
+    "kind": "amenity=bank",
+    "metres": 494,
+    "east": 373,
+    "north": -324
+  },
+  {
+    "name": "Koyambedu Omni Bus Station",
+    "kind": "amenity=bus_station",
+    "metres": 497,
+    "east": -21,
+    "north": -497
+  },
+  {
+    "name": "tiruveedhi amman kovil",
+    "kind": "amenity=place_of_worship",
+    "metres": 516,
+    "east": 502,
+    "north": 119
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 522,
+    "east": 396,
+    "north": -340
+  },
+  {
+    "name": "Hotel Arun Internationaal",
+    "kind": "tourism=hotel",
+    "metres": 523,
+    "east": 402,
+    "north": -334
+  },
+  {
+    "name": "Anna Nagar KV",
+    "kind": "railway=station",
+    "metres": 550,
+    "east": -39,
+    "north": 549
+  },
+  {
+    "name": "Goldmine Hotel",
+    "kind": "tourism=hotel",
+    "metres": 575,
+    "east": 439,
+    "north": -371
+  },
+  {
+    "name": "Hotel Sangeetha",
+    "kind": "amenity=restaurant",
+    "metres": 580,
+    "east": 443,
+    "north": -375
+  },
+  {
+    "name": "Burger King",
+    "kind": "amenity=fast_food",
+    "metres": 610,
+    "east": -172,
+    "north": 585
+  },
+  {
+    "name": "Robin and Robin Health Care",
+    "kind": "amenity=hospital",
+    "metres": 616,
+    "east": -9,
+    "north": 616
+  },
+  {
+    "name": "Hotel Chennai Deluxe",
+    "kind": "tourism=hotel",
+    "metres": 617,
+    "east": -29,
+    "north": -616
+  },
+  {
+    "name": "AM Block",
+    "kind": "place=neighbourhood",
+    "metres": 620,
+    "east": 362,
+    "north": 503
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 624,
+    "east": -135,
+    "north": 609
+  },
+  {
+    "name": "PVR Cinemas VR Mall",
+    "kind": "amenity=cinema",
+    "metres": 627,
+    "east": -212,
+    "north": 590
+  },
+  {
+    "name": "Anjappar Chettinad Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 632,
+    "east": -156,
+    "north": 612
+  },
+  {
+    "name": "Chinese Wok",
+    "kind": "amenity=fast_food",
+    "metres": 632,
+    "east": -146,
+    "north": 615
+  },
+  {
+    "name": "Aasife biriyani",
+    "kind": "amenity=restaurant",
+    "metres": 633,
+    "east": 473,
+    "north": -420
+  },
+  {
+    "name": "SRM Travels",
+    "kind": "amenity=bus_station",
+    "metres": 634,
+    "east": 435,
+    "north": -461
+  },
+  {
+    "name": "The hotel royal plaza",
+    "kind": "tourism=hotel",
+    "metres": 634,
+    "east": -77,
+    "north": -629
+  },
+  {
+    "name": "Cafe Coffee Day",
+    "kind": "amenity=cafe",
+    "metres": 641,
+    "east": -170,
+    "north": 618
+  },
+  {
+    "name": "Koyambedu Police Station",
+    "kind": "amenity=police",
+    "metres": 644,
+    "east": 159,
+    "north": -624
+  },
+  {
+    "name": "Adyar Ananda Bhavan",
+    "kind": "amenity=restaurant",
+    "metres": 644,
+    "east": 481,
+    "north": -428
+  },
+  {
+    "name": "Monkey bar",
+    "kind": "amenity=bar",
+    "metres": 647,
+    "east": -274,
+    "north": 586
+  },
+  {
+    "name": "Wow! Momo",
+    "kind": "amenity=fast_food",
+    "metres": 652,
+    "east": -218,
+    "north": 614
+  },
+  {
+    "name": "Pizza Hut",
+    "kind": "amenity=restaurant",
+    "metres": 664,
+    "east": -231,
+    "north": 623
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 679,
+    "east": 458,
+    "north": -501
+  },
+  {
+    "name": "Daniel Thomas HSS",
+    "kind": "amenity=school",
+    "metres": 708,
+    "east": -703,
+    "north": -80
+  },
+  {
+    "name": "Assemebly | Gym",
+    "kind": "leisure=sports_hall",
+    "metres": 726,
+    "east": -122,
+    "north": 716
+  },
+  {
+    "name": "Police Booth",
+    "kind": "amenity=police",
+    "metres": 740,
+    "east": -721,
+    "north": -166
+  },
+  {
+    "name": "Krispy Kreme",
+    "kind": "amenity=fast_food",
+    "metres": 741,
+    "east": -330,
+    "north": 664
+  },
+  {
+    "name": "Indian Hospitals",
+    "kind": "amenity=hospital",
+    "metres": 750,
+    "east": 733,
+    "north": 158
+  },
+  {
+    "name": "KV sports ground",
+    "kind": "amenity=school",
+    "metres": 755,
+    "east": -109,
+    "north": 747
+  },
+  {
+    "name": "Jawahar Colony",
+    "kind": "place=neighbourhood",
+    "metres": 767,
+    "east": 240,
+    "north": 728
+  },
+  {
+    "name": "Nathans Cafe (Veg)",
+    "kind": "amenity=restaurant",
+    "metres": 788,
+    "east": 555,
+    "north": -559
+  },
+  {
+    "name": "Baskin-Robbins",
+    "kind": "amenity=ice_cream",
+    "metres": 789,
+    "east": -346,
+    "north": 709
+  },
+  {
+    "name": "பாலாஐி கஃபே",
+    "kind": "amenity=restaurant",
+    "metres": 802,
+    "east": 565,
+    "north": -569
+  },
+  {
+    "name": "Ambal Metriculation School",
+    "kind": "amenity=school",
+    "metres": 808,
+    "east": 782,
+    "north": -204
+  },
+  {
+    "name": "காரைக்குடி செட்டிநாடு மெஸ்",
+    "kind": "amenity=restaurant",
+    "metres": 811,
+    "east": 574,
+    "north": -573
+  },
+  {
+    "name": "Chennai Metro Line 2 (subway)",
+    "kind": "railway=subway",
+    "metres": 822,
+    "east": 81,
+    "north": 818
+  },
+  {
+    "name": "Koyambedu Market",
+    "kind": "amenity=marketplace",
+    "metres": 824,
+    "east": -624,
+    "north": -538
+  },
+  {
+    "name": "Karur Vysya Bank",
+    "kind": "amenity=bank",
+    "metres": 828,
+    "east": 811,
+    "north": 168
+  },
+  {
+    "name": "La Castle",
+    "kind": "tourism=hotel",
+    "metres": 835,
+    "east": 640,
+    "north": -537
+  },
+  {
+    "name": "Koyambedu Flower Market",
+    "kind": "amenity=marketplace",
+    "metres": 835,
+    "east": -9,
+    "north": -835
+  },
+  {
+    "name": "ஶ்ரீ சுயம்பு தீ பாஞ்ச அம்மன் ஆலயம்",
+    "kind": "amenity=place_of_worship",
+    "metres": 840,
+    "east": -835,
+    "north": -95
+  },
+  {
+    "name": "Madras Regency",
+    "kind": "tourism=hotel",
+    "metres": 840,
+    "east": 663,
+    "north": -516
+  },
+  {
+    "name": "Pump Room",
+    "kind": "man_made=water_works",
+    "metres": 866,
+    "east": -183,
+    "north": 846
+  },
+  {
+    "name": "AL Block",
+    "kind": "place=neighbourhood",
+    "metres": 872,
+    "east": 554,
+    "north": 674
+  },
+  {
+    "name": "Geetham",
+    "kind": "amenity=restaurant",
+    "metres": 873,
+    "east": 675,
+    "north": -554
+  },
+  {
+    "name": "Chennai Port–Maduravoyal Expressway",
+    "kind": "bridge=yes",
+    "metres": 887,
+    "east": 850,
+    "north": 254
+  },
+  {
+    "name": "Lokmat Bahia",
+    "kind": "amenity=restaurant",
+    "metres": 891,
+    "east": 691,
+    "north": -562
+  },
+  {
+    "name": "Koyambedu Fruit and Vegetable Market",
+    "kind": "amenity=marketplace",
+    "metres": 902,
+    "east": -328,
+    "north": -840
+  },
+  {
+    "name": "Chennai Metro Line 2 (viaduct)",
+    "kind": "bridge=viaduct",
+    "metres": 1140,
+    "east": 485,
+    "north": -1032
+  },
+  {
+    "name": "Chennai Mofussil Bus Terminus",
+    "kind": "amenity=bus_station",
+    "metres": 1164,
+    "east": 722,
+    "north": -913
+  },
+  {
+    "name": "Line 5: Madhavaram → Shozhinganallur (u/c)",
+    "kind": "bridge=viaduct",
+    "metres": 1475,
+    "east": -215,
+    "north": 1459
+  },
+  {
+    "name": "Line 5: Shozhinganallur → Madhavaram (u/c)",
+    "kind": "bridge=viaduct",
+    "metres": 1478,
+    "east": -223,
+    "north": 1461
+  },
+  {
+    "name": "Line 6: Koyambedu → Pattabiram (proposed)",
+    "kind": "bridge=viaduct",
+    "metres": 8814,
+    "east": -8309,
+    "north": 2940
+  },
+  {
+    "name": "Cooum",
+    "kind": "waterway=river",
+    "metres": 14312,
+    "east": -14274,
+    "north": 1045
+  },
+  {
+    "name": "கூவம் ஆறு",
+    "kind": "waterway=river",
+    "metres": 15504,
+    "east": -15469,
+    "north": 1045
+  }
+]

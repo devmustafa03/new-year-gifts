@@ -1,0 +1,54 @@
+{
+  "osm": "node/14101990501",
+  "name": "Patel Timber Depo",
+  "country": "IN",
+  "kind": "craft=sawmill",
+  "phone": "",
+  "street": "2-3-240 venkatagiri road",
+  "city": "Khammam",
+  "state": "Telangana",
+  "postcode": "507004",
+  "lat": 17.2362075,
+  "lon": 80.137659,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "09:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "19:00"
+      ]
+    ]
+  ]
+}

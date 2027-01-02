@@ -1,0 +1,59 @@
+{
+  "osm": "node/4177557690",
+  "name": "Joshi General Store",
+  "country": "IN",
+  "kind": "shop=convenience",
+  "phone": "+919968229254",
+  "street": "H.No-206 Chiliyanaula Road ",
+  "city": "Chilyanaula",
+  "state": "Uttarakhand",
+  "postcode": "263645",
+  "lat": 29.6635873,
+  "lon": 79.4085131,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "08:30",
+        "20:15"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "20:15"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "20:15"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "20:15"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "20:15"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "20:15"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "20:15"
+      ]
+    ]
+  ]
+}

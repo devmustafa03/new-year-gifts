@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Digital hub online cafe",
+    "kind": "amenity=internet_cafe",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Amropali Garden",
+    "kind": "amenity=events_venue",
+    "metres": 741,
+    "east": 731,
+    "north": -119
+  },
+  {
+    "name": "Domjur",
+    "kind": "railway=station",
+    "metres": 3033,
+    "east": -325,
+    "north": 3016
+  },
+  {
+    "name": "Jhaluarbar",
+    "kind": "railway=halt",
+    "metres": 4251,
+    "east": 4055,
+    "north": 1275
+  },
+  {
+    "name": "Dansi",
+    "kind": "railway=halt",
+    "metres": 5529,
+    "east": 5488,
+    "north": 674
+  },
+  {
+    "name": "Mourigram",
+    "kind": "railway=station",
+    "metres": 5976,
+    "east": 4452,
+    "north": -3986
+  },
+  {
+    "name": "Sankrail",
+    "kind": "railway=station",
+    "metres": 5986,
+    "east": -233,
+    "north": -5981
+  },
+  {
+    "name": "Abada",
+    "kind": "railway=station",
+    "metres": 7712,
+    "east": -1355,
+    "north": -7592
+  },
+  {
+    "name": "Santragachi Junction",
+    "kind": "railway=station",
+    "metres": 8030,
+    "east": 7231,
+    "north": -3492
+  },
+  {
+    "name": "Ramrajatala",
+    "kind": "railway=station",
+    "metres": 9151,
+    "east": 8627,
+    "north": -3052
+  },
+  {
+    "name": "Bargachia",
+    "kind": "railway=station",
+    "metres": 9521,
+    "east": -7670,
+    "north": 5641
+  },
+  {
+    "name": "Dashnagar",
+    "kind": "railway=station",
+    "metres": 10038,
+    "east": 9834,
+    "north": -2012
+  },
+  {
+    "name": "Nalpur",
+    "kind": "railway=station",
+    "metres": 10062,
+    "east": -2738,
+    "north": -9682
+  },
+  {
+    "name": "Dankuni",
+    "kind": "railway=station",
+    "metres": 10573,
+    "east": 8021,
+    "north": 6889
+  },
+  {
+    "name": "Dankuni (town)",
+    "kind": "place=town",
+    "metres": 10877,
+    "east": 8019,
+    "north": 7349
+  },
+  {
+    "name": "Padmapukur",
+    "kind": "railway=halt",
+    "metres": 10942,
+    "east": 9560,
+    "north": -5323
+  },
+  {
+    "name": "Santoshpur",
+    "kind": "railway=station",
+    "metres": 11869,
+    "east": 5997,
+    "north": -10243
+  },
+  {
+    "name": "Akra",
+    "kind": "railway=station",
+    "metres": 11890,
+    "east": 3758,
+    "north": -11281
+  },
+  {
+    "name": "Howrah",
+    "kind": "place=city",
+    "metres": 12479,
+    "east": 11550,
+    "north": -4725
+  },
+  {
+    "name": "Nangi",
+    "kind": "railway=station",
+    "metres": 12943,
+    "east": 1094,
+    "north": -12897
+  },
+  {
+    "name": "Liluah",
+    "kind": "railway=station",
+    "metres": 13030,
+    "east": 13019,
+    "north": 538
+  },
+  {
+    "name": "Belur",
+    "kind": "railway=station",
+    "metres": 13244,
+    "east": 13062,
+    "north": 2188
+  },
+  {
+    "name": "Bauria",
+    "kind": "railway=station",
+    "metres": 13622,
+    "east": -5078,
+    "north": -12640
+  },
+  {
+    "name": "Bally",
+    "kind": "railway=station",
+    "metres": 13812,
+    "east": 13112,
+    "north": 4341
+  },
+  {
+    "name": "Komagata Maru Budge Budge",
+    "kind": "railway=station",
+    "metres": 13835,
+    "east": -1834,
+    "north": -13713
+  },
+  {
+    "name": "Prinsep Ghat",
+    "kind": "railway=station",
+    "metres": 13878,
+    "east": 12197,
+    "north": -6621
+  },
+  {
+    "name": "Eden Gardens",
+    "kind": "railway=station",
+    "metres": 14154,
+    "east": 12908,
+    "north": -5806
+  },
+  {
+    "name": "Brace Bridge",
+    "kind": "railway=station",
+    "metres": 14211,
+    "east": 9087,
+    "north": -10926
+  },
+  {
+    "name": "Kidderpore",
+    "kind": "place=suburb",
+    "metres": 14270,
+    "east": 11088,
+    "north": -8983
+  },
+  {
+    "name": "Uttarpara",
+    "kind": "railway=station",
+    "metres": 14366,
+    "east": 13198,
+    "north": 5674
+  },
+  {
+    "name": "BBD Bagh",
+    "kind": "railway=station",
+    "metres": 14438,
+    "east": 13762,
+    "north": -4367
+  },
+  {
+    "name": "Ahiritola Ghat",
+    "kind": "amenity=ferry_terminal",
+    "metres": 14612,
+    "east": 14447,
+    "north": -2190
+  },
+  {
+    "name": "Sovabazar Ahiritola",
+    "kind": "railway=station",
+    "metres": 14760,
+    "east": 14615,
+    "north": -2064
+  },
+  {
+    "name": "Beniatola Ghat",
+    "kind": "amenity=ferry_terminal",
+    "metres": 14812,
+    "east": 14682,
+    "north": -1961
+  },
+  {
+    "name": "B. B. D. Bagh",
+    "kind": "place=suburb",
+    "metres": 14848,
+    "east": 14011,
+    "north": -4914
+  },
+  {
+    "name": "Shobha Bazar Ghat",
+    "kind": "amenity=ferry_terminal",
+    "metres": 14904,
+    "east": 14787,
+    "north": -1867
+  },
+  {
+    "name": "Jorasanko",
+    "kind": "place=suburb",
+    "metres": 15192,
+    "east": 14750,
+    "north": -3636
+  },
+  {
+    "name": "Hind Motor",
+    "kind": "railway=station",
+    "metres": 15250,
+    "east": 13265,
+    "north": 7523
+  },
+  {
+    "name": "Esplanade",
+    "kind": "place=suburb",
+    "metres": 15317,
+    "east": 14145,
+    "north": -5876
+  },
+  {
+    "name": "Shobha Bazar",
+    "kind": "place=suburb",
+    "metres": 15588,
+    "east": 15394,
+    "north": -2453
+  },
+  {
+    "name": "Bag Bazar",
+    "kind": "place=suburb",
+    "metres": 15595,
+    "east": 15511,
+    "north": -1613
+  },
+  {
+    "name": "Girish Park",
+    "kind": "place=suburb",
+    "metres": 15880,
+    "east": 15547,
+    "north": -3237
+  },
+  {
+    "name": "New Market",
+    "kind": "amenity=post_office",
+    "metres": 15941,
+    "east": 14615,
+    "north": -6365
+  },
+  {
+    "name": "West Bengal Fire Service HQ",
+    "kind": "amenity=fire_station",
+    "metres": 15980,
+    "east": 14608,
+    "north": -6477
+  },
+  {
+    "name": "Calcutta Medical College & Hospital",
+    "kind": "amenity=hospital",
+    "metres": 16044,
+    "east": 15283,
+    "north": -4881
+  },
+  {
+    "name": "Dakshineshwar",
+    "kind": "railway=station",
+    "metres": 16081,
+    "east": 15522,
+    "north": 4205
+  },
+  {
+    "name": "Bowbazar",
+    "kind": "place=suburb",
+    "metres": 16116,
+    "east": 15296,
+    "north": -5074
+  },
+  {
+    "name": "Shyam Bazar",
+    "kind": "place=suburb",
+    "metres": 16235,
+    "east": 16110,
+    "north": -2013
+  },
+  {
+    "name": "Kolkata",
+    "kind": "place=city",
+    "metres": 16271,
+    "east": 15536,
+    "north": -4834
+  },
+  {
+    "name": "Chengail",
+    "kind": "railway=station",
+    "metres": 16305,
+    "east": -7579,
+    "north": -14436
+  },
+  {
+    "name": "Budge Budge",
+    "kind": "place=city",
+    "metres": 16347,
+    "east": -3985,
+    "north": -15854
+  },
+  {
+    "name": "Konnagar",
+    "kind": "railway=station",
+    "metres": 16365,
+    "east": 13338,
+    "north": 9483
+  },
+  {
+    "name": "Tal Tala",
+    "kind": "place=suburb",
+    "metres": 16682,
+    "east": 15423,
+    "north": -6358
+  },
+  {
+    "name": "Furfura Sharif",
+    "kind": "tourism=attraction",
+    "metres": 16832,
+    "east": -8149,
+    "north": 14728
+  },
+  {
+    "name": "Vidyasagar State General Hospital",
+    "kind": "amenity=hospital",
+    "metres": 16854,
+    "east": 10648,
+    "north": -13064
+  },
+  {
+    "name": "Asutosh College",
+    "kind": "amenity=college",
+    "metres": 17029,
+    "east": 13717,
+    "north": -10091
+  },
+  {
+    "name": "Jogomaya Devi College",
+    "kind": "amenity=college",
+    "metres": 17037,
+    "east": 13718,
+    "north": -10103
+  },
+  {
+    "name": "Chetla",
+    "kind": "place=suburb",
+    "metres": 17068,
+    "east": 12768,
+    "north": -11327
+  },
+  {
+    "name": "Chittaranjan National Cancer Institute Hospital",
+    "kind": "amenity=hospital",
+    "metres": 17076,
+    "east": 13763,
+    "north": -10108
+  },
+  {
+    "name": "Sealdah",
+    "kind": "railway=station",
+    "metres": 17135,
+    "east": 16277,
+    "north": -5355
+  },
+  {
+    "name": "Entali",
+    "kind": "place=suburb",
+    "metres": 17340,
+    "east": 15958,
+    "north": -6783
+  },
+  {
+    "name": "Baranagar Road",
+    "kind": "railway=station",
+    "metres": 17574,
+    "east": 17073,
+    "north": 4165
+  },
+  {
+    "name": "Beniapukur",
+    "kind": "place=suburb",
+    "metres": 17646,
+    "east": 15993,
+    "north": -7458
+  },
+  {
+    "name": "Narkeldanga",
+    "kind": "place=suburb",
+    "metres": 17774,
+    "east": 17214,
+    "north": -4425
+  },
+  {
+    "name": "Kalighat",
+    "kind": "place=suburb",
+    "metres": 17838,
+    "east": 13872,
+    "north": -11215
+  },
+  {
+    "name": "Maniktala",
+    "kind": "place=suburb",
+    "metres": 18005,
+    "east": 17734,
+    "north": -3115
+  },
+  {
+    "name": "Rishra",
+    "kind": "railway=station",
+    "metres": 18074,
+    "east": 13433,
+    "north": 12093
+  },
+  {
+    "name": "Fuleswar",
+    "kind": "railway=station",
+    "metres": 18375,
+    "east": -9974,
+    "north": -15433
+  },
+  {
+    "name": "Bidhannagar Road",
+    "kind": "railway=stop",
+    "metres": 18498,
+    "east": 18299,
+    "north": -2704
+  },
+  {
+    "name": "Park Circus",
+    "kind": "railway=station",
+    "metres": 18562,
+    "east": 16562,
+    "north": -8382
+  },
+  {
+    "name": "Phoolbagan",
+    "kind": "place=neighbourhood",
+    "metres": 18805,
+    "east": 18159,
+    "north": -4888
+  },
+  {
+    "name": "Belgharia",
+    "kind": "railway=station",
+    "metres": 18825,
+    "east": 18138,
+    "north": 5041
+  },
+  {
+    "name": "Tollygunge",
+    "kind": "place=suburb",
+    "metres": 18889,
+    "east": 13634,
+    "north": -13073
+  },
+  {
+    "name": "Agarpara",
+    "kind": "railway=station",
+    "metres": 19238,
+    "east": 17742,
+    "north": 7437
+  },
+  {
+    "name": "Lake Town",
+    "kind": "place=suburb",
+    "metres": 19584,
+    "east": 19550,
+    "north": -1152
+  },
+  {
+    "name": "Ballygunge Junction",
+    "kind": "railway=station",
+    "metres": 19591,
+    "east": 16366,
+    "north": -10768
+  },
+  {
+    "name": "Sodpur",
+    "kind": "railway=station",
+    "metres": 19755,
+    "east": 17427,
+    "north": 9303
+  },
+  {
+    "name": "Uluberia",
+    "kind": "place=city",
+    "metres": 19895,
+    "east": -11468,
+    "north": -16257
+  },
+  {
+    "name": "Serampore",
+    "kind": "railway=station",
+    "metres": 20107,
+    "east": 12907,
+    "north": 15418
+  },
+  {
+    "name": "Uluberia (station)",
+    "kind": "railway=station",
+    "metres": 20139,
+    "east": -12214,
+    "north": -16013
+  },
+  {
+    "name": "Dhakuria",
+    "kind": "railway=station",
+    "metres": 20169,
+    "east": 16279,
+    "north": -11907
+  },
+  {
+    "name": "Bikramgarh",
+    "kind": "place=suburb",
+    "metres": 20270,
+    "east": 15301,
+    "north": -13295
+  },
+  {
+    "name": "Katju Nagar",
+    "kind": "place=suburb",
+    "metres": 20282,
+    "east": 15548,
+    "north": -13024
+  },
+  {
+    "name": "Amta",
+    "kind": "railway=station",
+    "metres": 20450,
+    "east": -19917,
+    "north": -4639
+  },
+  {
+    "name": "Poddar Nagar",
+    "kind": "place=suburb",
+    "metres": 20475,
+    "east": 15777,
+    "north": -13050
+  },
+  {
+    "name": "Khardaha",
+    "kind": "place=town",
+    "metres": 20594,
+    "east": 17353,
+    "north": 11090
+  },
+  {
+    "name": "Dum Dum Cantonment",
+    "kind": "railway=station",
+    "metres": 20607,
+    "east": 20481,
+    "north": 2273
+  },
+  {
+    "name": "Golf Green",
+    "kind": "place=suburb",
+    "metres": 20680,
+    "east": 15324,
+    "north": -13886
+  },
+  {
+    "name": "Khardaha (station)",
+    "kind": "railway=station",
+    "metres": 20835,
+    "east": 16955,
+    "north": 12109
+  },
+  {
+    "name": "Jadavpur",
+    "kind": "place=suburb",
+    "metres": 21081,
+    "east": 16256,
+    "north": -13422
+  }
+]

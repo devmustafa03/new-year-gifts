@@ -1,0 +1,29 @@
+{
+  "library": {
+    "title": "Rampur Raza Library, Rampur, Uttar Pradesh",
+    "creator": "Utkarsh Nandan Oreya",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rampur_Raza_Library,_Rampur,_Uttar_Pradesh.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "gateway": {
+    "title": "Artillery Lines in Rampur, Uttar Pradesh (c. 1911)",
+    "creator": "Unknown author",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Artillery_Lines_in_Rampur,_Uttar_Pradesh_(c._1911).jpg",
+    "width": 960,
+    "height": 693
+  },
+  "cotton": {
+    "title": "Les merveilles de l'industrie, 1873 \"Le cotonnier, sa fleur et ses graines enveloppées de leur duvet\". (4724247134)",
+    "creator": "Louis Figuier",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Les_merveilles_de_l%27industrie,_1873_%22Le_cotonnier,_sa_fleur_et_ses_graines_envelopp%C3%A9es_de_leur_duvet%22._(4724247134).jpg",
+    "width": 1600,
+    "height": 1870
+  }
+}

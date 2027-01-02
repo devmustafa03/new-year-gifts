@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Ambattur Industrial Estate",
+    "kind": "amenity=drinking_water",
+    "metres": 370,
+    "east": -273,
+    "north": -250
+  },
+  {
+    "name": "Ambattur Estate Bus shelter",
+    "kind": "amenity=shelter",
+    "metres": 418,
+    "east": -341,
+    "north": -242
+  },
+  {
+    "name": "Ambattur Estate Bus Terminus",
+    "kind": "amenity=bus_station",
+    "metres": 420,
+    "east": -341,
+    "north": -246
+  },
+  {
+    "name": "Mangalapuram",
+    "kind": "place=neighbourhood",
+    "metres": 528,
+    "east": -512,
+    "north": 128
+  },
+  {
+    "name": "Murugan Idli Shop",
+    "kind": "amenity=restaurant",
+    "metres": 755,
+    "east": 160,
+    "north": -738
+  },
+  {
+    "name": "SIDCO Industrial Estate",
+    "kind": "place=neighbourhood",
+    "metres": 896,
+    "east": -375,
+    "north": 814
+  },
+  {
+    "name": "Line 6: Koyambedu → Pattabiram (proposed)",
+    "kind": "bridge=viaduct",
+    "metres": 5466,
+    "east": -5466,
+    "north": -6
+  },
+  {
+    "name": "Ambattur",
+    "kind": "place=town",
+    "metres": 1048,
+    "east": -956,
+    "north": 430
+  },
+  {
+    "name": "Pattaravakkam",
+    "kind": "railway=station",
+    "metres": 1572,
+    "east": -692,
+    "north": 1412
+  },
+  {
+    "name": "Korattur",
+    "kind": "place=suburb",
+    "metres": 1688,
+    "east": 1284,
+    "north": 1096
+  },
+  {
+    "name": "Padi",
+    "kind": "place=suburb",
+    "metres": 2099,
+    "east": 2088,
+    "north": 210
+  },
+  {
+    "name": "Anna Nagar West",
+    "kind": "place=suburb",
+    "metres": 2280,
+    "east": 2116,
+    "north": -849
+  },
+  {
+    "name": "Mogappair East",
+    "kind": "place=suburb",
+    "metres": 2367,
+    "east": 1225,
+    "north": -2025
+  },
+  {
+    "name": "Padi (halt)",
+    "kind": "railway=halt",
+    "metres": 2398,
+    "east": 2388,
+    "north": 218
+  },
+  {
+    "name": "Nerkundram",
+    "kind": "place=suburb",
+    "metres": 3851,
+    "east": 1205,
+    "north": -3658
+  },
+  {
+    "name": "Villivakkam",
+    "kind": "place=suburb",
+    "metres": 3941,
+    "east": 3932,
+    "north": 261
+  },
+  {
+    "name": "Anna Nagar",
+    "kind": "place=suburb",
+    "metres": 4035,
+    "east": 3747,
+    "north": -1498
+  },
+  {
+    "name": "Maduravoyal",
+    "kind": "place=town",
+    "metres": 4204,
+    "east": -632,
+    "north": -4156
+  },
+  {
+    "name": "Arumbakkam",
+    "kind": "place=suburb",
+    "metres": 4893,
+    "east": 3833,
+    "north": -3042
+  },
+  {
+    "name": "GKM Colony",
+    "kind": "place=neighbourhood",
+    "metres": 5294,
+    "east": 5170,
+    "north": 1141
+  },
+  {
+    "name": "Virugambakkam",
+    "kind": "place=suburb",
+    "metres": 5872,
+    "east": 2050,
+    "north": -5503
+  },
+  {
+    "name": "Periyar Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 5890,
+    "east": 5671,
+    "north": 1591
+  },
+  {
+    "name": "Saligramam",
+    "kind": "place=suburb",
+    "metres": 6003,
+    "east": 3356,
+    "north": -4977
+  },
+  {
+    "name": "Aminjikarai",
+    "kind": "place=suburb",
+    "metres": 6136,
+    "east": 5179,
+    "north": -3291
+  },
+  {
+    "name": "Thiruverkadu",
+    "kind": "place=suburb",
+    "metres": 6187,
+    "east": -5268,
+    "north": -3245
+  },
+  {
+    "name": "Agaram",
+    "kind": "place=neighbourhood",
+    "metres": 6343,
+    "east": 6177,
+    "north": 1441
+  },
+  {
+    "name": "Shenoy Nagar",
+    "kind": "place=suburb",
+    "metres": 6439,
+    "east": 5906,
+    "north": -2564
+  },
+  {
+    "name": "Valasaravakkam",
+    "kind": "place=suburb",
+    "metres": 6537,
+    "east": 264,
+    "north": -6532
+  },
+  {
+    "name": "Ayanavaram",
+    "kind": "place=suburb",
+    "metres": 6836,
+    "east": 6790,
+    "north": -789
+  },
+  {
+    "name": "Choolaimedu",
+    "kind": "place=suburb",
+    "metres": 7243,
+    "east": 5680,
+    "north": -4494
+  },
+  {
+    "name": "Kilpauk",
+    "kind": "place=suburb",
+    "metres": 7363,
+    "east": 7070,
+    "north": -2058
+  },
+  {
+    "name": "Perambur",
+    "kind": "place=suburb",
+    "metres": 7607,
+    "east": 7507,
+    "north": 1227
+  },
+  {
+    "name": "Nesapakkam",
+    "kind": "place=neighbourhood",
+    "metres": 7747,
+    "east": 2008,
+    "north": -7482
+  },
+  {
+    "name": "Sembium",
+    "kind": "place=neighbourhood",
+    "metres": 7757,
+    "east": 7420,
+    "north": 2261
+  },
+  {
+    "name": "Kalaignar Karunanidhi Nagar",
+    "kind": "amenity=hospital",
+    "metres": 7851,
+    "east": 3517,
+    "north": -7019
+  },
+  {
+    "name": "Ramapuram",
+    "kind": "place=suburb",
+    "metres": 7852,
+    "east": 665,
+    "north": -7824
+  },
+  {
+    "name": "Porur",
+    "kind": "place=suburb",
+    "metres": 7867,
+    "east": -1572,
+    "north": -7708
+  },
+  {
+    "name": "MGR Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 8051,
+    "east": 2848,
+    "north": -7530
+  },
+  {
+    "name": "Moolakadai",
+    "kind": "place=neighbourhood",
+    "metres": 8074,
+    "east": 7472,
+    "north": 3058
+  },
+  {
+    "name": "Kodambakkam",
+    "kind": "place=suburb",
+    "metres": 8083,
+    "east": 5584,
+    "north": -5844
+  },
+  {
+    "name": "Chetpet",
+    "kind": "railway=station",
+    "metres": 8142,
+    "east": 7551,
+    "north": -3046
+  },
+  {
+    "name": "Thelliyaragaram",
+    "kind": "place=neighbourhood",
+    "metres": 8378,
+    "east": -3233,
+    "north": -7729
+  },
+  {
+    "name": "Chetpet (suburb)",
+    "kind": "place=suburb",
+    "metres": 8391,
+    "east": 7700,
+    "north": -3335
+  },
+  {
+    "name": "Nungambakkam",
+    "kind": "place=suburb",
+    "metres": 8565,
+    "east": 7341,
+    "north": -4413
+  },
+  {
+    "name": "Ashok Nagar",
+    "kind": "place=suburb",
+    "metres": 8611,
+    "east": 4531,
+    "north": -7322
+  },
+  {
+    "name": "Kodungaiyur",
+    "kind": "place=suburb",
+    "metres": 8710,
+    "east": 7862,
+    "north": 3749
+  },
+  {
+    "name": "Jafferkhanpet",
+    "kind": "place=neighbourhood",
+    "metres": 8736,
+    "east": 3539,
+    "north": -7987
+  },
+  {
+    "name": "Avadi",
+    "kind": "place=city",
+    "metres": 8802,
+    "east": -8588,
+    "north": 1927
+  },
+  {
+    "name": "Purasawalkam",
+    "kind": "place=suburb",
+    "metres": 9024,
+    "east": 8918,
+    "north": -1378
+  },
+  {
+    "name": "Mugalivakkam",
+    "kind": "place=suburb",
+    "metres": 9043,
+    "east": -462,
+    "north": -9031
+  },
+  {
+    "name": "Vyasarpadi",
+    "kind": "place=suburb",
+    "metres": 9403,
+    "east": 9318,
+    "north": 1263
+  },
+  {
+    "name": "Nandambakkam",
+    "kind": "place=suburb",
+    "metres": 9676,
+    "east": 1996,
+    "north": -9468
+  },
+  {
+    "name": "Manapakkam",
+    "kind": "place=suburb",
+    "metres": 9681,
+    "east": 186,
+    "north": -9679
+  },
+  {
+    "name": "Pulianthope",
+    "kind": "place=suburb",
+    "metres": 9741,
+    "east": 9741,
+    "north": -96
+  },
+  {
+    "name": "Egmore",
+    "kind": "place=suburb",
+    "metres": 9751,
+    "east": 9206,
+    "north": -3214
+  },
+  {
+    "name": "Kannammapet",
+    "kind": "place=neighbourhood",
+    "metres": 9777,
+    "east": 5996,
+    "north": -7723
+  },
+  {
+    "name": "Accord Metropolitan",
+    "kind": "tourism=hotel",
+    "metres": 9786,
+    "east": 7565,
+    "north": -6207
+  },
+  {
+    "name": "Vepery",
+    "kind": "place=suburb",
+    "metres": 9895,
+    "east": 9703,
+    "north": -1938
+  },
+  {
+    "name": "MKB Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 10085,
+    "east": 9797,
+    "north": 2391
+  },
+  {
+    "name": "Poonamallee",
+    "kind": "place=town",
+    "metres": 10279,
+    "east": -7817,
+    "north": -6675
+  },
+  {
+    "name": "Residency Towers",
+    "kind": "tourism=hotel",
+    "metres": 10293,
+    "east": 7692,
+    "north": -6840
+  },
+  {
+    "name": "Teynampet",
+    "kind": "place=suburb",
+    "metres": 10517,
+    "east": 8356,
+    "north": -6387
+  },
+  {
+    "name": "Saidapet",
+    "kind": "place=suburb",
+    "metres": 10576,
+    "east": 5548,
+    "north": -9004
+  },
+  {
+    "name": "Nandanam",
+    "kind": "place=suburb",
+    "metres": 10620,
+    "east": 7347,
+    "north": -7668
+  },
+  {
+    "name": "Gopalapuram",
+    "kind": "place=suburb",
+    "metres": 10920,
+    "east": 9262,
+    "north": -5785
+  },
+  {
+    "name": "Park Town",
+    "kind": "place=suburb",
+    "metres": 10931,
+    "east": 10800,
+    "north": -1684
+  },
+  {
+    "name": "Chola Sheraton",
+    "kind": "tourism=hotel",
+    "metres": 11104,
+    "east": 9165,
+    "north": -6269
+  },
+  {
+    "name": "Royapettah",
+    "kind": "place=suburb",
+    "metres": 11146,
+    "east": 9887,
+    "north": -5146
+  },
+  {
+    "name": "Vallalar Nagar (Mint)",
+    "kind": "place=suburb",
+    "metres": 11492,
+    "east": 11492,
+    "north": 25
+  },
+  {
+    "name": "Sowcarpet",
+    "kind": "place=neighbourhood",
+    "metres": 11536,
+    "east": 11442,
+    "north": -1470
+  },
+  {
+    "name": "Guindy",
+    "kind": "place=suburb",
+    "metres": 11566,
+    "east": 5159,
+    "north": -10352
+  },
+  {
+    "name": "Alwarpet",
+    "kind": "place=suburb",
+    "metres": 11646,
+    "east": 8866,
+    "north": -7552
+  },
+  {
+    "name": "Washermanpet",
+    "kind": "place=suburb",
+    "metres": 11861,
+    "east": 11786,
+    "north": 1328
+  },
+  {
+    "name": "George Town",
+    "kind": "historic=yes",
+    "metres": 11916,
+    "east": 11868,
+    "north": -1070
+  },
+  {
+    "name": "Raj Bhavan",
+    "kind": "place=neighbourhood",
+    "metres": 11948,
+    "east": 5813,
+    "north": -10438
+  },
+  {
+    "name": "Kotturpuram",
+    "kind": "place=suburb",
+    "metres": 11953,
+    "east": 7673,
+    "north": -9165
+  },
+  {
+    "name": "Triplicane",
+    "kind": "place=suburb",
+    "metres": 11987,
+    "east": 11072,
+    "north": -4593
+  },
+  {
+    "name": "Korukkupet",
+    "kind": "place=suburb",
+    "metres": 12237,
+    "east": 12036,
+    "north": 2208
+  },
+  {
+    "name": "Raja Annamalai Puram",
+    "kind": "place=suburb",
+    "metres": 12302,
+    "east": 8799,
+    "north": -8597
+  },
+  {
+    "name": "Chepauk",
+    "kind": "place=suburb",
+    "metres": 12324,
+    "east": 11596,
+    "north": -4172
+  },
+  {
+    "name": "Mylapore",
+    "kind": "place=suburb",
+    "metres": 12562,
+    "east": 10394,
+    "north": -7054
+  },
+  {
+    "name": "Parrys Corner",
+    "kind": "place=neighbourhood",
+    "metres": 12571,
+    "east": 12498,
+    "north": -1353
+  },
+  {
+    "name": "Pattabiram Military Siding",
+    "kind": "railway=station",
+    "metres": 12844,
+    "east": -12215,
+    "north": 3971
+  },
+  {
+    "name": "Mandaveli",
+    "kind": "place=suburb",
+    "metres": 12905,
+    "east": 9759,
+    "north": -8444
+  },
+  {
+    "name": "Tondiarpet",
+    "kind": "place=suburb",
+    "metres": 12992,
+    "east": 12664,
+    "north": 2902
+  },
+  {
+    "name": "Viswaroopa Anjaneya Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 13065,
+    "east": 2336,
+    "north": -12854
+  },
+  {
+    "name": "Royapuram",
+    "kind": "place=suburb",
+    "metres": 13224,
+    "east": 13146,
+    "north": 1438
+  },
+  {
+    "name": "Thirumazhisai",
+    "kind": "place=town",
+    "metres": 13256,
+    "east": -12146,
+    "north": -5309
+  },
+  {
+    "name": "Adambakkam",
+    "kind": "place=suburb",
+    "metres": 13488,
+    "east": 3262,
+    "north": -13088
+  },
+  {
+    "name": "Gandhinagar",
+    "kind": "place=neighbourhood",
+    "metres": 13557,
+    "east": 8791,
+    "north": -10320
+  }
+]
