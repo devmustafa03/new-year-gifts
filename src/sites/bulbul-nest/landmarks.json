@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Bulbul Nest",
+    "kind": "tourism=hostel",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Vaitankanni Huts",
+    "kind": "tourism=guest_house",
+    "metres": 38,
+    "east": -12,
+    "north": 36
+  },
+  {
+    "name": "Konggo",
+    "kind": "tourism=guest_house",
+    "metres": 46,
+    "east": 11,
+    "north": -45
+  },
+  {
+    "name": "Marron",
+    "kind": "tourism=guest_house",
+    "metres": 47,
+    "east": -38,
+    "north": -28
+  },
+  {
+    "name": "Marv-Inn's",
+    "kind": "tourism=guest_house",
+    "metres": 92,
+    "east": -65,
+    "north": 65
+  },
+  {
+    "name": "Palolem Coco Huts",
+    "kind": "tourism=guest_house",
+    "metres": 94,
+    "east": -60,
+    "north": 73
+  },
+  {
+    "name": "Papillon",
+    "kind": "tourism=guest_house",
+    "metres": 104,
+    "east": -104,
+    "north": -9
+  },
+  {
+    "name": "Big Fish",
+    "kind": "amenity=restaurant",
+    "metres": 106,
+    "east": -104,
+    "north": 20
+  },
+  {
+    "name": "Path highly inaccurate!",
+    "kind": "tourism=information",
+    "metres": 118,
+    "east": -17,
+    "north": -117
+  },
+  {
+    "name": "The Found Things",
+    "kind": "amenity=restaurant",
+    "metres": 121,
+    "east": -114,
+    "north": 41
+  },
+  {
+    "name": "Magic Trees",
+    "kind": "amenity=restaurant",
+    "metres": 130,
+    "east": -98,
+    "north": -85
+  },
+  {
+    "name": "Club Palolem",
+    "kind": "tourism=guest_house",
+    "metres": 143,
+    "east": -4,
+    "north": 143
+  },
+  {
+    "name": "Bhakti Kutir",
+    "kind": "tourism=guest_house",
+    "metres": 145,
+    "east": 85,
+    "north": -118
+  },
+  {
+    "name": "Art Resort",
+    "kind": "leisure=beach_resort",
+    "metres": 158,
+    "east": -131,
+    "north": 88
+  },
+  {
+    "name": "Tyson Place China Town",
+    "kind": "amenity=restaurant",
+    "metres": 177,
+    "east": -140,
+    "north": 108
+  },
+  {
+    "name": "Sevas",
+    "kind": "tourism=guest_house",
+    "metres": 184,
+    "east": 3,
+    "north": -184
+  },
+  {
+    "name": "Sabina",
+    "kind": "amenity=restaurant",
+    "metres": 188,
+    "east": -48,
+    "north": 182
+  },
+  {
+    "name": "O3 Beach Resort",
+    "kind": "tourism=guest_house",
+    "metres": 193,
+    "east": -148,
+    "north": 124
+  },
+  {
+    "name": "Hilias Retreat",
+    "kind": "tourism=hotel",
+    "metres": 207,
+    "east": -80,
+    "north": 191
+  },
+  {
+    "name": "Dreams of Palolem",
+    "kind": "tourism=guest_house",
+    "metres": 211,
+    "east": -159,
+    "north": 139
+  },
+  {
+    "name": "Dreams of Polalum",
+    "kind": "tourism=guest_house",
+    "metres": 213,
+    "east": -161,
+    "north": 139
+  },
+  {
+    "name": "Tide Exotica",
+    "kind": "amenity=bar",
+    "metres": 228,
+    "east": -168,
+    "north": 154
+  },
+  {
+    "name": "Green Park",
+    "kind": "tourism=guest_house",
+    "metres": 239,
+    "east": -131,
+    "north": -200
+  },
+  {
+    "name": "The Nest",
+    "kind": "tourism=guest_house",
+    "metres": 243,
+    "east": -177,
+    "north": 167
+  },
+  {
+    "name": "Holiday Inn Café",
+    "kind": "amenity=restaurant",
+    "metres": 268,
+    "east": 77,
+    "north": -257
+  },
+  {
+    "name": "Royal Italy",
+    "kind": "amenity=restaurant",
+    "metres": 271,
+    "east": -133,
+    "north": 236
+  },
+  {
+    "name": "Magic World",
+    "kind": "amenity=restaurant",
+    "metres": 274,
+    "east": -193,
+    "north": 195
+  },
+  {
+    "name": "Temple Garden",
+    "kind": "tourism=guest_house",
+    "metres": 274,
+    "east": 55,
+    "north": -268
+  },
+  {
+    "name": "Ourem 88",
+    "kind": "amenity=restaurant",
+    "metres": 277,
+    "east": -144,
+    "north": 237
+  },
+  {
+    "name": "Steak House",
+    "kind": "amenity=restaurant",
+    "metres": 279,
+    "east": -89,
+    "north": 264
+  },
+  {
+    "name": "Rococo Pelton beach huts",
+    "kind": "tourism=hostel",
+    "metres": 280,
+    "east": -184,
+    "north": 211
+  },
+  {
+    "name": "Seema's Food House",
+    "kind": "amenity=cafe",
+    "metres": 281,
+    "east": 172,
+    "north": 222
+  },
+  {
+    "name": "Rococo Restaurant & Bar",
+    "kind": "amenity=restaurant",
+    "metres": 284,
+    "east": -200,
+    "north": 202
+  },
+  {
+    "name": "Kolamb",
+    "kind": "place=village",
+    "metres": 292,
+    "east": -23,
+    "north": -291
+  },
+  {
+    "name": "Cantine Indienne",
+    "kind": "amenity=cafe",
+    "metres": 293,
+    "east": 194,
+    "north": 219
+  },
+  {
+    "name": "Royal Touch",
+    "kind": "amenity=restaurant",
+    "metres": 296,
+    "east": -205,
+    "north": 213
+  },
+  {
+    "name": "Bibhitaki",
+    "kind": "amenity=cafe",
+    "metres": 298,
+    "east": 165,
+    "north": 248
+  },
+  {
+    "name": "Laguna Vista",
+    "kind": "tourism=guest_house",
+    "metres": 301,
+    "east": 62,
+    "north": -295
+  },
+  {
+    "name": "Pavy's Cottage",
+    "kind": "amenity=restaurant",
+    "metres": 302,
+    "east": -119,
+    "north": 278
+  },
+  {
+    "name": "Rosy Paradise",
+    "kind": "tourism=guest_house",
+    "metres": 318,
+    "east": -216,
+    "north": 233
+  },
+  {
+    "name": "Neptune Point",
+    "kind": "amenity=nightclub",
+    "metres": 321,
+    "east": -158,
+    "north": -279
+  },
+  {
+    "name": "Palolem Heights",
+    "kind": "tourism=guest_house",
+    "metres": 322,
+    "east": -99,
+    "north": 306
+  },
+  {
+    "name": "Colomb house",
+    "kind": "tourism=guest_house",
+    "metres": 333,
+    "east": -33,
+    "north": -331
+  },
+  {
+    "name": "Ocean Breeze",
+    "kind": "amenity=restaurant",
+    "metres": 336,
+    "east": -19,
+    "north": -335
+  },
+  {
+    "name": "Jamia Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 336,
+    "east": 334,
+    "north": -32
+  },
+  {
+    "name": "Rian Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 338,
+    "east": -181,
+    "north": 285
+  },
+  {
+    "name": "Maria Guesthouse & Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 341,
+    "east": -58,
+    "north": 336
+  },
+  {
+    "name": "Bramha Cottages",
+    "kind": "tourism=hotel",
+    "metres": 345,
+    "east": 39,
+    "north": -343
+  },
+  {
+    "name": "The Place Sea View",
+    "kind": "tourism=guest_house",
+    "metres": 346,
+    "east": -232,
+    "north": 257
+  },
+  {
+    "name": "Alario's garden",
+    "kind": "amenity=restaurant",
+    "metres": 349,
+    "east": -167,
+    "north": 307
+  },
+  {
+    "name": "Palolem Lane Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 374,
+    "east": -221,
+    "north": 302
+  },
+  {
+    "name": "Colomb Beach",
+    "kind": "natural=beach",
+    "metres": 376,
+    "east": -75,
+    "north": -368
+  },
+  {
+    "name": "Kingz Villa",
+    "kind": "tourism=guest_house",
+    "metres": 379,
+    "east": 62,
+    "north": 374
+  },
+  {
+    "name": "Kala Bahia",
+    "kind": "amenity=restaurant",
+    "metres": 380,
+    "east": -9,
+    "north": -380
+  },
+  {
+    "name": "Karma Café Bakery",
+    "kind": "amenity=cafe",
+    "metres": 380,
+    "east": 373,
+    "north": -73
+  },
+  {
+    "name": "Dylan",
+    "kind": "amenity=restaurant",
+    "metres": 384,
+    "east": -257,
+    "north": 285
+  },
+  {
+    "name": "Anant Goa Bar and Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 384,
+    "east": -66,
+    "north": 378
+  },
+  {
+    "name": "Cesare’s Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 389,
+    "east": 374,
+    "north": -108
+  },
+  {
+    "name": "German Bakery Classic Bar & Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 399,
+    "east": -59,
+    "north": 395
+  },
+  {
+    "name": "Palolem guest house",
+    "kind": "tourism=hotel",
+    "metres": 403,
+    "east": 34,
+    "north": 402
+  },
+  {
+    "name": "Mandala House",
+    "kind": "tourism=hostel",
+    "metres": 404,
+    "east": 117,
+    "north": 387
+  },
+  {
+    "name": "Nabu",
+    "kind": "tourism=hotel",
+    "metres": 410,
+    "east": -253,
+    "north": 322
+  },
+  {
+    "name": "Avocado Garden",
+    "kind": "amenity=restaurant",
+    "metres": 424,
+    "east": 33,
+    "north": 423
+  },
+  {
+    "name": "Coco Hostel",
+    "kind": "tourism=hostel",
+    "metres": 437,
+    "east": -52,
+    "north": 434
+  },
+  {
+    "name": "Mitra Hostel Palolem",
+    "kind": "tourism=hostel",
+    "metres": 443,
+    "east": 123,
+    "north": 426
+  },
+  {
+    "name": "Sevas2",
+    "kind": "tourism=guest_house",
+    "metres": 448,
+    "east": -230,
+    "north": 385
+  },
+  {
+    "name": "La La Land",
+    "kind": "tourism=guest_house",
+    "metres": 455,
+    "east": 184,
+    "north": -416
+  },
+  {
+    "name": "Baa’s Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 473,
+    "east": 425,
+    "north": -208
+  },
+  {
+    "name": "China Town",
+    "kind": "amenity=restaurant",
+    "metres": 485,
+    "east": -330,
+    "north": 355
+  },
+  {
+    "name": "Cleo's",
+    "kind": "amenity=cafe",
+    "metres": 494,
+    "east": 113,
+    "north": 481
+  },
+  {
+    "name": "Resort De Palolem",
+    "kind": "tourism=guest_house",
+    "metres": 498,
+    "east": -337,
+    "north": 367
+  },
+  {
+    "name": "Le Petit Palolem",
+    "kind": "amenity=restaurant",
+    "metres": 501,
+    "east": -293,
+    "north": 406
+  },
+  {
+    "name": "Panta Rei Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 505,
+    "east": -307,
+    "north": 401
+  },
+  {
+    "name": "Cleopatra Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 507,
+    "east": 94,
+    "north": 498
+  },
+  {
+    "name": "Ma-Rita",
+    "kind": "amenity=restaurant",
+    "metres": 522,
+    "east": -353,
+    "north": 384
+  },
+  {
+    "name": "Ciao!",
+    "kind": "leisure=resort",
+    "metres": 523,
+    "east": 171,
+    "north": -494
+  },
+  {
+    "name": "Hira Bar & Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 526,
+    "east": -184,
+    "north": 493
+  },
+  {
+    "name": "Mosh Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 531,
+    "east": -363,
+    "north": 387
+  },
+  {
+    "name": "Mosh",
+    "kind": "tourism=hotel",
+    "metres": 535,
+    "east": -339,
+    "north": 414
+  },
+  {
+    "name": "Sameer Classic",
+    "kind": "amenity=restaurant",
+    "metres": 538,
+    "east": -195,
+    "north": 501
+  },
+  {
+    "name": "Cleron Coco-Huts",
+    "kind": "tourism=guest_house",
+    "metres": 544,
+    "east": -367,
+    "north": 402
+  },
+  {
+    "name": "Mallika Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 547,
+    "east": -88,
+    "north": 540
+  },
+  {
+    "name": "Su-Maya",
+    "kind": "amenity=restaurant",
+    "metres": 549,
+    "east": -205,
+    "north": 509
+  },
+  {
+    "name": "San Pedru",
+    "kind": "tourism=guest_house",
+    "metres": 553,
+    "east": -377,
+    "north": 404
+  },
+  {
+    "name": "Tropical Bay Beach Cottage",
+    "kind": "tourism=hotel",
+    "metres": 571,
+    "east": -318,
+    "north": 474
+  },
+  {
+    "name": "Camp SanFrancisco",
+    "kind": "tourism=guest_house",
+    "metres": 575,
+    "east": -390,
+    "north": 422
+  },
+  {
+    "name": "Sai Family Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 576,
+    "east": 189,
+    "north": 544
+  },
+  {
+    "name": "Sobit Sarovar Portico",
+    "kind": "tourism=hotel",
+    "metres": 577,
+    "east": -191,
+    "north": 545
+  },
+  {
+    "name": "Grand Pearl Hospitality",
+    "kind": "tourism=guest_house",
+    "metres": 580,
+    "east": 197,
+    "north": 545
+  },
+  {
+    "name": "The Mill",
+    "kind": "amenity=restaurant",
+    "metres": 591,
+    "east": -41,
+    "north": 590
+  }
+]

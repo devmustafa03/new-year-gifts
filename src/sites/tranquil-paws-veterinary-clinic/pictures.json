@@ -1,0 +1,29 @@
+{
+  "armchair-cat": {
+    "title": "Sei Koyanagui - Cat sleeping on an armchair, c. 1920s",
+    "creator": "Sei Koyanagui (1896-1948)",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Sei_Koyanagui_-_Cat_sleeping_on_an_armchair,_c._1920s.jpg",
+    "width": 1600,
+    "height": 1331
+  },
+  "sleeping-dog": {
+    "title": "Slapende hond, mogelijk een spaniël, RP-P-OB-17.546",
+    "creator": "Rijksmuseum",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Slapende_hond,_mogelijk_een_spani%C3%ABl,_RP-P-OB-17.546.jpg",
+    "width": 1600,
+    "height": 1383
+  },
+  "curled-cat": {
+    "title": "Opgerold liggende, slapende kat, RP-T-1904-201",
+    "creator": "Rijksmuseum",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Opgerold_liggende,_slapende_kat,_RP-T-1904-201.jpg",
+    "width": 1600,
+    "height": 1079
+  }
+}

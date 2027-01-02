@@ -1,0 +1,618 @@
+[
+  {
+    "name": "तंदूरी स्नैक्स पॉइंट",
+    "kind": "amenity=fast_food",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Aggarwal Sweets",
+    "kind": "amenity=restaurant",
+    "metres": 22,
+    "east": -13,
+    "north": -18
+  },
+  {
+    "name": "Bikaner Sweets",
+    "kind": "amenity=restaurant",
+    "metres": 35,
+    "east": -13,
+    "north": 33
+  },
+  {
+    "name": "Bikaner",
+    "kind": "amenity=restaurant",
+    "metres": 37,
+    "east": -14,
+    "north": 34
+  },
+  {
+    "name": "Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 90,
+    "east": -89,
+    "north": -15
+  },
+  {
+    "name": "Ortho Care Hospital",
+    "kind": "amenity=hospital",
+    "metres": 96,
+    "east": 19,
+    "north": 94
+  },
+  {
+    "name": "Anytime Fitness",
+    "kind": "leisure=fitness_centre",
+    "metres": 107,
+    "east": 91,
+    "north": 57
+  },
+  {
+    "name": "The Burger Company",
+    "kind": "amenity=fast_food",
+    "metres": 124,
+    "east": -123,
+    "north": -14
+  },
+  {
+    "name": "Indus Valley Hospitals",
+    "kind": "amenity=hospital",
+    "metres": 139,
+    "east": -16,
+    "north": 138
+  },
+  {
+    "name": "Roshan Mandi",
+    "kind": "place=locality",
+    "metres": 155,
+    "east": 116,
+    "north": 103
+  },
+  {
+    "name": "Delhi Metro Grey Line",
+    "kind": "railway=subway",
+    "metres": 170,
+    "east": 165,
+    "north": 39
+  },
+  {
+    "name": "Sinha Hospital",
+    "kind": "amenity=hospital",
+    "metres": 194,
+    "east": 194,
+    "north": 1
+  },
+  {
+    "name": "Surya Kiran Hospital",
+    "kind": "amenity=hospital",
+    "metres": 198,
+    "east": 117,
+    "north": 160
+  },
+  {
+    "name": "Dharampura I",
+    "kind": "place=locality",
+    "metres": 209,
+    "east": -67,
+    "north": -198
+  },
+  {
+    "name": "Flood & Irrigation Department",
+    "kind": "amenity=public_building",
+    "metres": 210,
+    "east": 62,
+    "north": 201
+  },
+  {
+    "name": "New Heera Hospital",
+    "kind": "amenity=hospital",
+    "metres": 242,
+    "east": -233,
+    "north": 67
+  },
+  {
+    "name": "Jyoti Memorial Charitable Hospital",
+    "kind": "amenity=hospital",
+    "metres": 265,
+    "east": -264,
+    "north": -26
+  },
+  {
+    "name": "Squat Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 269,
+    "east": 269,
+    "north": 7
+  },
+  {
+    "name": "Najafgarh Stadium",
+    "kind": "leisure=stadium",
+    "metres": 273,
+    "east": -238,
+    "north": -134
+  },
+  {
+    "name": "Tehsil Najafgarh",
+    "kind": "amenity=public_building",
+    "metres": 289,
+    "east": 13,
+    "north": 289
+  },
+  {
+    "name": "Rosewood Hospital",
+    "kind": "amenity=hospital",
+    "metres": 293,
+    "east": 148,
+    "north": -253
+  },
+  {
+    "name": "Roshan Garden",
+    "kind": "place=locality",
+    "metres": 313,
+    "east": 269,
+    "north": -161
+  },
+  {
+    "name": "Nathuram Park",
+    "kind": "place=locality",
+    "metres": 322,
+    "east": 132,
+    "north": 294
+  },
+  {
+    "name": "Government Boys and Girls Senior Secondary School",
+    "kind": "amenity=school",
+    "metres": 351,
+    "east": -333,
+    "north": -111
+  },
+  {
+    "name": "Kalyani Hospital",
+    "kind": "amenity=hospital",
+    "metres": 351,
+    "east": -339,
+    "north": 91
+  },
+  {
+    "name": "Gate No. 3",
+    "kind": "railway=subway_entrance",
+    "metres": 353,
+    "east": -353,
+    "north": -1
+  },
+  {
+    "name": "Naya Bazar",
+    "kind": "place=locality",
+    "metres": 355,
+    "east": -254,
+    "north": 248
+  },
+  {
+    "name": "Najafgarh Pond Drain",
+    "kind": "waterway=drain",
+    "metres": 400,
+    "east": -98,
+    "north": -388
+  },
+  {
+    "name": "Dharampura",
+    "kind": "place=locality",
+    "metres": 426,
+    "east": -93,
+    "north": -416
+  },
+  {
+    "name": "Police Chowki",
+    "kind": "amenity=police",
+    "metres": 428,
+    "east": -427,
+    "north": 23
+  },
+  {
+    "name": "Sai Baba Enclave",
+    "kind": "place=locality",
+    "metres": 431,
+    "east": 319,
+    "north": 290
+  },
+  {
+    "name": "Najafgarh",
+    "kind": "railway=stop",
+    "metres": 445,
+    "east": -445,
+    "north": 2
+  },
+  {
+    "name": "Gate No. 2",
+    "kind": "railway=subway_entrance",
+    "metres": 465,
+    "east": -465,
+    "north": 4
+  },
+  {
+    "name": "Victoria Palace",
+    "kind": "amenity=events_venue",
+    "metres": 466,
+    "east": 464,
+    "north": 47
+  },
+  {
+    "name": "Kamla Park",
+    "kind": "place=locality",
+    "metres": 475,
+    "east": -379,
+    "north": -287
+  },
+  {
+    "name": "Gate No. 1",
+    "kind": "railway=subway_entrance",
+    "metres": 477,
+    "east": -472,
+    "north": 66
+  },
+  {
+    "name": "Haveli",
+    "kind": "amenity=events_venue",
+    "metres": 480,
+    "east": 477,
+    "north": 49
+  },
+  {
+    "name": "Public Library",
+    "kind": "amenity=library",
+    "metres": 509,
+    "east": -506,
+    "north": -54
+  },
+  {
+    "name": "Gaushala Colony",
+    "kind": "place=locality",
+    "metres": 514,
+    "east": -358,
+    "north": -369
+  },
+  {
+    "name": "Tyagi Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 527,
+    "east": -520,
+    "north": 88
+  },
+  {
+    "name": "Delhi Jal Board",
+    "kind": "amenity=public_building",
+    "metres": 530,
+    "east": 530,
+    "north": 5
+  },
+  {
+    "name": "Delhi Gate",
+    "kind": "historic=archaeological_site",
+    "metres": 536,
+    "east": -536,
+    "north": -13
+  },
+  {
+    "name": "Jami Mosque",
+    "kind": "historic=archaeological_site",
+    "metres": 558,
+    "east": -554,
+    "north": 65
+  },
+  {
+    "name": "Old Roshanpura",
+    "kind": "place=locality",
+    "metres": 607,
+    "east": -392,
+    "north": -464
+  },
+  {
+    "name": "MCD Primary , Roshanpura",
+    "kind": "amenity=school",
+    "metres": 623,
+    "east": -284,
+    "north": -554
+  },
+  {
+    "name": "Hanuman Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 625,
+    "east": -557,
+    "north": -284
+  },
+  {
+    "name": "Ajay Park",
+    "kind": "place=locality",
+    "metres": 628,
+    "east": -14,
+    "north": 628
+  },
+  {
+    "name": "Agarwal Sweet Corner",
+    "kind": "amenity=restaurant",
+    "metres": 640,
+    "east": -559,
+    "north": -311
+  },
+  {
+    "name": "Jay Hospital",
+    "kind": "amenity=hospital",
+    "metres": 651,
+    "east": -488,
+    "north": -431
+  },
+  {
+    "name": "1920 s House",
+    "kind": "historic=archaeological_site",
+    "metres": 652,
+    "east": -649,
+    "north": 63
+  },
+  {
+    "name": "Gateway",
+    "kind": "historic=archaeological_site",
+    "metres": 657,
+    "east": -654,
+    "north": 65
+  },
+  {
+    "name": "Dharamshala",
+    "kind": "historic=archaeological_site",
+    "metres": 684,
+    "east": -644,
+    "north": 231
+  },
+  {
+    "name": "Doctors Diagnostic Centre Najafgarh",
+    "kind": "amenity=hospital",
+    "metres": 692,
+    "east": -649,
+    "north": 240
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 713,
+    "east": -599,
+    "north": -386
+  },
+  {
+    "name": "Dharampura Extension",
+    "kind": "place=locality",
+    "metres": 714,
+    "east": 302,
+    "north": -647
+  },
+  {
+    "name": "Shri Sanjivani Hospital",
+    "kind": "amenity=hospital",
+    "metres": 714,
+    "east": -522,
+    "north": -487
+  },
+  {
+    "name": "Community Hall",
+    "kind": "amenity=public_building",
+    "metres": 733,
+    "east": -638,
+    "north": 360
+  },
+  {
+    "name": "Maksudabad",
+    "kind": "place=locality",
+    "metres": 746,
+    "east": -630,
+    "north": 400
+  },
+  {
+    "name": "Vijaya Bank",
+    "kind": "amenity=bank",
+    "metres": 771,
+    "east": -538,
+    "north": -552
+  },
+  {
+    "name": "Krishna Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 784,
+    "east": -736,
+    "north": 271
+  },
+  {
+    "name": "Nawada Patti",
+    "kind": "place=locality",
+    "metres": 796,
+    "east": -647,
+    "north": -463
+  },
+  {
+    "name": "Srichand Park",
+    "kind": "place=locality",
+    "metres": 802,
+    "east": 529,
+    "north": -603
+  },
+  {
+    "name": "Octagonal Well",
+    "kind": "historic=archaeological_site",
+    "metres": 811,
+    "east": -774,
+    "north": -242
+  },
+  {
+    "name": "Najafgarh Extension",
+    "kind": "place=locality",
+    "metres": 813,
+    "east": -293,
+    "north": 758
+  },
+  {
+    "name": "Punjab & Sind Bank",
+    "kind": "amenity=bank",
+    "metres": 818,
+    "east": -492,
+    "north": -654
+  },
+  {
+    "name": "Old Roshanpura Extension",
+    "kind": "place=locality",
+    "metres": 818,
+    "east": -459,
+    "north": -677
+  },
+  {
+    "name": "Mosque",
+    "kind": "historic=archaeological_site",
+    "metres": 819,
+    "east": -784,
+    "north": -238
+  },
+  {
+    "name": "Janki Hospital",
+    "kind": "amenity=hospital",
+    "metres": 824,
+    "east": -385,
+    "north": -728
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 826,
+    "east": -487,
+    "north": -667
+  },
+  {
+    "name": "Shanker Park",
+    "kind": "place=locality",
+    "metres": 840,
+    "east": 607,
+    "north": -580
+  },
+  {
+    "name": "Najafgarh (town)",
+    "kind": "place=town",
+    "metres": 853,
+    "east": -853,
+    "north": -11
+  },
+  {
+    "name": "Ram Lila Ground",
+    "kind": "leisure=playground",
+    "metres": 855,
+    "east": -830,
+    "north": -207
+  },
+  {
+    "name": "Najafgarh Police Thana",
+    "kind": "amenity=police",
+    "metres": 860,
+    "east": -810,
+    "north": -288
+  },
+  {
+    "name": "Malik Maternity Home and Surgical Centre",
+    "kind": "amenity=hospital",
+    "metres": 873,
+    "east": -802,
+    "north": 344
+  },
+  {
+    "name": "Najafgarh Post Office",
+    "kind": "amenity=post_office",
+    "metres": 876,
+    "east": -653,
+    "north": -584
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 876,
+    "east": -814,
+    "north": -323
+  },
+  {
+    "name": "Sanjevani Hospital",
+    "kind": "amenity=hospital",
+    "metres": 876,
+    "east": -362,
+    "north": -798
+  },
+  {
+    "name": "KMS Nursery",
+    "kind": "amenity=school",
+    "metres": 876,
+    "east": -578,
+    "north": -658
+  },
+  {
+    "name": "Syndicate Bank",
+    "kind": "amenity=bank",
+    "metres": 878,
+    "east": -819,
+    "north": -317
+  },
+  {
+    "name": "Sai Baba Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 879,
+    "east": 860,
+    "north": 183
+  },
+  {
+    "name": "Methodist Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 881,
+    "east": -827,
+    "north": 305
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 883,
+    "east": -825,
+    "north": -316
+  },
+  {
+    "name": "KMS Primary",
+    "kind": "amenity=school",
+    "metres": 888,
+    "east": -550,
+    "north": -697
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 897,
+    "east": -844,
+    "north": -305
+  },
+  {
+    "name": "KMS Secondary",
+    "kind": "amenity=school",
+    "metres": 910,
+    "east": -581,
+    "north": -700
+  },
+  {
+    "name": "Deepak Vihar",
+    "kind": "place=neighbourhood",
+    "metres": 916,
+    "east": -74,
+    "north": 913
+  },
+  {
+    "name": "Urban Extension Road-II",
+    "kind": "bridge=yes",
+    "metres": 1300,
+    "east": 1242,
+    "north": -385
+  },
+  {
+    "name": "Najafgarh Metro Depot",
+    "kind": "railway=depot",
+    "metres": 1608,
+    "east": 1608,
+    "north": -8
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "daniell": {
+    "title": "Daniell Hindu temples",
+    "creator": "Thomas Daniell",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Daniell_Hindu_temples.jpg",
+    "width": 1600,
+    "height": 1238
+  },
+  "tulsi": {
+    "title": "Tulsi flower",
+    "creator": "Vaikoovery",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tulsi-flower.JPG",
+    "width": 1600,
+    "height": 2133
+  },
+  "sunset": {
+    "title": "Sunset over Vrindavan - panoramio",
+    "creator": "Alexey Komarov",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sunset_over_Vrindavan_-_panoramio.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "madan-mohan": {
+    "title": "Madanmohan Mandir Vrindavan",
+    "creator": "Atarax42",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Madanmohan_Mandir_Vrindavan.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "samadhi": {
+    "title": "Srila Prabhupada samadhi in Vrindavan",
+    "creator": "Cinosaur",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Srila_Prabhupada_samadhi_in_Vrindavan.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

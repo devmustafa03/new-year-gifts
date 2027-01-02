@@ -1,0 +1,16 @@
+{
+  "osm": "node/13135689777",
+  "name": "Internet Banku",
+  "country": "IN",
+  "kind": "amenity=internet_cafe",
+  "phone": "+91 93371 78875",
+  "street": "Ring Road",
+  "city": "Cuttack",
+  "state": "Odisha",
+  "postcode": "753001",
+  "lat": 20.4844447,
+  "lon": 85.849142,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": null
+}

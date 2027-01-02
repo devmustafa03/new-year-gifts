@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Delhi - Kalka Line",
+    "kind": "bridge=yes",
+    "metres": 28,
+    "east": -27,
+    "north": -7
+  },
+  {
+    "name": "Surajpur",
+    "kind": "place=village",
+    "metres": 179,
+    "east": -164,
+    "north": 72
+  },
+  {
+    "name": "Aasam",
+    "kind": "amenity=restaurant",
+    "metres": 808,
+    "east": 347,
+    "north": -730
+  },
+  {
+    "name": "Delhi - Kalka Line (rail)",
+    "kind": "railway=rail",
+    "metres": 1456,
+    "east": -734,
+    "north": 1257
+  },
+  {
+    "name": "Kaushalya",
+    "kind": "waterway=river",
+    "metres": 10012,
+    "east": 8060,
+    "north": 5939
+  },
+  {
+    "name": "Chandi Mata Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 2012,
+    "east": -282,
+    "north": -1992
+  },
+  {
+    "name": "Kaushalya Dam",
+    "kind": "waterway=dam",
+    "metres": 2042,
+    "east": 1183,
+    "north": 1664
+  },
+  {
+    "name": "Yadavindra Gardens",
+    "kind": "tourism=attraction",
+    "metres": 3474,
+    "east": 820,
+    "north": 3376
+  },
+  {
+    "name": "Chandi Mandir",
+    "kind": "railway=station",
+    "metres": 4211,
+    "east": -1561,
+    "north": -3911
+  },
+  {
+    "name": "Pinjore",
+    "kind": "place=town",
+    "metres": 4804,
+    "east": 1091,
+    "north": 4678
+  },
+  {
+    "name": "Sukhna Lake WLS",
+    "kind": "place=village",
+    "metres": 5226,
+    "east": -5009,
+    "north": 1492
+  },
+  {
+    "name": "Army Public School Chandimandir Cantt",
+    "kind": "amenity=school",
+    "metres": 5941,
+    "east": -3283,
+    "north": -4952
+  },
+  {
+    "name": "Bir Shikargarh WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 6050,
+    "east": 5961,
+    "north": 1034
+  },
+  {
+    "name": "Morni Hills (Khol-Hi-Raitan) WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 7338,
+    "east": 3575,
+    "north": -6408
+  },
+  {
+    "name": "Garden of Silence",
+    "kind": "leisure=park",
+    "metres": 7543,
+    "east": -7059,
+    "north": -2659
+  },
+  {
+    "name": "Nada Sahib",
+    "kind": "amenity=place_of_worship",
+    "metres": 7876,
+    "east": -2167,
+    "north": -7572
+  },
+  {
+    "name": "Sukhna Lake",
+    "kind": "natural=water",
+    "metres": 8168,
+    "east": -7852,
+    "north": -2250
+  },
+  {
+    "name": "Panchkula",
+    "kind": "place=city",
+    "metres": 8562,
+    "east": -4634,
+    "north": -7200
+  },
+  {
+    "name": "Kalka",
+    "kind": "railway=station",
+    "metres": 8982,
+    "east": 2680,
+    "north": 8573
+  },
+  {
+    "name": "Kalka (town)",
+    "kind": "place=town",
+    "metres": 9110,
+    "east": 3440,
+    "north": 8436
+  },
+  {
+    "name": "Open Hand",
+    "kind": "tourism=attraction",
+    "metres": 9204,
+    "east": -9197,
+    "north": -348
+  },
+  {
+    "name": "St. John’s High School",
+    "kind": "amenity=school",
+    "metres": 9366,
+    "east": -8794,
+    "north": -3222
+  },
+  {
+    "name": "Rock Garden",
+    "kind": "tourism=attraction",
+    "metres": 9370,
+    "east": -9316,
+    "north": -1009
+  },
+  {
+    "name": "St. Kabir Public School",
+    "kind": "amenity=school",
+    "metres": 9382,
+    "east": -8603,
+    "north": -3744
+  },
+  {
+    "name": "Palace of Assembly",
+    "kind": "tourism=attraction",
+    "metres": 9600,
+    "east": -9599,
+    "north": -134
+  },
+  {
+    "name": "Kailash Bahl DAV Senior Secondary Public School",
+    "kind": "amenity=school",
+    "metres": 9781,
+    "east": -9311,
+    "north": -2996
+  },
+  {
+    "name": "Chandigarh College of Engineering and Technology",
+    "kind": "amenity=college",
+    "metres": 9892,
+    "east": -9066,
+    "north": -3958
+  },
+  {
+    "name": "Radha Soami Satsang Ghar",
+    "kind": "amenity=place_of_worship",
+    "metres": 10119,
+    "east": -1967,
+    "north": -9926
+  },
+  {
+    "name": "Chandigarh Railway Station",
+    "kind": "railway=station",
+    "metres": 10314,
+    "east": -7853,
+    "north": -6686
+  },
+  {
+    "name": "Taksal",
+    "kind": "railway=station",
+    "metres": 10398,
+    "east": 4830,
+    "north": 9208
+  },
+  {
+    "name": "Parwanoo",
+    "kind": "place=town",
+    "metres": 10409,
+    "east": 5405,
+    "north": 8896
+  },
+  {
+    "name": "Carmel Convent School",
+    "kind": "amenity=school",
+    "metres": 10470,
+    "east": -10316,
+    "north": -1791
+  },
+  {
+    "name": "The Le Corbusier Centre",
+    "kind": "tourism=museum",
+    "metres": 10587,
+    "east": -9952,
+    "north": -3612
+  },
+  {
+    "name": "Gumman",
+    "kind": "railway=station",
+    "metres": 11039,
+    "east": 6526,
+    "north": 8904
+  },
+  {
+    "name": "Government College of Art",
+    "kind": "amenity=college",
+    "metres": 11040,
+    "east": -10954,
+    "north": -1372
+  },
+  {
+    "name": "Government Museum and Art Gallery",
+    "kind": "tourism=museum",
+    "metres": 11200,
+    "east": -11103,
+    "north": -1473
+  },
+  {
+    "name": "Punjab Engineering College",
+    "kind": "amenity=college",
+    "metres": 11299,
+    "east": -11289,
+    "north": 485
+  },
+  {
+    "name": "DAV College",
+    "kind": "amenity=college",
+    "metres": 11368,
+    "east": -11312,
+    "north": -1127
+  },
+  {
+    "name": "Tagore Theatre",
+    "kind": "amenity=theatre",
+    "metres": 11380,
+    "east": -10912,
+    "north": -3229
+  },
+  {
+    "name": "Chandigarh College of Architecture",
+    "kind": "amenity=college",
+    "metres": 11439,
+    "east": -11433,
+    "north": 381
+  },
+  {
+    "name": "Lemon Tree Hotel",
+    "kind": "tourism=hotel",
+    "metres": 11498,
+    "east": -9608,
+    "north": -6315
+  },
+  {
+    "name": "Reserve Bank of India",
+    "kind": "amenity=bank",
+    "metres": 11785,
+    "east": -11602,
+    "north": -2066
+  },
+  {
+    "name": "Post Graduate Government College",
+    "kind": "amenity=college",
+    "metres": 11897,
+    "east": -11890,
+    "north": -419
+  },
+  {
+    "name": "Chandigarh",
+    "kind": "place=city",
+    "metres": 12271,
+    "east": -11845,
+    "north": -3204
+  },
+  {
+    "name": "Government Model Senior Secondary School",
+    "kind": "amenity=school",
+    "metres": 12363,
+    "east": -12229,
+    "north": -1813
+  },
+  {
+    "name": "City Bird Sanctuary",
+    "kind": "leisure=park",
+    "metres": 12438,
+    "east": -11860,
+    "north": -3749
+  },
+  {
+    "name": "Sector 16 Stadium",
+    "kind": "leisure=stadium",
+    "metres": 12525,
+    "east": -12323,
+    "north": -2240
+  },
+  {
+    "name": "Chandigarh (state)",
+    "kind": "place=state",
+    "metres": 12625,
+    "east": -12104,
+    "north": -3591
+  },
+  {
+    "name": "Panjab University",
+    "kind": "amenity=university",
+    "metres": 13138,
+    "east": -13136,
+    "north": -232
+  },
+  {
+    "name": "GMCH SECTOR 32",
+    "kind": "amenity=hospital",
+    "metres": 13155,
+    "east": -11752,
+    "north": -5912
+  },
+  {
+    "name": "Chitkara University",
+    "kind": "amenity=university",
+    "metres": 13200,
+    "east": -2978,
+    "north": 12860
+  },
+  {
+    "name": "Koti",
+    "kind": "railway=station",
+    "metres": 13233,
+    "east": 8657,
+    "north": 10008
+  },
+  {
+    "name": "Japanese garden",
+    "kind": "leisure=park",
+    "metres": 13424,
+    "east": -11707,
+    "north": -6568
+  },
+  {
+    "name": "University Institute of Engineering and Technology",
+    "kind": "amenity=college",
+    "metres": 13862,
+    "east": -13812,
+    "north": -1180
+  },
+  {
+    "name": "St. Anne's Convent School",
+    "kind": "amenity=school",
+    "metres": 13878,
+    "east": -12398,
+    "north": -6237
+  },
+  {
+    "name": "Goswami Ganesh Dutta Sanatan Dharma College",
+    "kind": "amenity=college",
+    "metres": 14126,
+    "east": -12553,
+    "north": -6479
+  },
+  {
+    "name": "Dhanas",
+    "kind": "place=village",
+    "metres": 14215,
+    "east": -14195,
+    "north": 755
+  },
+  {
+    "name": "Zirakpur",
+    "kind": "place=town",
+    "metres": 14294,
+    "east": -7986,
+    "north": -11855
+  },
+  {
+    "name": "St. Stephen's School",
+    "kind": "amenity=school",
+    "metres": 14470,
+    "east": -13167,
+    "north": -6002
+  },
+  {
+    "name": "St. Mary’s School",
+    "kind": "amenity=school",
+    "metres": 14645,
+    "east": -13047,
+    "north": -6652
+  },
+  {
+    "name": "Chandigarh Hockey Stadium",
+    "kind": "leisure=stadium",
+    "metres": 15544,
+    "east": -15099,
+    "north": -3694
+  },
+  {
+    "name": "Jabli",
+    "kind": "railway=station",
+    "metres": 15807,
+    "east": 8465,
+    "north": 13349
+  },
+  {
+    "name": "Ryan International School",
+    "kind": "amenity=school",
+    "metres": 16019,
+    "east": -14137,
+    "north": -7534
+  },
+  {
+    "name": "Kasauli",
+    "kind": "place=town",
+    "metres": 16319,
+    "east": 5589,
+    "north": 15332
+  },
+  {
+    "name": "Delhi Public School",
+    "kind": "amenity=school",
+    "metres": 16540,
+    "east": -16284,
+    "north": -2901
+  },
+  {
+    "name": "CSIR Institute for Microbial Technology",
+    "kind": "amenity=research_institute",
+    "metres": 16573,
+    "east": -16490,
+    "north": -1655
+  },
+  {
+    "name": "Homi Bhabha Cancer Hospital and Research Centre",
+    "kind": "amenity=hospital",
+    "metres": 16630,
+    "east": -15410,
+    "north": 6252
+  },
+  {
+    "name": "Karoh Peak",
+    "kind": "natural=peak",
+    "metres": 16778,
+    "east": 16652,
+    "north": -2052
+  },
+  {
+    "name": "MYS International Cricket Stadium",
+    "kind": "leisure=stadium",
+    "metres": 17295,
+    "east": -17196,
+    "north": 1846
+  },
+  {
+    "name": "Sonwara",
+    "kind": "railway=station",
+    "metres": 17610,
+    "east": 9670,
+    "north": 14718
+  },
+  {
+    "name": "The Lawrence School, Sanawar",
+    "kind": "amenity=school",
+    "metres": 17704,
+    "east": 8530,
+    "north": 15514
+  },
+  {
+    "name": "Ghagghar",
+    "kind": "railway=station",
+    "metres": 17720,
+    "east": -5287,
+    "north": -16913
+  },
+  {
+    "name": "Inderjit Singh Bindra Stadium",
+    "kind": "leisure=stadium",
+    "metres": 17766,
+    "east": -15890,
+    "north": -7946
+  },
+  {
+    "name": "OBSS International Hockey Stadium",
+    "kind": "leisure=stadium",
+    "metres": 17979,
+    "east": -16040,
+    "north": -8122
+  },
+  {
+    "name": "Sahibzada Ajitsingh Nagar (Mohali)",
+    "kind": "railway=station",
+    "metres": 18992,
+    "east": -15682,
+    "north": -10713
+  },
+  {
+    "name": "ਹਰੀਪੁਰ ਹਿੰਦੂਆਂ",
+    "kind": "place=village",
+    "metres": 19064,
+    "east": -1325,
+    "north": -19018
+  },
+  {
+    "name": "Dharampur Himachal",
+    "kind": "railway=station",
+    "metres": 19179,
+    "east": 11509,
+    "north": 15342
+  },
+  {
+    "name": "Dharampur",
+    "kind": "place=town",
+    "metres": 19267,
+    "east": 11597,
+    "north": 15386
+  },
+  {
+    "name": "Mohali",
+    "kind": "place=city",
+    "metres": 20015,
+    "east": -18372,
+    "north": -7942
+  },
+  {
+    "name": "IISER Mohali",
+    "kind": "amenity=university",
+    "metres": 20170,
+    "east": -16886,
+    "north": -11031
+  },
+  {
+    "name": "Institute of Nano Science and Technology",
+    "kind": "amenity=research_institute",
+    "metres": 20265,
+    "east": -16840,
+    "north": -11274
+  },
+  {
+    "name": "Kumarhatti",
+    "kind": "railway=station",
+    "metres": 20321,
+    "east": 14600,
+    "north": 14134
+  },
+  {
+    "name": "Baddi",
+    "kind": "place=town",
+    "metres": 21264,
+    "east": -9302,
+    "north": 19122
+  },
+  {
+    "name": "Manav Bharti University",
+    "kind": "amenity=university",
+    "metres": 21304,
+    "east": 17418,
+    "north": 12267
+  },
+  {
+    "name": "33",
+    "kind": "railway=narrow_gauge",
+    "metres": 21610,
+    "east": 16542,
+    "north": 13905
+  },
+  {
+    "name": "Barog",
+    "kind": "railway=station",
+    "metres": 22244,
+    "east": 17108,
+    "north": 14217
+  },
+  {
+    "name": "Raipur Rani",
+    "kind": "place=village",
+    "metres": 22639,
+    "east": 11213,
+    "north": -19667
+  },
+  {
+    "name": "Solan",
+    "kind": "railway=station",
+    "metres": 24740,
+    "east": 18634,
+    "north": 16274
+  },
+  {
+    "name": "Kharar",
+    "kind": "place=town",
+    "metres": 24977,
+    "east": -24933,
+    "north": -1489
+  },
+  {
+    "name": "Solan (city)",
+    "kind": "place=city",
+    "metres": 24983,
+    "east": 19018,
+    "north": 16201
+  }
+]

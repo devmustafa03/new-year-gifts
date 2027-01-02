@@ -1,0 +1,38 @@
+{
+  "box-camera": {
+    "title": "Wiki agfabox 1",
+    "creator": "RRT877",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Wiki_agfabox_1.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "plate-camera": {
+    "title": "Hanover (3885333730)",
+    "creator": "John Nuttall from Hampshire, United Kingdom",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hanover_(3885333730).jpg",
+    "width": 1280,
+    "height": 893
+  },
+  "elephants": {
+    "title": "Elephants",
+    "creator": "Miramar93 ( talk )",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Elephants.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "sculpture": {
+    "title": "Modern Art Sculpture in Garden of Five Senses, Delhi",
+    "creator": "https://www.flickr.com/photos/dirkhartung/ dirkhartung]",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Modern_Art_Sculpture_in_Garden_of_Five_Senses,_Delhi.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

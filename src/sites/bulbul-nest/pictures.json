@@ -1,0 +1,38 @@
+{
+  "bulbul": {
+    "title": "Red whiskered Bulbul",
+    "creator": "Mildeep",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Red-whiskered-Bulbul.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "eggs": {
+    "title": "RWBulbul Eggs",
+    "creator": "Kiranv80",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:RWBulbul_Eggs.jpg",
+    "width": 1600,
+    "height": 1600
+  },
+  "nest-tree": {
+    "title": "Red-whiskered Bulbul Nest (20211608163)",
+    "creator": "Mike Prince from Bangalore, India",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Red-whiskered_Bulbul_Nest_(20211608163).jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "palolem": {
+    "title": "Palolem Beach (87409357)",
+    "creator": "Alexandre Ultré",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palolem_Beach_(87409357).jpeg",
+    "width": 1600,
+    "height": 1067
+  }
+}

@@ -1,0 +1,373 @@
+[
+  {
+    "name": "Laxmi dormitory",
+    "kind": "tourism=hostel",
+    "metres": 34,
+    "east": -26,
+    "north": -22
+  },
+  {
+    "name": "UCO Bank",
+    "kind": "amenity=bank",
+    "metres": 37,
+    "east": 29,
+    "north": -23
+  },
+  {
+    "name": "Balaji bhojnalaya and dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 69,
+    "east": -3,
+    "north": -69
+  },
+  {
+    "name": "Kanha food court",
+    "kind": "amenity=restaurant",
+    "metres": 80,
+    "east": -69,
+    "north": 41
+  },
+  {
+    "name": "Vrindavan darbar",
+    "kind": "amenity=restaurant",
+    "metres": 93,
+    "east": -74,
+    "north": 56
+  },
+  {
+    "name": "Shri banke Bihari family dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 126,
+    "east": -33,
+    "north": 122
+  },
+  {
+    "name": "Bansi Wala",
+    "kind": "amenity=restaurant",
+    "metres": 127,
+    "east": -28,
+    "north": 124
+  },
+  {
+    "name": "Radha Rani",
+    "kind": "amenity=restaurant",
+    "metres": 129,
+    "east": -19,
+    "north": 128
+  },
+  {
+    "name": "Dakshin Mukhi Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 135,
+    "east": 27,
+    "north": 132
+  },
+  {
+    "name": "Chaitanya Vihar Park 1",
+    "kind": "leisure=park",
+    "metres": 150,
+    "east": -31,
+    "north": -147
+  },
+  {
+    "name": "Shri Ji Dham ashram",
+    "kind": "tourism=hotel",
+    "metres": 156,
+    "east": 64,
+    "north": 142
+  },
+  {
+    "name": "Radha Rani hospital",
+    "kind": "amenity=hospital",
+    "metres": 160,
+    "east": -102,
+    "north": -123
+  },
+  {
+    "name": "Bikanerwala",
+    "kind": "amenity=restaurant",
+    "metres": 161,
+    "east": -116,
+    "north": 111
+  },
+  {
+    "name": "Hotel Prem Inn",
+    "kind": "tourism=hotel",
+    "metres": 168,
+    "east": -121,
+    "north": 117
+  },
+  {
+    "name": "Sri chintamani kunj",
+    "kind": "amenity=place_of_worship",
+    "metres": 182,
+    "east": -146,
+    "north": 109
+  },
+  {
+    "name": "Thakur ji food plaza",
+    "kind": "amenity=restaurant",
+    "metres": 193,
+    "east": -186,
+    "north": 53
+  },
+  {
+    "name": "Banke bhojnalaya",
+    "kind": "amenity=restaurant",
+    "metres": 207,
+    "east": -199,
+    "north": 58
+  },
+  {
+    "name": "Radha Rani bhojnalaya",
+    "kind": "amenity=restaurant",
+    "metres": 221,
+    "east": -214,
+    "north": 55
+  },
+  {
+    "name": "Govardhan Leela",
+    "kind": "tourism=attraction",
+    "metres": 245,
+    "east": -122,
+    "north": 213
+  },
+  {
+    "name": "CRVS food court",
+    "kind": "amenity=restaurant",
+    "metres": 251,
+    "east": -248,
+    "north": 40
+  },
+  {
+    "name": "Chaitanya Vihar Park 2",
+    "kind": "leisure=park",
+    "metres": 262,
+    "east": -1,
+    "north": -262
+  },
+  {
+    "name": "Chaitanya Vihar Park 3",
+    "kind": "leisure=park",
+    "metres": 272,
+    "east": -183,
+    "north": -201
+  },
+  {
+    "name": "Hotel Anamsa",
+    "kind": "tourism=hotel",
+    "metres": 282,
+    "east": -281,
+    "north": -24
+  },
+  {
+    "name": "Brijwasi restaurant and dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 294,
+    "east": -289,
+    "north": 53
+  },
+  {
+    "name": "Prem Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 301,
+    "east": -216,
+    "north": 209
+  },
+  {
+    "name": "Chaitanya Vihar Park 4",
+    "kind": "leisure=park",
+    "metres": 308,
+    "east": -186,
+    "north": -245
+  },
+  {
+    "name": "The royal food plaza",
+    "kind": "amenity=restaurant",
+    "metres": 319,
+    "east": -315,
+    "north": 51
+  },
+  {
+    "name": "Chaitanya Vihar Park 5",
+    "kind": "leisure=park",
+    "metres": 358,
+    "east": -188,
+    "north": -305
+  },
+  {
+    "name": "Shivji Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 370,
+    "east": -189,
+    "north": -318
+  },
+  {
+    "name": "Кришна-Баларам мандир",
+    "kind": "amenity=place_of_worship",
+    "metres": 391,
+    "east": 312,
+    "north": 235
+  },
+  {
+    "name": "Allahabad Bank",
+    "kind": "amenity=bank",
+    "metres": 407,
+    "east": 375,
+    "north": 158
+  },
+  {
+    "name": "Krishna-Balaram Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 419,
+    "east": 330,
+    "north": 258
+  },
+  {
+    "name": "Govinda's Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 427,
+    "east": 308,
+    "north": 296
+  },
+  {
+    "name": "श्री श्री कृष्ण-बलराम मंदिर",
+    "kind": "amenity=place_of_worship",
+    "metres": 427,
+    "east": 345,
+    "north": 251
+  },
+  {
+    "name": "Bhaktivedanta Gurukul",
+    "kind": "amenity=school",
+    "metres": 432,
+    "east": 360,
+    "north": 238
+  },
+  {
+    "name": "Sandipani Muni School",
+    "kind": "amenity=school",
+    "metres": 439,
+    "east": -62,
+    "north": -435
+  },
+  {
+    "name": "Swami Bon Maharaj College",
+    "kind": "amenity=school",
+    "metres": 482,
+    "east": 478,
+    "north": 65
+  },
+  {
+    "name": "Vedanta international guesthouse",
+    "kind": "tourism=hotel",
+    "metres": 483,
+    "east": 432,
+    "north": 216
+  },
+  {
+    "name": "Дерево Кришна-Баларама",
+    "kind": "natural=wood",
+    "metres": 507,
+    "east": 125,
+    "north": 491
+  },
+  {
+    "name": "Creme. Coffee & Bakery",
+    "kind": "amenity=cafe",
+    "metres": 531,
+    "east": 128,
+    "north": 515
+  },
+  {
+    "name": "Law college",
+    "kind": "amenity=college",
+    "metres": 580,
+    "east": 550,
+    "north": 184
+  },
+  {
+    "name": "Дом Гуру",
+    "kind": "tourism=guest_house",
+    "metres": 601,
+    "east": 492,
+    "north": 346
+  },
+  {
+    "name": "ISKCON Krishna Kutir",
+    "kind": "tourism=guest_house",
+    "metres": 611,
+    "east": 416,
+    "north": 447
+  },
+  {
+    "name": "Barista-pohuista",
+    "kind": "amenity=cafe",
+    "metres": 649,
+    "east": -476,
+    "north": -441
+  },
+  {
+    "name": "Вараха-гхат",
+    "kind": "amenity=place_of_worship",
+    "metres": 669,
+    "east": 98,
+    "north": 662
+  },
+  {
+    "name": "Ашрам Гаутамы риши",
+    "kind": "amenity=place_of_worship",
+    "metres": 742,
+    "east": 123,
+    "north": 732
+  },
+  {
+    "name": "Мохана тер-гхат",
+    "kind": "amenity=place_of_worship",
+    "metres": 776,
+    "east": 218,
+    "north": 745
+  },
+  {
+    "name": "Hotel Kridha Residency",
+    "kind": "tourism=hotel",
+    "metres": 801,
+    "east": -800,
+    "north": -49
+  },
+  {
+    "name": "Govindas",
+    "kind": "amenity=grave_yard",
+    "metres": 885,
+    "east": 579,
+    "north": 669
+  },
+  {
+    "name": "Green Zone",
+    "kind": "leisure=park",
+    "metres": 887,
+    "east": 562,
+    "north": 686
+  },
+  {
+    "name": "11flowers",
+    "kind": "amenity=restaurant",
+    "metres": 892,
+    "east": 866,
+    "north": 214
+  },
+  {
+    "name": "Баладжи",
+    "kind": "tourism=hotel",
+    "metres": 904,
+    "east": 855,
+    "north": 295
+  },
+  {
+    "name": "MTJ to BDB",
+    "kind": "railway=narrow_gauge",
+    "metres": 2724,
+    "east": 844,
+    "north": -2590
+  }
+]

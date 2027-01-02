@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Internet Banku",
+    "kind": "amenity=internet_cafe",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "R² Celebrations",
+    "kind": "amenity=events_venue",
+    "metres": 47,
+    "east": 47,
+    "north": -3
+  },
+  {
+    "name": "Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 51,
+    "east": 43,
+    "north": 28
+  },
+  {
+    "name": "Monalisa Palace",
+    "kind": "amenity=events_venue",
+    "metres": 112,
+    "east": 8,
+    "north": -112
+  },
+  {
+    "name": "Poly Hospital",
+    "kind": "amenity=hospital",
+    "metres": 133,
+    "east": -127,
+    "north": 39
+  },
+  {
+    "name": "Kidy Care Hospital",
+    "kind": "amenity=hospital",
+    "metres": 214,
+    "east": 204,
+    "north": 64
+  },
+  {
+    "name": "Raghunath Jew Degree College",
+    "kind": "amenity=college",
+    "metres": 241,
+    "east": 46,
+    "north": -237
+  },
+  {
+    "name": "Mahaveer Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 303,
+    "east": 131,
+    "north": -273
+  },
+  {
+    "name": "Parswanath Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 372,
+    "east": -360,
+    "north": 94
+  },
+  {
+    "name": "Police Hospital",
+    "kind": "amenity=hospital",
+    "metres": 387,
+    "east": -385,
+    "north": -36
+  },
+  {
+    "name": "Bidanasi Police Station",
+    "kind": "amenity=police",
+    "metres": 405,
+    "east": -387,
+    "north": 120
+  },
+  {
+    "name": "Panchamukhi Hanuman Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 492,
+    "east": 491,
+    "north": 37
+  },
+  {
+    "name": "Shifa Hospital",
+    "kind": "amenity=hospital",
+    "metres": 628,
+    "east": 304,
+    "north": 550
+  },
+  {
+    "name": "Melvin Jones Lions Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 824,
+    "east": 782,
+    "north": -261
+  },
+  {
+    "name": "Bidanasi Football Ground",
+    "kind": "leisure=pitch",
+    "metres": 915,
+    "east": -873,
+    "north": -274
+  }
+]

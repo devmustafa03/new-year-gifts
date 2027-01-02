@@ -1,0 +1,415 @@
+[
+  {
+    "name": "All India Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 11,
+    "east": 4,
+    "north": 10
+  },
+  {
+    "name": "Nav Durga Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 21,
+    "east": 14,
+    "north": -15
+  },
+  {
+    "name": "Leaf Beat Bistro",
+    "kind": "amenity=cafe",
+    "metres": 25,
+    "east": 24,
+    "north": -7
+  },
+  {
+    "name": "Maa Nav Durga Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 32,
+    "east": -24,
+    "north": 21
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 43,
+    "east": 1,
+    "north": -43
+  },
+  {
+    "name": "Corporation Bank",
+    "kind": "amenity=bank",
+    "metres": 47,
+    "east": 1,
+    "north": -47
+  },
+  {
+    "name": "National Dance Theatre",
+    "kind": "amenity=music_school",
+    "metres": 110,
+    "east": -93,
+    "north": 58
+  },
+  {
+    "name": "Ambience Library",
+    "kind": "amenity=library",
+    "metres": 157,
+    "east": 97,
+    "north": 123
+  },
+  {
+    "name": "Agarwal Sweets",
+    "kind": "amenity=fast_food",
+    "metres": 186,
+    "east": 88,
+    "north": 164
+  },
+  {
+    "name": "Down Town Café & Kitchen",
+    "kind": "amenity=cafe",
+    "metres": 194,
+    "east": 90,
+    "north": 172
+  },
+  {
+    "name": "Bindu's Ayushi",
+    "kind": "leisure=fitness_centre",
+    "metres": 249,
+    "east": 141,
+    "north": 205
+  },
+  {
+    "name": "Freedom Fighters Enclave",
+    "kind": "place=neighbourhood",
+    "metres": 252,
+    "east": -97,
+    "north": 233
+  },
+  {
+    "name": "Neb Sarai",
+    "kind": "place=suburb",
+    "metres": 260,
+    "east": 162,
+    "north": -204
+  },
+  {
+    "name": "Musclemania",
+    "kind": "leisure=fitness_centre",
+    "metres": 284,
+    "east": 213,
+    "north": 188
+  },
+  {
+    "name": "Master Mind Public School",
+    "kind": "amenity=school",
+    "metres": 302,
+    "east": 248,
+    "north": 173
+  },
+  {
+    "name": "Wah Ji Wah",
+    "kind": "amenity=fast_food",
+    "metres": 307,
+    "east": 179,
+    "north": 250
+  },
+  {
+    "name": "Balhara's Le Cure Hospital",
+    "kind": "amenity=hospital",
+    "metres": 313,
+    "east": 157,
+    "north": 271
+  },
+  {
+    "name": "NG Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 318,
+    "east": 176,
+    "north": 265
+  },
+  {
+    "name": "Tip Top Tikka Corner",
+    "kind": "amenity=fast_food",
+    "metres": 333,
+    "east": 183,
+    "north": 278
+  },
+  {
+    "name": "cafe chai",
+    "kind": "amenity=cafe",
+    "metres": 343,
+    "east": -336,
+    "north": 69
+  },
+  {
+    "name": "The Pizza Pie",
+    "kind": "amenity=fast_food",
+    "metres": 349,
+    "east": 172,
+    "north": 304
+  },
+  {
+    "name": "OYO SilverKey",
+    "kind": "tourism=hotel",
+    "metres": 359,
+    "east": 142,
+    "north": 330
+  },
+  {
+    "name": "Mapel Tree Cafe",
+    "kind": "amenity=cafe",
+    "metres": 368,
+    "east": 208,
+    "north": 304
+  },
+  {
+    "name": "Ma Vaishno Devi Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 378,
+    "east": -294,
+    "north": 238
+  },
+  {
+    "name": "Lunch At Office",
+    "kind": "amenity=fast_food",
+    "metres": 382,
+    "east": 214,
+    "north": 316
+  },
+  {
+    "name": "Fitness Zone Gym II",
+    "kind": "leisure=fitness_centre",
+    "metres": 401,
+    "east": 220,
+    "north": 335
+  },
+  {
+    "name": "Cafe 147",
+    "kind": "amenity=fast_food",
+    "metres": 402,
+    "east": 223,
+    "north": 334
+  },
+  {
+    "name": "Bhairon Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 455,
+    "east": -414,
+    "north": 189
+  },
+  {
+    "name": "Karnataka",
+    "kind": "amenity=restaurant",
+    "metres": 462,
+    "east": 227,
+    "north": 402
+  },
+  {
+    "name": "Apna Punjab",
+    "kind": "amenity=fast_food",
+    "metres": 463,
+    "east": 249,
+    "north": 390
+  },
+  {
+    "name": "Happy Dough",
+    "kind": "amenity=cafe",
+    "metres": 491,
+    "east": 266,
+    "north": 413
+  },
+  {
+    "name": "Balak Ram Hospital",
+    "kind": "amenity=hospital",
+    "metres": 530,
+    "east": 260,
+    "north": 462
+  },
+  {
+    "name": "IGNOU",
+    "kind": "railway=station",
+    "metres": 530,
+    "east": -188,
+    "north": -496
+  },
+  {
+    "name": "Freedom Fighter Pandit Sheel Bhadra Yajee Park",
+    "kind": "leisure=playground",
+    "metres": 533,
+    "east": 199,
+    "north": 494
+  },
+  {
+    "name": "Royal's Cafe",
+    "kind": "amenity=fast_food",
+    "metres": 555,
+    "east": 280,
+    "north": 479
+  },
+  {
+    "name": "Indira Enclave",
+    "kind": "place=neighbourhood",
+    "metres": 555,
+    "east": 226,
+    "north": -507
+  },
+  {
+    "name": "Neb Sarai (station)",
+    "kind": "railway=station",
+    "metres": 571,
+    "east": 292,
+    "north": 491
+  },
+  {
+    "name": "OP Gupta",
+    "kind": "tourism=apartment",
+    "metres": 603,
+    "east": 355,
+    "north": 488
+  },
+  {
+    "name": "GUPTA OP",
+    "kind": "tourism=apartment",
+    "metres": 613,
+    "east": 350,
+    "north": 503
+  },
+  {
+    "name": "Saint Mary's School",
+    "kind": "amenity=school",
+    "metres": 664,
+    "east": 619,
+    "north": -241
+  },
+  {
+    "name": "Saint Mary's Malankara Syrian Catholic Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 669,
+    "east": 386,
+    "north": 547
+  },
+  {
+    "name": "Saint Mary's Junior School",
+    "kind": "amenity=school",
+    "metres": 690,
+    "east": 398,
+    "north": 564
+  },
+  {
+    "name": "The Garden of Five Senses",
+    "kind": "leisure=park",
+    "metres": 726,
+    "east": -101,
+    "north": 719
+  },
+  {
+    "name": "Yo China Table",
+    "kind": "amenity=fast_food",
+    "metres": 734,
+    "east": 392,
+    "north": 621
+  },
+  {
+    "name": "Little Millennium",
+    "kind": "amenity=kindergarten",
+    "metres": 758,
+    "east": 408,
+    "north": 639
+  },
+  {
+    "name": "OYO Aakash Residency",
+    "kind": "tourism=hotel",
+    "metres": 759,
+    "east": 440,
+    "north": 618
+  },
+  {
+    "name": "Royal Chicken Biryani",
+    "kind": "amenity=fast_food",
+    "metres": 761,
+    "east": 414,
+    "north": 638
+  },
+  {
+    "name": "Saidulajaib Extension",
+    "kind": "place=hamlet",
+    "metres": 772,
+    "east": -390,
+    "north": 666
+  },
+  {
+    "name": "Shri Chamatkari Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 782,
+    "east": 470,
+    "north": 625
+  },
+  {
+    "name": "Hotspot Pizzeria",
+    "kind": "amenity=fast_food",
+    "metres": 788,
+    "east": -347,
+    "north": -707
+  },
+  {
+    "name": "Saidulajaib Samudayik Park",
+    "kind": "leisure=park",
+    "metres": 788,
+    "east": 10,
+    "north": 788
+  },
+  {
+    "name": "Holy Family Syro-Malabar Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 810,
+    "east": 504,
+    "north": 634
+  },
+  {
+    "name": "Bhim Rao Ambedkar Bhawan",
+    "kind": "amenity=community_centre",
+    "metres": 814,
+    "east": -365,
+    "north": -728
+  },
+  {
+    "name": "Force Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 820,
+    "east": -341,
+    "north": -746
+  },
+  {
+    "name": "The Kulchas!",
+    "kind": "amenity=fast_food",
+    "metres": 887,
+    "east": 484,
+    "north": 743
+  },
+  {
+    "name": "South Delhi Muncipal Corporation Nigam Pratibha Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 902,
+    "east": -113,
+    "north": 895
+  },
+  {
+    "name": "Tughlakabad to Domestic Airport (Phase-4)",
+    "kind": "railway=construction",
+    "metres": 1038,
+    "east": -1031,
+    "north": 119
+  },
+  {
+    "name": "Chattarpur Enclave Phase 1",
+    "kind": "place=neighbourhood",
+    "metres": 1053,
+    "east": -750,
+    "north": -739
+  },
+  {
+    "name": "Indira Gandhi National Open University",
+    "kind": "amenity=university",
+    "metres": 1350,
+    "east": 341,
+    "north": -1306
+  }
+]

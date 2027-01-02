@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Kamdhenu Homoeopathic Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 9,
+    "east": 3,
+    "north": 9
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 29,
+    "east": -29,
+    "north": -3
+  },
+  {
+    "name": "Zoroastrian Bank",
+    "kind": "amenity=bank",
+    "metres": 38,
+    "east": 14,
+    "north": -35
+  },
+  {
+    "name": "cafe cafe",
+    "kind": "amenity=cafe",
+    "metres": 62,
+    "east": -48,
+    "north": 40
+  },
+  {
+    "name": "E-Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 74,
+    "east": -61,
+    "north": 42
+  },
+  {
+    "name": "High Point",
+    "kind": "amenity=fast_food",
+    "metres": 77,
+    "east": 39,
+    "north": -66
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 91,
+    "east": -75,
+    "north": 52
+  },
+  {
+    "name": "Pushpa Maternity Home",
+    "kind": "amenity=hospital",
+    "metres": 92,
+    "east": -72,
+    "north": 58
+  },
+  {
+    "name": "Larezna Art Gallery",
+    "kind": "tourism=gallery",
+    "metres": 104,
+    "east": 26,
+    "north": -101
+  },
+  {
+    "name": "Sanghvi Clinic",
+    "kind": "amenity=hospital",
+    "metres": 105,
+    "east": -71,
+    "north": 78
+  },
+  {
+    "name": "Baskin-Robbins",
+    "kind": "amenity=ice_cream",
+    "metres": 121,
+    "east": -57,
+    "north": 107
+  },
+  {
+    "name": "Hurrycane",
+    "kind": "amenity=fast_food",
+    "metres": 133,
+    "east": -92,
+    "north": 96
+  },
+  {
+    "name": "Jacky Bhel Puri",
+    "kind": "amenity=fast_food",
+    "metres": 134,
+    "east": -89,
+    "north": 100
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 140,
+    "east": -32,
+    "north": 136
+  },
+  {
+    "name": "Guruprasad",
+    "kind": "amenity=pharmacy",
+    "metres": 152,
+    "east": 50,
+    "north": -144
+  },
+  {
+    "name": "MyFroyoLand",
+    "kind": "amenity=ice_cream",
+    "metres": 176,
+    "east": 79,
+    "north": 157
+  },
+  {
+    "name": "Hops",
+    "kind": "amenity=restaurant",
+    "metres": 179,
+    "east": -3,
+    "north": 179
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 184,
+    "east": 103,
+    "north": 152
+  },
+  {
+    "name": "Rajput Dairy Farm",
+    "kind": "amenity=fast_food",
+    "metres": 199,
+    "east": 72,
+    "north": -186
+  },
+  {
+    "name": "Monsoon Chaat Corner",
+    "kind": "amenity=fast_food",
+    "metres": 205,
+    "east": 94,
+    "north": -182
+  },
+  {
+    "name": "RBL Bank",
+    "kind": "amenity=bank",
+    "metres": 211,
+    "east": -16,
+    "north": 210
+  },
+  {
+    "name": "Lokhandwala Complex",
+    "kind": "place=neighbourhood",
+    "metres": 212,
+    "east": 89,
+    "north": -192
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 221,
+    "east": 41,
+    "north": 217
+  },
+  {
+    "name": "Yes Bank",
+    "kind": "amenity=bank",
+    "metres": 229,
+    "east": 34,
+    "north": 226
+  },
+  {
+    "name": "RBL Ratnakar Bank Ltd",
+    "kind": "amenity=bank",
+    "metres": 233,
+    "east": -32,
+    "north": 231
+  },
+  {
+    "name": "Dosa 44",
+    "kind": "amenity=fast_food",
+    "metres": 252,
+    "east": 7,
+    "north": 252
+  },
+  {
+    "name": "Breadkraft",
+    "kind": "amenity=restaurant",
+    "metres": 255,
+    "east": 94,
+    "north": -237
+  },
+  {
+    "name": "Kotak Mahindra",
+    "kind": "amenity=bank",
+    "metres": 260,
+    "east": -2,
+    "north": 260
+  },
+  {
+    "name": "Javaphile",
+    "kind": "amenity=cafe",
+    "metres": 264,
+    "east": -5,
+    "north": 264
+  },
+  {
+    "name": "Starbucks",
+    "kind": "amenity=cafe",
+    "metres": 282,
+    "east": -24,
+    "north": 281
+  },
+  {
+    "name": "IndusInd Bank",
+    "kind": "amenity=bank",
+    "metres": 283,
+    "east": -92,
+    "north": 268
+  },
+  {
+    "name": "Chattrapati Shivaji Joggers Park",
+    "kind": "leisure=park",
+    "metres": 285,
+    "east": -272,
+    "north": 85
+  },
+  {
+    "name": "Pramod Mahajan Krirangan",
+    "kind": "leisure=park",
+    "metres": 288,
+    "east": -240,
+    "north": -160
+  },
+  {
+    "name": "Tim Hortons",
+    "kind": "amenity=cafe",
+    "metres": 289,
+    "east": -82,
+    "north": 277
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 296,
+    "east": -110,
+    "north": -275
+  },
+  {
+    "name": "Lalsahi Dham Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 332,
+    "east": -263,
+    "north": -203
+  },
+  {
+    "name": "Lokhandwala Garden",
+    "kind": "leisure=park",
+    "metres": 335,
+    "east": 333,
+    "north": 36
+  },
+  {
+    "name": "Pushp-Hari Sabhagrah",
+    "kind": "amenity=events_venue",
+    "metres": 375,
+    "east": 374,
+    "north": -32
+  },
+  {
+    "name": "Naturals",
+    "kind": "amenity=ice_cream",
+    "metres": 395,
+    "east": 182,
+    "north": -351
+  },
+  {
+    "name": "MG365",
+    "kind": "amenity=pharmacy",
+    "metres": 396,
+    "east": 134,
+    "north": -373
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 400,
+    "east": 113,
+    "north": -384
+  },
+  {
+    "name": "Maharana Pratap Marg",
+    "kind": "bridge=yes",
+    "metres": 424,
+    "east": 383,
+    "north": 183
+  },
+  {
+    "name": "Yasin's Food Inn",
+    "kind": "amenity=restaurant",
+    "metres": 424,
+    "east": 165,
+    "north": -391
+  },
+  {
+    "name": "Lebanese Point",
+    "kind": "amenity=restaurant",
+    "metres": 427,
+    "east": 119,
+    "north": -410
+  },
+  {
+    "name": "Ganesh Maidan",
+    "kind": "leisure=park",
+    "metres": 430,
+    "east": 39,
+    "north": -428
+  },
+  {
+    "name": "Belgian Waffles",
+    "kind": "amenity=fast_food",
+    "metres": 434,
+    "east": 177,
+    "north": -396
+  },
+  {
+    "name": "Mogara Nallah",
+    "kind": "waterway=stream",
+    "metres": 434,
+    "east": 326,
+    "north": -287
+  },
+  {
+    "name": "Swami Samarth Nagar Station",
+    "kind": "railway=construction",
+    "metres": 439,
+    "east": -421,
+    "north": -126
+  },
+  {
+    "name": "Engine Espresso",
+    "kind": "amenity=cafe",
+    "metres": 440,
+    "east": -390,
+    "north": -203
+  },
+  {
+    "name": "MRF Ground",
+    "kind": "leisure=park",
+    "metres": 440,
+    "east": 390,
+    "north": -204
+  },
+  {
+    "name": "Om Shilpi",
+    "kind": "amenity=bureau_de_change",
+    "metres": 445,
+    "east": 203,
+    "north": -396
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 449,
+    "east": 181,
+    "north": -411
+  },
+  {
+    "name": "Maulana Jiauddin Bukhari Marg",
+    "kind": "bridge=yes",
+    "metres": 455,
+    "east": 34,
+    "north": 454
+  },
+  {
+    "name": "Walawalkar Udyan",
+    "kind": "leisure=park",
+    "metres": 459,
+    "east": -98,
+    "north": -448
+  },
+  {
+    "name": "Elixir",
+    "kind": "leisure=fitness_centre",
+    "metres": 465,
+    "east": 188,
+    "north": 425
+  },
+  {
+    "name": "Garden Number 4",
+    "kind": "leisure=park",
+    "metres": 493,
+    "east": 420,
+    "north": 259
+  },
+  {
+    "name": "Jainson Forex Private Limited",
+    "kind": "amenity=bureau_de_change",
+    "metres": 499,
+    "east": 229,
+    "north": -443
+  },
+  {
+    "name": "Made Of Milk",
+    "kind": "amenity=fast_food",
+    "metres": 503,
+    "east": 211,
+    "north": -457
+  },
+  {
+    "name": "Game Glaze",
+    "kind": "leisure=amusement_arcade",
+    "metres": 504,
+    "east": 231,
+    "north": -448
+  },
+  {
+    "name": "Ryan International School",
+    "kind": "amenity=school",
+    "metres": 505,
+    "east": 363,
+    "north": 351
+  },
+  {
+    "name": "Punjab Sweet House",
+    "kind": "amenity=fast_food",
+    "metres": 540,
+    "east": 248,
+    "north": -480
+  },
+  {
+    "name": "Nourish Nation Cafe",
+    "kind": "amenity=fast_food",
+    "metres": 540,
+    "east": 483,
+    "north": 242
+  },
+  {
+    "name": "Yamuna Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 546,
+    "east": 404,
+    "north": 367
+  },
+  {
+    "name": "Manoj Dosa and Sandwiches",
+    "kind": "amenity=fast_food",
+    "metres": 553,
+    "east": 509,
+    "north": 217
+  },
+  {
+    "name": "Ashok Academy School",
+    "kind": "amenity=school",
+    "metres": 553,
+    "east": 403,
+    "north": -379
+  },
+  {
+    "name": "Cafe Pefe",
+    "kind": "amenity=cafe",
+    "metres": 554,
+    "east": 378,
+    "north": -405
+  },
+  {
+    "name": "Manoj Chaat Center",
+    "kind": "amenity=fast_food",
+    "metres": 554,
+    "east": 510,
+    "north": 217
+  },
+  {
+    "name": "14°41° Pizzeria",
+    "kind": "amenity=fast_food",
+    "metres": 557,
+    "east": 512,
+    "north": 219
+  },
+  {
+    "name": "Real Fresh Fruit Juice and Sandwich",
+    "kind": "amenity=fast_food",
+    "metres": 560,
+    "east": 515,
+    "north": 220
+  },
+  {
+    "name": "Third Wave Coffee Roasters",
+    "kind": "amenity=cafe",
+    "metres": 561,
+    "east": 523,
+    "north": 203
+  },
+  {
+    "name": "Noble Plus Medicals Store",
+    "kind": "amenity=pharmacy",
+    "metres": 562,
+    "east": 375,
+    "north": -419
+  },
+  {
+    "name": "Coffee By Di Bella",
+    "kind": "amenity=cafe",
+    "metres": 564,
+    "east": 519,
+    "north": 221
+  },
+  {
+    "name": "Stage",
+    "kind": "leisure=bandstand",
+    "metres": 564,
+    "east": 396,
+    "north": -401
+  },
+  {
+    "name": "Turtle On A Hammock Films",
+    "kind": "amenity=studio",
+    "metres": 572,
+    "east": 562,
+    "north": 105
+  },
+  {
+    "name": "Variate Studio",
+    "kind": "amenity=studio",
+    "metres": 575,
+    "east": 566,
+    "north": 102
+  },
+  {
+    "name": "Doctor M.I. Doongerwala",
+    "kind": "amenity=hospital",
+    "metres": 576,
+    "east": 571,
+    "north": 77
+  },
+  {
+    "name": "Hotel Yashodha Residency",
+    "kind": "tourism=hotel",
+    "metres": 576,
+    "east": -416,
+    "north": -398
+  },
+  {
+    "name": "Chai Gaadi",
+    "kind": "amenity=cafe",
+    "metres": 579,
+    "east": -416,
+    "north": -403
+  },
+  {
+    "name": "De Classico Hotel",
+    "kind": "tourism=hotel",
+    "metres": 580,
+    "east": -396,
+    "north": -424
+  },
+  {
+    "name": "Oshiwara Police Station",
+    "kind": "amenity=police",
+    "metres": 581,
+    "east": 222,
+    "north": -537
+  },
+  {
+    "name": "Nature's Basket",
+    "kind": "amenity=ice_cream",
+    "metres": 582,
+    "east": 578,
+    "north": 67
+  },
+  {
+    "name": "Lokhandwala Station",
+    "kind": "railway=construction",
+    "metres": 583,
+    "east": 360,
+    "north": -459
+  },
+  {
+    "name": "Balasaheb Devras Road",
+    "kind": "bridge=yes",
+    "metres": 583,
+    "east": 456,
+    "north": -363
+  },
+  {
+    "name": "Hotel Astro",
+    "kind": "tourism=hotel",
+    "metres": 588,
+    "east": -378,
+    "north": -451
+  },
+  {
+    "name": "Bridge over Nullah",
+    "kind": "bridge=boardwalk",
+    "metres": 600,
+    "east": 467,
+    "north": -376
+  },
+  {
+    "name": "Sanu Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 601,
+    "east": 560,
+    "north": -218
+  },
+  {
+    "name": "Blue Tokai Coffee Roasters",
+    "kind": "amenity=cafe",
+    "metres": 601,
+    "east": 566,
+    "north": 202
+  },
+  {
+    "name": "Almond Flower",
+    "kind": "amenity=restaurant",
+    "metres": 602,
+    "east": 601,
+    "north": 37
+  },
+  {
+    "name": "Standard Chartered",
+    "kind": "amenity=bank",
+    "metres": 604,
+    "east": 561,
+    "north": 224
+  },
+  {
+    "name": "Chhav",
+    "kind": "amenity=restaurant",
+    "metres": 604,
+    "east": 604,
+    "north": -11
+  }
+]

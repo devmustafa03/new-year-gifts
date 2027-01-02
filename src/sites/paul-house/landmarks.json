@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Paul House",
+    "kind": "tourism=guest_house",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Zula Cafe",
+    "kind": "amenity=cafe",
+    "metres": 28,
+    "east": 13,
+    "north": 25
+  },
+  {
+    "name": "The friendly planet",
+    "kind": "amenity=restaurant",
+    "metres": 50,
+    "east": -50,
+    "north": 6
+  },
+  {
+    "name": "Beit Bina",
+    "kind": "amenity=community_centre",
+    "metres": 61,
+    "east": -57,
+    "north": -21
+  },
+  {
+    "name": "Moonlight Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 80,
+    "east": -74,
+    "north": 30
+  },
+  {
+    "name": "Dharamkot Inn",
+    "kind": "tourism=guest_house",
+    "metres": 81,
+    "east": -79,
+    "north": -19
+  },
+  {
+    "name": "Joy Food",
+    "kind": "amenity=restaurant",
+    "metres": 92,
+    "east": -92,
+    "north": -7
+  },
+  {
+    "name": "Anil's Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 96,
+    "east": -95,
+    "north": 14
+  },
+  {
+    "name": "Trek & Dine",
+    "kind": "amenity=restaurant",
+    "metres": 98,
+    "east": -96,
+    "north": -19
+  },
+  {
+    "name": "The lodge",
+    "kind": "tourism=guest_house",
+    "metres": 98,
+    "east": -26,
+    "north": -94
+  },
+  {
+    "name": "Angel House",
+    "kind": "tourism=guest_house",
+    "metres": 102,
+    "east": -80,
+    "north": 63
+  },
+  {
+    "name": "Dinesh GH",
+    "kind": "tourism=guest_house",
+    "metres": 105,
+    "east": -75,
+    "north": 74
+  },
+  {
+    "name": "Aman place",
+    "kind": "tourism=guest_house",
+    "metres": 106,
+    "east": -40,
+    "north": -98
+  },
+  {
+    "name": "Dharamkot Taxi Stand",
+    "kind": "amenity=taxi",
+    "metres": 107,
+    "east": -92,
+    "north": -54
+  },
+  {
+    "name": "Cafe Sweet Moments",
+    "kind": "amenity=cafe",
+    "metres": 108,
+    "east": -99,
+    "north": -43
+  },
+  {
+    "name": "Organic Thali",
+    "kind": "amenity=restaurant",
+    "metres": 115,
+    "east": -79,
+    "north": 84
+  },
+  {
+    "name": "The lodge restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 118,
+    "east": -16,
+    "north": -117
+  },
+  {
+    "name": "Zenith cyber cafe",
+    "kind": "amenity=internet_cafe",
+    "metres": 126,
+    "east": -94,
+    "north": 84
+  },
+  {
+    "name": "Cool talk cafe",
+    "kind": "amenity=cafe",
+    "metres": 138,
+    "east": -105,
+    "north": 90
+  },
+  {
+    "name": "Radha Krishna Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 139,
+    "east": -101,
+    "north": -95
+  },
+  {
+    "name": "Sun Rise Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 141,
+    "east": 111,
+    "north": -87
+  },
+  {
+    "name": "Kamal guesthouse & restaurant",
+    "kind": "tourism=guest_house",
+    "metres": 154,
+    "east": 85,
+    "north": -128
+  },
+  {
+    "name": "Himalayan Iyengar Yoga centre",
+    "kind": "leisure=fitness_centre",
+    "metres": 161,
+    "east": 71,
+    "north": -145
+  },
+  {
+    "name": "SOMA by Eevolve",
+    "kind": "tourism=guest_house",
+    "metres": 161,
+    "east": 114,
+    "north": -113
+  },
+  {
+    "name": "Lotus house",
+    "kind": "tourism=guest_house",
+    "metres": 163,
+    "east": 113,
+    "north": 117
+  },
+  {
+    "name": "Eevolve Cafe",
+    "kind": "amenity=cafe",
+    "metres": 163,
+    "east": 94,
+    "north": -133
+  },
+  {
+    "name": "Eevolve Conifer Lodge",
+    "kind": "tourism=hostel",
+    "metres": 164,
+    "east": 97,
+    "north": -132
+  },
+  {
+    "name": "Khanabadosh",
+    "kind": "amenity=restaurant",
+    "metres": 164,
+    "east": -84,
+    "north": -141
+  },
+  {
+    "name": "Morgans place",
+    "kind": "amenity=restaurant",
+    "metres": 165,
+    "east": -67,
+    "north": -151
+  },
+  {
+    "name": "Bodhi Greens",
+    "kind": "amenity=restaurant",
+    "metres": 166,
+    "east": 41,
+    "north": 161
+  },
+  {
+    "name": "Hotel dev cottage",
+    "kind": "tourism=hotel",
+    "metres": 167,
+    "east": 53,
+    "north": -158
+  },
+  {
+    "name": "Chabad House Dharamkot",
+    "kind": "amenity=community_centre",
+    "metres": 176,
+    "east": 110,
+    "north": 137
+  },
+  {
+    "name": "Gagan resort",
+    "kind": "tourism=hotel",
+    "metres": 176,
+    "east": 37,
+    "north": -172
+  },
+  {
+    "name": "Himachal Trekkers Inn",
+    "kind": "tourism=guest_house",
+    "metres": 179,
+    "east": -85,
+    "north": 158
+  },
+  {
+    "name": "Mustard House",
+    "kind": "tourism=guest_house",
+    "metres": 179,
+    "east": 118,
+    "north": -134
+  },
+  {
+    "name": "Lhasa Tibetan kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 182,
+    "east": 67,
+    "north": 169
+  },
+  {
+    "name": "Dharamkot",
+    "kind": "place=village",
+    "metres": 188,
+    "east": -90,
+    "north": -165
+  },
+  {
+    "name": "Da' wiara cafe",
+    "kind": "amenity=cafe",
+    "metres": 189,
+    "east": 131,
+    "north": 136
+  },
+  {
+    "name": "Shanti House",
+    "kind": "tourism=guest_house",
+    "metres": 191,
+    "east": -150,
+    "north": 118
+  },
+  {
+    "name": "Govt. Primary School Dharamkot",
+    "kind": "amenity=school",
+    "metres": 206,
+    "east": -111,
+    "north": -173
+  },
+  {
+    "name": "Space Out",
+    "kind": "amenity=cafe",
+    "metres": 208,
+    "east": 110,
+    "north": 177
+  },
+  {
+    "name": "Golden Rock",
+    "kind": "tourism=hotel",
+    "metres": 220,
+    "east": 177,
+    "north": -130
+  },
+  {
+    "name": "Malka Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 222,
+    "east": 146,
+    "north": 167
+  },
+  {
+    "name": "Himalaya Tea Shop",
+    "kind": "amenity=cafe",
+    "metres": 224,
+    "east": -100,
+    "north": -200
+  },
+  {
+    "name": "Divine Nature",
+    "kind": "amenity=restaurant",
+    "metres": 228,
+    "east": 227,
+    "north": -25
+  },
+  {
+    "name": "Open Heart Cafe",
+    "kind": "amenity=cafe",
+    "metres": 235,
+    "east": 145,
+    "north": 185
+  },
+  {
+    "name": "B&B ॐTara Café",
+    "kind": "amenity=cafe",
+    "metres": 238,
+    "east": 234,
+    "north": -43
+  },
+  {
+    "name": "Lokis Yoga Village",
+    "kind": "leisure=fitness_centre",
+    "metres": 241,
+    "east": 175,
+    "north": 166
+  },
+  {
+    "name": "Kishore singh Homestay",
+    "kind": "tourism=guest_house",
+    "metres": 248,
+    "east": -94,
+    "north": 230
+  },
+  {
+    "name": "Kalyan House",
+    "kind": "tourism=guest_house",
+    "metres": 251,
+    "east": 198,
+    "north": -155
+  },
+  {
+    "name": "Dhamma Sikhara Vipassana Meditation Centre",
+    "kind": "amenity=place_of_worship",
+    "metres": 257,
+    "east": -47,
+    "north": -253
+  },
+  {
+    "name": "Trimurti Garden Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 262,
+    "east": 254,
+    "north": -66
+  },
+  {
+    "name": "Buddha Delight Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 264,
+    "east": 222,
+    "north": 142
+  },
+  {
+    "name": "Evergreen Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 267,
+    "east": 201,
+    "north": 175
+  },
+  {
+    "name": "Center point cafe",
+    "kind": "amenity=cafe",
+    "metres": 267,
+    "east": 193,
+    "north": 185
+  },
+  {
+    "name": "Hang Out Cafe",
+    "kind": "amenity=cafe",
+    "metres": 270,
+    "east": 212,
+    "north": 168
+  },
+  {
+    "name": "Chill house",
+    "kind": "tourism=guest_house",
+    "metres": 272,
+    "east": 144,
+    "north": 231
+  },
+  {
+    "name": "Himalayan Crown",
+    "kind": "tourism=hotel",
+    "metres": 273,
+    "east": 272,
+    "north": 24
+  },
+  {
+    "name": "Hotel Kailash",
+    "kind": "tourism=hotel",
+    "metres": 276,
+    "east": 205,
+    "north": -185
+  },
+  {
+    "name": "Crossover cafe",
+    "kind": "amenity=cafe",
+    "metres": 277,
+    "east": 228,
+    "north": 158
+  },
+  {
+    "name": "Getaway Stays",
+    "kind": "tourism=apartment",
+    "metres": 277,
+    "east": 277,
+    "north": 9
+  },
+  {
+    "name": "Swaraj Yoga",
+    "kind": "leisure=fitness_centre",
+    "metres": 284,
+    "east": 279,
+    "north": 55
+  },
+  {
+    "name": "Family pizzeria",
+    "kind": "amenity=restaurant",
+    "metres": 284,
+    "east": 225,
+    "north": 173
+  },
+  {
+    "name": "Tara Homestay",
+    "kind": "tourism=guest_house",
+    "metres": 285,
+    "east": 247,
+    "north": -142
+  },
+  {
+    "name": "Backwoods Bakery",
+    "kind": "amenity=cafe",
+    "metres": 286,
+    "east": 271,
+    "north": 91
+  },
+  {
+    "name": "Verdant Escapes",
+    "kind": "tourism=hotel",
+    "metres": 301,
+    "east": 245,
+    "north": -174
+  },
+  {
+    "name": "Chillax Café",
+    "kind": "amenity=cafe",
+    "metres": 305,
+    "east": 142,
+    "north": 270
+  },
+  {
+    "name": "The Unmad",
+    "kind": "tourism=guest_house",
+    "metres": 306,
+    "east": 54,
+    "north": 301
+  },
+  {
+    "name": "Nukkad",
+    "kind": "amenity=cafe",
+    "metres": 316,
+    "east": 211,
+    "north": 235
+  },
+  {
+    "name": "Alt Life",
+    "kind": "tourism=hostel",
+    "metres": 319,
+    "east": 119,
+    "north": 296
+  },
+  {
+    "name": "Karma Café",
+    "kind": "amenity=restaurant",
+    "metres": 321,
+    "east": 320,
+    "north": 21
+  },
+  {
+    "name": "Mountain Ashram",
+    "kind": "amenity=school",
+    "metres": 321,
+    "east": 288,
+    "north": 142
+  },
+  {
+    "name": "Sangam Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 321,
+    "east": 300,
+    "north": 114
+  },
+  {
+    "name": "Hotel oak valley",
+    "kind": "tourism=hotel",
+    "metres": 327,
+    "east": 221,
+    "north": -241
+  },
+  {
+    "name": "The Pink House",
+    "kind": "tourism=guest_house",
+    "metres": 332,
+    "east": 309,
+    "north": 122
+  },
+  {
+    "name": "HR Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 338,
+    "east": 232,
+    "north": 246
+  },
+  {
+    "name": "Raj residency",
+    "kind": "tourism=hotel;guest_house",
+    "metres": 340,
+    "east": 188,
+    "north": 283
+  },
+  {
+    "name": "Homie's Cafe",
+    "kind": "amenity=cafe",
+    "metres": 341,
+    "east": 220,
+    "north": 261
+  },
+  {
+    "name": "Once in nature",
+    "kind": "amenity=restaurant",
+    "metres": 345,
+    "east": 339,
+    "north": 62
+  },
+  {
+    "name": "Tapri Cafe",
+    "kind": "amenity=cafe",
+    "metres": 346,
+    "east": 221,
+    "north": 266
+  },
+  {
+    "name": "Om nom greens",
+    "kind": "amenity=restaurant",
+    "metres": 347,
+    "east": 237,
+    "north": -254
+  },
+  {
+    "name": "Udgam Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 348,
+    "east": 42,
+    "north": 345
+  },
+  {
+    "name": "3 Trees Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 356,
+    "east": 238,
+    "north": 265
+  },
+  {
+    "name": "Flügler Cafe",
+    "kind": "amenity=cafe",
+    "metres": 366,
+    "east": 229,
+    "north": 285
+  },
+  {
+    "name": "Aju's place",
+    "kind": "tourism=guest_house",
+    "metres": 387,
+    "east": 254,
+    "north": 292
+  },
+  {
+    "name": "Waste Warriors",
+    "kind": "amenity=recycling",
+    "metres": 398,
+    "east": 317,
+    "north": -240
+  },
+  {
+    "name": "Milaan Café",
+    "kind": "amenity=cafe",
+    "metres": 400,
+    "east": 397,
+    "north": -46
+  },
+  {
+    "name": "Ravine Hotel & Restaurant",
+    "kind": "tourism=hotel",
+    "metres": 403,
+    "east": 312,
+    "north": -255
+  },
+  {
+    "name": "Aranya Yoga",
+    "kind": "leisure=fitness_centre",
+    "metres": 406,
+    "east": 403,
+    "north": -53
+  },
+  {
+    "name": "Aum (Glenmoor) cottage;Aum Glennmore Cottage",
+    "kind": "tourism=hotel",
+    "metres": 409,
+    "east": -387,
+    "north": -132
+  }
+]

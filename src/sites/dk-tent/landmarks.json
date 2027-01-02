@@ -1,0 +1,296 @@
+[
+  {
+    "name": "B.S. Services",
+    "kind": "amenity=car_rental",
+    "metres": 1,
+    "east": -1,
+    "north": 1
+  },
+  {
+    "name": "Roshan Forex",
+    "kind": "amenity=bureau_de_change",
+    "metres": 3,
+    "east": 2,
+    "north": -2
+  },
+  {
+    "name": "Anand Medical Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 3,
+    "east": -2,
+    "north": 2
+  },
+  {
+    "name": "Money Changer",
+    "kind": "amenity=bureau_de_change",
+    "metres": 4,
+    "east": 3,
+    "north": -3
+  },
+  {
+    "name": "Sawhney Medicos",
+    "kind": "amenity=pharmacy",
+    "metres": 6,
+    "east": -4,
+    "north": 4
+  },
+  {
+    "name": "M. Business Centre",
+    "kind": "amenity=telephone",
+    "metres": 6,
+    "east": 4,
+    "north": -4
+  },
+  {
+    "name": "Krissh Travel World",
+    "kind": "amenity=money_transfer",
+    "metres": 19,
+    "east": 14,
+    "north": -13
+  },
+  {
+    "name": "K.D. Taxi Service",
+    "kind": "amenity=taxi",
+    "metres": 27,
+    "east": -18,
+    "north": 20
+  },
+  {
+    "name": "Dhanoa Tourist Taxi Service",
+    "kind": "amenity=taxi",
+    "metres": 30,
+    "east": 21,
+    "north": -21
+  },
+  {
+    "name": "HDFC",
+    "kind": "amenity=bank",
+    "metres": 45,
+    "east": -45,
+    "north": -4
+  },
+  {
+    "name": "Hari Prakash Food Point",
+    "kind": "amenity=restaurant",
+    "metres": 53,
+    "east": -36,
+    "north": 39
+  },
+  {
+    "name": "Fig",
+    "kind": "amenity=restaurant",
+    "metres": 53,
+    "east": -53,
+    "north": 1
+  },
+  {
+    "name": "Starbucks",
+    "kind": "amenity=cafe",
+    "metres": 79,
+    "east": -78,
+    "north": -14
+  },
+  {
+    "name": "Lazeez Affaire",
+    "kind": "amenity=restaurant",
+    "metres": 82,
+    "east": -80,
+    "north": -20
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 85,
+    "east": -4,
+    "north": -85
+  },
+  {
+    "name": "Boya",
+    "kind": "amenity=restaurant",
+    "metres": 98,
+    "east": -89,
+    "north": -42
+  },
+  {
+    "name": "Fujiya",
+    "kind": "amenity=restaurant",
+    "metres": 110,
+    "east": -77,
+    "north": -78
+  },
+  {
+    "name": "Yes Bank",
+    "kind": "amenity=bank",
+    "metres": 111,
+    "east": -81,
+    "north": -76
+  },
+  {
+    "name": "Moti Mahal Delux",
+    "kind": "amenity=restaurant",
+    "metres": 118,
+    "east": -90,
+    "north": -77
+  },
+  {
+    "name": "Amour Bistro",
+    "kind": "amenity=cafe",
+    "metres": 121,
+    "east": -91,
+    "north": -80
+  },
+  {
+    "name": "Carmel Convent School",
+    "kind": "amenity=school",
+    "metres": 163,
+    "east": 117,
+    "north": -114
+  },
+  {
+    "name": "Delhi School of Music",
+    "kind": "amenity=music_school",
+    "metres": 194,
+    "east": 180,
+    "north": -72
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 248,
+    "east": -188,
+    "north": 162
+  },
+  {
+    "name": "Sikkim Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 320,
+    "east": -48,
+    "north": -316
+  },
+  {
+    "name": "Fire Station Chanakyapuri",
+    "kind": "amenity=fire_station",
+    "metres": 338,
+    "east": 336,
+    "north": 32
+  },
+  {
+    "name": "Malcha",
+    "kind": "place=neighbourhood",
+    "metres": 386,
+    "east": -343,
+    "north": 176
+  },
+  {
+    "name": "American Embassy School",
+    "kind": "amenity=school",
+    "metres": 617,
+    "east": -476,
+    "north": -392
+  },
+  {
+    "name": "Alkauser ( best biryani)",
+    "kind": "amenity=restaurant",
+    "metres": 660,
+    "east": 658,
+    "north": -52
+  },
+  {
+    "name": "Cenotaph",
+    "kind": "historic=monument",
+    "metres": 667,
+    "east": 659,
+    "north": 100
+  },
+  {
+    "name": "National Police Memorial Complex",
+    "kind": "leisure=park",
+    "metres": 692,
+    "east": 683,
+    "north": 111
+  },
+  {
+    "name": "National Police Memorial Museum",
+    "kind": "tourism=museum",
+    "metres": 705,
+    "east": 693,
+    "north": 127
+  },
+  {
+    "name": "Wall of Valour",
+    "kind": "historic=memorial",
+    "metres": 706,
+    "east": 691,
+    "north": 146
+  },
+  {
+    "name": "Vishwa Yuvak Kendra",
+    "kind": "amenity=events_venue",
+    "metres": 829,
+    "east": 811,
+    "north": 172
+  },
+  {
+    "name": "Moluddin Chishti Dargah",
+    "kind": "amenity=place_of_worship",
+    "metres": 844,
+    "east": -597,
+    "north": 596
+  },
+  {
+    "name": "The British School",
+    "kind": "amenity=school",
+    "metres": 846,
+    "east": -649,
+    "north": -542
+  },
+  {
+    "name": "Moluddin Chisti's Grave",
+    "kind": "historic=memorial",
+    "metres": 856,
+    "east": -675,
+    "north": 526
+  },
+  {
+    "name": "Chanakyapuri",
+    "kind": "place=suburb",
+    "metres": 869,
+    "east": 156,
+    "north": -855
+  },
+  {
+    "name": "Progressive Art Gallery",
+    "kind": "tourism=gallery",
+    "metres": 870,
+    "east": 859,
+    "north": 137
+  },
+  {
+    "name": "Bhagwan Mahavir Vanasthali Park",
+    "kind": "leisure=park",
+    "metres": 886,
+    "east": -877,
+    "north": 126
+  },
+  {
+    "name": "Police Station Chankyapuri",
+    "kind": "amenity=police",
+    "metres": 889,
+    "east": 888,
+    "north": 50
+  },
+  {
+    "name": "Shanti Park",
+    "kind": "leisure=park",
+    "metres": 1079,
+    "east": 138,
+    "north": -1070
+  },
+  {
+    "name": "Central Ridge Reserve Forest",
+    "kind": "leisure=nature_reserve",
+    "metres": 2045,
+    "east": -713,
+    "north": 1917
+  }
+]

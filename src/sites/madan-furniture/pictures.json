@@ -1,0 +1,29 @@
+{
+  "chair": {
+    "title": "Van Gogh - Vicents Stuhl mit Pfeife",
+    "creator": "Vincent van Gogh",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Vicents_Stuhl_mit_Pfeife.jpeg",
+    "width": 1600,
+    "height": 2092
+  },
+  "kalka-platforms": {
+    "title": "Kalka railway station 2019-10-18 06.22.01",
+    "creator": "Chris j wood",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kalka_railway_station_2019-10-18_06.22.01.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "pinjore-garden": {
+    "title": "Pinjore Garden Chandigarh India",
+    "creator": "Shahnoor Habib Munmun",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pinjore_Garden_Chandigarh_India.JPG",
+    "width": 960,
+    "height": 720
+  }
+}

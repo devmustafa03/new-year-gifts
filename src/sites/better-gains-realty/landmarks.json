@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Mom In the kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 12,
+    "east": -1,
+    "north": -12
+  },
+  {
+    "name": "NCR Forex Pvt Ltd",
+    "kind": "amenity=bureau_de_change",
+    "metres": 14,
+    "east": 14,
+    "north": 3
+  },
+  {
+    "name": "Bucks",
+    "kind": "amenity=restaurant",
+    "metres": 15,
+    "east": 1,
+    "north": -15
+  },
+  {
+    "name": "The Divine Dining",
+    "kind": "amenity=restaurant",
+    "metres": 17,
+    "east": 17,
+    "north": 1
+  },
+  {
+    "name": "Flavours - All Time Snacks",
+    "kind": "amenity=cafe",
+    "metres": 17,
+    "east": 17,
+    "north": -2
+  },
+  {
+    "name": "Chow Time",
+    "kind": "amenity=restaurant",
+    "metres": 17,
+    "east": 17,
+    "north": -4
+  },
+  {
+    "name": "Rolls King",
+    "kind": "amenity=restaurant",
+    "metres": 17,
+    "east": 17,
+    "north": 3
+  },
+  {
+    "name": "Ninis Snacks",
+    "kind": "amenity=cafe",
+    "metres": 18,
+    "east": 17,
+    "north": -7
+  },
+  {
+    "name": "NIUM Forex India Pvt Ltd",
+    "kind": "amenity=bureau_de_change",
+    "metres": 19,
+    "east": 16,
+    "north": -10
+  },
+  {
+    "name": "Briyani Samaa",
+    "kind": "amenity=fast_food",
+    "metres": 19,
+    "east": 18,
+    "north": 7
+  },
+  {
+    "name": "Balaji Vegetarian Paradise",
+    "kind": "amenity=restaurant",
+    "metres": 23,
+    "east": -13,
+    "north": 19
+  },
+  {
+    "name": "Fire Overhead Water Tank",
+    "kind": "man_made=storage_tank",
+    "metres": 23,
+    "east": -20,
+    "north": 11
+  },
+  {
+    "name": "All Clear Pest Control Services",
+    "kind": "amenity=fixme",
+    "metres": 27,
+    "east": 25,
+    "north": -9
+  },
+  {
+    "name": "Lulu Forex Private Limited",
+    "kind": "amenity=bureau_de_change",
+    "metres": 30,
+    "east": 20,
+    "north": -22
+  },
+  {
+    "name": "Groaker Burgers",
+    "kind": "amenity=fast_food",
+    "metres": 31,
+    "east": 23,
+    "north": 21
+  },
+  {
+    "name": "Prasuma Momo Kitchen",
+    "kind": "amenity=fast_food",
+    "metres": 32,
+    "east": 28,
+    "north": 16
+  },
+  {
+    "name": "Good Flippin’ Burgers",
+    "kind": "amenity=fast_food",
+    "metres": 33,
+    "east": 23,
+    "north": -23
+  },
+  {
+    "name": "NCR library",
+    "kind": "amenity=library",
+    "metres": 37,
+    "east": -8,
+    "north": 36
+  },
+  {
+    "name": "Al-Bake",
+    "kind": "amenity=restaurant",
+    "metres": 37,
+    "east": 28,
+    "north": -24
+  },
+  {
+    "name": "Flyfox Forex Private Limited",
+    "kind": "amenity=bureau_de_change",
+    "metres": 41,
+    "east": 32,
+    "north": -25
+  },
+  {
+    "name": "La Pino’z Pizza",
+    "kind": "amenity=fast_food",
+    "metres": 47,
+    "east": 47,
+    "north": -3
+  },
+  {
+    "name": "Rang Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 47,
+    "east": 47,
+    "north": -1
+  },
+  {
+    "name": "98.6° Healthcare Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 48,
+    "east": 48,
+    "north": -5
+  },
+  {
+    "name": "O2 Spa",
+    "kind": "amenity=fixme",
+    "metres": 48,
+    "east": 30,
+    "north": 37
+  },
+  {
+    "name": "Garg Food Industry",
+    "kind": "amenity=fixme",
+    "metres": 53,
+    "east": 41,
+    "north": 33
+  },
+  {
+    "name": "Raw Kit",
+    "kind": "amenity=fast_food",
+    "metres": 56,
+    "east": 45,
+    "north": 33
+  },
+  {
+    "name": "Sparta Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 84,
+    "east": -82,
+    "north": -18
+  },
+  {
+    "name": "AU Small Finance Bank",
+    "kind": "amenity=bank",
+    "metres": 90,
+    "east": -88,
+    "north": -17
+  },
+  {
+    "name": "Havmor",
+    "kind": "amenity=ice_cream",
+    "metres": 91,
+    "east": 89,
+    "north": -21
+  },
+  {
+    "name": "Karim's",
+    "kind": "amenity=restaurant",
+    "metres": 91,
+    "east": 89,
+    "north": -17
+  },
+  {
+    "name": "Pehle Chai",
+    "kind": "amenity=cafe",
+    "metres": 93,
+    "east": 89,
+    "north": -28
+  },
+  {
+    "name": "Marriott Courtyard",
+    "kind": "tourism=hotel",
+    "metres": 153,
+    "east": 148,
+    "north": 37
+  },
+  {
+    "name": "Police Station Sushant Lok",
+    "kind": "amenity=police",
+    "metres": 196,
+    "east": 196,
+    "north": 7
+  },
+  {
+    "name": "The Palms Town & Country Club",
+    "kind": "leisure=sports_centre",
+    "metres": 247,
+    "east": -237,
+    "north": -68
+  },
+  {
+    "name": "The Chicken Boat",
+    "kind": "amenity=restaurant",
+    "metres": 279,
+    "east": 140,
+    "north": 241
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 306,
+    "east": -248,
+    "north": -179
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 310,
+    "east": -252,
+    "north": -180
+  },
+  {
+    "name": "Park Plaza",
+    "kind": "tourism=hotel",
+    "metres": 341,
+    "east": -316,
+    "north": -127
+  },
+  {
+    "name": "Max Hospital",
+    "kind": "amenity=hospital",
+    "metres": 385,
+    "east": -297,
+    "north": 245
+  },
+  {
+    "name": "Dhyaan Vatika",
+    "kind": "leisure=park",
+    "metres": 387,
+    "east": -348,
+    "north": 170
+  },
+  {
+    "name": "Powergrid Apartments",
+    "kind": "place=locality",
+    "metres": 415,
+    "east": -328,
+    "north": -254
+  },
+  {
+    "name": "Pasricha Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 419,
+    "east": 417,
+    "north": -40
+  },
+  {
+    "name": "PWO house",
+    "kind": "amenity=pub",
+    "metres": 431,
+    "east": -251,
+    "north": -350
+  },
+  {
+    "name": "Tata 1mg",
+    "kind": "amenity=pharmacy",
+    "metres": 433,
+    "east": 432,
+    "north": -33
+  },
+  {
+    "name": "Hasora",
+    "kind": "amenity=restaurant",
+    "metres": 436,
+    "east": 430,
+    "north": -75
+  },
+  {
+    "name": "Sushant Lok I",
+    "kind": "place=locality",
+    "metres": 457,
+    "east": -220,
+    "north": 400
+  },
+  {
+    "name": "Huda Paratha",
+    "kind": "amenity=fast_food",
+    "metres": 460,
+    "east": -427,
+    "north": -172
+  },
+  {
+    "name": "Khushboo Roll Bhandar",
+    "kind": "amenity=fast_food",
+    "metres": 460,
+    "east": -428,
+    "north": -168
+  },
+  {
+    "name": "Hudda Shake Conner",
+    "kind": "amenity=fast_food",
+    "metres": 463,
+    "east": -428,
+    "north": -176
+  },
+  {
+    "name": "abcoffee",
+    "kind": "amenity=cafe",
+    "metres": 474,
+    "east": 469,
+    "north": -68
+  },
+  {
+    "name": "Naveidyam",
+    "kind": "amenity=restaurant",
+    "metres": 475,
+    "east": 1,
+    "north": 475
+  },
+  {
+    "name": "DTDC",
+    "kind": "amenity=post_office",
+    "metres": 475,
+    "east": 474,
+    "north": -24
+  },
+  {
+    "name": "Meditime Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 497,
+    "east": 495,
+    "north": -44
+  },
+  {
+    "name": "Mr. Krisper",
+    "kind": "amenity=fast_food",
+    "metres": 498,
+    "east": 494,
+    "north": -66
+  },
+  {
+    "name": "Apollo Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 502,
+    "east": 500,
+    "north": -46
+  },
+  {
+    "name": "Dava Bazaar",
+    "kind": "amenity=pharmacy",
+    "metres": 502,
+    "east": 499,
+    "north": -57
+  },
+  {
+    "name": "Millennium City Centre Gurugram Metro Station Gate #4",
+    "kind": "railway=subway_entrance",
+    "metres": 515,
+    "east": -506,
+    "north": -98
+  },
+  {
+    "name": "Ridge Valley School",
+    "kind": "amenity=school",
+    "metres": 519,
+    "east": 149,
+    "north": 497
+  },
+  {
+    "name": "361B",
+    "kind": "amenity=fast_food",
+    "metres": 539,
+    "east": 161,
+    "north": -514
+  },
+  {
+    "name": "DLF IV",
+    "kind": "place=locality",
+    "metres": 598,
+    "east": 458,
+    "north": 384
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 603,
+    "east": -591,
+    "north": -119
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 613,
+    "east": -596,
+    "north": -143
+  },
+  {
+    "name": "North Court",
+    "kind": "amenity=food_court",
+    "metres": 620,
+    "east": -606,
+    "north": -132
+  },
+  {
+    "name": "Ticket Vending Machine",
+    "kind": "amenity=vending_machine",
+    "metres": 622,
+    "east": -601,
+    "north": -159
+  },
+  {
+    "name": "Food On The Go",
+    "kind": "amenity=fast_food",
+    "metres": 622,
+    "east": -598,
+    "north": -172
+  },
+  {
+    "name": "Snack On The Go",
+    "kind": "amenity=fast_food",
+    "metres": 622,
+    "east": -606,
+    "north": -139
+  },
+  {
+    "name": "Chicago Pizza",
+    "kind": "amenity=fast_food",
+    "metres": 627,
+    "east": -609,
+    "north": -148
+  },
+  {
+    "name": "Sector 29 Police Station",
+    "kind": "amenity=police",
+    "metres": 628,
+    "east": -575,
+    "north": 252
+  },
+  {
+    "name": "Sanjhay",
+    "kind": "amenity=fast_food",
+    "metres": 629,
+    "east": -612,
+    "north": -145
+  },
+  {
+    "name": "Millennium City Centre Gurugram",
+    "kind": "railway=stop",
+    "metres": 632,
+    "east": -615,
+    "north": -145
+  },
+  {
+    "name": "Big Bowl Company",
+    "kind": "amenity=fast_food",
+    "metres": 632,
+    "east": -616,
+    "north": -142
+  },
+  {
+    "name": "Millennium City Centre Gurugram Metro Station Gate #1",
+    "kind": "railway=subway_entrance",
+    "metres": 632,
+    "east": -610,
+    "north": -166
+  },
+  {
+    "name": "Chinese Wok",
+    "kind": "amenity=fast_food",
+    "metres": 632,
+    "east": -619,
+    "north": -126
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 634,
+    "east": -621,
+    "north": -129
+  },
+  {
+    "name": "Lemon Drops",
+    "kind": "amenity=fast_food",
+    "metres": 635,
+    "east": -620,
+    "north": -139
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 638,
+    "east": -624,
+    "north": -134
+  },
+  {
+    "name": "Pi-Lo",
+    "kind": "amenity=drinking_water",
+    "metres": 640,
+    "east": -608,
+    "north": -201
+  },
+  {
+    "name": "Flyover",
+    "kind": "bridge=yes",
+    "metres": 640,
+    "east": -594,
+    "north": -237
+  },
+  {
+    "name": "Union Bank of India",
+    "kind": "amenity=bank",
+    "metres": 641,
+    "east": -454,
+    "north": 452
+  },
+  {
+    "name": "Yes Bank",
+    "kind": "amenity=bank",
+    "metres": 643,
+    "east": -454,
+    "north": 456
+  },
+  {
+    "name": "Ridgewood Estate",
+    "kind": "place=locality",
+    "metres": 645,
+    "east": 280,
+    "north": 581
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "kind": "amenity=bank",
+    "metres": 646,
+    "east": -454,
+    "north": 459
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 648,
+    "east": -452,
+    "north": 465
+  },
+  {
+    "name": "Millennium City Centre Gurugram Metro Station Gate #3",
+    "kind": "railway=subway_entrance",
+    "metres": 656,
+    "east": -640,
+    "north": -142
+  },
+  {
+    "name": "Gulab Park",
+    "kind": "leisure=park",
+    "metres": 656,
+    "east": 250,
+    "north": -606
+  },
+  {
+    "name": "Sushant Lok Police Station",
+    "kind": "amenity=police",
+    "metres": 657,
+    "east": -602,
+    "north": 262
+  },
+  {
+    "name": "Sector 27",
+    "kind": "place=suburb",
+    "metres": 662,
+    "east": 488,
+    "north": 447
+  },
+  {
+    "name": "Sushant Lok Fire Station",
+    "kind": "amenity=fire_station",
+    "metres": 680,
+    "east": -588,
+    "north": 342
+  },
+  {
+    "name": "The Navyandhra School",
+    "kind": "amenity=kindergarten",
+    "metres": 681,
+    "east": 576,
+    "north": -364
+  },
+  {
+    "name": "Amity School",
+    "kind": "amenity=school",
+    "metres": 683,
+    "east": -211,
+    "north": -650
+  }
+]
