@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Corporation Bank",
+    "kind": "amenity=bank",
+    "metres": 572,
+    "east": 372,
+    "north": 434
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 575,
+    "east": 389,
+    "north": 423
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 599,
+    "east": 368,
+    "north": 472
+  },
+  {
+    "name": "KSRTC Bus Stand",
+    "kind": "amenity=bus_station",
+    "metres": 622,
+    "east": 455,
+    "north": 424
+  },
+  {
+    "name": "Kushtagi Government Hospital",
+    "kind": "amenity=hospital",
+    "metres": 778,
+    "east": 79,
+    "north": 774
+  },
+  {
+    "name": "Nandagokula",
+    "kind": "amenity=restaurant",
+    "metres": 791,
+    "east": 691,
+    "north": -384
+  },
+  {
+    "name": "Taluk court",
+    "kind": "amenity=courthouse",
+    "metres": 892,
+    "east": 360,
+    "north": 816
+  },
+  {
+    "name": "Bijapur Road",
+    "kind": "bridge=yes",
+    "metres": 1526,
+    "east": 503,
+    "north": 1441
+  },
+  {
+    "name": "Kushtagi",
+    "kind": "place=town",
+    "metres": 1100,
+    "east": 205,
+    "north": 1081
+  },
+  {
+    "name": "Yelburga",
+    "kind": "place=town",
+    "metres": 23919,
+    "east": -18856,
+    "north": -14716
+  },
+  {
+    "name": "Ilakal",
+    "kind": "place=town",
+    "metres": 24905,
+    "east": -7835,
+    "north": 23640
+  }
+]

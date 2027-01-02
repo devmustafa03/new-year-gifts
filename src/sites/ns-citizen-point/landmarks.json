@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Pechiparai",
+    "kind": "place=village",
+    "metres": 354,
+    "east": -280,
+    "north": 216
+  },
+  {
+    "name": "Marthandam - Pechiparai Road",
+    "kind": "bridge=yes",
+    "metres": 596,
+    "east": -439,
+    "north": 403
+  },
+  {
+    "name": "Pechiparai Dam",
+    "kind": "waterway=dam",
+    "metres": 777,
+    "east": -446,
+    "north": 636
+  },
+  {
+    "name": "Pechiparai Reservoir",
+    "kind": "natural=water",
+    "metres": 2455,
+    "east": 1015,
+    "north": 2235
+  },
+  {
+    "name": "Kodayar Left Bank Channel",
+    "kind": "waterway=canal",
+    "metres": 4627,
+    "east": -230,
+    "north": -4621
+  },
+  {
+    "name": "Kodayar",
+    "kind": "waterway=river",
+    "metres": 5246,
+    "east": -3347,
+    "north": -4040
+  },
+  {
+    "name": "Kanyakumari WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 12828,
+    "east": 7530,
+    "north": -10386
+  },
+  {
+    "name": "Thirparappu",
+    "kind": "place=village",
+    "metres": 7818,
+    "east": -5406,
+    "north": -5647
+  },
+  {
+    "name": "Kulasekaram",
+    "kind": "place=town",
+    "metres": 9125,
+    "east": -1378,
+    "north": -9020
+  },
+  {
+    "name": "Kalikesam",
+    "kind": "place=hamlet",
+    "metres": 9599,
+    "east": 8688,
+    "north": -4082
+  },
+  {
+    "name": "Chinna Kuttiyar Dam",
+    "kind": "waterway=dam",
+    "metres": 9952,
+    "east": 4694,
+    "north": 8776
+  },
+  {
+    "name": "Kodayar - I Dam",
+    "kind": "waterway=dam",
+    "metres": 9979,
+    "east": 5227,
+    "north": 8501
+  },
+  {
+    "name": "Ponmanai",
+    "kind": "place=village",
+    "metres": 10201,
+    "east": 1796,
+    "north": -10042
+  },
+  {
+    "name": "Perunchani Dam",
+    "kind": "waterway=dam",
+    "metres": 10346,
+    "east": 5008,
+    "north": -9053
+  },
+  {
+    "name": "Keeriparai",
+    "kind": "place=hamlet",
+    "metres": 12242,
+    "east": 10989,
+    "north": -5395
+  },
+  {
+    "name": "vpmhss vellarada",
+    "kind": "amenity=school",
+    "metres": 12736,
+    "east": -12724,
+    "north": -547
+  },
+  {
+    "name": "Vellarada",
+    "kind": "place=village",
+    "metres": 12897,
+    "east": -12897,
+    "north": -64
+  },
+  {
+    "name": "Thiruvattar",
+    "kind": "place=town",
+    "metres": 13807,
+    "east": -5135,
+    "north": -12817
+  },
+  {
+    "name": "Amboori Lower Primary School Kovillor",
+    "kind": "amenity=school",
+    "metres": 14044,
+    "east": -13154,
+    "north": 4921
+  },
+  {
+    "name": "Attoor",
+    "kind": "place=village",
+    "metres": 14676,
+    "east": -6040,
+    "north": -13375
+  },
+  {
+    "name": "Dr. Somervell Memorial CSI Medical College",
+    "kind": "amenity=college",
+    "metres": 16400,
+    "east": -15236,
+    "north": -6068
+  },
+  {
+    "name": "Karakonam",
+    "kind": "place=village",
+    "metres": 16568,
+    "east": -15340,
+    "north": -6259
+  },
+  {
+    "name": "St Marys Ems Dalmugham-Vellarada",
+    "kind": "amenity=school",
+    "metres": 16768,
+    "east": -16755,
+    "north": 654
+  },
+  {
+    "name": "Verkilambi",
+    "kind": "place=village",
+    "metres": 16876,
+    "east": -2116,
+    "north": -16743
+  },
+  {
+    "name": "Kumarapuram",
+    "kind": "place=village",
+    "metres": 17083,
+    "east": 1056,
+    "north": -17050
+  },
+  {
+    "name": "St. Joseph's Public School Chemboor",
+    "kind": "amenity=school",
+    "metres": 17913,
+    "east": -17441,
+    "north": 4083
+  },
+  {
+    "name": "Marthandam CSI Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 18286,
+    "east": -9824,
+    "north": -15423
+  },
+  {
+    "name": "Marthandam",
+    "kind": "place=town",
+    "metres": 18388,
+    "east": -9896,
+    "north": -15498
+  },
+  {
+    "name": "Kuzhithura",
+    "kind": "place=town",
+    "metres": 18561,
+    "east": -11595,
+    "north": -14494
+  },
+  {
+    "name": "L M S Lower Primary School Chemboor",
+    "kind": "amenity=school",
+    "metres": 18570,
+    "east": -18202,
+    "north": 3678
+  },
+  {
+    "name": "Kuzhiturai",
+    "kind": "railway=station",
+    "metres": 19092,
+    "east": -10298,
+    "north": -16077
+  },
+  {
+    "name": "Padanthalumoodu",
+    "kind": "place=village",
+    "metres": 19591,
+    "east": -14196,
+    "north": -13501
+  },
+  {
+    "name": "Higher Secondary Vavode",
+    "kind": "amenity=school",
+    "metres": 19671,
+    "east": -18128,
+    "north": 7636
+  },
+  {
+    "name": "Kaliyikkavila",
+    "kind": "place=village",
+    "metres": 19787,
+    "east": -15470,
+    "north": -12337
+  },
+  {
+    "name": "Ottasekharamangalam",
+    "kind": "place=village",
+    "metres": 19815,
+    "east": -19511,
+    "north": 3455
+  },
+  {
+    "name": "Parassala",
+    "kind": "railway=station",
+    "metres": 19988,
+    "east": -16133,
+    "north": -11800
+  },
+  {
+    "name": "Agasthyamala",
+    "kind": "natural=peak",
+    "metres": 20315,
+    "east": -7308,
+    "north": 18955
+  },
+  {
+    "name": "Crocodile Rehabilitation and Research Centre",
+    "kind": "tourism=zoo",
+    "metres": 20434,
+    "east": -17906,
+    "north": 9846
+  },
+  {
+    "name": "Kappukad",
+    "kind": "place=village",
+    "metres": 20480,
+    "east": -12152,
+    "north": -16485
+  },
+  {
+    "name": "Thirunattalam",
+    "kind": "place=village",
+    "metres": 20525,
+    "east": -8306,
+    "north": -18769
+  },
+  {
+    "name": "Parassala (town)",
+    "kind": "place=town",
+    "metres": 20771,
+    "east": -17332,
+    "north": -11447
+  },
+  {
+    "name": "Palliyadi",
+    "kind": "place=village",
+    "metres": 20831,
+    "east": -6876,
+    "north": -19663
+  },
+  {
+    "name": "Palliyadi (halt)",
+    "kind": "railway=halt",
+    "metres": 20852,
+    "east": -5812,
+    "north": -20026
+  },
+  {
+    "name": "Neyyar Dam",
+    "kind": "waterway=dam",
+    "metres": 20855,
+    "east": -18333,
+    "north": 9941
+  },
+  {
+    "name": "Manimuthar River",
+    "kind": "waterway=river",
+    "metres": 20874,
+    "east": 13829,
+    "north": 15636
+  },
+  {
+    "name": "Notre Dame School PSLA",
+    "kind": "amenity=school",
+    "metres": 21114,
+    "east": -18643,
+    "north": -9911
+  },
+  {
+    "name": "Mukkadal Dam",
+    "kind": "waterway=dam",
+    "metres": 21474,
+    "east": 11189,
+    "north": -18329
+  },
+  {
+    "name": "Padmanabhapuram",
+    "kind": "place=village",
+    "metres": 21595,
+    "east": 1575,
+    "north": -21537
+  },
+  {
+    "name": "Padmanabhapuram Palace",
+    "kind": "tourism=museum",
+    "metres": 21771,
+    "east": 1641,
+    "north": -21709
+  },
+  {
+    "name": "Loyola School",
+    "kind": "amenity=school",
+    "metres": 21795,
+    "east": -20418,
+    "north": 7625
+  },
+  {
+    "name": "Dhanuvachapuram",
+    "kind": "railway=station",
+    "metres": 21848,
+    "east": -20518,
+    "north": -7505
+  },
+  {
+    "name": "KE Carmel Central School",
+    "kind": "amenity=school",
+    "metres": 22089,
+    "east": -21455,
+    "north": 5253
+  },
+  {
+    "name": "Thuckalay",
+    "kind": "place=town",
+    "metres": 22098,
+    "east": 308,
+    "north": -22096
+  },
+  {
+    "name": "Noorul Islam Centre for Higher Education",
+    "kind": "amenity=university",
+    "metres": 22239,
+    "east": 4191,
+    "north": -21841
+  },
+  {
+    "name": "Thiruvithamcode",
+    "kind": "place=village",
+    "metres": 22484,
+    "east": -1130,
+    "north": -22456
+  },
+  {
+    "name": "Thiruvithamcode Arappally",
+    "kind": "historic=yes",
+    "metres": 22733,
+    "east": -1128,
+    "north": -22705
+  },
+  {
+    "name": "Kallikkad",
+    "kind": "place=village",
+    "metres": 22775,
+    "east": -20705,
+    "north": 9486
+  },
+  {
+    "name": "Papanasam Dam",
+    "kind": "waterway=dam",
+    "metres": 22813,
+    "east": -80,
+    "north": 22813
+  },
+  {
+    "name": "Killiyoor",
+    "kind": "place=village",
+    "metres": 22846,
+    "east": -10892,
+    "north": -20082
+  },
+  {
+    "name": "Udayagiri Fort",
+    "kind": "historic=fort",
+    "metres": 22852,
+    "east": 2865,
+    "north": -22672
+  },
+  {
+    "name": "Kumarakovil",
+    "kind": "place=village",
+    "metres": 22883,
+    "east": 4096,
+    "north": -22513
+  },
+  {
+    "name": "Puliurkuruchi",
+    "kind": "place=village",
+    "metres": 22993,
+    "east": 2244,
+    "north": -22883
+  },
+  {
+    "name": "Chinthalaya Vidyalayam, Devancode",
+    "kind": "amenity=school",
+    "metres": 23514,
+    "east": -21140,
+    "north": 10297
+  },
+  {
+    "name": "Amaravila",
+    "kind": "place=village",
+    "metres": 23807,
+    "east": -22957,
+    "north": -6305
+  },
+  {
+    "name": "Amaravila (halt)",
+    "kind": "railway=halt",
+    "metres": 23931,
+    "east": -23296,
+    "north": -5476
+  },
+  {
+    "name": "Pudukadai",
+    "kind": "place=town",
+    "metres": 23984,
+    "east": -14544,
+    "north": -19071
+  },
+  {
+    "name": "Mar Ivanios Bethanyem School, Karode",
+    "kind": "amenity=school",
+    "metres": 24015,
+    "east": -20013,
+    "north": -13274
+  },
+  {
+    "name": "Lms Lps Embilikonam School",
+    "kind": "amenity=school",
+    "metres": 24106,
+    "east": -20244,
+    "north": -13088
+  },
+  {
+    "name": "Veeranakavu",
+    "kind": "place=village",
+    "metres": 24183,
+    "east": -22737,
+    "north": 8238
+  },
+  {
+    "name": "Karungal",
+    "kind": "place=town",
+    "metres": 24411,
+    "east": -7799,
+    "north": -23132
+  },
+  {
+    "name": "Hms Lps Karodu School",
+    "kind": "amenity=school",
+    "metres": 24931,
+    "east": -20879,
+    "north": -13625
+  },
+  {
+    "name": "Villukuri",
+    "kind": "place=village",
+    "metres": 25140,
+    "east": 4228,
+    "north": -24782
+  },
+  {
+    "name": "Bhoothalingaswamy Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 25292,
+    "east": 15071,
+    "north": -20311
+  },
+  {
+    "name": "Neyyatinkara",
+    "kind": "place=town",
+    "metres": 25302,
+    "east": -24773,
+    "north": -5147
+  },
+  {
+    "name": "Neyyattinkara Girls Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 25304,
+    "east": -24880,
+    "north": -4611
+  },
+  {
+    "name": "Neyyattinkara",
+    "kind": "railway=station",
+    "metres": 25696,
+    "east": -25387,
+    "north": -3970
+  },
+  {
+    "name": "Manimutharu Dam",
+    "kind": "waterway=dam",
+    "metres": 25703,
+    "east": 10868,
+    "north": 23292
+  },
+  {
+    "name": "Christian College Kattakada",
+    "kind": "amenity=college",
+    "metres": 25861,
+    "east": -24903,
+    "north": 6974
+  },
+  {
+    "name": "Eraniel",
+    "kind": "railway=station",
+    "metres": 25864,
+    "east": -501,
+    "north": -25859
+  },
+  {
+    "name": "Kattakada",
+    "kind": "place=town",
+    "metres": 26150,
+    "east": -25237,
+    "north": 6848
+  },
+  {
+    "name": "Eraniel Palace",
+    "kind": "historic=castle",
+    "metres": 26488,
+    "east": 621,
+    "north": -26481
+  },
+  {
+    "name": "G R public School",
+    "kind": "amenity=school",
+    "metres": 26499,
+    "east": -26097,
+    "north": -4599
+  },
+  {
+    "name": "Eraniel (village)",
+    "kind": "place=village",
+    "metres": 26650,
+    "east": 528,
+    "north": -26645
+  },
+  {
+    "name": "Govt. Lower Primary School, Kulathoor",
+    "kind": "amenity=school",
+    "metres": 26664,
+    "east": -23141,
+    "north": -13247
+  },
+  {
+    "name": "Jawahar Public School,Karode",
+    "kind": "amenity=school",
+    "metres": 26725,
+    "east": -21884,
+    "north": -15340
+  },
+  {
+    "name": "GOVT V&H.S.S Kulathoor",
+    "kind": "amenity=school",
+    "metres": 26962,
+    "east": -23444,
+    "north": -13317
+  },
+  {
+    "name": "Lekshmi Central School",
+    "kind": "amenity=school",
+    "metres": 27019,
+    "east": -22618,
+    "north": -14780
+  },
+  {
+    "name": "Thingal Nagar",
+    "kind": "place=town",
+    "metres": 27168,
+    "east": -951,
+    "north": -27151
+  },
+  {
+    "name": "Erachakulam",
+    "kind": "place=village",
+    "metres": 27373,
+    "east": 12996,
+    "north": -24091
+  },
+  {
+    "name": "Sathya Vageeswarar Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 27397,
+    "east": 26251,
+    "north": 7841
+  }
+]

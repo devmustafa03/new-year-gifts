@@ -1,0 +1,59 @@
+{
+  "osm": "node/4767918922",
+  "name": "PN Info Systems Kushtagi",
+  "country": "IN",
+  "kind": "shop=computer",
+  "phone": "",
+  "street": "05 Bus Stand Road",
+  "city": "Narasapura",
+  "state": "Karnataka",
+  "postcode": "583277",
+  "lat": 15.7474498,
+  "lon": 76.188771,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ]
+  ]
+}
