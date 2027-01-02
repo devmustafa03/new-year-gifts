@@ -59,7 +59,9 @@ const story: Story = {
         {
           year: "1774",
           title: "Cloth wins",
-          text: ["The Calico Acts were repealed. The word calico had never left."],
+          text: [
+            "Parliament lifted the ban for cottons made in Britain. The word calico had never left.",
+          ],
         },
       ],
     },
