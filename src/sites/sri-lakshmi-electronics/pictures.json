@@ -1,0 +1,47 @@
+{
+  "poster": {
+    "title": "Rossums universal robots original poster",
+    "creator": "AELC",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rossums-universal-robots-original-poster.jpg",
+    "width": 1280,
+    "height": 1953
+  },
+  "stage": {
+    "title": "R. U. R. (Karel Čapek) - Comédie des Champs-Élysées, 26 mars 1924",
+    "creator": "Henri Manuel",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:R._U._R._(Karel_%C4%8Capek)_-_Com%C3%A9die_des_Champs-%C3%89lys%C3%A9es,_26_mars_1924.jpg",
+    "width": 1600,
+    "height": 1055
+  },
+  "robot": {
+    "title": "Sensor Robot & Servo (26101281843)",
+    "creator": "BxHxTxCx (using album)",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sensor_Robot_%26_Servo_(26101281843).jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "wires": {
+    "title": "A few Jumper Wires",
+    "creator": "oomlout",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_few_Jumper_Wires.jpg",
+    "width": 1600,
+    "height": 1068
+  },
+  "town-hall": {
+    "title": "Sir Puttanna Chetty Town Hall , Bangalore, India",
+    "creator": "Harvinder Chandigarh",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sir_Puttanna_Chetty_Town_Hall_,_Bangalore,_India.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

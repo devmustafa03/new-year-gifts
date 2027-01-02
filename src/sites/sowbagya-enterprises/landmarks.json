@@ -1,0 +1,632 @@
+[
+  {
+    "name": "PF Layout",
+    "kind": "place=neighbourhood",
+    "metres": 85,
+    "east": -55,
+    "north": -65
+  },
+  {
+    "name": "Gangotri",
+    "kind": "amenity=restaurant",
+    "metres": 121,
+    "east": -120,
+    "north": 17
+  },
+  {
+    "name": "Suhusannidhi Hospital",
+    "kind": "amenity=hospital",
+    "metres": 178,
+    "east": 152,
+    "north": 93
+  },
+  {
+    "name": "Sastry Memorial Hospital",
+    "kind": "amenity=hospital",
+    "metres": 181,
+    "east": -29,
+    "north": 179
+  },
+  {
+    "name": "Khema Medical Corporation",
+    "kind": "amenity=pharmacy",
+    "metres": 187,
+    "east": -43,
+    "north": 182
+  },
+  {
+    "name": "Rotti Mane",
+    "kind": "amenity=restaurant",
+    "metres": 190,
+    "east": 121,
+    "north": 147
+  },
+  {
+    "name": "Modern Family Doctor Pvt Ltd",
+    "kind": "amenity=hospital",
+    "metres": 197,
+    "east": -90,
+    "north": 175
+  },
+  {
+    "name": "Classic inn veg and non veg",
+    "kind": "amenity=restaurant",
+    "metres": 199,
+    "east": -86,
+    "north": 180
+  },
+  {
+    "name": "Saikrupa Hospital For Women's and Surgical Centre",
+    "kind": "amenity=hospital",
+    "metres": 204,
+    "east": 178,
+    "north": 100
+  },
+  {
+    "name": "Udupi Aruna Grand",
+    "kind": "amenity=restaurant",
+    "metres": 214,
+    "east": 83,
+    "north": -197
+  },
+  {
+    "name": "Brahmi Ruchi",
+    "kind": "amenity=restaurant",
+    "metres": 222,
+    "east": 95,
+    "north": -201
+  },
+  {
+    "name": "Employees State Insurance Dispensary",
+    "kind": "amenity=hospital",
+    "metres": 224,
+    "east": 149,
+    "north": -167
+  },
+  {
+    "name": "Sri Krishna Vaibhav",
+    "kind": "amenity=restaurant",
+    "metres": 251,
+    "east": 219,
+    "north": -122
+  },
+  {
+    "name": "Big Bite",
+    "kind": "amenity=fast_food",
+    "metres": 254,
+    "east": 234,
+    "north": -98
+  },
+  {
+    "name": "Krishna Vaibhava",
+    "kind": "amenity=restaurant",
+    "metres": 255,
+    "east": 228,
+    "north": -114
+  },
+  {
+    "name": "Pizza Hut",
+    "kind": "amenity=restaurant",
+    "metres": 261,
+    "east": 255,
+    "north": -54
+  },
+  {
+    "name": "Yes Bank",
+    "kind": "amenity=bank",
+    "metres": 261,
+    "east": 209,
+    "north": -156
+  },
+  {
+    "name": "Burger King",
+    "kind": "amenity=fast_food",
+    "metres": 268,
+    "east": 267,
+    "north": -21
+  },
+  {
+    "name": "South spicy bites",
+    "kind": "amenity=restaurant",
+    "metres": 277,
+    "east": 164,
+    "north": -223
+  },
+  {
+    "name": "Pappu Chaiwalla",
+    "kind": "amenity=cafe",
+    "metres": 278,
+    "east": 278,
+    "north": 3
+  },
+  {
+    "name": "Federal Bank",
+    "kind": "amenity=bank",
+    "metres": 283,
+    "east": 282,
+    "north": 24
+  },
+  {
+    "name": "Rajanna Military Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 283,
+    "east": 171,
+    "north": -226
+  },
+  {
+    "name": "Lassi Magic",
+    "kind": "amenity=juice_bar",
+    "metres": 284,
+    "east": 170,
+    "north": -227
+  },
+  {
+    "name": "Vijayanagar Vaibhav",
+    "kind": "amenity=restaurant",
+    "metres": 288,
+    "east": 178,
+    "north": -226
+  },
+  {
+    "name": "Vijaya Nagar",
+    "kind": "place=suburb",
+    "metres": 290,
+    "east": 202,
+    "north": -208
+  },
+  {
+    "name": "New Shanthi Sagar",
+    "kind": "amenity=restaurant",
+    "metres": 290,
+    "east": 281,
+    "north": 73
+  },
+  {
+    "name": "M C Layout Park",
+    "kind": "leisure=park",
+    "metres": 293,
+    "east": 172,
+    "north": 237
+  },
+  {
+    "name": "Namma Metro - Reach 2",
+    "kind": "bridge=yes",
+    "metres": 293,
+    "east": 208,
+    "north": -206
+  },
+  {
+    "name": "City Union Bank",
+    "kind": "amenity=bank",
+    "metres": 297,
+    "east": 294,
+    "north": 42
+  },
+  {
+    "name": "Marenahalli",
+    "kind": "place=neighbourhood",
+    "metres": 321,
+    "east": -316,
+    "north": 56
+  },
+  {
+    "name": "Orchids The International School, VijayaNagar",
+    "kind": "amenity=school",
+    "metres": 323,
+    "east": 254,
+    "north": 199
+  },
+  {
+    "name": "Sai Ortho and Dental Centre",
+    "kind": "amenity=hospital",
+    "metres": 324,
+    "east": 274,
+    "north": 173
+  },
+  {
+    "name": "Vijayanagar Bus Stand",
+    "kind": "amenity=bus_station",
+    "metres": 335,
+    "east": 122,
+    "north": -312
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 345,
+    "east": 341,
+    "north": -55
+  },
+  {
+    "name": "Udaya School",
+    "kind": "amenity=school",
+    "metres": 350,
+    "east": 286,
+    "north": 201
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 367,
+    "east": 364,
+    "north": 46
+  },
+  {
+    "name": "MedPlus",
+    "kind": "amenity=pharmacy",
+    "metres": 367,
+    "east": -366,
+    "north": -22
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 368,
+    "east": 334,
+    "north": 155
+  },
+  {
+    "name": "Vinayaka Layout",
+    "kind": "place=neighbourhood",
+    "metres": 374,
+    "east": -364,
+    "north": -85
+  },
+  {
+    "name": "CCTV",
+    "kind": "man_made=surveillance",
+    "metres": 375,
+    "east": 140,
+    "north": -348
+  },
+  {
+    "name": "Water ATM",
+    "kind": "amenity=vending_machine",
+    "metres": 375,
+    "east": -364,
+    "north": 90
+  },
+  {
+    "name": "Veera Shaiva Sahakari Bank",
+    "kind": "amenity=bank",
+    "metres": 381,
+    "east": 341,
+    "north": 169
+  },
+  {
+    "name": "Jana Small Finance Bank",
+    "kind": "amenity=bank",
+    "metres": 386,
+    "east": 342,
+    "north": 180
+  },
+  {
+    "name": "Siddi Vinayaka Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 390,
+    "east": -379,
+    "north": 92
+  },
+  {
+    "name": "Shanimahatma Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 395,
+    "east": -86,
+    "north": -386
+  },
+  {
+    "name": "KVV High School",
+    "kind": "amenity=school",
+    "metres": 404,
+    "east": -50,
+    "north": -401
+  },
+  {
+    "name": "Binny Layout",
+    "kind": "place=neighbourhood",
+    "metres": 412,
+    "east": 75,
+    "north": 405
+  },
+  {
+    "name": "Cafe Coffee Day",
+    "kind": "amenity=cafe",
+    "metres": 421,
+    "east": 299,
+    "north": -296
+  },
+  {
+    "name": "Bean Stop Café",
+    "kind": "amenity=cafe",
+    "metres": 425,
+    "east": 243,
+    "north": 349
+  },
+  {
+    "name": "Venkat Charmalaya",
+    "kind": "amenity=hospital",
+    "metres": 429,
+    "east": -24,
+    "north": -428
+  },
+  {
+    "name": "Nisarga restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 437,
+    "east": 437,
+    "north": -5
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 450,
+    "east": 362,
+    "north": 267
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 454,
+    "east": 320,
+    "north": 322
+  },
+  {
+    "name": "Suraksha Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 459,
+    "east": 322,
+    "north": 327
+  },
+  {
+    "name": "Sri Raghavendra Upaahar",
+    "kind": "amenity=restaurant",
+    "metres": 462,
+    "east": -462,
+    "north": -11
+  },
+  {
+    "name": "Saviruchi Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 467,
+    "east": 352,
+    "north": 307
+  },
+  {
+    "name": "Royal's Coffe House",
+    "kind": "amenity=cafe",
+    "metres": 471,
+    "east": 360,
+    "north": 303
+  },
+  {
+    "name": "Frank Ross Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 482,
+    "east": 377,
+    "north": 300
+  },
+  {
+    "name": "B: Hosahalli Side",
+    "kind": "railway=subway_entrance",
+    "metres": 484,
+    "east": 421,
+    "north": 238
+  },
+  {
+    "name": "Nisarga Andhra Style",
+    "kind": "amenity=restaurant",
+    "metres": 488,
+    "east": 488,
+    "north": 7
+  },
+  {
+    "name": "Arvind Homoeo Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 495,
+    "east": 436,
+    "north": 235
+  },
+  {
+    "name": "Vijayanagar Post office",
+    "kind": "amenity=post_office",
+    "metres": 499,
+    "east": 358,
+    "north": 347
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 505,
+    "east": 350,
+    "north": 364
+  },
+  {
+    "name": "SME Express",
+    "kind": "amenity=post_office",
+    "metres": 506,
+    "east": 390,
+    "north": -322
+  },
+  {
+    "name": "Apollo",
+    "kind": "amenity=pharmacy",
+    "metres": 512,
+    "east": -309,
+    "north": -408
+  },
+  {
+    "name": "Vijayanagar",
+    "kind": "railway=stop",
+    "metres": 512,
+    "east": 416,
+    "north": 299
+  },
+  {
+    "name": "Kodanda Rama Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 514,
+    "east": 449,
+    "north": 250
+  },
+  {
+    "name": "Vijayanagara",
+    "kind": "railway=stop",
+    "metres": 515,
+    "east": 421,
+    "north": 297
+  },
+  {
+    "name": "Subbana Garden Park",
+    "kind": "leisure=park",
+    "metres": 525,
+    "east": -422,
+    "north": -313
+  },
+  {
+    "name": "A: Post Office Side",
+    "kind": "railway=subway_entrance",
+    "metres": 527,
+    "east": 411,
+    "north": 330
+  },
+  {
+    "name": "Vijayanagar Police Station",
+    "kind": "amenity=police",
+    "metres": 529,
+    "east": 453,
+    "north": 274
+  },
+  {
+    "name": "Vidya Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 534,
+    "east": 457,
+    "north": 276
+  },
+  {
+    "name": "Papa John's",
+    "kind": "amenity=fast_food",
+    "metres": 538,
+    "east": 400,
+    "north": 360
+  },
+  {
+    "name": "MC Layout Park",
+    "kind": "leisure=park",
+    "metres": 543,
+    "east": 233,
+    "north": 491
+  },
+  {
+    "name": "NHCS Layout",
+    "kind": "place=neighbourhood",
+    "metres": 544,
+    "east": -268,
+    "north": 473
+  },
+  {
+    "name": "Vijayanagar Hospital",
+    "kind": "amenity=hospital",
+    "metres": 544,
+    "east": 395,
+    "north": 374
+  },
+  {
+    "name": "Indira Canteen",
+    "kind": "amenity=fast_food",
+    "metres": 548,
+    "east": -546,
+    "north": -46
+  },
+  {
+    "name": "Indraprastha",
+    "kind": "amenity=restaurant",
+    "metres": 553,
+    "east": 404,
+    "north": 377
+  },
+  {
+    "name": "GKW Layout",
+    "kind": "place=neighbourhood",
+    "metres": 554,
+    "east": -554,
+    "north": -18
+  },
+  {
+    "name": "Vijayanagar Hospital Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 563,
+    "east": 401,
+    "north": 395
+  },
+  {
+    "name": "Vijayanagar Global Hospital",
+    "kind": "amenity=hospital",
+    "metres": 564,
+    "east": 405,
+    "north": 392
+  },
+  {
+    "name": "Times school",
+    "kind": "amenity=kindergarten",
+    "metres": 570,
+    "east": 557,
+    "north": -123
+  },
+  {
+    "name": "M C Layout",
+    "kind": "place=neighbourhood",
+    "metres": 574,
+    "east": 200,
+    "north": 538
+  },
+  {
+    "name": "Apple kids",
+    "kind": "amenity=kindergarten",
+    "metres": 574,
+    "east": 555,
+    "north": -148
+  },
+  {
+    "name": "Holy Saint High School",
+    "kind": "amenity=kindergarten",
+    "metres": 596,
+    "east": 489,
+    "north": -341
+  },
+  {
+    "name": "Sri Krishnadevaraya Palike Bazaar",
+    "kind": "amenity=marketplace",
+    "metres": 597,
+    "east": 452,
+    "north": 390
+  },
+  {
+    "name": "Hampi Nagar Post Office",
+    "kind": "amenity=post_office",
+    "metres": 599,
+    "east": 485,
+    "north": -352
+  },
+  {
+    "name": "Health Heal Physio",
+    "kind": "amenity=pharmacy",
+    "metres": 606,
+    "east": 601,
+    "north": -78
+  },
+  {
+    "name": "Saraswathi Nagara",
+    "kind": "place=neighbourhood",
+    "metres": 618,
+    "east": -493,
+    "north": 372
+  },
+  {
+    "name": "Hanuman Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 625,
+    "east": 428,
+    "north": 456
+  }
+]

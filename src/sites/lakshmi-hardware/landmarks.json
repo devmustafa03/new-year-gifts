@@ -1,0 +1,632 @@
+[
+  {
+    "name": "2 Half Coffee",
+    "kind": "amenity=cafe",
+    "metres": 57,
+    "east": -1,
+    "north": 57
+  },
+  {
+    "name": "The Hotel Industrialist's Co-Op Bank Ltd",
+    "kind": "amenity=bank",
+    "metres": 69,
+    "east": -1,
+    "north": 69
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 92,
+    "east": 59,
+    "north": -70
+  },
+  {
+    "name": "S.L.V Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 113,
+    "east": 111,
+    "north": 19
+  },
+  {
+    "name": "New Sai Baba PG for Gents",
+    "kind": "tourism=hostel",
+    "metres": 114,
+    "east": 110,
+    "north": -31
+  },
+  {
+    "name": "Sri Ranganatha Military Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 114,
+    "east": 110,
+    "north": 31
+  },
+  {
+    "name": "Mahaveer Ortho Care Speciality Centre",
+    "kind": "amenity=hospital",
+    "metres": 135,
+    "east": 115,
+    "north": -71
+  },
+  {
+    "name": "SR&KT",
+    "kind": "amenity=post_office",
+    "metres": 136,
+    "east": 133,
+    "north": 29
+  },
+  {
+    "name": "Tumkur Veerashaiva Co-opperative Bank",
+    "kind": "amenity=bank",
+    "metres": 138,
+    "east": 137,
+    "north": -20
+  },
+  {
+    "name": "Vasu Donne Biryani",
+    "kind": "amenity=restaurant",
+    "metres": 150,
+    "east": -7,
+    "north": 150
+  },
+  {
+    "name": "Saraswat Co-operative Bank Ltd",
+    "kind": "amenity=bank",
+    "metres": 191,
+    "east": 144,
+    "north": -126
+  },
+  {
+    "name": "Rameshwara Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 199,
+    "east": 174,
+    "north": 97
+  },
+  {
+    "name": "Udipi Aatithya",
+    "kind": "amenity=restaurant",
+    "metres": 213,
+    "east": 205,
+    "north": -59
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 216,
+    "east": 12,
+    "north": 216
+  },
+  {
+    "name": "Spandana Heart Centre",
+    "kind": "amenity=hospital",
+    "metres": 217,
+    "east": -213,
+    "north": -42
+  },
+  {
+    "name": "Trackon",
+    "kind": "amenity=post_office",
+    "metres": 224,
+    "east": -17,
+    "north": 223
+  },
+  {
+    "name": "B.K. Mariappa Charitable Trust Hostel",
+    "kind": "tourism=hostel",
+    "metres": 233,
+    "east": 171,
+    "north": 158
+  },
+  {
+    "name": "Karnataka Bank",
+    "kind": "amenity=bank",
+    "metres": 233,
+    "east": 226,
+    "north": -55
+  },
+  {
+    "name": "Sri Vasavi Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 239,
+    "east": -209,
+    "north": 115
+  },
+  {
+    "name": "Sir M Vishweshwaraya Co Operative Bank",
+    "kind": "amenity=bank",
+    "metres": 260,
+    "east": 115,
+    "north": -233
+  },
+  {
+    "name": "Sri Maruthi Enterprises Godown",
+    "kind": "amenity=fixme",
+    "metres": 268,
+    "east": -260,
+    "north": -65
+  },
+  {
+    "name": "Flame Fitness 24-7",
+    "kind": "leisure=fitness_centre",
+    "metres": 268,
+    "east": -260,
+    "north": -64
+  },
+  {
+    "name": "Darshini",
+    "kind": "amenity=fast_food",
+    "metres": 276,
+    "east": -93,
+    "north": -260
+  },
+  {
+    "name": "Abhinava Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 288,
+    "east": -6,
+    "north": -288
+  },
+  {
+    "name": "Sri Sai Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 298,
+    "east": -265,
+    "north": 137
+  },
+  {
+    "name": "Royan Maternity & Child Welfare Centre",
+    "kind": "amenity=hospital",
+    "metres": 302,
+    "east": -19,
+    "north": 301
+  },
+  {
+    "name": "SRM PG for Gents",
+    "kind": "tourism=hostel",
+    "metres": 309,
+    "east": 75,
+    "north": 300
+  },
+  {
+    "name": "Sri Srinivasa Kalyana Mantapa",
+    "kind": "amenity=community_centre",
+    "metres": 312,
+    "east": -305,
+    "north": -64
+  },
+  {
+    "name": "Sriman Madhava Sangha",
+    "kind": "amenity=place_of_worship",
+    "metres": 312,
+    "east": -305,
+    "north": -64
+  },
+  {
+    "name": "Bharathi Refreshments",
+    "kind": "amenity=restaurant",
+    "metres": 320,
+    "east": 76,
+    "north": 311
+  },
+  {
+    "name": "Sharada Stree Samaja School",
+    "kind": "amenity=school",
+    "metres": 320,
+    "east": 148,
+    "north": 284
+  },
+  {
+    "name": "Kalasa Maternity Home",
+    "kind": "amenity=hospital",
+    "metres": 336,
+    "east": -129,
+    "north": -310
+  },
+  {
+    "name": "Jnanodaya School",
+    "kind": "amenity=school",
+    "metres": 342,
+    "east": -57,
+    "north": -337
+  },
+  {
+    "name": "Sringeri Mutt",
+    "kind": "amenity=place_of_worship",
+    "metres": 356,
+    "east": 237,
+    "north": -265
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 361,
+    "east": -232,
+    "north": -276
+  },
+  {
+    "name": "Sri Lakshminarasimha Drug Centre",
+    "kind": "amenity=pharmacy",
+    "metres": 375,
+    "east": 372,
+    "north": -50
+  },
+  {
+    "name": "Sri Sai Vasavi Tiffin Centre",
+    "kind": "amenity=fast_food",
+    "metres": 386,
+    "east": 383,
+    "north": -49
+  },
+  {
+    "name": "Shankara Rotary Children's Library",
+    "kind": "amenity=library",
+    "metres": 389,
+    "east": 25,
+    "north": -388
+  },
+  {
+    "name": "by2coffee",
+    "kind": "amenity=cafe",
+    "metres": 389,
+    "east": -269,
+    "north": -281
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 395,
+    "east": -389,
+    "north": -67
+  },
+  {
+    "name": "Arihant Shri Jain Pharma",
+    "kind": "amenity=pharmacy",
+    "metres": 399,
+    "east": -376,
+    "north": 134
+  },
+  {
+    "name": "Adi Shakti Chikka Annamma Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 405,
+    "east": 186,
+    "north": 360
+  },
+  {
+    "name": "Brahmin's Coffee Bar",
+    "kind": "amenity=fast_food",
+    "metres": 410,
+    "east": 39,
+    "north": -408
+  },
+  {
+    "name": "Prakash Cafe & Lodge",
+    "kind": "tourism=hotel",
+    "metres": 414,
+    "east": 272,
+    "north": 312
+  },
+  {
+    "name": "Sri Shakthi Condiments",
+    "kind": "amenity=cafe",
+    "metres": 419,
+    "east": -311,
+    "north": -281
+  },
+  {
+    "name": "Karnataka Apex Bank",
+    "kind": "amenity=bank",
+    "metres": 432,
+    "east": 329,
+    "north": 280
+  },
+  {
+    "name": "Athena Public School",
+    "kind": "amenity=school",
+    "metres": 434,
+    "east": -429,
+    "north": -68
+  },
+  {
+    "name": "The Venlakh Hospital",
+    "kind": "amenity=hospital",
+    "metres": 435,
+    "east": -434,
+    "north": -34
+  },
+  {
+    "name": "Government Sanskrit College",
+    "kind": "amenity=school",
+    "metres": 443,
+    "east": 414,
+    "north": 158
+  },
+  {
+    "name": "Shanti Sagar",
+    "kind": "amenity=restaurant",
+    "metres": 446,
+    "east": -122,
+    "north": -429
+  },
+  {
+    "name": "Makkala Koota Playground & Children Park",
+    "kind": "leisure=park",
+    "metres": 447,
+    "east": 447,
+    "north": 9
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "kind": "amenity=bank",
+    "metres": 449,
+    "east": -444,
+    "north": -69
+  },
+  {
+    "name": "Lakshmi Satyanarana Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 451,
+    "east": 155,
+    "north": 423
+  },
+  {
+    "name": "Shankarapuram Police Station",
+    "kind": "amenity=police",
+    "metres": 452,
+    "east": 179,
+    "north": -415
+  },
+  {
+    "name": "Sri Kashi Vishveshwara Swamy Davastana",
+    "kind": "amenity=place_of_worship",
+    "metres": 452,
+    "east": -438,
+    "north": 111
+  },
+  {
+    "name": "BVSS Maharatta Hostel",
+    "kind": "tourism=hostel",
+    "metres": 456,
+    "east": -66,
+    "north": -451
+  },
+  {
+    "name": "Sri Shankara Cancer Hospital And Research Centre (A Service Unit Of Sscf)",
+    "kind": "amenity=hospital",
+    "metres": 460,
+    "east": 271,
+    "north": -372
+  },
+  {
+    "name": "Sri Shankara Cancer Hospital and Research Centre Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 475,
+    "east": 296,
+    "north": -372
+  },
+  {
+    "name": "Retina Institute Of Karnataka",
+    "kind": "amenity=hospital",
+    "metres": 475,
+    "east": -474,
+    "north": -37
+  },
+  {
+    "name": "Blood Bank - Rastrothana Trust",
+    "kind": "amenity=blood_bank",
+    "metres": 479,
+    "east": -340,
+    "north": -338
+  },
+  {
+    "name": "Sri Manjunatha Medical & General Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 481,
+    "east": 337,
+    "north": 343
+  },
+  {
+    "name": "St. Luke's Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 481,
+    "east": 422,
+    "north": 230
+  },
+  {
+    "name": "Central Police Station",
+    "kind": "amenity=police",
+    "metres": 482,
+    "east": 392,
+    "north": 281
+  },
+  {
+    "name": "Bangalore City Institute",
+    "kind": "leisure=sports_centre",
+    "metres": 482,
+    "east": 473,
+    "north": -95
+  },
+  {
+    "name": "Autism Resource Library and Training Centre",
+    "kind": "amenity=library",
+    "metres": 485,
+    "east": 173,
+    "north": -453
+  },
+  {
+    "name": "Anjaneya Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 490,
+    "east": 170,
+    "north": 460
+  },
+  {
+    "name": "St. Theresa's Girl's High School",
+    "kind": "amenity=school",
+    "metres": 490,
+    "east": -26,
+    "north": 489
+  },
+  {
+    "name": "Sri Mahaveer Swamy Jain Shwethamber Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 491,
+    "east": -471,
+    "north": 140
+  },
+  {
+    "name": "Hotel Madhuvan",
+    "kind": "tourism=motel",
+    "metres": 493,
+    "east": 338,
+    "north": 359
+  },
+  {
+    "name": "South India Banks Staff Training College",
+    "kind": "amenity=college",
+    "metres": 503,
+    "east": 171,
+    "north": -473
+  },
+  {
+    "name": "Rangadore Memorial Hospital",
+    "kind": "amenity=hospital",
+    "metres": 506,
+    "east": 293,
+    "north": -413
+  },
+  {
+    "name": "Sharada Prasada Kalyana Mantapa",
+    "kind": "amenity=community_centre",
+    "metres": 513,
+    "east": 396,
+    "north": -326
+  },
+  {
+    "name": "Theosophical Society",
+    "kind": "amenity=college",
+    "metres": 516,
+    "east": 480,
+    "north": -188
+  },
+  {
+    "name": "Raya Raya Kollam Kalyana Mantapa",
+    "kind": "amenity=community_centre",
+    "metres": 517,
+    "east": 448,
+    "north": -259
+  },
+  {
+    "name": "Chandra Shekara Bharati Kalyana Mantapa",
+    "kind": "amenity=community_centre",
+    "metres": 526,
+    "east": 395,
+    "north": -348
+  },
+  {
+    "name": "Daivajna Credit Cooperative Society",
+    "kind": "amenity=bank",
+    "metres": 526,
+    "east": -521,
+    "north": -69
+  },
+  {
+    "name": "Krishna Vadiraja Kalyana Mantapa",
+    "kind": "amenity=community_centre",
+    "metres": 537,
+    "east": 446,
+    "north": -299
+  },
+  {
+    "name": "Indian Medical Association",
+    "kind": "amenity=library",
+    "metres": 542,
+    "east": 477,
+    "north": 258
+  },
+  {
+    "name": "Indian Medical Association Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 546,
+    "east": 479,
+    "north": 263
+  },
+  {
+    "name": "Chamarajapet Police Station",
+    "kind": "amenity=police",
+    "metres": 551,
+    "east": -448,
+    "north": 320
+  },
+  {
+    "name": "Fort High School",
+    "kind": "amenity=school",
+    "metres": 553,
+    "east": 548,
+    "north": 77
+  },
+  {
+    "name": "Sri Vinayaka Charitable Trust Jeeva Voluntary Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 554,
+    "east": 317,
+    "north": 454
+  },
+  {
+    "name": "Shankarapuram",
+    "kind": "place=neighbourhood",
+    "metres": 567,
+    "east": 204,
+    "north": -529
+  },
+  {
+    "name": "Minto Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 568,
+    "east": 417,
+    "north": 386
+  },
+  {
+    "name": "Sai Shubh Convention Center",
+    "kind": "amenity=events_venue",
+    "metres": 579,
+    "east": -117,
+    "north": -567
+  },
+  {
+    "name": "Gayana Samaja",
+    "kind": "amenity=theatre",
+    "metres": 583,
+    "east": 533,
+    "north": -237
+  },
+  {
+    "name": "Child's Kingdom",
+    "kind": "amenity=kindergarten",
+    "metres": 591,
+    "east": -68,
+    "north": -587
+  },
+  {
+    "name": "BBUL Jain Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 593,
+    "east": 438,
+    "north": -400
+  },
+  {
+    "name": "PMK Road Post Office",
+    "kind": "amenity=post_office",
+    "metres": 602,
+    "east": 392,
+    "north": -457
+  },
+  {
+    "name": "St. Joseph's School",
+    "kind": "amenity=school",
+    "metres": 604,
+    "east": 157,
+    "north": 583
+  }
+]

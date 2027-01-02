@@ -1,0 +1,29 @@
+{
+  "lamp": {
+    "title": "Diya Diwali India",
+    "creator": "Subharnab Majumdar",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Diya_Diwali_India.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "stall": {
+    "title": "India - Varanasi padlocks - 1978",
+    "creator": "Jorge Royan",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:India_-_Varanasi_padlocks_-_1978.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "old-lock": {
+    "title": "... antique lock with set of keys (exhibit) at Mehrangarh (31746266328)",
+    "creator": "Dinesh Valke from Thane, India",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:..._antique_lock_with_set_of_keys_(exhibit)_at_Mehrangarh_(31746266328).jpg",
+    "width": 1600,
+    "height": 900
+  }
+}

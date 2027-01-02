@@ -1,0 +1,632 @@
+[
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 26,
+    "east": -13,
+    "north": 23
+  },
+  {
+    "name": "City Central Library",
+    "kind": "amenity=library",
+    "metres": 42,
+    "east": -35,
+    "north": 24
+  },
+  {
+    "name": "Mumbai Spice",
+    "kind": "amenity=restaurant",
+    "metres": 65,
+    "east": 49,
+    "north": 42
+  },
+  {
+    "name": "Malleshwaram Post Office",
+    "kind": "amenity=post_office",
+    "metres": 89,
+    "east": -86,
+    "north": 23
+  },
+  {
+    "name": "Hotel Janatha",
+    "kind": "amenity=restaurant",
+    "metres": 92,
+    "east": -33,
+    "north": -86
+  },
+  {
+    "name": "Sakkare Kaddi",
+    "kind": "tourism=artwork",
+    "metres": 94,
+    "east": -93,
+    "north": 15
+  },
+  {
+    "name": "Post It",
+    "kind": "tourism=artwork",
+    "metres": 103,
+    "east": -95,
+    "north": 39
+  },
+  {
+    "name": "Basaveshwara Khanavali",
+    "kind": "amenity=restaurant",
+    "metres": 109,
+    "east": 92,
+    "north": -58
+  },
+  {
+    "name": "Bharat Bank",
+    "kind": "amenity=bank",
+    "metres": 111,
+    "east": 24,
+    "north": 108
+  },
+  {
+    "name": "Vijaya Bank",
+    "kind": "amenity=bank",
+    "metres": 112,
+    "east": 19,
+    "north": 110
+  },
+  {
+    "name": "Temple of Seitan",
+    "kind": "amenity=place_of_worship",
+    "metres": 121,
+    "east": -115,
+    "north": -37
+  },
+  {
+    "name": "Chandu's Deluxe",
+    "kind": "amenity=restaurant",
+    "metres": 123,
+    "east": 95,
+    "north": -78
+  },
+  {
+    "name": "inlingua",
+    "kind": "amenity=language_school",
+    "metres": 131,
+    "east": 10,
+    "north": 131
+  },
+  {
+    "name": "Malleshwaram 8th Cross Market",
+    "kind": "amenity=marketplace",
+    "metres": 135,
+    "east": -93,
+    "north": -98
+  },
+  {
+    "name": "Namma MTR",
+    "kind": "amenity=restaurant",
+    "metres": 140,
+    "east": 46,
+    "north": 132
+  },
+  {
+    "name": "Asha Sweet Center",
+    "kind": "amenity=restaurant",
+    "metres": 141,
+    "east": 105,
+    "north": 94
+  },
+  {
+    "name": "Mahaganapathi Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 145,
+    "east": -136,
+    "north": 50
+  },
+  {
+    "name": "Kannika Parameshwari Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 148,
+    "east": -115,
+    "north": -93
+  },
+  {
+    "name": "Sri Sai Dosa Center",
+    "kind": "amenity=restaurant",
+    "metres": 153,
+    "east": 80,
+    "north": 130
+  },
+  {
+    "name": "Food Camp",
+    "kind": "amenity=restaurant",
+    "metres": 154,
+    "east": 105,
+    "north": 113
+  },
+  {
+    "name": "Vasavi Mahal",
+    "kind": "amenity=community_centre",
+    "metres": 156,
+    "east": -97,
+    "north": -122
+  },
+  {
+    "name": "Central Bank of India",
+    "kind": "amenity=bank",
+    "metres": 162,
+    "east": -14,
+    "north": -161
+  },
+  {
+    "name": "Ubhaya Vedanta Pravarthana Sabha",
+    "kind": "amenity=school",
+    "metres": 166,
+    "east": -132,
+    "north": 100
+  },
+  {
+    "name": "Holige Mane",
+    "kind": "amenity=restaurant",
+    "metres": 174,
+    "east": 109,
+    "north": 135
+  },
+  {
+    "name": "Suchi ruchi veg",
+    "kind": "amenity=restaurant",
+    "metres": 181,
+    "east": 103,
+    "north": 149
+  },
+  {
+    "name": "The Malleshwaram Cooperative Bank",
+    "kind": "amenity=bank",
+    "metres": 182,
+    "east": -99,
+    "north": -153
+  },
+  {
+    "name": "DTDC",
+    "kind": "amenity=post_office",
+    "metres": 186,
+    "east": 7,
+    "north": 186
+  },
+  {
+    "name": "Yes Bank",
+    "kind": "amenity=bank",
+    "metres": 187,
+    "east": -17,
+    "north": -186
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 190,
+    "east": -41,
+    "north": -186
+  },
+  {
+    "name": "RICH CARE HOMEOPATHY",
+    "kind": "amenity=hospital",
+    "metres": 200,
+    "east": 83,
+    "north": 182
+  },
+  {
+    "name": "Iyer Mess",
+    "kind": "amenity=restaurant",
+    "metres": 210,
+    "east": -162,
+    "north": -134
+  },
+  {
+    "name": "Antarastriya",
+    "kind": "amenity=restaurant",
+    "metres": 210,
+    "east": -96,
+    "north": -187
+  },
+  {
+    "name": "Leela Hospital and Diagnostic Center",
+    "kind": "amenity=hospital",
+    "metres": 211,
+    "east": -207,
+    "north": 39
+  },
+  {
+    "name": "Benji Coffee",
+    "kind": "amenity=cafe",
+    "metres": 218,
+    "east": -184,
+    "north": 116
+  },
+  {
+    "name": "Leela medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 225,
+    "east": -220,
+    "north": 46
+  },
+  {
+    "name": "Janhavi Medicals Malleshwaram",
+    "kind": "amenity=pharmacy",
+    "metres": 227,
+    "east": 24,
+    "north": 226
+  },
+  {
+    "name": "Krishna Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 232,
+    "east": -124,
+    "north": 196
+  },
+  {
+    "name": "K C G Pharma And Generals",
+    "kind": "amenity=pharmacy",
+    "metres": 233,
+    "east": -1,
+    "north": 233
+  },
+  {
+    "name": "Kanti Sweets",
+    "kind": "amenity=fast_food",
+    "metres": 235,
+    "east": -21,
+    "north": -234
+  },
+  {
+    "name": "Kadamba Souharda Sahakari Sangha Niyamita",
+    "kind": "amenity=bank",
+    "metres": 239,
+    "east": -209,
+    "north": 115
+  },
+  {
+    "name": "IDBI Bank",
+    "kind": "amenity=bank",
+    "metres": 239,
+    "east": -238,
+    "north": -22
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 240,
+    "east": 177,
+    "north": -162
+  },
+  {
+    "name": "Adyar Ananda Bhavan",
+    "kind": "amenity=restaurant",
+    "metres": 241,
+    "east": -35,
+    "north": -238
+  },
+  {
+    "name": "Udupi Gardens",
+    "kind": "amenity=restaurant",
+    "metres": 242,
+    "east": 12,
+    "north": -242
+  },
+  {
+    "name": "Maiyas",
+    "kind": "amenity=restaurant",
+    "metres": 245,
+    "east": -71,
+    "north": 235
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 249,
+    "east": -197,
+    "north": -153
+  },
+  {
+    "name": "Vrishabhavathi",
+    "kind": "waterway=drain",
+    "metres": 250,
+    "east": 238,
+    "north": 76
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 251,
+    "east": 102,
+    "north": 229
+  },
+  {
+    "name": "Satvik Grand",
+    "kind": "amenity=restaurant",
+    "metres": 254,
+    "east": -203,
+    "north": -153
+  },
+  {
+    "name": "IndusInd Bank",
+    "kind": "amenity=bank",
+    "metres": 260,
+    "east": -212,
+    "north": 151
+  },
+  {
+    "name": "Temple Meals",
+    "kind": "amenity=restaurant",
+    "metres": 261,
+    "east": -202,
+    "north": -165
+  },
+  {
+    "name": "By2Coffee",
+    "kind": "amenity=fast_food",
+    "metres": 263,
+    "east": -202,
+    "north": -169
+  },
+  {
+    "name": "Vijaya Lakshmi",
+    "kind": "amenity=restaurant",
+    "metres": 263,
+    "east": -234,
+    "north": 119
+  },
+  {
+    "name": "Vidya Mandir School",
+    "kind": "amenity=school",
+    "metres": 273,
+    "east": -120,
+    "north": 245
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "kind": "amenity=bank",
+    "metres": 275,
+    "east": -239,
+    "north": 136
+  },
+  {
+    "name": "Megha Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 275,
+    "east": 56,
+    "north": 269
+  },
+  {
+    "name": "Nagarathna Srikantaiah Paramedical College",
+    "kind": "amenity=college",
+    "metres": 276,
+    "east": -206,
+    "north": 183
+  },
+  {
+    "name": "Shree Sagar CTR",
+    "kind": "amenity=restaurant",
+    "metres": 277,
+    "east": -207,
+    "north": -184
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 278,
+    "east": -125,
+    "north": -248
+  },
+  {
+    "name": "Sarvam Upahara",
+    "kind": "amenity=restaurant",
+    "metres": 281,
+    "east": -24,
+    "north": 280
+  },
+  {
+    "name": "Religare Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 282,
+    "east": -280,
+    "north": 34
+  },
+  {
+    "name": "Bank of India",
+    "kind": "amenity=bank",
+    "metres": 290,
+    "east": -212,
+    "north": 198
+  },
+  {
+    "name": "New Fishland",
+    "kind": "amenity=restaurant",
+    "metres": 295,
+    "east": 47,
+    "north": -291
+  },
+  {
+    "name": "Union Bank of India",
+    "kind": "amenity=bank",
+    "metres": 296,
+    "east": -186,
+    "north": 230
+  },
+  {
+    "name": "Aramane Donne Biriyani",
+    "kind": "amenity=restaurant",
+    "metres": 301,
+    "east": -202,
+    "north": -223
+  },
+  {
+    "name": "Utkarsh Small Finance Bank",
+    "kind": "amenity=bank",
+    "metres": 306,
+    "east": -201,
+    "north": -231
+  },
+  {
+    "name": "The Malleshwaram Association",
+    "kind": "amenity=club",
+    "metres": 311,
+    "east": -273,
+    "north": -149
+  },
+  {
+    "name": "Bangalore Education Society",
+    "kind": "amenity=school",
+    "metres": 314,
+    "east": -297,
+    "north": -103
+  },
+  {
+    "name": "Sri Venkateshwara Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 315,
+    "east": 71,
+    "north": 307
+  },
+  {
+    "name": "Indian Overseas Bank",
+    "kind": "amenity=bank",
+    "metres": 315,
+    "east": 22,
+    "north": -314
+  },
+  {
+    "name": "Baptist",
+    "kind": "amenity=hospital",
+    "metres": 320,
+    "east": 63,
+    "north": -314
+  },
+  {
+    "name": "The Malleshwaram association",
+    "kind": "amenity=club",
+    "metres": 321,
+    "east": -285,
+    "north": -147
+  },
+  {
+    "name": "Swimming Pool Extension Park",
+    "kind": "leisure=park",
+    "metres": 325,
+    "east": 315,
+    "north": -82
+  },
+  {
+    "name": "Malleswaram",
+    "kind": "place=suburb",
+    "metres": 335,
+    "east": -116,
+    "north": 314
+  },
+  {
+    "name": "Dattatreya Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 335,
+    "east": 309,
+    "north": -129
+  },
+  {
+    "name": "Mahakavi Kuvempu",
+    "kind": "historic=memorial",
+    "metres": 338,
+    "east": -11,
+    "north": -338
+  },
+  {
+    "name": "Chinmaya Mission",
+    "kind": "amenity=place_of_worship",
+    "metres": 340,
+    "east": -330,
+    "north": 83
+  },
+  {
+    "name": "CSB Bank",
+    "kind": "amenity=bank",
+    "metres": 345,
+    "east": -252,
+    "north": 236
+  },
+  {
+    "name": "Apple Pharma",
+    "kind": "amenity=pharmacy",
+    "metres": 348,
+    "east": -348,
+    "north": -15
+  },
+  {
+    "name": "Sri Sai Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 357,
+    "east": -3,
+    "north": 357
+  },
+  {
+    "name": "Raghavendra Swamy Mutt",
+    "kind": "amenity=place_of_worship",
+    "metres": 359,
+    "east": 352,
+    "north": -69
+  },
+  {
+    "name": "B. P. Indian",
+    "kind": "amenity=school",
+    "metres": 360,
+    "east": -332,
+    "north": 140
+  },
+  {
+    "name": "Swimming Pool Extension",
+    "kind": "place=neighbourhood",
+    "metres": 360,
+    "east": 358,
+    "north": -37
+  },
+  {
+    "name": "Rajiv Gandhi College Of Law",
+    "kind": "amenity=college",
+    "metres": 360,
+    "east": 125,
+    "north": 338
+  },
+  {
+    "name": "Malleswaram Eye Day Care Hospital - Bengalore",
+    "kind": "amenity=hospital",
+    "metres": 362,
+    "east": 22,
+    "north": -361
+  },
+  {
+    "name": "Sanskrit Center",
+    "kind": "amenity=place_of_worship",
+    "metres": 365,
+    "east": 352,
+    "north": -95
+  },
+  {
+    "name": "13th Cross Road",
+    "kind": "amenity=marketplace",
+    "metres": 367,
+    "east": -60,
+    "north": 362
+  },
+  {
+    "name": "Supra Diagnostics Spine Care And Ortho Care Hospital",
+    "kind": "amenity=hospital",
+    "metres": 368,
+    "east": 174,
+    "north": -324
+  },
+  {
+    "name": "Sai Shakti",
+    "kind": "amenity=restaurant",
+    "metres": 369,
+    "east": -362,
+    "north": -69
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 373,
+    "east": 101,
+    "north": -359
+  }
+]

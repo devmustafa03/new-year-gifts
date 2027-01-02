@@ -1,0 +1,47 @@
+{
+  "menzel": {
+    "title": "30 е.Прокатный цех",
+    "creator": "Адолф фон Менцель (1815 - 1905)",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:30_%D0%B5.%D0%9F%D1%80%D0%BE%D0%BA%D0%B0%D1%82%D0%BD%D1%8B%D0%B9_%D1%86%D0%B5%D1%85.jpg",
+    "width": 1280,
+    "height": 846
+  },
+  "diderot": {
+    "title": "Encyclopedie volume 3-220",
+    "creator": "Diderot et d'Alembert",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Encyclopedie_volume_3-220.png",
+    "width": 1600,
+    "height": 2166
+  },
+  "hand-mill": {
+    "title": "RollingMill",
+    "creator": "Audrius Meskauskas ( Audriusa )",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:RollingMill.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "stone": {
+    "title": "Digital Image of the Bidarahalli 1517CE Donation Inscription 01",
+    "creator": "Shashikumara Naik K C",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Digital_Image_of_the_Bidarahalli_1517CE_Donation_Inscription_01.png",
+    "width": 960,
+    "height": 791
+  },
+  "rails": {
+    "title": "2015.028.040 Final rolling mill action forming finished steel rails",
+    "creator": "Unknown",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:2015.028.040_Final_rolling_mill_action_forming_finished_steel_rails.tif",
+    "width": 730,
+    "height": 790
+  }
+}

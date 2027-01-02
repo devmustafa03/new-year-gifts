@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Equitas Small Finance Bank",
+    "kind": "amenity=bank",
+    "metres": 11,
+    "east": 10,
+    "north": 5
+  },
+  {
+    "name": "Union Bank of India",
+    "kind": "amenity=bank",
+    "metres": 18,
+    "east": 11,
+    "north": 14
+  },
+  {
+    "name": "Kaveri Enterprises",
+    "kind": "amenity=ice_cream",
+    "metres": 23,
+    "east": 7,
+    "north": 22
+  },
+  {
+    "name": "Havmor",
+    "kind": "amenity=ice_cream",
+    "metres": 33,
+    "east": 11,
+    "north": -31
+  },
+  {
+    "name": "Sri Ganpathi Old Paper Mart",
+    "kind": "amenity=recycling",
+    "metres": 36,
+    "east": 6,
+    "north": 35
+  },
+  {
+    "name": "Ganesh Fruit Juice Center",
+    "kind": "amenity=ice_cream",
+    "metres": 41,
+    "east": 8,
+    "north": 40
+  },
+  {
+    "name": "Cafe Arena",
+    "kind": "amenity=cafe",
+    "metres": 41,
+    "east": 41,
+    "north": 3
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 68,
+    "east": 18,
+    "north": -66
+  },
+  {
+    "name": "Shakthi Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 69,
+    "east": 38,
+    "north": -57
+  },
+  {
+    "name": "RV Institute of Management",
+    "kind": "amenity=college",
+    "metres": 74,
+    "east": -52,
+    "north": 53
+  },
+  {
+    "name": "Adukale",
+    "kind": "amenity=fast_food",
+    "metres": 78,
+    "east": 44,
+    "north": -64
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 83,
+    "east": 39,
+    "north": 73
+  },
+  {
+    "name": "Taaza Thindi",
+    "kind": "amenity=fast_food",
+    "metres": 88,
+    "east": -1,
+    "north": 88
+  },
+  {
+    "name": "Kalpavriksha Grand",
+    "kind": "amenity=restaurant",
+    "metres": 97,
+    "east": 9,
+    "north": -97
+  },
+  {
+    "name": "Sri Bhargavi Gents PG",
+    "kind": "tourism=guest_house",
+    "metres": 99,
+    "east": 1,
+    "north": -99
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 101,
+    "east": 9,
+    "north": 101
+  },
+  {
+    "name": "SSMRV PU College",
+    "kind": "amenity=college",
+    "metres": 107,
+    "east": -44,
+    "north": 98
+  },
+  {
+    "name": "Eshanya",
+    "kind": "amenity=restaurant",
+    "metres": 112,
+    "east": -2,
+    "north": 112
+  },
+  {
+    "name": "UP Style North Indian Food",
+    "kind": "amenity=restaurant",
+    "metres": 125,
+    "east": 44,
+    "north": 117
+  },
+  {
+    "name": "MedPlus",
+    "kind": "amenity=pharmacy",
+    "metres": 133,
+    "east": 12,
+    "north": -132
+  },
+  {
+    "name": "Shakthi Suites",
+    "kind": "tourism=hotel",
+    "metres": 152,
+    "east": 44,
+    "north": 145
+  },
+  {
+    "name": "Firefly Coffee Roasters",
+    "kind": "amenity=cafe",
+    "metres": 155,
+    "east": -103,
+    "north": 116
+  },
+  {
+    "name": "Baithack",
+    "kind": "amenity=cafe",
+    "metres": 158,
+    "east": -106,
+    "north": 117
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 166,
+    "east": -118,
+    "north": 117
+  },
+  {
+    "name": "The Boutique Hospital",
+    "kind": "amenity=hospital",
+    "metres": 172,
+    "east": 83,
+    "north": 151
+  },
+  {
+    "name": "BMTC Hospital",
+    "kind": "amenity=hospital",
+    "metres": 182,
+    "east": -95,
+    "north": 155
+  },
+  {
+    "name": "Cafe O2H",
+    "kind": "amenity=restaurant",
+    "metres": 184,
+    "east": 50,
+    "north": 177
+  },
+  {
+    "name": "Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 202,
+    "east": -106,
+    "north": -172
+  },
+  {
+    "name": "Sri Mahadeshwara Waste Paper Mart",
+    "kind": "amenity=recycling",
+    "metres": 203,
+    "east": 202,
+    "north": -17
+  },
+  {
+    "name": "King's Coffee Co.",
+    "kind": "amenity=cafe",
+    "metres": 207,
+    "east": -117,
+    "north": -171
+  },
+  {
+    "name": "Iskcon Youth Center",
+    "kind": "amenity=community_centre",
+    "metres": 214,
+    "east": 46,
+    "north": 209
+  },
+  {
+    "name": "Ramkrishna Pharma",
+    "kind": "amenity=pharmacy",
+    "metres": 217,
+    "east": 208,
+    "north": 61
+  },
+  {
+    "name": "Rangashree Medicals & Generals",
+    "kind": "amenity=pharmacy",
+    "metres": 220,
+    "east": -179,
+    "north": -128
+  },
+  {
+    "name": "Jayanagar 4T Block",
+    "kind": "place=quarter",
+    "metres": 222,
+    "east": -106,
+    "north": 195
+  },
+  {
+    "name": "Jayanagar Water Tank",
+    "kind": "man_made=water_tower",
+    "metres": 227,
+    "east": -152,
+    "north": 168
+  },
+  {
+    "name": "Rang De Bharat Foundation",
+    "kind": "amenity=college",
+    "metres": 229,
+    "east": -223,
+    "north": -53
+  },
+  {
+    "name": "J K Pharma",
+    "kind": "amenity=pharmacy",
+    "metres": 229,
+    "east": 229,
+    "north": 13
+  },
+  {
+    "name": "Sampratishta School of Fine Arts & Design",
+    "kind": "amenity=college",
+    "metres": 235,
+    "east": -229,
+    "north": -54
+  },
+  {
+    "name": "Jan Aushadhi",
+    "kind": "amenity=pharmacy",
+    "metres": 241,
+    "east": -163,
+    "north": -177
+  },
+  {
+    "name": "Dr. BR Ambedkar",
+    "kind": "tourism=artwork",
+    "metres": 250,
+    "east": 215,
+    "north": -127
+  },
+  {
+    "name": "Amore",
+    "kind": "amenity=ice_cream",
+    "metres": 252,
+    "east": 233,
+    "north": 96
+  },
+  {
+    "name": "Ortho Med Pharma",
+    "kind": "amenity=pharmacy",
+    "metres": 264,
+    "east": -235,
+    "north": 121
+  },
+  {
+    "name": "Karnataka Bank",
+    "kind": "amenity=bank",
+    "metres": 265,
+    "east": 195,
+    "north": -180
+  },
+  {
+    "name": "GHPS Puttayyana Palya",
+    "kind": "amenity=school",
+    "metres": 272,
+    "east": 86,
+    "north": -258
+  },
+  {
+    "name": "Aahara Upachara",
+    "kind": "amenity=restaurant",
+    "metres": 278,
+    "east": 16,
+    "north": 278
+  },
+  {
+    "name": "Aralu",
+    "kind": "amenity=fast_food",
+    "metres": 279,
+    "east": -130,
+    "north": -247
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 283,
+    "east": 50,
+    "north": 279
+  },
+  {
+    "name": "Little Ville",
+    "kind": "amenity=kindergarten",
+    "metres": 298,
+    "east": -286,
+    "north": 82
+  },
+  {
+    "name": "Toffee & Talk",
+    "kind": "amenity=restaurant",
+    "metres": 306,
+    "east": -281,
+    "north": 122
+  },
+  {
+    "name": "Post Office, Jayanagar 9th Block",
+    "kind": "amenity=post_office",
+    "metres": 307,
+    "east": -65,
+    "north": -300
+  },
+  {
+    "name": "Palestra",
+    "kind": "leisure=fitness_centre",
+    "metres": 307,
+    "east": -301,
+    "north": 60
+  },
+  {
+    "name": "Donne Biriyani Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 313,
+    "east": 261,
+    "north": -173
+  },
+  {
+    "name": "Banashankari Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 318,
+    "east": -155,
+    "north": -278
+  },
+  {
+    "name": "Sudarshan Vidya Mandir Pre Primary School",
+    "kind": "amenity=kindergarten",
+    "metres": 328,
+    "east": 207,
+    "north": 254
+  },
+  {
+    "name": "Mahesh Waste Paper Mart",
+    "kind": "amenity=recycling",
+    "metres": 329,
+    "east": 280,
+    "north": -172
+  },
+  {
+    "name": "Jayanagar 9th Block market",
+    "kind": "amenity=marketplace",
+    "metres": 333,
+    "east": 43,
+    "north": -330
+  },
+  {
+    "name": "ME & WA College",
+    "kind": "amenity=college",
+    "metres": 353,
+    "east": 335,
+    "north": -110
+  },
+  {
+    "name": "Jayanagar 9th Block",
+    "kind": "place=quarter",
+    "metres": 358,
+    "east": -118,
+    "north": -338
+  },
+  {
+    "name": "Neem Tree",
+    "kind": "natural=tree",
+    "metres": 372,
+    "east": 288,
+    "north": -235
+  },
+  {
+    "name": "Sudarshan Vidya Mandir",
+    "kind": "amenity=school",
+    "metres": 376,
+    "east": 73,
+    "north": 369
+  },
+  {
+    "name": "Vishnuvardhan Park",
+    "kind": "leisure=park",
+    "metres": 378,
+    "east": 164,
+    "north": 341
+  },
+  {
+    "name": "South Foods",
+    "kind": "amenity=fast_food",
+    "metres": 385,
+    "east": -381,
+    "north": 58
+  },
+  {
+    "name": "Sunayana Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 393,
+    "east": 61,
+    "north": 388
+  },
+  {
+    "name": "Tilaknagar Post Office",
+    "kind": "amenity=post_box",
+    "metres": 413,
+    "east": -145,
+    "north": 387
+  },
+  {
+    "name": "Cafe Krishnam",
+    "kind": "amenity=restaurant",
+    "metres": 413,
+    "east": 385,
+    "north": -150
+  },
+  {
+    "name": "Polar Bear",
+    "kind": "amenity=ice_cream",
+    "metres": 415,
+    "east": -415,
+    "north": 20
+  },
+  {
+    "name": "Cafe Coffee Day",
+    "kind": "amenity=cafe",
+    "metres": 417,
+    "east": -416,
+    "north": -25
+  },
+  {
+    "name": "Bramha Cafe",
+    "kind": "amenity=fast_food",
+    "metres": 418,
+    "east": -416,
+    "north": 37
+  },
+  {
+    "name": "Just Coffee",
+    "kind": "amenity=cafe",
+    "metres": 420,
+    "east": -384,
+    "north": -169
+  },
+  {
+    "name": "Upadhya Ayurveda Bhandara",
+    "kind": "amenity=pharmacy",
+    "metres": 423,
+    "east": 51,
+    "north": 420
+  },
+  {
+    "name": "Vivaan Pharma",
+    "kind": "amenity=pharmacy",
+    "metres": 423,
+    "east": -415,
+    "north": 83
+  },
+  {
+    "name": "Apple Fitness",
+    "kind": "leisure=sports_centre",
+    "metres": 424,
+    "east": -375,
+    "north": 198
+  },
+  {
+    "name": "Aarell Cafe",
+    "kind": "amenity=cafe",
+    "metres": 424,
+    "east": -384,
+    "north": -179
+  },
+  {
+    "name": "Sathya Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 427,
+    "east": -410,
+    "north": 121
+  },
+  {
+    "name": "New Shanthi Upahar",
+    "kind": "amenity=fast_food",
+    "metres": 433,
+    "east": -415,
+    "north": 124
+  },
+  {
+    "name": "Bharat Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 433,
+    "east": -385,
+    "north": -198
+  },
+  {
+    "name": "Shakti Ganapathi Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 433,
+    "east": -256,
+    "north": 349
+  },
+  {
+    "name": "Darshan Medicals & General Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 434,
+    "east": 55,
+    "north": 431
+  },
+  {
+    "name": "Brewing Untold Stories",
+    "kind": "amenity=cafe",
+    "metres": 440,
+    "east": -370,
+    "north": -238
+  },
+  {
+    "name": "Nandanvan Childrens play Park",
+    "kind": "leisure=park",
+    "metres": 442,
+    "east": -436,
+    "north": -75
+  },
+  {
+    "name": "Chefmaster",
+    "kind": "amenity=restaurant",
+    "metres": 445,
+    "east": 401,
+    "north": 194
+  },
+  {
+    "name": "Curry Leaves",
+    "kind": "amenity=restaurant",
+    "metres": 447,
+    "east": 434,
+    "north": 107
+  },
+  {
+    "name": "IndusInd Bank",
+    "kind": "amenity=bank",
+    "metres": 448,
+    "east": -430,
+    "north": 124
+  },
+  {
+    "name": "Presidency Early years",
+    "kind": "amenity=kindergarten",
+    "metres": 449,
+    "east": 392,
+    "north": 219
+  },
+  {
+    "name": "Marenahalli",
+    "kind": "place=quarter",
+    "metres": 452,
+    "east": -168,
+    "north": -420
+  },
+  {
+    "name": "Jain University",
+    "kind": "amenity=university",
+    "metres": 455,
+    "east": -145,
+    "north": -431
+  },
+  {
+    "name": "Jayanagar General Hospital",
+    "kind": "amenity=hospital",
+    "metres": 460,
+    "east": -72,
+    "north": 454
+  },
+  {
+    "name": "Punjab & Sind Bank",
+    "kind": "amenity=bank",
+    "metres": 464,
+    "east": 426,
+    "north": -185
+  },
+  {
+    "name": "Jain Animation School",
+    "kind": "amenity=school",
+    "metres": 467,
+    "east": -123,
+    "north": -450
+  },
+  {
+    "name": "Little Gurukula Montessori House of Children",
+    "kind": "amenity=kindergarten",
+    "metres": 468,
+    "east": -467,
+    "north": -29
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Bidarahalli Lake",
+    "kind": "natural=water",
+    "metres": 1169,
+    "east": -903,
+    "north": 743
+  },
+  {
+    "name": "Hoskote",
+    "kind": "place=town",
+    "metres": 6781,
+    "east": 6599,
+    "north": 1562
+  },
+  {
+    "name": "Hoodi",
+    "kind": "railway=halt",
+    "metres": 7139,
+    "east": -1302,
+    "north": -7019
+  },
+  {
+    "name": "Whitefield (Kadugodi)",
+    "kind": "railway=station",
+    "metres": 7610,
+    "east": 2891,
+    "north": -7040
+  },
+  {
+    "name": "Whitefield",
+    "kind": "railway=station",
+    "metres": 7694,
+    "east": 3268,
+    "north": -6966
+  },
+  {
+    "name": "Garudacharpalya",
+    "kind": "place=neighbourhood",
+    "metres": 8025,
+    "east": -3337,
+    "north": -7298
+  },
+  {
+    "name": "Singayyanapalya",
+    "kind": "railway=station",
+    "metres": 8112,
+    "east": -4183,
+    "north": -6950
+  },
+  {
+    "name": "Krishnarajapura",
+    "kind": "railway=station",
+    "metres": 8778,
+    "east": -5814,
+    "north": -6577
+  },
+  {
+    "name": "Mahadevapura",
+    "kind": "place=suburb",
+    "metres": 8785,
+    "east": -4506,
+    "north": -7541
+  },
+  {
+    "name": "Channasandra",
+    "kind": "railway=station",
+    "metres": 9091,
+    "east": -7425,
+    "north": -5246
+  },
+  {
+    "name": "Banaswadi",
+    "kind": "place=suburb",
+    "metres": 9954,
+    "east": -8614,
+    "north": -4989
+  },
+  {
+    "name": "Whitefield (suburb)",
+    "kind": "place=suburb",
+    "metres": 10145,
+    "east": 2001,
+    "north": -9946
+  },
+  {
+    "name": "Kaggadasapura",
+    "kind": "place=quarter",
+    "metres": 10311,
+    "east": -5728,
+    "north": -8574
+  },
+  {
+    "name": "Brookefield",
+    "kind": "place=quarter",
+    "metres": 10539,
+    "east": -1448,
+    "north": -10439
+  },
+  {
+    "name": "C V Raman Nagar",
+    "kind": "place=suburb",
+    "metres": 10879,
+    "east": -7191,
+    "north": -8163
+  },
+  {
+    "name": "Baiyyappanahalli Junction",
+    "kind": "railway=station",
+    "metres": 11462,
+    "east": -8629,
+    "north": -7544
+  },
+  {
+    "name": "Swami Vivekananda Road",
+    "kind": "railway=stop",
+    "metres": 12406,
+    "east": -9367,
+    "north": -8134
+  },
+  {
+    "name": "Banaswadi (station)",
+    "kind": "railway=station",
+    "metres": 12654,
+    "east": -11186,
+    "north": -5916
+  },
+  {
+    "name": "Jeevan Bhima Nagar",
+    "kind": "place=quarter",
+    "metres": 12969,
+    "east": -8074,
+    "north": -10149
+  },
+  {
+    "name": "Cooke Town",
+    "kind": "place=quarter",
+    "metres": 13128,
+    "east": -11506,
+    "north": -6321
+  },
+  {
+    "name": "Varthur",
+    "kind": "place=suburb",
+    "metres": 13282,
+    "east": 1702,
+    "north": -13172
+  },
+  {
+    "name": "Devangonthi",
+    "kind": "railway=station",
+    "metres": 13608,
+    "east": 10845,
+    "north": -8219
+  },
+  {
+    "name": "Cox Town",
+    "kind": "place=quarter",
+    "metres": 13620,
+    "east": -11642,
+    "north": -7068
+  },
+  {
+    "name": "Belandur Road",
+    "kind": "railway=halt",
+    "metres": 13658,
+    "east": -2619,
+    "north": -13405
+  },
+  {
+    "name": "Indiranagar",
+    "kind": "place=suburb",
+    "metres": 13711,
+    "east": -9849,
+    "north": -9539
+  },
+  {
+    "name": "Bengaluru East",
+    "kind": "railway=station",
+    "metres": 13843,
+    "east": -12261,
+    "north": -6426
+  },
+  {
+    "name": "Hoysala Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 14278,
+    "east": -11268,
+    "north": -8769
+  },
+  {
+    "name": "Frazer Town",
+    "kind": "place=suburb",
+    "metres": 14470,
+    "east": -12754,
+    "north": -6834
+  },
+  {
+    "name": "Halasuru",
+    "kind": "railway=stop",
+    "metres": 14593,
+    "east": -11341,
+    "north": -9183
+  },
+  {
+    "name": "Domlur",
+    "kind": "place=quarter",
+    "metres": 14743,
+    "east": -10095,
+    "north": -10744
+  },
+  {
+    "name": "Hebbal",
+    "kind": "place=suburb",
+    "metres": 15291,
+    "east": -15115,
+    "north": -2311
+  },
+  {
+    "name": "Yelahanka",
+    "kind": "place=suburb",
+    "metres": 15352,
+    "east": -14633,
+    "north": 4644
+  },
+  {
+    "name": "Hunasamaranahalli",
+    "kind": "place=suburb",
+    "metres": 15412,
+    "east": -12163,
+    "north": 9466
+  },
+  {
+    "name": "Trinity",
+    "kind": "railway=stop",
+    "metres": 15658,
+    "east": -12392,
+    "north": -9572
+  },
+  {
+    "name": "Sahakaranagara",
+    "kind": "place=suburb",
+    "metres": 15774,
+    "east": -15768,
+    "north": 437
+  },
+  {
+    "name": "Hebbal (station)",
+    "kind": "railway=station",
+    "metres": 15834,
+    "east": -15728,
+    "north": -1829
+  },
+  {
+    "name": "Yelahanka Junction",
+    "kind": "railway=station",
+    "metres": 15961,
+    "east": -15116,
+    "north": 5124
+  },
+  {
+    "name": "Bangalore Cantonment",
+    "kind": "railway=station",
+    "metres": 16178,
+    "east": -14454,
+    "north": -7268
+  },
+  {
+    "name": "Chikkajala",
+    "kind": "place=village",
+    "metres": 16282,
+    "east": -10479,
+    "north": 12462
+  },
+  {
+    "name": "Austin Town",
+    "kind": "place=suburb",
+    "metres": 16630,
+    "east": -12579,
+    "north": -10877
+  },
+  {
+    "name": "Carmelaram",
+    "kind": "place=suburb",
+    "metres": 16669,
+    "east": -2687,
+    "north": -16451
+  },
+  {
+    "name": "Sanjay Nagara",
+    "kind": "place=quarter",
+    "metres": 16813,
+    "east": -16626,
+    "north": -2503
+  },
+  {
+    "name": "Koshy's",
+    "kind": "amenity=restaurant",
+    "metres": 16860,
+    "east": -14077,
+    "north": -9278
+  },
+  {
+    "name": "Vasanth Nagar",
+    "kind": "place=suburb",
+    "metres": 16889,
+    "east": -15163,
+    "north": -7437
+  },
+  {
+    "name": "Cubbon Park",
+    "kind": "railway=stop",
+    "metres": 16907,
+    "east": -14501,
+    "north": -8692
+  },
+  {
+    "name": "Statue of Edward VII",
+    "kind": "historic=memorial",
+    "metres": 16974,
+    "east": -14542,
+    "north": -8754
+  },
+  {
+    "name": "Queen Victoria",
+    "kind": "historic=memorial",
+    "metres": 17029,
+    "east": -14368,
+    "north": -9141
+  },
+  {
+    "name": "Neriga",
+    "kind": "place=village",
+    "metres": 17107,
+    "east": 4906,
+    "north": -16388
+  },
+  {
+    "name": "Sadashivanagar",
+    "kind": "place=suburb",
+    "metres": 17164,
+    "east": -16312,
+    "north": -5339
+  },
+  {
+    "name": "Richmond Town",
+    "kind": "place=suburb",
+    "metres": 17626,
+    "east": -14065,
+    "north": -10623
+  },
+  {
+    "name": "Bengaluru",
+    "kind": "place=city",
+    "metres": 17838,
+    "east": -15313,
+    "north": -9149
+  },
+  {
+    "name": "Thindlu",
+    "kind": "place=quarter",
+    "metres": 17893,
+    "east": -17818,
+    "north": 1641
+  },
+  {
+    "name": "Vyalikaval",
+    "kind": "place=neighbourhood",
+    "metres": 17992,
+    "east": -16930,
+    "north": -6091
+  },
+  {
+    "name": "Lottegollahalli",
+    "kind": "railway=station",
+    "metres": 18322,
+    "east": -18240,
+    "north": -1727
+  },
+  {
+    "name": "Kadu Malleshwara Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 18346,
+    "east": -17333,
+    "north": -6013
+  },
+  {
+    "name": "Shri Someshwara Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 18648,
+    "east": -12718,
+    "north": -13638
+  },
+  {
+    "name": "Gandhinagar",
+    "kind": "place=suburb",
+    "metres": 18762,
+    "east": -16402,
+    "north": -9109
+  },
+  {
+    "name": "Shree Sagar CTR",
+    "kind": "amenity=restaurant",
+    "metres": 18802,
+    "east": -17545,
+    "north": -6760
+  },
+  {
+    "name": "Mathikere",
+    "kind": "place=suburb",
+    "metres": 18987,
+    "east": -18772,
+    "north": -2852
+  },
+  {
+    "name": "Mantri Square Sampige Road",
+    "kind": "railway=stop",
+    "metres": 19005,
+    "east": -17408,
+    "north": -7626
+  },
+  {
+    "name": "HSR Layout",
+    "kind": "place=suburb",
+    "metres": 19224,
+    "east": -10023,
+    "north": -16404
+  },
+  {
+    "name": "Malleswaram",
+    "kind": "railway=station",
+    "metres": 19322,
+    "east": -18198,
+    "north": -6495
+  },
+  {
+    "name": "Madiwala",
+    "kind": "place=quarter",
+    "metres": 19450,
+    "east": -12325,
+    "north": -15047
+  },
+  {
+    "name": "Srirampura",
+    "kind": "railway=stop",
+    "metres": 19500,
+    "east": -18217,
+    "north": -6956
+  },
+  {
+    "name": "Chikkapete",
+    "kind": "place=suburb",
+    "metres": 19578,
+    "east": -16873,
+    "north": -9929
+  },
+  {
+    "name": "Mavalli Tiffin Rooms",
+    "kind": "amenity=restaurant",
+    "metres": 19581,
+    "east": -15807,
+    "north": -11556
+  },
+  {
+    "name": "Krantivira Sangolli Rayanna (Bengaluru)",
+    "kind": "railway=station",
+    "metres": 19710,
+    "east": -17538,
+    "north": -8995
+  },
+  {
+    "name": "Sandal Soap Factory",
+    "kind": "railway=stop",
+    "metres": 19843,
+    "east": -19222,
+    "north": -4927
+  },
+  {
+    "name": "St. Mary's Orthodox Valiapalli",
+    "kind": "amenity=place_of_worship",
+    "metres": 19858,
+    "east": -19857,
+    "north": -205
+  },
+  {
+    "name": "Yesvantpur Junction",
+    "kind": "railway=station",
+    "metres": 19964,
+    "east": -19576,
+    "north": -3919
+  },
+  {
+    "name": "Mahakavi Kuvempu Road",
+    "kind": "railway=stop",
+    "metres": 20075,
+    "east": -18913,
+    "north": -6730
+  },
+  {
+    "name": "Krishna Rajendra Market",
+    "kind": "railway=stop",
+    "metres": 20190,
+    "east": -16983,
+    "north": -10919
+  },
+  {
+    "name": "Krantivira Sangolli Rayanna Railway Station",
+    "kind": "railway=stop",
+    "metres": 20231,
+    "east": -17991,
+    "north": -9253
+  },
+  {
+    "name": "Post Office",
+    "kind": "amenity=post_office",
+    "metres": 20232,
+    "east": -20199,
+    "north": 1161
+  },
+  {
+    "name": "Dommasandra",
+    "kind": "place=village",
+    "metres": 20322,
+    "east": 2406,
+    "north": -20179
+  },
+  {
+    "name": "Bommanahalli",
+    "kind": "place=quarter",
+    "metres": 20361,
+    "east": -11645,
+    "north": -16702
+  },
+  {
+    "name": "Kempegowda Institute of Medical Sciences",
+    "kind": "amenity=college",
+    "metres": 20514,
+    "east": -17044,
+    "north": -11416
+  },
+  {
+    "name": "The Oxford College of Engineering",
+    "kind": "amenity=college",
+    "metres": 20563,
+    "east": -10847,
+    "north": -17469
+  },
+  {
+    "name": "Bangalore Institute of Technology",
+    "kind": "amenity=college",
+    "metres": 20588,
+    "east": -17035,
+    "north": -11561
+  },
+  {
+    "name": "Rajajinagar",
+    "kind": "railway=stop",
+    "metres": 20739,
+    "east": -19692,
+    "north": -6506
+  },
+  {
+    "name": "Devanahalli",
+    "kind": "place=town",
+    "metres": 21170,
+    "east": -1936,
+    "north": 21081
+  },
+  {
+    "name": "Devanahalli (station)",
+    "kind": "railway=station",
+    "metres": 21178,
+    "east": -2807,
+    "north": 20991
+  },
+  {
+    "name": "Magadi Road",
+    "kind": "railway=stop",
+    "metres": 21216,
+    "east": -19078,
+    "north": -9281
+  },
+  {
+    "name": "Vidyarthi Bhavan",
+    "kind": "amenity=restaurant",
+    "metres": 21479,
+    "east": -17331,
+    "north": -12688
+  },
+  {
+    "name": "Peenya",
+    "kind": "railway=stop",
+    "metres": 21671,
+    "east": -21478,
+    "north": -2886
+  },
+  {
+    "name": "Rajanukunte",
+    "kind": "railway=station",
+    "metres": 22104,
+    "east": -17968,
+    "north": 12874
+  },
+  {
+    "name": "Sri Balagangadharanatha Swamiji Stn., Hosahalli",
+    "kind": "railway=stop",
+    "metres": 22238,
+    "east": -20134,
+    "north": -9441
+  },
+  {
+    "name": "Peenya (suburb)",
+    "kind": "place=suburb",
+    "metres": 22307,
+    "east": -22118,
+    "north": -2899
+  },
+  {
+    "name": "Peenya Industry",
+    "kind": "railway=stop",
+    "metres": 22455,
+    "east": -22313,
+    "north": -2520
+  },
+  {
+    "name": "Ranga Shankara",
+    "kind": "amenity=theatre",
+    "metres": 22664,
+    "east": -15638,
+    "north": -16405
+  }
+]

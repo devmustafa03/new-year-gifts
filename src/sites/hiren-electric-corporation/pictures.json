@@ -1,0 +1,29 @@
+{
+  "bulbs": {
+    "title": "Carbonfilament",
+    "creator": "Ulfbastel",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Carbonfilament.jpg",
+    "width": 960,
+    "height": 827
+  },
+  "falls": {
+    "title": "Shivanasamudra falls - shower",
+    "creator": "Hareey3",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shivanasamudra_falls_-_shower.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "pylons": {
+    "title": "Powerline Bengaluru - Kanakapura1",
+    "creator": "geohacker",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Powerline_Bengaluru_-_Kanakapura1.png",
+    "width": 1280,
+    "height": 1017
+  }
+}
