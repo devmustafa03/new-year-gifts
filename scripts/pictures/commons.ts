@@ -21,6 +21,9 @@ const LONGEST_PAUSE_MS = 60_000;
 const KNOWN = "data/private/pictures";
 /** Space station photos and iNaturalist species records: near every town, and about none of them. */
 const NOT_THE_PLACE = /^ISS\d+-E-\d+|\s\d{7,}$/;
+/** Read in titles and categories only: descriptions of old temples and plants use such words too. */
+const NOT_FOR_A_SHOP =
+  /\b(nudes?|nudity|penis|genital(s|ia)?|vulvas?|vaginas?|scrotum|masturbation)\b/i;
 
 export interface Picture {
   id: number;
@@ -69,6 +72,8 @@ export function toPictures(response: CommonsResponse): Picture[] {
     const title = file.replace(/^File:/, "").replace(/\.\w+$/, "");
     if (NOT_THE_PLACE.test(title)) return [];
     const detail = (key: string) => plainText(String(info.extmetadata?.[key]?.value ?? ""));
+    const categories = detail("Categories");
+    if (NOT_FOR_A_SHOP.test(`${title}|${categories}`)) return [];
     const licence = detail("LicenseShortName");
     if (!FREE_LICENCE.test(licence)) return [];
     return [
@@ -84,7 +89,7 @@ export function toPictures(response: CommonsResponse): Picture[] {
         height: info.height,
         taken: detail("DateTimeOriginal"),
         about: detail("ImageDescription"),
-        categories: detail("Categories").split("|"),
+        categories: categories.split("|"),
       },
     ];
   });

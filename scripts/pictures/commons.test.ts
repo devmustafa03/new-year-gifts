@@ -64,6 +64,22 @@ describe("toPictures", () => {
     },
   );
 
+  it.each([
+    ["Penis head", "Self-published work"],
+    ["DSC 0412", "Human male genitalia|Self-published work"],
+    ["Le miroir", "Nude women with mirrors"],
+  ])("leaves out %s, filed under %s, which no shop can show", (title, Categories) => {
+    const picture = { ...page({ Categories }), title: `File:${title}.jpg` };
+    expect(toPictures({ query: { pages: [picture] } })).toEqual([]);
+  });
+
+  it("keeps a temple whose description mentions its erotic sculptures", () => {
+    const temple = page({
+      ImageDescription: "A temple with some erotic sculptures and nude figures",
+    });
+    expect(toPictures({ query: { pages: [temple] } })).toHaveLength(1);
+  });
+
   it("reads an empty answer as no pictures", () => {
     expect(toPictures({})).toEqual([]);
   });
