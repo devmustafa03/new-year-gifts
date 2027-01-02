@@ -1,0 +1,625 @@
+[
+  {
+    "name": "sRV NIKETAN",
+    "kind": "amenity=kindergarten",
+    "metres": 24,
+    "east": 13,
+    "north": -20
+  },
+  {
+    "name": "Indian Pentecostal Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 26,
+    "east": -21,
+    "north": 16
+  },
+  {
+    "name": "Rishi first AID Center",
+    "kind": "amenity=pharmacy",
+    "metres": 30,
+    "east": 14,
+    "north": -26
+  },
+  {
+    "name": "Mahatma Gandi Statue",
+    "kind": "tourism=artwork",
+    "metres": 35,
+    "east": 23,
+    "north": -26
+  },
+  {
+    "name": "Rajasthan Tea Stall",
+    "kind": "amenity=fast_food",
+    "metres": 38,
+    "east": 29,
+    "north": -24
+  },
+  {
+    "name": "Kanuru",
+    "kind": "place=village",
+    "metres": 39,
+    "east": -10,
+    "north": -38
+  },
+  {
+    "name": "Medical And Fancy Store",
+    "kind": "amenity=pharmacy",
+    "metres": 67,
+    "east": 41,
+    "north": 53
+  },
+  {
+    "name": "Kinder Space Pre School",
+    "kind": "amenity=fixme",
+    "metres": 70,
+    "east": 10,
+    "north": -69
+  },
+  {
+    "name": "Sri Nagasai Computers",
+    "kind": "amenity=fixme",
+    "metres": 97,
+    "east": -29,
+    "north": -93
+  },
+  {
+    "name": "Transformer",
+    "kind": "amenity=fixme",
+    "metres": 98,
+    "east": 97,
+    "north": -15
+  },
+  {
+    "name": "Ranga Bomma",
+    "kind": "amenity=fixme",
+    "metres": 119,
+    "east": -5,
+    "north": -119
+  },
+  {
+    "name": "Vijaya Milk Shpy",
+    "kind": "amenity=fixme",
+    "metres": 119,
+    "east": -5,
+    "north": -119
+  },
+  {
+    "name": "Tree",
+    "kind": "amenity=fixme",
+    "metres": 119,
+    "east": -5,
+    "north": -119
+  },
+  {
+    "name": "Sweety Fast Foods",
+    "kind": "amenity=fast_food",
+    "metres": 128,
+    "east": -14,
+    "north": -127
+  },
+  {
+    "name": "shivalayam",
+    "kind": "amenity=place_of_worship",
+    "metres": 134,
+    "east": 20,
+    "north": 132
+  },
+  {
+    "name": "Nagarjuna College Of Nursing",
+    "kind": "amenity=college",
+    "metres": 136,
+    "east": -95,
+    "north": 97
+  },
+  {
+    "name": "Sri Ganga Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 141,
+    "east": -101,
+    "north": 99
+  },
+  {
+    "name": "Sri Gayathri Samosa",
+    "kind": "amenity=fast_food",
+    "metres": 142,
+    "east": 6,
+    "north": -142
+  },
+  {
+    "name": "Sri Durga Fruit Juice",
+    "kind": "amenity=fast_food",
+    "metres": 144,
+    "east": 26,
+    "north": 142
+  },
+  {
+    "name": "Sri Shanumukha Foods",
+    "kind": "amenity=fast_food",
+    "metres": 150,
+    "east": 21,
+    "north": 149
+  },
+  {
+    "name": "Electric Poll",
+    "kind": "amenity=fixme",
+    "metres": 151,
+    "east": 147,
+    "north": 34
+  },
+  {
+    "name": "Currentpole",
+    "kind": "amenity=fixme",
+    "metres": 164,
+    "east": 94,
+    "north": 134
+  },
+  {
+    "name": "Chandrika Tiffin Center",
+    "kind": "amenity=fixme",
+    "metres": 170,
+    "east": 4,
+    "north": -170
+  },
+  {
+    "name": "Mee seva",
+    "kind": "amenity=fixme",
+    "metres": 171,
+    "east": 100,
+    "north": 139
+  },
+  {
+    "name": "Pvr Tiffin Centre",
+    "kind": "amenity=fast_food",
+    "metres": 191,
+    "east": -1,
+    "north": -191
+  },
+  {
+    "name": "Sai sree communication",
+    "kind": "amenity=fixme",
+    "metres": 194,
+    "east": 174,
+    "north": 85
+  },
+  {
+    "name": "Vigneswara",
+    "kind": "amenity=fixme",
+    "metres": 209,
+    "east": 113,
+    "north": -176
+  },
+  {
+    "name": "Visual Heights,near Lokshtha Tution Point",
+    "kind": "amenity=fixme",
+    "metres": 226,
+    "east": 95,
+    "north": -205
+  },
+  {
+    "name": "Akshara Mother And Child Hospital, Dr.venkata Rama ParvatheneniShiridi Nagar,old Age Home Road",
+    "kind": "amenity=hospital",
+    "metres": 226,
+    "east": -54,
+    "north": -219
+  },
+  {
+    "name": "Sri Sai Nilayam, Cheeralaki Falls Kuttabadunu,near Akshara Mother And Child Hospital,",
+    "kind": "amenity=fixme",
+    "metres": 226,
+    "east": -54,
+    "north": -219
+  },
+  {
+    "name": "Sri Sairam Hot Chips",
+    "kind": "amenity=fast_food",
+    "metres": 234,
+    "east": 3,
+    "north": -234
+  },
+  {
+    "name": "Lokshitha Hindi Prachara SabhaTution Point",
+    "kind": "amenity=fixme",
+    "metres": 240,
+    "east": 92,
+    "north": -222
+  },
+  {
+    "name": "Narguna Nursing Hosptial",
+    "kind": "amenity=hospital",
+    "metres": 242,
+    "east": -221,
+    "north": 98
+  },
+  {
+    "name": "Siva Pradhama Chikitsa Shala",
+    "kind": "amenity=hospital",
+    "metres": 242,
+    "east": 144,
+    "north": -195
+  },
+  {
+    "name": "Sri Sai RAM Hot Chips, Near Kdc Diagnostics",
+    "kind": "amenity=fast_food",
+    "metres": 242,
+    "east": -5,
+    "north": -242
+  },
+  {
+    "name": "Sri Anjaneyam",
+    "kind": "amenity=fixme",
+    "metres": 244,
+    "east": 139,
+    "north": -200
+  },
+  {
+    "name": "Lokshitha Tutiom Point,Padma Nilayam",
+    "kind": "amenity=fixme",
+    "metres": 246,
+    "east": 96,
+    "north": -227
+  },
+  {
+    "name": "Sri Shiva Shakthi Nilayam,near Lokshitha Tution Point",
+    "kind": "amenity=fixme",
+    "metres": 247,
+    "east": 95,
+    "north": -228
+  },
+  {
+    "name": "Sarees And Dresses ,opposite KDC LOGISTICS",
+    "kind": "amenity=fixme",
+    "metres": 255,
+    "east": 1,
+    "north": -255
+  },
+  {
+    "name": "Sri Anjaneya",
+    "kind": "amenity=building",
+    "metres": 256,
+    "east": 135,
+    "north": -217
+  },
+  {
+    "name": "Srinidhi Residency",
+    "kind": "amenity=fixme",
+    "metres": 262,
+    "east": 146,
+    "north": -217
+  },
+  {
+    "name": "Siridi Sai Nilayam",
+    "kind": "amenity=fixme",
+    "metres": 262,
+    "east": 146,
+    "north": -217
+  },
+  {
+    "name": "Building Sri Sai Plaza",
+    "kind": "amenity=fixme",
+    "metres": 262,
+    "east": 146,
+    "north": -217
+  },
+  {
+    "name": "Building:- Sri Lakshmi Madhava",
+    "kind": "amenity=fixme",
+    "metres": 262,
+    "east": 146,
+    "north": -217
+  },
+  {
+    "name": "Sri Dhatri Residency,near Angan Vadi School, 2 Line",
+    "kind": "amenity=fixme",
+    "metres": 265,
+    "east": 92,
+    "north": -248
+  },
+  {
+    "name": "Kirana Shop",
+    "kind": "amenity=fixme",
+    "metres": 275,
+    "east": 51,
+    "north": 270
+  },
+  {
+    "name": "Abacus And Vexic Maths Institute ,near Angan Vadi school",
+    "kind": "amenity=fixme",
+    "metres": 278,
+    "east": 19,
+    "north": -277
+  },
+  {
+    "name": "Trees",
+    "kind": "amenity=fixme",
+    "metres": 279,
+    "east": -43,
+    "north": -276
+  },
+  {
+    "name": "Om Namo Venkateshaya Namaha Nearby Angan Vadi Primary School",
+    "kind": "amenity=fixme",
+    "metres": 281,
+    "east": 54,
+    "north": -276
+  },
+  {
+    "name": "Medical Academy",
+    "kind": "amenity=college",
+    "metres": 292,
+    "east": 115,
+    "north": -268
+  },
+  {
+    "name": "Sri Dwaraka Nilayam",
+    "kind": "amenity=fixme",
+    "metres": 293,
+    "east": 58,
+    "north": -287
+  },
+  {
+    "name": "Anganwadi",
+    "kind": "amenity=fixme",
+    "metres": 301,
+    "east": 121,
+    "north": -276
+  },
+  {
+    "name": "Sri Guru Krupa Marketing",
+    "kind": "amenity=fixme",
+    "metres": 301,
+    "east": 58,
+    "north": -295
+  },
+  {
+    "name": "Sai Bhaskar Resindency, Kanuru,5floors Building",
+    "kind": "amenity=fixme",
+    "metres": 302,
+    "east": 134,
+    "north": -271
+  },
+  {
+    "name": "Multi Speciality Hospital",
+    "kind": "amenity=fixme",
+    "metres": 309,
+    "east": -20,
+    "north": -308
+  },
+  {
+    "name": "Airtel City Cable",
+    "kind": "amenity=yes",
+    "metres": 310,
+    "east": 173,
+    "north": -257
+  },
+  {
+    "name": "Fruit Juice And Milk Shakes",
+    "kind": "amenity=fixme",
+    "metres": 311,
+    "east": -6,
+    "north": -311
+  },
+  {
+    "name": "Messayya Mandir Near Akshara Hospital Kanuru",
+    "kind": "amenity=place_of_worship",
+    "metres": 317,
+    "east": 135,
+    "north": -287
+  },
+  {
+    "name": "Shiridi Sai Nilayam",
+    "kind": "amenity=fixme",
+    "metres": 323,
+    "east": 132,
+    "north": -295
+  },
+  {
+    "name": "Narayana E.M School",
+    "kind": "amenity=school",
+    "metres": 331,
+    "east": -8,
+    "north": -331
+  },
+  {
+    "name": "Narayana",
+    "kind": "amenity=school",
+    "metres": 332,
+    "east": -8,
+    "north": -332
+  },
+  {
+    "name": "New Vision Medical Academy",
+    "kind": "amenity=fixme",
+    "metres": 338,
+    "east": 131,
+    "north": -312
+  },
+  {
+    "name": "sunshine school",
+    "kind": "amenity=college",
+    "metres": 345,
+    "east": 0,
+    "north": -345
+  },
+  {
+    "name": "Renuka Home Foods",
+    "kind": "amenity=fixme",
+    "metres": 346,
+    "east": 110,
+    "north": -328
+  },
+  {
+    "name": "Sree Durga Devi Flour Mill",
+    "kind": "amenity=fixme",
+    "metres": 377,
+    "east": 91,
+    "north": -366
+  },
+  {
+    "name": "Sai Laakinya Hospital",
+    "kind": "amenity=hospital",
+    "metres": 378,
+    "east": -151,
+    "north": -346
+  },
+  {
+    "name": "Kidzee",
+    "kind": "amenity=kindergarten",
+    "metres": 378,
+    "east": 13,
+    "north": -378
+  },
+  {
+    "name": "Common Water Pond",
+    "kind": "amenity=fixme",
+    "metres": 384,
+    "east": 92,
+    "north": 373
+  },
+  {
+    "name": "KM Infra",
+    "kind": "amenity=fixme",
+    "metres": 417,
+    "east": -104,
+    "north": -404
+  },
+  {
+    "name": "Water Pond",
+    "kind": "amenity=fixme",
+    "metres": 433,
+    "east": 66,
+    "north": 428
+  },
+  {
+    "name": "PR multi speciality hospital",
+    "kind": "amenity=hospital",
+    "metres": 444,
+    "east": -50,
+    "north": -441
+  },
+  {
+    "name": "Yoga centre",
+    "kind": "leisure=fitness_centre",
+    "metres": 467,
+    "east": -50,
+    "north": -464
+  },
+  {
+    "name": "Sri Ranga Nilayam (Golden Price)",
+    "kind": "amenity=fixme",
+    "metres": 473,
+    "east": 152,
+    "north": -448
+  },
+  {
+    "name": "Genesis Medical Academy",
+    "kind": "amenity=fixme",
+    "metres": 473,
+    "east": 160,
+    "north": -445
+  },
+  {
+    "name": "SRI BHAVISHYA JUNIOR COLLEGE",
+    "kind": "amenity=college",
+    "metres": 492,
+    "east": -481,
+    "north": 103
+  },
+  {
+    "name": "Naryana Kennady English Medium School",
+    "kind": "amenity=school",
+    "metres": 533,
+    "east": -32,
+    "north": -532
+  },
+  {
+    "name": "Sd",
+    "kind": "amenity=fixme",
+    "metres": 567,
+    "east": 258,
+    "north": -505
+  },
+  {
+    "name": "Mytri Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 648,
+    "east": -398,
+    "north": -511
+  },
+  {
+    "name": "PR Quality Cuts",
+    "kind": "amenity=fixme",
+    "metres": 651,
+    "east": -285,
+    "north": -585
+  },
+  {
+    "name": "Apple Spoken English And Personality Development",
+    "kind": "amenity=fixme",
+    "metres": 651,
+    "east": -285,
+    "north": -585
+  },
+  {
+    "name": "Tatineni dentist care",
+    "kind": "amenity=hospital",
+    "metres": 655,
+    "east": -145,
+    "north": -639
+  },
+  {
+    "name": "Sri Ram Residency",
+    "kind": "amenity=fixme",
+    "metres": 678,
+    "east": -128,
+    "north": -666
+  },
+  {
+    "name": "Fantasy Residency",
+    "kind": "amenity=fixme",
+    "metres": 684,
+    "east": -328,
+    "north": -600
+  },
+  {
+    "name": "Lakshmi kancharla hospital",
+    "kind": "amenity=hospital",
+    "metres": 762,
+    "east": -146,
+    "north": -748
+  },
+  {
+    "name": "Narasug College",
+    "kind": "amenity=fixme",
+    "metres": 813,
+    "east": -147,
+    "north": -800
+  },
+  {
+    "name": "Saint Terisa School",
+    "kind": "amenity=school",
+    "metres": 816,
+    "east": -12,
+    "north": -816
+  },
+  {
+    "name": "Delight Fast Food And Biryani",
+    "kind": "amenity=fast_food",
+    "metres": 843,
+    "east": -242,
+    "north": -808
+  },
+  {
+    "name": "MAMAMIYA",
+    "kind": "amenity=restaurant",
+    "metres": 873,
+    "east": -293,
+    "north": -822
+  },
+  {
+    "name": "Apollo Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 901,
+    "east": -268,
+    "north": -860
+  }
+]

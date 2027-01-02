@@ -1,0 +1,38 @@
+{
+  "pouch": {
+    "title": "Pouch MET 30.8.42 CP4",
+    "creator": "",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Pouch_MET_30.8.42_CP4.jpg",
+    "width": 1600,
+    "height": 1293
+  },
+  "carpet-bag": {
+    "title": "Carpetbag MET 63.32.46 CP4",
+    "creator": "",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Carpetbag_MET_63.32.46_CP4.jpg",
+    "width": 1600,
+    "height": 1270
+  },
+  "reticule": {
+    "title": "Woman's Bag (Reticule) LACMA M.2007.211.248 (1 of 9)",
+    "creator": "",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Woman%27s_Bag_(Reticule)_LACMA_M.2007.211.248_(1_of_9).jpg",
+    "width": 1280,
+    "height": 2065
+  },
+  "satchel": {
+    "title": "Red satchel by Cambridge Satchel Company",
+    "creator": "Mark Hillary",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Red_satchel_by_Cambridge_Satchel_Company.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

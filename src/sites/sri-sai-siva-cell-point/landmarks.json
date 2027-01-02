@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Balajai Medical and fancy",
+    "kind": "amenity=pharmacy",
+    "metres": 7,
+    "east": 0,
+    "north": 7
+  },
+  {
+    "name": "Sri Balaji Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 11,
+    "east": 7,
+    "north": 9
+  },
+  {
+    "name": "comrade Purnachandra Rao statue",
+    "kind": "tourism=artwork",
+    "metres": 11,
+    "east": 10,
+    "north": 4
+  },
+  {
+    "name": "Cherry Tea Stall",
+    "kind": "amenity=fast_food",
+    "metres": 16,
+    "east": 15,
+    "north": -6
+  },
+  {
+    "name": "Vaddeswaram",
+    "kind": "place=town",
+    "metres": 25,
+    "east": 11,
+    "north": -22
+  },
+  {
+    "name": "Maseedh",
+    "kind": "amenity=place_of_worship",
+    "metres": 25,
+    "east": 22,
+    "north": 12
+  },
+  {
+    "name": "Shake Mirasa Restaurant",
+    "kind": "tourism=hotel",
+    "metres": 28,
+    "east": 28,
+    "north": 1
+  },
+  {
+    "name": "Bismillah cooldrinks",
+    "kind": "amenity=cafe",
+    "metres": 30,
+    "east": 13,
+    "north": 27
+  },
+  {
+    "name": "Shaik merasa restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 30,
+    "east": 24,
+    "north": -18
+  },
+  {
+    "name": "Sri srinivasa",
+    "kind": "amenity=pharmacy",
+    "metres": 40,
+    "east": 39,
+    "north": 8
+  },
+  {
+    "name": "Ali Cool Drinks and Stationary",
+    "kind": "amenity=cafe",
+    "metres": 42,
+    "east": 4,
+    "north": -42
+  },
+  {
+    "name": "Ayyappa Boys Hostel",
+    "kind": "tourism=hostel",
+    "metres": 50,
+    "east": -5,
+    "north": 50
+  },
+  {
+    "name": "Ganganamma temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 51,
+    "east": -51,
+    "north": 0
+  },
+  {
+    "name": "dairy parlour",
+    "kind": "amenity=ice_cream",
+    "metres": 52,
+    "east": 50,
+    "north": 16
+  },
+  {
+    "name": "Sangam Dairy parlor",
+    "kind": "amenity=cafe",
+    "metres": 57,
+    "east": 50,
+    "north": 27
+  },
+  {
+    "name": "Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 61,
+    "east": -61,
+    "north": 3
+  },
+  {
+    "name": "Akshaya boys hostel",
+    "kind": "tourism=hostel",
+    "metres": 63,
+    "east": 24,
+    "north": 58
+  },
+  {
+    "name": "GangaLamma temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 66,
+    "east": -66,
+    "north": 4
+  },
+  {
+    "name": "Fast food center",
+    "kind": "amenity=fast_food",
+    "metres": 73,
+    "east": 66,
+    "north": 32
+  },
+  {
+    "name": "Seenu Hotel",
+    "kind": "tourism=hotel",
+    "metres": 80,
+    "east": 68,
+    "north": 43
+  },
+  {
+    "name": "Venkaya Hotel",
+    "kind": "tourism=hotel",
+    "metres": 86,
+    "east": -25,
+    "north": -82
+  },
+  {
+    "name": "Anitha Communication",
+    "kind": "amenity=internet_cafe",
+    "metres": 86,
+    "east": 73,
+    "north": 45
+  },
+  {
+    "name": "Shaik Kastam",
+    "kind": "amenity=fast_food",
+    "metres": 88,
+    "east": 77,
+    "north": 42
+  },
+  {
+    "name": "Sri Balaji Boys Hostel",
+    "kind": "tourism=hostel",
+    "metres": 90,
+    "east": 65,
+    "north": 62
+  },
+  {
+    "name": "Vadeswaram",
+    "kind": "amenity=fast_food",
+    "metres": 97,
+    "east": 82,
+    "north": 51
+  },
+  {
+    "name": "Balaji Hostel",
+    "kind": "tourism=hostel",
+    "metres": 98,
+    "east": 74,
+    "north": 65
+  },
+  {
+    "name": "Snigdh Netcafe",
+    "kind": "amenity=internet_cafe",
+    "metres": 99,
+    "east": 87,
+    "north": 47
+  },
+  {
+    "name": "Ayyapa Boys Hostel",
+    "kind": "tourism=hostel",
+    "metres": 112,
+    "east": 99,
+    "north": 52
+  },
+  {
+    "name": "Community hall",
+    "kind": "amenity=community_centre",
+    "metres": 116,
+    "east": -38,
+    "north": -110
+  },
+  {
+    "name": "Manasa hostels",
+    "kind": "tourism=hostel",
+    "metres": 116,
+    "east": 66,
+    "north": 96
+  },
+  {
+    "name": "Bissmilla weldind shop",
+    "kind": "tourism=artwork",
+    "metres": 117,
+    "east": -8,
+    "north": 117
+  },
+  {
+    "name": "Kotha masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 117,
+    "east": -116,
+    "north": 15
+  },
+  {
+    "name": "Manikanta Mess",
+    "kind": "amenity=restaurant",
+    "metres": 127,
+    "east": 7,
+    "north": 127
+  },
+  {
+    "name": "Masjideahlehadis",
+    "kind": "amenity=place_of_worship",
+    "metres": 137,
+    "east": -131,
+    "north": 41
+  },
+  {
+    "name": "Govt Urdu Ele School",
+    "kind": "amenity=school",
+    "metres": 138,
+    "east": 69,
+    "north": 119
+  },
+  {
+    "name": "Venkateswara Swami Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 145,
+    "east": 79,
+    "north": 121
+  },
+  {
+    "name": "Nagendraswammy Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 162,
+    "east": 140,
+    "north": -82
+  },
+  {
+    "name": "Lakshmi Srinivasa Boys Hostel",
+    "kind": "tourism=hostel",
+    "metres": 163,
+    "east": 80,
+    "north": 142
+  },
+  {
+    "name": "New masjid center",
+    "kind": "amenity=water_point",
+    "metres": 178,
+    "east": -178,
+    "north": -9
+  },
+  {
+    "name": "Mahima hotel",
+    "kind": "tourism=hotel",
+    "metres": 178,
+    "east": 168,
+    "north": 58
+  },
+  {
+    "name": "Hotel TAJ",
+    "kind": "amenity=restaurant",
+    "metres": 196,
+    "east": -55,
+    "north": 188
+  },
+  {
+    "name": "Hotel taj",
+    "kind": "tourism=hotel",
+    "metres": 198,
+    "east": -57,
+    "north": 190
+  },
+  {
+    "name": "Sindhu Boys Hostel",
+    "kind": "tourism=hostel",
+    "metres": 206,
+    "east": -79,
+    "north": 190
+  },
+  {
+    "name": "B.V.V.subramanyam medical and general stores",
+    "kind": "amenity=pharmacy",
+    "metres": 214,
+    "east": 208,
+    "north": 50
+  },
+  {
+    "name": "Sri Sai Keerthi s Boys Hostel",
+    "kind": "tourism=hostel",
+    "metres": 236,
+    "east": 229,
+    "north": 57
+  },
+  {
+    "name": "Howrah - Chennai Main Line",
+    "kind": "railway=rail",
+    "metres": 236,
+    "east": -231,
+    "north": -50
+  },
+  {
+    "name": "Sri rama temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 238,
+    "east": 229,
+    "north": 65
+  },
+  {
+    "name": "AELC church",
+    "kind": "amenity=place_of_worship",
+    "metres": 245,
+    "east": -95,
+    "north": -226
+  },
+  {
+    "name": "Water tap point",
+    "kind": "amenity=drinking_water",
+    "metres": 246,
+    "east": -246,
+    "north": 13
+  },
+  {
+    "name": "PEPKAN",
+    "kind": "amenity=community_centre",
+    "metres": 254,
+    "east": -254,
+    "north": 4
+  },
+  {
+    "name": "Grinding shop",
+    "kind": "tourism=viewpoint",
+    "metres": 255,
+    "east": -254,
+    "north": 25
+  },
+  {
+    "name": "Kurapati E.M. School",
+    "kind": "amenity=school",
+    "metres": 256,
+    "east": -145,
+    "north": 211
+  },
+  {
+    "name": "Anganvadi school",
+    "kind": "amenity=school",
+    "metres": 264,
+    "east": -114,
+    "north": -238
+  },
+  {
+    "name": "Chaitanya Godavari Grameena Bank",
+    "kind": "amenity=bank",
+    "metres": 272,
+    "east": -96,
+    "north": 255
+  },
+  {
+    "name": "Sri Venakateswara",
+    "kind": "tourism=hostel",
+    "metres": 274,
+    "east": -190,
+    "north": 198
+  },
+  {
+    "name": "Chaithanya Godavari Grameena Bank",
+    "kind": "amenity=bank",
+    "metres": 285,
+    "east": 284,
+    "north": 23
+  },
+  {
+    "name": "Siva Priya Boys Hostel",
+    "kind": "tourism=hostel",
+    "metres": 288,
+    "east": 288,
+    "north": -14
+  },
+  {
+    "name": "Siva Priya Boss Hostel",
+    "kind": "tourism=hostel",
+    "metres": 290,
+    "east": 289,
+    "north": 25
+  },
+  {
+    "name": "Sangam dairy parlour",
+    "kind": "amenity=cafe",
+    "metres": 290,
+    "east": -165,
+    "north": 239
+  },
+  {
+    "name": "Chaitanya godavari grameena bank",
+    "kind": "amenity=bank",
+    "metres": 297,
+    "east": 294,
+    "north": 42
+  },
+  {
+    "name": "Sri Sai Keerthi Boys Hostel",
+    "kind": "tourism=hostel",
+    "metres": 303,
+    "east": 291,
+    "north": -84
+  },
+  {
+    "name": "Shanmuka Siva Priya boys hostel",
+    "kind": "tourism=hostel",
+    "metres": 317,
+    "east": 315,
+    "north": 32
+  },
+  {
+    "name": "Achyutharayala Mandal Parishath Primary school",
+    "kind": "amenity=school",
+    "metres": 341,
+    "east": 299,
+    "north": -163
+  },
+  {
+    "name": "Folk Nivas",
+    "kind": "tourism=hostel",
+    "metres": 347,
+    "east": 340,
+    "north": -67
+  },
+  {
+    "name": "Sri Ramalayam",
+    "kind": "amenity=place_of_worship",
+    "metres": 348,
+    "east": 346,
+    "north": 38
+  },
+  {
+    "name": "Shivalayam",
+    "kind": "amenity=place_of_worship",
+    "metres": 352,
+    "east": 314,
+    "north": -160
+  },
+  {
+    "name": "Chaitanya Godavari Gramina Bank",
+    "kind": "amenity=bank",
+    "metres": 352,
+    "east": 350,
+    "north": 37
+  },
+  {
+    "name": "Ramalayam",
+    "kind": "amenity=place_of_worship",
+    "metres": 358,
+    "east": 354,
+    "north": 55
+  },
+  {
+    "name": "Durga Hostel",
+    "kind": "tourism=hostel",
+    "metres": 388,
+    "east": 379,
+    "north": 82
+  },
+  {
+    "name": "Sri durga boys hostel",
+    "kind": "tourism=hostel",
+    "metres": 392,
+    "east": 389,
+    "north": 48
+  },
+  {
+    "name": "Sri Durga Boys hostel",
+    "kind": "tourism=hostel",
+    "metres": 394,
+    "east": 383,
+    "north": 94
+  },
+  {
+    "name": "Zilla Parishath High School",
+    "kind": "amenity=school",
+    "metres": 395,
+    "east": 395,
+    "north": -14
+  },
+  {
+    "name": "Ganesh tea stall hotel",
+    "kind": "tourism=hotel",
+    "metres": 404,
+    "east": 398,
+    "north": 67
+  },
+  {
+    "name": "Zillah parishath unnatha patashala",
+    "kind": "amenity=school",
+    "metres": 423,
+    "east": 417,
+    "north": 73
+  },
+  {
+    "name": "Zhilla parishad unnatha pathashala",
+    "kind": "amenity=school",
+    "metres": 436,
+    "east": 433,
+    "north": 47
+  },
+  {
+    "name": "Harshitha",
+    "kind": "tourism=hostel",
+    "metres": 441,
+    "east": 416,
+    "north": 147
+  },
+  {
+    "name": "Vaddeswaram Water  Plant",
+    "kind": "amenity=water_point",
+    "metres": 446,
+    "east": 436,
+    "north": 93
+  },
+  {
+    "name": "Water plant",
+    "kind": "amenity=water_point",
+    "metres": 459,
+    "east": 451,
+    "north": 87
+  },
+  {
+    "name": "Lord Balaji Temple Vaddeswaram",
+    "kind": "amenity=place_of_worship",
+    "metres": 480,
+    "east": 479,
+    "north": 33
+  },
+  {
+    "name": "Ambedkar statue",
+    "kind": "historic=memorial",
+    "metres": 480,
+    "east": -393,
+    "north": 275
+  },
+  {
+    "name": "Fast food centre",
+    "kind": "amenity=fast_food",
+    "metres": 497,
+    "east": 443,
+    "north": 226
+  },
+  {
+    "name": "Mandala parishath patashala",
+    "kind": "amenity=school",
+    "metres": 557,
+    "east": -365,
+    "north": 421
+  },
+  {
+    "name": "Lakshmi firstaid centre",
+    "kind": "amenity=hospital",
+    "metres": 560,
+    "east": -181,
+    "north": 530
+  },
+  {
+    "name": "government school",
+    "kind": "amenity=school",
+    "metres": 568,
+    "east": -374,
+    "north": 428
+  },
+  {
+    "name": "Hangout cafe",
+    "kind": "amenity=restaurant",
+    "metres": 612,
+    "east": 600,
+    "north": 123
+  },
+  {
+    "name": "Sri ganapathi temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 629,
+    "east": -142,
+    "north": 613
+  },
+  {
+    "name": "Kolanukonda",
+    "kind": "place=village",
+    "metres": 654,
+    "east": -324,
+    "north": 568
+  },
+  {
+    "name": "Chandra Boys Hostel",
+    "kind": "tourism=hostel",
+    "metres": 667,
+    "east": 645,
+    "north": 170
+  },
+  {
+    "name": "Nilgiri Boys Hostel",
+    "kind": "tourism=hostel",
+    "metres": 710,
+    "east": 705,
+    "north": 80
+  },
+  {
+    "name": "fast food",
+    "kind": "amenity=cafe",
+    "metres": 733,
+    "east": 582,
+    "north": 446
+  }
+]

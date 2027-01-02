@@ -1,0 +1,59 @@
+{
+  "osm": "node/5444460525",
+  "name": "Bags shop",
+  "country": "IN",
+  "kind": "shop=stationery",
+  "phone": "9121924248",
+  "street": "clock tower center",
+  "city": "Narasaraopet",
+  "state": "Andhra Pradesh",
+  "postcode": "522601",
+  "lat": 16.2363088,
+  "lon": 80.0509014,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "09:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "18:00"
+      ]
+    ]
+  ]
+}
