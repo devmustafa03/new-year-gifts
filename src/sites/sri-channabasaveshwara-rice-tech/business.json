@@ -1,0 +1,59 @@
+{
+  "osm": "node/5853592186",
+  "name": "Sri Channabasaveshwara Rice Tech",
+  "country": "IN",
+  "kind": "office=company",
+  "phone": "9480131804, 08192 276655",
+  "street": "408/A/27/5 Ankonda ,Basapura Road,DAVANAGERE",
+  "city": "Davanagere",
+  "state": "Karnataka",
+  "postcode": "577001",
+  "lat": 14.4716542,
+  "lon": 75.9335229,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "21:00"
+      ]
+    ]
+  ]
+}

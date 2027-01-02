@@ -1,0 +1,54 @@
+{
+  "osm": "node/4584806589",
+  "name": "Manjushree mobiles and computers",
+  "country": "IN",
+  "kind": "shop=mobile_phone",
+  "phone": "9945665594",
+  "street": "6 vidyanagra",
+  "city": "Kushtagi",
+  "state": "Karnataka",
+  "postcode": "583277",
+  "lat": 15.751776,
+  "lon": 76.19177,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ]
+  ]
+}

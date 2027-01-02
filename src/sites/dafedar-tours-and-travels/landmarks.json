@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Yashoda Hospital",
+    "kind": "amenity=hospital",
+    "metres": 31,
+    "east": 18,
+    "north": 25
+  },
+  {
+    "name": "Berun Aabadi Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 159,
+    "east": 43,
+    "north": 153
+  },
+  {
+    "name": "Dr G Chandrappa Multi Speciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 225,
+    "east": 15,
+    "north": -225
+  },
+  {
+    "name": "Vikas Souharda Co operative Bank Ltd",
+    "kind": "amenity=bank",
+    "metres": 246,
+    "east": -38,
+    "north": 243
+  },
+  {
+    "name": "Karur Vysya Bank",
+    "kind": "amenity=bank",
+    "metres": 259,
+    "east": -106,
+    "north": 236
+  },
+  {
+    "name": "Gangavathi",
+    "kind": "place=town",
+    "metres": 273,
+    "east": 45,
+    "north": 269
+  },
+  {
+    "name": "Qadriya Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 309,
+    "east": -207,
+    "north": -229
+  },
+  {
+    "name": "Government Subdivision Hospital, Gangavathi",
+    "kind": "amenity=hospital",
+    "metres": 398,
+    "east": -272,
+    "north": -290
+  },
+  {
+    "name": "Srinivasa Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 418,
+    "east": -363,
+    "north": 208
+  },
+  {
+    "name": "Juice bar",
+    "kind": "amenity=bar",
+    "metres": 504,
+    "east": -305,
+    "north": 401
+  },
+  {
+    "name": "Sri Lakshmi Venkataramana Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 518,
+    "east": -461,
+    "north": 236
+  },
+  {
+    "name": "Ceracare Center",
+    "kind": "amenity=hospital",
+    "metres": 560,
+    "east": -405,
+    "north": 387
+  },
+  {
+    "name": "Kayakayogi Sri Channabasava Industrial Training Institute Pampanagara Gangavathi",
+    "kind": "amenity=college",
+    "metres": 579,
+    "east": -526,
+    "north": -241
+  },
+  {
+    "name": "Corporation Bank",
+    "kind": "amenity=bank",
+    "metres": 605,
+    "east": -242,
+    "north": 555
+  },
+  {
+    "name": "Maruthi Eye and Dental Hospital",
+    "kind": "amenity=hospital",
+    "metres": 655,
+    "east": -309,
+    "north": 578
+  },
+  {
+    "name": "Junior College High School",
+    "kind": "amenity=college",
+    "metres": 706,
+    "east": -79,
+    "north": -702
+  },
+  {
+    "name": "Gangavati Bazar",
+    "kind": "place=suburb",
+    "metres": 781,
+    "east": -777,
+    "north": 75
+  },
+  {
+    "name": "City Hospital Multi Speciality",
+    "kind": "amenity=hospital",
+    "metres": 849,
+    "east": 444,
+    "north": 724
+  }
+]

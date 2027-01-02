@@ -1,0 +1,38 @@
+{
+  "lake": {
+    "title": "Mannapalla Lake 28-12-2026",
+    "creator": "Nagesh KS Acharya",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Mannapalla_Lake_28-12-2026.jpg",
+    "width": 1600,
+    "height": 720
+  },
+  "hill-town": {
+    "title": "View of Manipal in Karnataka",
+    "creator": "Dasprevailz",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Manipal_in_Karnataka.jpg",
+    "width": 960,
+    "height": 720
+  },
+  "avenue": {
+    "title": "Campus MIT",
+    "creator": "Srinath987",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Campus_MIT.jpg",
+    "width": 1600,
+    "height": 1198
+  },
+  "quadrangle": {
+    "title": "MIT Academic Block 1 - Quadrangle",
+    "creator": "KshitizBathwal / Skyscape Photography",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MIT_Academic_Block_1_-_Quadrangle.jpg",
+    "width": 1600,
+    "height": 1198
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "bend": {
+    "title": "Charmadi Ghat - panoramio (3)",
+    "creator": "Glany Saldanha",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Charmadi_Ghat_-_panoramio_(3).jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "hills": {
+    "title": "Charmadi Ghat - panoramio (1)",
+    "creator": "Glany Saldanha",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Charmadi_Ghat_-_panoramio_(1).jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "curve": {
+    "title": "Charmadi Ghat (30939638322)",
+    "creator": "Dinesh Valke from Thane, India",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Charmadi_Ghat_(30939638322).jpg",
+    "width": 1600,
+    "height": 901
+  },
+  "agumbe-road": {
+    "title": "Agumbe (16016149070)",
+    "creator": "Dinesh Valke from Thane, India",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Agumbe_(16016149070).jpg",
+    "width": 1600,
+    "height": 901
+  }
+}

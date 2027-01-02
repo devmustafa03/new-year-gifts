@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Zuese Fitness Club",
+    "kind": "leisure=fitness_centre",
+    "metres": 59,
+    "east": 5,
+    "north": -59
+  },
+  {
+    "name": "Deepa Comforts",
+    "kind": "tourism=hotel",
+    "metres": 59,
+    "east": -58,
+    "north": -12
+  },
+  {
+    "name": "Chutney",
+    "kind": "amenity=restaurant",
+    "metres": 67,
+    "east": -63,
+    "north": -22
+  },
+  {
+    "name": "Shetty's Kori Rotti",
+    "kind": "amenity=restaurant",
+    "metres": 81,
+    "east": -12,
+    "north": -80
+  },
+  {
+    "name": "Canara College",
+    "kind": "amenity=college",
+    "metres": 104,
+    "east": -23,
+    "north": 101
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 123,
+    "east": -107,
+    "north": 61
+  },
+  {
+    "name": "Canara Pre University College",
+    "kind": "amenity=college",
+    "metres": 135,
+    "east": 1,
+    "north": 135
+  },
+  {
+    "name": "Besant Women's College",
+    "kind": "amenity=college",
+    "metres": 138,
+    "east": -134,
+    "north": -32
+  },
+  {
+    "name": "Mangalore Jail",
+    "kind": "amenity=prison",
+    "metres": 145,
+    "east": 120,
+    "north": 81
+  },
+  {
+    "name": "Federal Bank",
+    "kind": "amenity=bank",
+    "metres": 161,
+    "east": -87,
+    "north": -136
+  },
+  {
+    "name": "Besant Primary School",
+    "kind": "amenity=school",
+    "metres": 165,
+    "east": -164,
+    "north": 18
+  },
+  {
+    "name": "SDM BBM College",
+    "kind": "amenity=college",
+    "metres": 186,
+    "east": -99,
+    "north": 157
+  },
+  {
+    "name": "SDM college grounds",
+    "kind": "amenity=college",
+    "metres": 211,
+    "east": -141,
+    "north": 157
+  },
+  {
+    "name": "Brilliant Pre-university College",
+    "kind": "amenity=college",
+    "metres": 214,
+    "east": 77,
+    "north": -200
+  },
+  {
+    "name": "Deriks Chess School",
+    "kind": "amenity=school",
+    "metres": 217,
+    "east": -171,
+    "north": 133
+  },
+  {
+    "name": "Hotel Sri Rama Bhavan",
+    "kind": "amenity=restaurant",
+    "metres": 261,
+    "east": -94,
+    "north": -243
+  },
+  {
+    "name": "Hotel Ayodhya",
+    "kind": "tourism=hotel",
+    "metres": 282,
+    "east": -117,
+    "north": -257
+  },
+  {
+    "name": "hotel Bhagavathi",
+    "kind": "tourism=hotel",
+    "metres": 289,
+    "east": -289,
+    "north": -12
+  },
+  {
+    "name": "The Sailors Bistro",
+    "kind": "amenity=cafe",
+    "metres": 306,
+    "east": -210,
+    "north": 223
+  },
+  {
+    "name": "Taj Mahal Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 312,
+    "east": -158,
+    "north": -269
+  },
+  {
+    "name": "Hotel Panch Mahal",
+    "kind": "tourism=hotel",
+    "metres": 324,
+    "east": -169,
+    "north": -277
+  },
+  {
+    "name": "soushee bites",
+    "kind": "amenity=cafe",
+    "metres": 333,
+    "east": -268,
+    "north": -197
+  },
+  {
+    "name": "Sharada Vidyalaya",
+    "kind": "amenity=school",
+    "metres": 340,
+    "east": -309,
+    "north": -143
+  },
+  {
+    "name": "Saint Aloysius ITI",
+    "kind": "amenity=college",
+    "metres": 341,
+    "east": 194,
+    "north": -280
+  },
+  {
+    "name": "Machali",
+    "kind": "amenity=restaurant",
+    "metres": 342,
+    "east": -235,
+    "north": -248
+  },
+  {
+    "name": "Mangoberrys",
+    "kind": "amenity=ice_cream",
+    "metres": 343,
+    "east": -270,
+    "north": -212
+  },
+  {
+    "name": "Sharadha PU college",
+    "kind": "amenity=college",
+    "metres": 355,
+    "east": -324,
+    "north": -145
+  },
+  {
+    "name": "The Ocean Pearl",
+    "kind": "tourism=hotel",
+    "metres": 368,
+    "east": -208,
+    "north": -303
+  },
+  {
+    "name": "Nayana Nethralaya Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 371,
+    "east": 306,
+    "north": -210
+  },
+  {
+    "name": "Radha Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 378,
+    "east": 307,
+    "north": -221
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 389,
+    "east": -184,
+    "north": -343
+  },
+  {
+    "name": "Sri Ramakrishna Degree College",
+    "kind": "amenity=college",
+    "metres": 390,
+    "east": 378,
+    "north": -96
+  },
+  {
+    "name": "Al-vana",
+    "kind": "leisure=park",
+    "metres": 394,
+    "east": 226,
+    "north": -323
+  },
+  {
+    "name": "Arise Awake Park",
+    "kind": "leisure=park",
+    "metres": 404,
+    "east": 398,
+    "north": 72
+  },
+  {
+    "name": "Old Music and Konkani Institute",
+    "kind": "tourism=museum",
+    "metres": 416,
+    "east": 223,
+    "north": -351
+  },
+  {
+    "name": "Saigrandeur Apartments",
+    "kind": "tourism=apartment",
+    "metres": 421,
+    "east": 379,
+    "north": 183
+  },
+  {
+    "name": "Aloysius Girls Hostel",
+    "kind": "amenity=student_accommodation",
+    "metres": 428,
+    "east": 307,
+    "north": -298
+  },
+  {
+    "name": "Grand Mandhuvan  veg restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 461,
+    "east": 389,
+    "north": -247
+  },
+  {
+    "name": "Saint Aloysius College Ladies' Hostel",
+    "kind": "amenity=student_accommodation",
+    "metres": 469,
+    "east": 315,
+    "north": -347
+  },
+  {
+    "name": "Vinaya nursing home",
+    "kind": "amenity=hospital",
+    "metres": 469,
+    "east": 451,
+    "north": 129
+  },
+  {
+    "name": "AJ Grand Hotel",
+    "kind": "tourism=hotel",
+    "metres": 474,
+    "east": 406,
+    "north": -245
+  },
+  {
+    "name": "RK Hostel",
+    "kind": "tourism=hostel",
+    "metres": 476,
+    "east": -170,
+    "north": 445
+  },
+  {
+    "name": "Shree Devi College;Shalini enclave building",
+    "kind": "amenity=college",
+    "metres": 495,
+    "east": -260,
+    "north": 421
+  },
+  {
+    "name": "Saint Aloysius High School",
+    "kind": "amenity=school",
+    "metres": 499,
+    "east": 301,
+    "north": -398
+  },
+  {
+    "name": "St. Aloysius Primary School Ground",
+    "kind": "amenity=school",
+    "metres": 500,
+    "east": 385,
+    "north": -319
+  },
+  {
+    "name": "Karnataka Vikas Grameena Bank",
+    "kind": "amenity=bank",
+    "metres": 502,
+    "east": 468,
+    "north": -181
+  },
+  {
+    "name": "Canara Girls' High School",
+    "kind": "amenity=school",
+    "metres": 507,
+    "east": -412,
+    "north": -295
+  },
+  {
+    "name": "Janatha Deluxe",
+    "kind": "amenity=restaurant",
+    "metres": 509,
+    "east": -388,
+    "north": 330
+  },
+  {
+    "name": "St. Aloysius University",
+    "kind": "amenity=university",
+    "metres": 510,
+    "east": 299,
+    "north": -413
+  },
+  {
+    "name": "Main Pool - St. Aloysius College Swimming Pool",
+    "kind": "leisure=swimming_pool",
+    "metres": 517,
+    "east": 358,
+    "north": -373
+  },
+  {
+    "name": "Saint Aloysius School",
+    "kind": "amenity=school",
+    "metres": 519,
+    "east": 328,
+    "north": -402
+  },
+  {
+    "name": "St. Aloysius Swimming Pool",
+    "kind": "leisure=sports_centre",
+    "metres": 523,
+    "east": 366,
+    "north": -374
+  },
+  {
+    "name": "Karangalpady Market",
+    "kind": "amenity=marketplace",
+    "metres": 528,
+    "east": 501,
+    "north": -168
+  },
+  {
+    "name": "Cafe Flourista",
+    "kind": "amenity=cafe",
+    "metres": 530,
+    "east": -224,
+    "north": -480
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 534,
+    "east": -84,
+    "north": -527
+  },
+  {
+    "name": "VAS Residency",
+    "kind": "tourism=apartment",
+    "metres": 540,
+    "east": -418,
+    "north": 342
+  },
+  {
+    "name": "St. Aloysius Mini Swimming Pool",
+    "kind": "leisure=swimming_pool",
+    "metres": 544,
+    "east": 393,
+    "north": -376
+  },
+  {
+    "name": "Loyolla Hall",
+    "kind": "amenity=events_venue",
+    "metres": 548,
+    "east": 186,
+    "north": -516
+  },
+  {
+    "name": "Swimming Pool Building",
+    "kind": "leisure=sports_centre",
+    "metres": 550,
+    "east": 380,
+    "north": -397
+  },
+  {
+    "name": "Saint Aloysius University",
+    "kind": "amenity=university",
+    "metres": 552,
+    "east": 283,
+    "north": -474
+  },
+  {
+    "name": "Bhagavathi Nagar, 2nd Main Rd",
+    "kind": "bridge=yes",
+    "metres": 554,
+    "east": -545,
+    "north": 97
+  },
+  {
+    "name": "MIO Hospital",
+    "kind": "amenity=hospital",
+    "metres": 557,
+    "east": 522,
+    "north": 193
+  },
+  {
+    "name": "Saint Aloysius Chapel",
+    "kind": "amenity=place_of_worship",
+    "metres": 566,
+    "east": 325,
+    "north": -463
+  },
+  {
+    "name": "Canara High School Main (Boys)",
+    "kind": "amenity=school",
+    "metres": 569,
+    "east": -373,
+    "north": -430
+  },
+  {
+    "name": "Vermicompost",
+    "kind": "amenity=research_institute",
+    "metres": 572,
+    "east": 382,
+    "north": -426
+  },
+  {
+    "name": "Prasad Art Gallery",
+    "kind": "amenity=arts_centre",
+    "metres": 589,
+    "east": -329,
+    "north": 489
+  },
+  {
+    "name": "Al Solarium",
+    "kind": "man_made=observatory",
+    "metres": 591,
+    "east": 380,
+    "north": -452
+  },
+  {
+    "name": "IDFC First Bank",
+    "kind": "amenity=bank",
+    "metres": 602,
+    "east": -322,
+    "north": 509
+  },
+  {
+    "name": "Hotel Janatha Deluxue",
+    "kind": "tourism=hotel",
+    "metres": 611,
+    "east": 17,
+    "north": -611
+  },
+  {
+    "name": "Plama Builders and Developers",
+    "kind": "amenity=builder and developer",
+    "metres": 629,
+    "east": 603,
+    "north": -179
+  },
+  {
+    "name": "Hotel Manorama",
+    "kind": "tourism=hotel",
+    "metres": 633,
+    "east": 8,
+    "north": -633
+  },
+  {
+    "name": "Suchitra Talkies",
+    "kind": "amenity=cinema",
+    "metres": 637,
+    "east": -89,
+    "north": -631
+  },
+  {
+    "name": "Udipi Cafe",
+    "kind": "amenity=cafe",
+    "metres": 642,
+    "east": -59,
+    "north": -639
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 646,
+    "east": 617,
+    "north": -190
+  },
+  {
+    "name": "Vijaya Clinic General Hospital",
+    "kind": "amenity=hospital",
+    "metres": 654,
+    "east": 617,
+    "north": -217
+  },
+  {
+    "name": "Al-torium Stage",
+    "kind": "amenity=theatre",
+    "metres": 665,
+    "east": 322,
+    "north": -582
+  },
+  {
+    "name": "Sri Dharmasthala Manjunatheshwara Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 689,
+    "east": -382,
+    "north": 574
+  },
+  {
+    "name": "Abhiman Residency",
+    "kind": "tourism=hotel",
+    "metres": 693,
+    "east": 677,
+    "north": -147
+  },
+  {
+    "name": "Mother Theresa Peace Park",
+    "kind": "leisure=park",
+    "metres": 694,
+    "east": 363,
+    "north": -591
+  },
+  {
+    "name": "Vivekananda Park",
+    "kind": "leisure=park",
+    "metres": 694,
+    "east": 303,
+    "north": 624
+  },
+  {
+    "name": "St. Aloysius Grounds",
+    "kind": "leisure=pitch",
+    "metres": 696,
+    "east": 470,
+    "north": -513
+  },
+  {
+    "name": "Vishal Children and Maternity Hospital",
+    "kind": "amenity=hospital",
+    "metres": 698,
+    "east": -679,
+    "north": 160
+  },
+  {
+    "name": "Hotel Sai Palace",
+    "kind": "tourism=hotel",
+    "metres": 703,
+    "east": -63,
+    "north": -700
+  },
+  {
+    "name": "Lighthouse Hill Water Tank",
+    "kind": "man_made=storage_tank",
+    "metres": 705,
+    "east": 257,
+    "north": -657
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=restaurant",
+    "metres": 712,
+    "east": 6,
+    "north": -712
+  },
+  {
+    "name": "Dongerkeri",
+    "kind": "place=neighbourhood",
+    "metres": 718,
+    "east": -538,
+    "north": -476
+  },
+  {
+    "name": "Tagore Park",
+    "kind": "leisure=park",
+    "metres": 735,
+    "east": 188,
+    "north": -711
+  },
+  {
+    "name": "Hotel Navarathna",
+    "kind": "tourism=hotel",
+    "metres": 737,
+    "east": -58,
+    "north": -735
+  },
+  {
+    "name": "Idgah Mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 742,
+    "east": 299,
+    "north": -679
+  },
+  {
+    "name": "Karnataka Bank",
+    "kind": "amenity=bank",
+    "metres": 748,
+    "east": -601,
+    "north": -446
+  }
+]

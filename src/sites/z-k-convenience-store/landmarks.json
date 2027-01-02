@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 267,
+    "east": -120,
+    "north": 239
+  },
+  {
+    "name": "Masjid-e-Noor",
+    "kind": "amenity=place_of_worship",
+    "metres": 375,
+    "east": 281,
+    "north": -249
+  },
+  {
+    "name": "Raichur Institute of Medical Sciences Teaching Hospital (RIMS) Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 506,
+    "east": 257,
+    "north": 436
+  },
+  {
+    "name": "Raichur Medical College",
+    "kind": "amenity=college",
+    "metres": 525,
+    "east": 372,
+    "north": 371
+  },
+  {
+    "name": "Water Tank",
+    "kind": "man_made=silo",
+    "metres": 525,
+    "east": 373,
+    "north": -369
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 538,
+    "east": 316,
+    "north": 436
+  },
+  {
+    "name": "Raichur Institute of Medical Sciences",
+    "kind": "amenity=college",
+    "metres": 542,
+    "east": 300,
+    "north": 451
+  },
+  {
+    "name": "Rajiv Gandhi Memorial Hospital",
+    "kind": "amenity=hospital",
+    "metres": 908,
+    "east": 283,
+    "north": 863
+  },
+  {
+    "name": "Raichur Institute of Medical Sciences (hospital)",
+    "kind": "amenity=hospital",
+    "metres": 961,
+    "east": 636,
+    "north": 721
+  },
+  {
+    "name": "Raichur - Gadwal",
+    "kind": "railway=rail",
+    "metres": 1612,
+    "east": -1132,
+    "north": -1147
+  },
+  {
+    "name": "Raichur Fort",
+    "kind": "historic=fort",
+    "metres": 3086,
+    "east": -758,
+    "north": -2991
+  },
+  {
+    "name": "Raichur",
+    "kind": "place=city",
+    "metres": 3103,
+    "east": -373,
+    "north": -3080
+  },
+  {
+    "name": "Raichur (station)",
+    "kind": "railway=station",
+    "metres": 4128,
+    "east": -1843,
+    "north": -3694
+  },
+  {
+    "name": "Yermaras",
+    "kind": "railway=station",
+    "metres": 5287,
+    "east": -960,
+    "north": 5199
+  },
+  {
+    "name": "Maliyabad",
+    "kind": "place=village",
+    "metres": 7996,
+    "east": 1586,
+    "north": -7837
+  },
+  {
+    "name": "Chikkasuguru",
+    "kind": "railway=station",
+    "metres": 12298,
+    "east": -1218,
+    "north": 12238
+  },
+  {
+    "name": "Marichethal",
+    "kind": "railway=station",
+    "metres": 13859,
+    "east": -5002,
+    "north": -12925
+  },
+  {
+    "name": "Yadalapur",
+    "kind": "railway=station",
+    "metres": 17957,
+    "east": -3076,
+    "north": 17692
+  },
+  {
+    "name": "Krishna Junction",
+    "kind": "railway=station",
+    "metres": 20754,
+    "east": -2927,
+    "north": 20547
+  },
+  {
+    "name": "Matmari",
+    "kind": "railway=station",
+    "metres": 20791,
+    "east": -5746,
+    "north": -19981
+  },
+  {
+    "name": "Panduranga Swamy Road",
+    "kind": "railway=station",
+    "metres": 23805,
+    "east": 23680,
+    "north": 2436
+  },
+  {
+    "name": "Ghattu",
+    "kind": "place=village",
+    "metres": 25871,
+    "east": 23036,
+    "north": -11776
+  },
+  {
+    "name": "Chegunta",
+    "kind": "railway=station",
+    "metres": 29500,
+    "east": -5844,
+    "north": 28915
+  },
+  {
+    "name": "Krishna",
+    "kind": "waterway=river",
+    "metres": 69695,
+    "east": 3161,
+    "north": 69623
+  },
+  {
+    "name": "Bhima",
+    "kind": "waterway=river",
+    "metres": 261386,
+    "east": -202014,
+    "north": 165870
+  }
+]

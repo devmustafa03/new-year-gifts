@@ -1,0 +1,59 @@
+{
+  "osm": "node/6698927386",
+  "name": "Pratham Stores",
+  "country": "IN",
+  "kind": "shop=convenience",
+  "phone": "",
+  "street": "M. Visvesvaraya Rd",
+  "city": "Manipal",
+  "state": "Karnataka",
+  "postcode": "576104",
+  "lat": 13.3455708,
+  "lon": 74.7943425,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "08:30",
+        "19:30"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "19:30"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "19:30"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "19:30"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "19:30"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "19:30"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "19:30"
+      ]
+    ]
+  ]
+}

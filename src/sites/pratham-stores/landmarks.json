@@ -1,0 +1,261 @@
+[
+  {
+    "name": "Apoorva Mess",
+    "kind": "amenity=restaurant",
+    "metres": 33,
+    "east": 7,
+    "north": 32
+  },
+  {
+    "name": "Block 7",
+    "kind": "tourism=hostel",
+    "metres": 54,
+    "east": -49,
+    "north": 22
+  },
+  {
+    "name": "MIT Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 59,
+    "east": 27,
+    "north": -52
+  },
+  {
+    "name": "MIT Recreation Club",
+    "kind": "leisure=fitness_centre",
+    "metres": 89,
+    "east": 27,
+    "north": -85
+  },
+  {
+    "name": "MIT Tennis Court",
+    "kind": "leisure=pitch",
+    "metres": 107,
+    "east": 62,
+    "north": -87
+  },
+  {
+    "name": "Adithya Mess",
+    "kind": "amenity=restaurant",
+    "metres": 125,
+    "east": -52,
+    "north": 114
+  },
+  {
+    "name": "14th Block",
+    "kind": "tourism=hostel",
+    "metres": 128,
+    "east": 122,
+    "north": -39
+  },
+  {
+    "name": "15th Block",
+    "kind": "tourism=hostel",
+    "metres": 166,
+    "east": 163,
+    "north": -30
+  },
+  {
+    "name": "Sindhi Mess",
+    "kind": "amenity=restaurant",
+    "metres": 178,
+    "east": 30,
+    "north": 175
+  },
+  {
+    "name": "9th Block",
+    "kind": "tourism=hostel",
+    "metres": 182,
+    "east": 99,
+    "north": -153
+  },
+  {
+    "name": "Student Plaza",
+    "kind": "amenity=fountain",
+    "metres": 223,
+    "east": -108,
+    "north": 195
+  },
+  {
+    "name": "MIT Food Court 1",
+    "kind": "amenity=food_court",
+    "metres": 223,
+    "east": -31,
+    "north": 221
+  },
+  {
+    "name": "MIT Food Court 2",
+    "kind": "amenity=restaurant",
+    "metres": 227,
+    "east": 226,
+    "north": -24
+  },
+  {
+    "name": "16th Block",
+    "kind": "tourism=hostel",
+    "metres": 248,
+    "east": 240,
+    "north": 62
+  },
+  {
+    "name": "Annapoorna",
+    "kind": "amenity=restaurant",
+    "metres": 253,
+    "east": 99,
+    "north": -233
+  },
+  {
+    "name": "Gate 2 Auto Stand",
+    "kind": "amenity=taxi",
+    "metres": 255,
+    "east": -179,
+    "north": 181
+  },
+  {
+    "name": "Gate 2",
+    "kind": "historic=city_gate",
+    "metres": 271,
+    "east": -125,
+    "north": 241
+  },
+  {
+    "name": "17th Block",
+    "kind": "tourism=hostel",
+    "metres": 273,
+    "east": 268,
+    "north": -50
+  },
+  {
+    "name": "MIT Swimming Pool",
+    "kind": "leisure=swimming_pool",
+    "metres": 277,
+    "east": -222,
+    "north": 166
+  },
+  {
+    "name": "18th Block",
+    "kind": "tourism=hostel",
+    "metres": 305,
+    "east": 250,
+    "north": 174
+  },
+  {
+    "name": "20th Block",
+    "kind": "tourism=hostel",
+    "metres": 313,
+    "east": 310,
+    "north": -43
+  },
+  {
+    "name": "Football Ground",
+    "kind": "leisure=pitch",
+    "metres": 349,
+    "east": -108,
+    "north": -332
+  },
+  {
+    "name": "Venugopal Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 354,
+    "east": -344,
+    "north": -83
+  },
+  {
+    "name": "Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 459,
+    "east": 452,
+    "north": 78
+  },
+  {
+    "name": "Sewage Treatment Plant",
+    "kind": "amenity=recycling",
+    "metres": 601,
+    "east": 154,
+    "north": -581
+  },
+  {
+    "name": "Dr. TMA Pai Planetarium",
+    "kind": "amenity=planetarium",
+    "metres": 604,
+    "east": -604,
+    "north": 15
+  },
+  {
+    "name": "MIT Central Library",
+    "kind": "amenity=library",
+    "metres": 672,
+    "east": -124,
+    "north": 660
+  },
+  {
+    "name": "Syndicate Bank",
+    "kind": "amenity=bank",
+    "metres": 694,
+    "east": -107,
+    "north": 686
+  },
+  {
+    "name": "Christ Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 705,
+    "east": -596,
+    "north": -377
+  },
+  {
+    "name": "MIT Cafeteria",
+    "kind": "amenity=restaurant",
+    "metres": 731,
+    "east": -125,
+    "north": 720
+  },
+  {
+    "name": "Christ School Playground",
+    "kind": "amenity=school",
+    "metres": 744,
+    "east": -639,
+    "north": -381
+  },
+  {
+    "name": "Manipal Pre-University College (MPUC)",
+    "kind": "amenity=school",
+    "metres": 788,
+    "east": -780,
+    "north": 109
+  },
+  {
+    "name": "Hotel Madhuvan serai",
+    "kind": "tourism=hotel",
+    "metres": 888,
+    "east": -716,
+    "north": 525
+  },
+  {
+    "name": "Temple Arbi falls",
+    "kind": "amenity=place_of_worship",
+    "metres": 917,
+    "east": -7,
+    "north": -917
+  },
+  {
+    "name": "Sri Babbuswami Daivasthana",
+    "kind": "amenity=place_of_worship",
+    "metres": 920,
+    "east": -312,
+    "north": 865
+  },
+  {
+    "name": "Madhavkripa School",
+    "kind": "amenity=school",
+    "metres": 965,
+    "east": -926,
+    "north": 273
+  },
+  {
+    "name": "Mannapalla Lake",
+    "kind": "natural=water",
+    "metres": 969,
+    "east": -906,
+    "north": -344
+  }
+]

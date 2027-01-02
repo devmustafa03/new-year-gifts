@@ -1,0 +1,114 @@
+[
+  {
+    "name": "RMC Road",
+    "kind": "bridge=yes",
+    "metres": 780,
+    "east": -166,
+    "north": -762
+  },
+  {
+    "name": "Anekonda",
+    "kind": "place=neighbourhood",
+    "metres": 837,
+    "east": -430,
+    "north": 718
+  },
+  {
+    "name": "Noorani Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 841,
+    "east": -686,
+    "north": 486
+  },
+  {
+    "name": "Syndicate Bank",
+    "kind": "amenity=bank",
+    "metres": 901,
+    "east": -865,
+    "north": -253
+  },
+  {
+    "name": "Davanagere",
+    "kind": "place=city",
+    "metres": 1519,
+    "east": -1389,
+    "north": -615
+  },
+  {
+    "name": "Tolahunse",
+    "kind": "railway=station",
+    "metres": 8685,
+    "east": 3342,
+    "north": -8016
+  },
+  {
+    "name": "Amaravathi Colony Junction",
+    "kind": "railway=station",
+    "metres": 9286,
+    "east": -8774,
+    "north": 3042
+  },
+  {
+    "name": "Davanagere University",
+    "kind": "amenity=university",
+    "metres": 9385,
+    "east": 3139,
+    "north": -8845
+  },
+  {
+    "name": "Harihar",
+    "kind": "railway=station",
+    "metres": 14069,
+    "east": -13201,
+    "north": 4865
+  },
+  {
+    "name": "Harihara",
+    "kind": "place=town",
+    "metres": 14113,
+    "east": -13391,
+    "north": 4456
+  },
+  {
+    "name": "Kodaganuru",
+    "kind": "railway=station",
+    "metres": 19072,
+    "east": 10788,
+    "north": -15728
+  },
+  {
+    "name": "Teligi",
+    "kind": "railway=station",
+    "metres": 21257,
+    "east": -3857,
+    "north": 20904
+  },
+  {
+    "name": "Chalgeri",
+    "kind": "railway=station",
+    "metres": 23523,
+    "east": -21295,
+    "north": 9993
+  },
+  {
+    "name": "Mayakonda",
+    "kind": "railway=station",
+    "metres": 27176,
+    "east": 16545,
+    "north": -21559
+  },
+  {
+    "name": "Ranebennur Black Buck WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 38632,
+    "east": -31124,
+    "north": 22885
+  },
+  {
+    "name": "Tungabhadra",
+    "kind": "waterway=river",
+    "metres": 121749,
+    "east": 107281,
+    "north": 57564
+  }
+]

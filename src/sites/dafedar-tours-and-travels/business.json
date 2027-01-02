@@ -1,0 +1,54 @@
+{
+  "osm": "node/4590749789",
+  "name": "Dafedar Tours & Travels",
+  "country": "IN",
+  "kind": "shop=travel_agency",
+  "phone": "9916154786",
+  "street": "Anegundi Road",
+  "city": "Gangavathi",
+  "state": "Karnataka",
+  "postcode": "583227",
+  "lat": 15.4284745,
+  "lon": 76.5315503,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ]
+  ]
+}

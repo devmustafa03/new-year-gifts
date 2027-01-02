@@ -1,0 +1,38 @@
+{
+  "paddy-crop": {
+    "title": "Paddy crop",
+    "creator": "Sudheerkaruturi",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paddy_crop.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "paddy-grains": {
+    "title": "Jumli Marshi",
+    "creator": "Gaurav Dhwaj Khadka",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jumli_Marshi.jpg",
+    "width": 1600,
+    "height": 1613
+  },
+  "one-grain": {
+    "title": "CloseupRice 04",
+    "creator": "Armin Beck",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CloseupRice_04.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "benne-dose": {
+    "title": "Bennnedose",
+    "creator": "Irrigator",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bennnedose.jpg",
+    "width": 1600,
+    "height": 1063
+  }
+}

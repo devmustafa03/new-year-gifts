@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Chandra Palace",
+    "kind": "tourism=hotel",
+    "metres": 9,
+    "east": 5,
+    "north": 7
+  },
+  {
+    "name": "Bombay Tiffanys",
+    "kind": "tourism=hotel",
+    "metres": 89,
+    "east": -78,
+    "north": -43
+  },
+  {
+    "name": "Hotel Dasparakash Akshaya",
+    "kind": "tourism=hotel",
+    "metres": 102,
+    "east": 16,
+    "north": -101
+  },
+  {
+    "name": "Samasth",
+    "kind": "tourism=hotel",
+    "metres": 122,
+    "east": -25,
+    "north": -119
+  },
+  {
+    "name": "Sri Sri Prasanna Mahaganapati Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 125,
+    "east": -123,
+    "north": 20
+  },
+  {
+    "name": "Bhagyalakshmi Deluxe Hotel",
+    "kind": "tourism=hotel",
+    "metres": 155,
+    "east": -131,
+    "north": -82
+  },
+  {
+    "name": "Prabha Theatre",
+    "kind": "amenity=cinema",
+    "metres": 185,
+    "east": 3,
+    "north": -185
+  },
+  {
+    "name": "Hotel Maurya",
+    "kind": "tourism=hotel",
+    "metres": 197,
+    "east": -73,
+    "north": -183
+  },
+  {
+    "name": "Hotel New Shilpashri Bar and Restaurant",
+    "kind": "tourism=hotel",
+    "metres": 199,
+    "east": 50,
+    "north": -193
+  },
+  {
+    "name": "The Largest Tyre of India",
+    "kind": "tourism=attraction",
+    "metres": 219,
+    "east": -213,
+    "north": 53
+  },
+  {
+    "name": "Juma Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 222,
+    "east": 170,
+    "north": 143
+  },
+  {
+    "name": "RRR Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 224,
+    "east": 130,
+    "north": -183
+  },
+  {
+    "name": "City Central Library",
+    "kind": "amenity=public_building",
+    "metres": 238,
+    "east": -214,
+    "north": 105
+  },
+  {
+    "name": "Chitra's Hospital",
+    "kind": "amenity=hospital",
+    "metres": 244,
+    "east": 153,
+    "north": 190
+  },
+  {
+    "name": "Vegetable Market",
+    "kind": "amenity=marketplace",
+    "metres": 262,
+    "east": -204,
+    "north": -164
+  },
+  {
+    "name": "Devaraja Market",
+    "kind": "amenity=marketplace",
+    "metres": 287,
+    "east": -195,
+    "north": -210
+  },
+  {
+    "name": "Kaveripatnam Market",
+    "kind": "amenity=marketplace",
+    "metres": 293,
+    "east": 186,
+    "north": -226
+  },
+  {
+    "name": "Makkaji Complex",
+    "kind": "amenity=marketplace",
+    "metres": 297,
+    "east": 61,
+    "north": -291
+  },
+  {
+    "name": "Indian Overseas Bank",
+    "kind": "amenity=bank",
+    "metres": 298,
+    "east": 283,
+    "north": 93
+  },
+  {
+    "name": "Banana Market",
+    "kind": "amenity=marketplace",
+    "metres": 299,
+    "east": -184,
+    "north": -236
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 300,
+    "east": 270,
+    "north": 130
+  },
+  {
+    "name": "Indra Cafe's Paras",
+    "kind": "amenity=restaurant",
+    "metres": 315,
+    "east": -106,
+    "north": -297
+  },
+  {
+    "name": "ಹೆಡ್ ಪೋಸ್ಟ್ ಆಫೀಸ್",
+    "kind": "amenity=post_office",
+    "metres": 340,
+    "east": 317,
+    "north": 124
+  },
+  {
+    "name": "Government Ayurveda Medical College",
+    "kind": "amenity=hospital",
+    "metres": 342,
+    "east": -238,
+    "north": 246
+  },
+  {
+    "name": "Devaraja Police Station",
+    "kind": "amenity=police",
+    "metres": 365,
+    "east": 322,
+    "north": 172
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 370,
+    "east": 239,
+    "north": -282
+  },
+  {
+    "name": "Murali café",
+    "kind": "amenity=cafe",
+    "metres": 370,
+    "east": 322,
+    "north": -183
+  },
+  {
+    "name": "Sri Rangacharlu Memorial Hall",
+    "kind": "amenity=townhall",
+    "metres": 377,
+    "east": 125,
+    "north": -356
+  },
+  {
+    "name": "Clock Tower",
+    "kind": "amenity=clock",
+    "metres": 385,
+    "east": -147,
+    "north": -356
+  },
+  {
+    "name": "Dodda Gadiyara",
+    "kind": "amenity=clock",
+    "metres": 397,
+    "east": 227,
+    "north": -326
+  },
+  {
+    "name": "Ramesh Hospital For Piles and Proctology",
+    "kind": "amenity=hospital",
+    "metres": 401,
+    "east": 280,
+    "north": -287
+  },
+  {
+    "name": "Mannar's Market",
+    "kind": "amenity=marketplace",
+    "metres": 402,
+    "east": -239,
+    "north": -323
+  },
+  {
+    "name": "Mandi Police Station",
+    "kind": "amenity=police",
+    "metres": 403,
+    "east": 43,
+    "north": 401
+  },
+  {
+    "name": "Mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 403,
+    "east": -215,
+    "north": -341
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 412,
+    "east": -150,
+    "north": -384
+  },
+  {
+    "name": "Sangam Theatre",
+    "kind": "amenity=cinema",
+    "metres": 419,
+    "east": 352,
+    "north": -227
+  },
+  {
+    "name": "Hotel Zameera",
+    "kind": "amenity=restaurant",
+    "metres": 423,
+    "east": 304,
+    "north": -294
+  },
+  {
+    "name": "Duplin Complex",
+    "kind": "amenity=marketplace",
+    "metres": 432,
+    "east": -187,
+    "north": -389
+  },
+  {
+    "name": "Evening Bazaar",
+    "kind": "amenity=marketplace",
+    "metres": 434,
+    "east": -295,
+    "north": -319
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 436,
+    "east": 11,
+    "north": -436
+  },
+  {
+    "name": "PVR Cinemas",
+    "kind": "amenity=cinema",
+    "metres": 437,
+    "east": 21,
+    "north": -436
+  },
+  {
+    "name": "Krishna Rajendra Hospital",
+    "kind": "amenity=hospital",
+    "metres": 438,
+    "east": -431,
+    "north": 78
+  },
+  {
+    "name": "Indira Gandhi Rashtriya Manav Sangrahalaya",
+    "kind": "tourism=museum",
+    "metres": 447,
+    "east": 402,
+    "north": 196
+  },
+  {
+    "name": "Krishnaraja Wodeyar",
+    "kind": "historic=monument",
+    "metres": 448,
+    "east": -82,
+    "north": -440
+  },
+  {
+    "name": "Old Town Mysore",
+    "kind": "tourism=attraction",
+    "metres": 456,
+    "east": -150,
+    "north": 431
+  },
+  {
+    "name": "Mannars Deluxe Lodge",
+    "kind": "tourism=hotel",
+    "metres": 459,
+    "east": 410,
+    "north": -206
+  },
+  {
+    "name": "Mandi Mohalla",
+    "kind": "place=suburb",
+    "metres": 460,
+    "east": 9,
+    "north": 460
+  },
+  {
+    "name": "Tibet Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 470,
+    "east": -456,
+    "north": -113
+  },
+  {
+    "name": "The Grand Inn",
+    "kind": "tourism=hotel",
+    "metres": 475,
+    "east": 439,
+    "north": -181
+  },
+  {
+    "name": "Sri Uma Maheswara Lodge",
+    "kind": "tourism=hotel",
+    "metres": 480,
+    "east": 437,
+    "north": -198
+  },
+  {
+    "name": "Masjid-O-Makan Hazral",
+    "kind": "amenity=place_of_worship",
+    "metres": 481,
+    "east": 302,
+    "north": -375
+  },
+  {
+    "name": "Netra Jyothi Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 485,
+    "east": -302,
+    "north": 380
+  },
+  {
+    "name": "Whiskey Bar",
+    "kind": "amenity=bar",
+    "metres": 486,
+    "east": -132,
+    "north": -468
+  },
+  {
+    "name": "Advaitha residency",
+    "kind": "tourism=hotel",
+    "metres": 487,
+    "east": -460,
+    "north": -161
+  },
+  {
+    "name": "Karnataka Tourist Center",
+    "kind": "tourism=hotel",
+    "metres": 493,
+    "east": 413,
+    "north": -270
+  },
+  {
+    "name": "Hotel Viceroy",
+    "kind": "tourism=hotel",
+    "metres": 496,
+    "east": 273,
+    "north": -414
+  },
+  {
+    "name": "Jeevadhara Voluntary Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 497,
+    "east": -306,
+    "north": 391
+  },
+  {
+    "name": "KSRTC Bus Station",
+    "kind": "amenity=bus_station",
+    "metres": 499,
+    "east": 499,
+    "north": -19
+  },
+  {
+    "name": "Arun Darshan",
+    "kind": "amenity=restaurant",
+    "metres": 502,
+    "east": 434,
+    "north": -253
+  },
+  {
+    "name": "Hotel Iyengar's",
+    "kind": "amenity=restaurant",
+    "metres": 502,
+    "east": 427,
+    "north": -264
+  },
+  {
+    "name": "MRT Yatri Nivas",
+    "kind": "tourism=hotel",
+    "metres": 507,
+    "east": 435,
+    "north": -261
+  },
+  {
+    "name": "St. Bartholemew's Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 512,
+    "east": 475,
+    "north": -191
+  },
+  {
+    "name": "Boabab?",
+    "kind": "natural=tree",
+    "metres": 512,
+    "east": 94,
+    "north": -503
+  },
+  {
+    "name": "Hotel Santosh",
+    "kind": "amenity=restaurant",
+    "metres": 515,
+    "east": 447,
+    "north": -255
+  },
+  {
+    "name": "Cheluvamba Hospital",
+    "kind": "amenity=hospital",
+    "metres": 515,
+    "east": -491,
+    "north": 154
+  },
+  {
+    "name": "Shreyas Lodge",
+    "kind": "tourism=hotel",
+    "metres": 522,
+    "east": 448,
+    "north": -268
+  },
+  {
+    "name": "Giri",
+    "kind": "amenity=bar",
+    "metres": 522,
+    "east": 459,
+    "north": -249
+  },
+  {
+    "name": "Mysore City Bus Stand",
+    "kind": "amenity=bus_station",
+    "metres": 529,
+    "east": -21,
+    "north": -529
+  },
+  {
+    "name": "Narasimharaja Wodeyar",
+    "kind": "historic=monument",
+    "metres": 543,
+    "east": 218,
+    "north": -497
+  },
+  {
+    "name": "Madwadi Gujrathi",
+    "kind": "amenity=restaurant",
+    "metres": 543,
+    "east": 468,
+    "north": -275
+  },
+  {
+    "name": "Auto Stand",
+    "kind": "amenity=taxi",
+    "metres": 543,
+    "east": 535,
+    "north": -92
+  },
+  {
+    "name": "Hotel Samrat",
+    "kind": "amenity=restaurant",
+    "metres": 545,
+    "east": 528,
+    "north": 137
+  },
+  {
+    "name": "Sikander Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 548,
+    "east": 339,
+    "north": 431
+  },
+  {
+    "name": "Opera Theatre",
+    "kind": "amenity=cinema",
+    "metres": 549,
+    "east": 351,
+    "north": -422
+  },
+  {
+    "name": "Curzon Park",
+    "kind": "leisure=park",
+    "metres": 552,
+    "east": 93,
+    "north": -544
+  },
+  {
+    "name": "Rajkamal Theater",
+    "kind": "amenity=cinema",
+    "metres": 560,
+    "east": -485,
+    "north": -280
+  },
+  {
+    "name": "Sree Ganesh Prasad Lodge",
+    "kind": "tourism=hostel",
+    "metres": 562,
+    "east": -465,
+    "north": -316
+  },
+  {
+    "name": "Ganesh Hotel",
+    "kind": "tourism=hotel",
+    "metres": 567,
+    "east": 496,
+    "north": -274
+  },
+  {
+    "name": "Sri Chidambareshvara Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 570,
+    "east": -569,
+    "north": -41
+  },
+  {
+    "name": "Ayodhya Lodge",
+    "kind": "tourism=hotel",
+    "metres": 574,
+    "east": 555,
+    "north": 147
+  },
+  {
+    "name": "Mysore City Bus Station",
+    "kind": "amenity=bus_station",
+    "metres": 574,
+    "east": -44,
+    "north": -572
+  },
+  {
+    "name": "Ashoka Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 585,
+    "east": -583,
+    "north": -49
+  },
+  {
+    "name": "Hitech Kidney Stone Hospital",
+    "kind": "amenity=hospital",
+    "metres": 588,
+    "east": -362,
+    "north": 463
+  },
+  {
+    "name": "Aishwarya Residency",
+    "kind": "tourism=hotel",
+    "metres": 589,
+    "east": 475,
+    "north": 349
+  },
+  {
+    "name": "Preethi Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 596,
+    "east": -592,
+    "north": -71
+  },
+  {
+    "name": "Hanumanthu Biryani Original 1930",
+    "kind": "amenity=restaurant",
+    "metres": 602,
+    "east": -134,
+    "north": 587
+  },
+  {
+    "name": "Hotel Hanumanthu Original 1930",
+    "kind": "tourism=hotel",
+    "metres": 602,
+    "east": -135,
+    "north": 587
+  },
+  {
+    "name": "Mysore Medical College and Research Institute",
+    "kind": "amenity=college",
+    "metres": 602,
+    "east": -475,
+    "north": 370
+  },
+  {
+    "name": "Maddur Tiffanys",
+    "kind": "amenity=restaurant",
+    "metres": 609,
+    "east": -607,
+    "north": -53
+  },
+  {
+    "name": "Tataiah Park",
+    "kind": "leisure=park",
+    "metres": 615,
+    "east": -134,
+    "north": -600
+  }
+]

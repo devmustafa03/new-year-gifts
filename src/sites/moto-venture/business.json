@@ -1,0 +1,16 @@
+{
+  "osm": "node/7809794207",
+  "name": "Moto Venture",
+  "country": "IN",
+  "kind": "shop=motorcycle",
+  "phone": "+91 8088 297321",
+  "street": "Jail Road",
+  "city": "Mangalore",
+  "state": "Karnataka",
+  "postcode": "575003",
+  "lat": 12.8779575,
+  "lon": 74.8423665,
+  "social": "https://www.facebook.com/motoventuremangalore",
+  "timeZone": "Asia/Kolkata",
+  "week": null
+}
