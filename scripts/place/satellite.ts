@@ -1,5 +1,6 @@
 import { fromUrl } from "geotiff";
 import sharp from "sharp";
+import { patiently } from "../pictures/commons.ts";
 import { encloses, metresFrom, placeAt, type Coordinates } from "./geometry.ts";
 import { utmFrom } from "./utm.ts";
 
@@ -7,6 +8,8 @@ import { utmFrom } from "./utm.ts";
 const SEARCH = "https://earth-search.aws.element84.com/v1/search";
 const METRES_PER_PIXEL = 10;
 const MOST_CLOUD_PERCENT = 5;
+/** The photo store drops a download now and then. */
+const RETRY_WAITS_MS = [2_000, 5_000, 10_000];
 const SINCE = "2023-10-01T00:00:00Z";
 
 interface Scene {
@@ -107,9 +110,10 @@ async function photoFrom(pass: Pass, shop: Coordinates, size: number): Promise<B
 /** The clearest satellite photo of `metres` of ground around a place, at ten metres a pixel. */
 export async function fetchSatellite(shop: Coordinates, metres: number): Promise<sharp.Sharp> {
   const size = Math.round(metres / METRES_PER_PIXEL);
-  const passes = (await findPasses(shop, metres)).filter((pass) => holds(pass, shop, metres));
+  const found = await patiently(() => findPasses(shop, metres), RETRY_WAITS_MS);
+  const passes = found.filter((pass) => holds(pass, shop, metres));
   for (const pass of passes.slice(0, 4)) {
-    const photo = await photoFrom(pass, shop, size);
+    const photo = await patiently(() => photoFrom(pass, shop, size), RETRY_WAITS_MS);
     if (photo) return sharp(photo, { raw: { width: size, height: size, channels: 3 } });
   }
   throw new Error(
