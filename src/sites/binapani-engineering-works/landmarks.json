@@ -1,0 +1,310 @@
+[
+  {
+    "name": "Muslim Grave Yared",
+    "kind": "amenity=grave_yard",
+    "metres": 356,
+    "east": 141,
+    "north": -327
+  },
+  {
+    "name": "Kar's Restaurant",
+    "kind": "amenity=fast_food",
+    "metres": 391,
+    "east": -264,
+    "north": 289
+  },
+  {
+    "name": "Maa Abhya Kali",
+    "kind": "amenity=place_of_worship",
+    "metres": 412,
+    "east": -253,
+    "north": 325
+  },
+  {
+    "name": "Najir Khana - Ruin",
+    "kind": "tourism=museum",
+    "metres": 468,
+    "east": 356,
+    "north": 304
+  },
+  {
+    "name": "Urban Primary Health Centre",
+    "kind": "amenity=hospital",
+    "metres": 503,
+    "east": -451,
+    "north": 222
+  },
+  {
+    "name": "Maa Kali",
+    "kind": "amenity=place_of_worship",
+    "metres": 552,
+    "east": -143,
+    "north": 533
+  },
+  {
+    "name": "Khanqa-e-Qadria",
+    "kind": "amenity=place_of_worship",
+    "metres": 627,
+    "east": 434,
+    "north": 452
+  },
+  {
+    "name": "Madrasa",
+    "kind": "amenity=school",
+    "metres": 637,
+    "east": 481,
+    "north": 418
+  },
+  {
+    "name": "Jora Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 643,
+    "east": 497,
+    "north": 408
+  },
+  {
+    "name": "Islamic Structure",
+    "kind": "amenity=place_of_worship",
+    "metres": 747,
+    "east": 348,
+    "north": 661
+  },
+  {
+    "name": "Beltala Math",
+    "kind": "leisure=playground",
+    "metres": 764,
+    "east": -610,
+    "north": 460
+  },
+  {
+    "name": "Midnapore Medical College",
+    "kind": "amenity=college",
+    "metres": 1251,
+    "east": 663,
+    "north": 1061
+  },
+  {
+    "name": "Medinipur",
+    "kind": "place=city",
+    "metres": 1595,
+    "east": 1193,
+    "north": 1058
+  },
+  {
+    "name": "Midnapore",
+    "kind": "railway=station",
+    "metres": 1726,
+    "east": -770,
+    "north": 1545
+  },
+  {
+    "name": "Cossye Halt",
+    "kind": "railway=halt",
+    "metres": 2506,
+    "east": -2472,
+    "north": -413
+  },
+  {
+    "name": "Gokulpur",
+    "kind": "railway=station",
+    "metres": 4538,
+    "east": -2223,
+    "north": -3956
+  },
+  {
+    "name": "Kharagpur",
+    "kind": "place=city",
+    "metres": 7720,
+    "east": -1453,
+    "north": -7582
+  },
+  {
+    "name": "Girimaidan",
+    "kind": "railway=station",
+    "metres": 7872,
+    "east": -870,
+    "north": -7824
+  },
+  {
+    "name": "Andhra High School",
+    "kind": "amenity=school",
+    "metres": 7979,
+    "east": -1527,
+    "north": -7832
+  },
+  {
+    "name": "Kharagpur Junction",
+    "kind": "railway=station",
+    "metres": 7994,
+    "east": 988,
+    "north": -7933
+  },
+  {
+    "name": "Jangalmahal Bhadutala",
+    "kind": "railway=station",
+    "metres": 8165,
+    "east": 547,
+    "north": 8147
+  },
+  {
+    "name": "Kharagpur Silver Jubilee High School",
+    "kind": "amenity=school",
+    "metres": 9028,
+    "east": 2207,
+    "north": -8754
+  },
+  {
+    "name": "Kharagpur Sub Divisional Hospital",
+    "kind": "amenity=hospital",
+    "metres": 9261,
+    "east": -73,
+    "north": -9261
+  },
+  {
+    "name": "Jakpur",
+    "kind": "railway=station",
+    "metres": 9353,
+    "east": 7632,
+    "north": -5406
+  },
+  {
+    "name": "Hijli",
+    "kind": "railway=station",
+    "metres": 10194,
+    "east": 404,
+    "north": -10186
+  },
+  {
+    "name": "Indian Institute of Technology Kharagpur",
+    "kind": "amenity=university",
+    "metres": 10767,
+    "east": -417,
+    "north": -10759
+  },
+  {
+    "name": "Nimpura",
+    "kind": "railway=station",
+    "metres": 10821,
+    "east": -5149,
+    "north": -9517
+  },
+  {
+    "name": "Kalaikunda",
+    "kind": "railway=station",
+    "metres": 11625,
+    "east": -7258,
+    "north": -9081
+  },
+  {
+    "name": "Kalaikunda (suburb)",
+    "kind": "place=suburb",
+    "metres": 12562,
+    "east": -8530,
+    "north": -9222
+  },
+  {
+    "name": "Godapiasal",
+    "kind": "railway=station",
+    "metres": 13313,
+    "east": 524,
+    "north": 13303
+  },
+  {
+    "name": "Madpur",
+    "kind": "railway=station",
+    "metres": 13945,
+    "east": 13140,
+    "north": -4670
+  },
+  {
+    "name": "Khemasuli",
+    "kind": "railway=station",
+    "metres": 15664,
+    "east": -13407,
+    "north": -8101
+  },
+  {
+    "name": "Benapur",
+    "kind": "railway=station",
+    "metres": 16704,
+    "east": 6254,
+    "north": -15489
+  },
+  {
+    "name": "Kangsabati",
+    "kind": "waterway=river",
+    "metres": 17068,
+    "east": 14283,
+    "north": 9344
+  },
+  {
+    "name": "Shyam Chak",
+    "kind": "railway=station",
+    "metres": 19807,
+    "east": 19088,
+    "north": -5289
+  },
+  {
+    "name": "Sardiha",
+    "kind": "railway=station",
+    "metres": 20000,
+    "east": -19720,
+    "north": -3332
+  },
+  {
+    "name": "Keshpur Rural Hospital",
+    "kind": "amenity=hospital",
+    "metres": 21461,
+    "east": 14657,
+    "north": 15676
+  },
+  {
+    "name": "Balichak",
+    "kind": "railway=station",
+    "metres": 25157,
+    "east": 24442,
+    "north": -5955
+  },
+  {
+    "name": "Salboni",
+    "kind": "railway=station",
+    "metres": 25438,
+    "east": 614,
+    "north": 25431
+  },
+  {
+    "name": "Salboni Rural Hospital",
+    "kind": "amenity=hospital",
+    "metres": 25539,
+    "east": -22,
+    "north": 25539
+  },
+  {
+    "name": "Balichak (town)",
+    "kind": "place=town",
+    "metres": 25645,
+    "east": 24986,
+    "north": -5777
+  },
+  {
+    "name": "Narayangarh",
+    "kind": "railway=station",
+    "metres": 27270,
+    "east": 6753,
+    "north": -26421
+  },
+  {
+    "name": "Duan",
+    "kind": "railway=halt",
+    "metres": 28443,
+    "east": 27740,
+    "north": -6283
+  },
+  {
+    "name": "Sankrail",
+    "kind": "place=village",
+    "metres": 29114,
+    "east": -18575,
+    "north": -22419
+  }
+]

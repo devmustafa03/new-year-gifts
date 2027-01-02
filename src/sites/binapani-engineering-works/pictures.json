@@ -1,0 +1,47 @@
+{
+  "saraswati-print": {
+    "title": "Saraswati Devi",
+    "creator": "Raja Ravi Varma",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Saraswati_Devi.jpg",
+    "width": 1600,
+    "height": 2282
+  },
+  "tuning-pegs": {
+    "title": "Tuning Pegs (Kunti) of Saraswati Veena",
+    "creator": "Pp391",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tuning_Pegs_(Kunti)_of_Saraswati_Veena.jpg",
+    "width": 960,
+    "height": 640
+  },
+  "veena": {
+    "title": "Saraswati veena (Indian long-necked lute)",
+    "creator": "Original: unknown Photograph: Katharina Common",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saraswati_veena_(Indian_long-necked_lute).png",
+    "width": 1600,
+    "height": 868
+  },
+  "bolero": {
+    "title": "Mahindra Bolero ZLX",
+    "creator": "RaNK001",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mahindra_Bolero_ZLX.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "river": {
+    "title": "Kansabati River",
+    "creator": "Subhadip ojha",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kansabati_River.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

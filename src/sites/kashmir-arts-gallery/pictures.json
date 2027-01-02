@@ -1,0 +1,47 @@
+{
+  "jones": {
+    "title": "Portrait of Sir William Jones (4671553)",
+    "creator": "James Posselwhite",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_William_Jones_(4671553).jpg",
+    "width": 538,
+    "height": 763
+  },
+  "shawl": {
+    "title": "Mandala Chandar, Kashmir 1840",
+    "creator": "Unknown Kashmiri weaver. Photo by gallery?",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Mandala_Chandar,_Kashmir_1840.jpg",
+    "width": 960,
+    "height": 576
+  },
+  "weavers-shop": {
+    "title": "A shawl weaver's shop, by Bishan Singh, likely Amritsar, ca.1874–75",
+    "creator": "Bishan Singh",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:A_shawl_weaver%27s_shop,_by_Bishan_Singh,_likely_Amritsar,_ca.1874%E2%80%9375.jpg",
+    "width": 1600,
+    "height": 1134
+  },
+  "loom": {
+    "title": "Humble shawl-weavers in Kashmir",
+    "creator": "Underwood & Underwood.",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Humble_shawl-weavers_in_Kashmir.jpg",
+    "width": 1600,
+    "height": 1668
+  },
+  "taxis": {
+    "title": "Park Street, Kolkata, India",
+    "creator": "Tonyystarcreations",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_Street,_Kolkata,_India.jpg",
+    "width": 960,
+    "height": 1151
+  }
+}

@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Burger Singh",
+    "kind": "amenity=fast_food",
+    "metres": 5,
+    "east": 2,
+    "north": 5
+  },
+  {
+    "name": "Peter Cat",
+    "kind": "amenity=restaurant",
+    "metres": 8,
+    "east": -1,
+    "north": -8
+  },
+  {
+    "name": "Waffle Wallah",
+    "kind": "amenity=fast_food",
+    "metres": 9,
+    "east": 3,
+    "north": 9
+  },
+  {
+    "name": "ØLTERRA",
+    "kind": "amenity=restaurant",
+    "metres": 20,
+    "east": -2,
+    "north": -20
+  },
+  {
+    "name": "Pizza Hut",
+    "kind": "amenity=restaurant",
+    "metres": 29,
+    "east": 15,
+    "north": -25
+  },
+  {
+    "name": "Baskin-Robbins",
+    "kind": "amenity=ice_cream",
+    "metres": 35,
+    "east": -7,
+    "north": -34
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 39,
+    "east": 12,
+    "north": -37
+  },
+  {
+    "name": "Foreign Money changer",
+    "kind": "amenity=bureau_de_change",
+    "metres": 39,
+    "east": 34,
+    "north": -20
+  },
+  {
+    "name": "Wow! Momo",
+    "kind": "amenity=fast_food",
+    "metres": 44,
+    "east": 24,
+    "north": 37
+  },
+  {
+    "name": "Carpe Diem",
+    "kind": "amenity=restaurant",
+    "metres": 44,
+    "east": -35,
+    "north": -27
+  },
+  {
+    "name": "Barista",
+    "kind": "amenity=cafe",
+    "metres": 48,
+    "east": 22,
+    "north": 43
+  },
+  {
+    "name": "Bar-B-Q",
+    "kind": "amenity=restaurant",
+    "metres": 49,
+    "east": 14,
+    "north": 47
+  },
+  {
+    "name": "Wow! China Diner",
+    "kind": "amenity=fast_food",
+    "metres": 50,
+    "east": 19,
+    "north": 46
+  },
+  {
+    "name": "Cafe Coffee Day",
+    "kind": "amenity=cafe",
+    "metres": 54,
+    "east": 9,
+    "north": 53
+  },
+  {
+    "name": "The Myx",
+    "kind": "amenity=bar",
+    "metres": 56,
+    "east": 23,
+    "north": -51
+  },
+  {
+    "name": "One Step Up",
+    "kind": "amenity=restaurant",
+    "metres": 59,
+    "east": -32,
+    "north": 49
+  },
+  {
+    "name": "Lille",
+    "kind": "amenity=cafe",
+    "metres": 59,
+    "east": -30,
+    "north": 51
+  },
+  {
+    "name": "The Golden Spoon",
+    "kind": "amenity=fast_food",
+    "metres": 62,
+    "east": -14,
+    "north": -60
+  },
+  {
+    "name": "Bar-B-Que",
+    "kind": "amenity=restaurant",
+    "metres": 63,
+    "east": 0,
+    "north": 63
+  },
+  {
+    "name": "Starbucks",
+    "kind": "amenity=cafe",
+    "metres": 63,
+    "east": 62,
+    "north": -9
+  },
+  {
+    "name": "Alliance Française du Bengale",
+    "kind": "amenity=language_school",
+    "metres": 76,
+    "east": 71,
+    "north": 26
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 80,
+    "east": 69,
+    "north": 41
+  },
+  {
+    "name": "Oasis",
+    "kind": "amenity=restaurant",
+    "metres": 81,
+    "east": -17,
+    "north": 79
+  },
+  {
+    "name": "Backpacker's Park",
+    "kind": "tourism=hotel",
+    "metres": 81,
+    "east": 4,
+    "north": 81
+  },
+  {
+    "name": "South Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 84,
+    "east": 61,
+    "north": -58
+  },
+  {
+    "name": "Golden Dragon",
+    "kind": "amenity=restaurant",
+    "metres": 87,
+    "east": 72,
+    "north": 48
+  },
+  {
+    "name": "Amber Cafe",
+    "kind": "amenity=cafe",
+    "metres": 91,
+    "east": -4,
+    "north": -91
+  },
+  {
+    "name": "Moulin Rouge",
+    "kind": "amenity=restaurant",
+    "metres": 91,
+    "east": -23,
+    "north": 88
+  },
+  {
+    "name": "Goethe Institut",
+    "kind": "amenity=language_school",
+    "metres": 94,
+    "east": 80,
+    "north": 50
+  },
+  {
+    "name": "Roll It Out",
+    "kind": "amenity=fast_food",
+    "metres": 98,
+    "east": -22,
+    "north": -96
+  },
+  {
+    "name": "Mocambo",
+    "kind": "amenity=restaurant",
+    "metres": 99,
+    "east": 57,
+    "north": 81
+  },
+  {
+    "name": "Udta Punjab Dhaba",
+    "kind": "amenity=fast_food",
+    "metres": 112,
+    "east": 85,
+    "north": 73
+  },
+  {
+    "name": "Magnolia",
+    "kind": "amenity=restaurant",
+    "metres": 112,
+    "east": -68,
+    "north": 89
+  },
+  {
+    "name": "Tung Fong",
+    "kind": "amenity=restaurant",
+    "metres": 116,
+    "east": 63,
+    "north": 97
+  },
+  {
+    "name": "Kusum Rolls",
+    "kind": "amenity=fast_food",
+    "metres": 120,
+    "east": -37,
+    "north": 114
+  },
+  {
+    "name": "Bistro By The Park",
+    "kind": "amenity=restaurant",
+    "metres": 125,
+    "east": -27,
+    "north": -122
+  },
+  {
+    "name": "MamaGoto",
+    "kind": "amenity=restaurant",
+    "metres": 127,
+    "east": 90,
+    "north": -89
+  },
+  {
+    "name": "Rajdhani",
+    "kind": "amenity=restaurant",
+    "metres": 136,
+    "east": -58,
+    "north": 123
+  },
+  {
+    "name": "Park Medico",
+    "kind": "amenity=pharmacy",
+    "metres": 148,
+    "east": 31,
+    "north": 145
+  },
+  {
+    "name": "Floriana",
+    "kind": "amenity=restaurant",
+    "metres": 151,
+    "east": -138,
+    "north": 62
+  },
+  {
+    "name": "Waldorf",
+    "kind": "amenity=restaurant",
+    "metres": 153,
+    "east": -135,
+    "north": 73
+  },
+  {
+    "name": "I ❤️ Haldiram",
+    "kind": "amenity=fast_food",
+    "metres": 154,
+    "east": -153,
+    "north": 21
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 156,
+    "east": -98,
+    "north": 121
+  },
+  {
+    "name": "Harrow Hall",
+    "kind": "amenity=school",
+    "metres": 157,
+    "east": 9,
+    "north": 157
+  },
+  {
+    "name": "Kwality",
+    "kind": "amenity=restaurant",
+    "metres": 164,
+    "east": -64,
+    "north": 151
+  },
+  {
+    "name": "Park Street Post Office",
+    "kind": "amenity=post_office",
+    "metres": 167,
+    "east": 134,
+    "north": -100
+  },
+  {
+    "name": "Peter Hu?",
+    "kind": "amenity=restaurant",
+    "metres": 167,
+    "east": 86,
+    "north": 143
+  },
+  {
+    "name": "Bombastic Supper Club",
+    "kind": "amenity=restaurant",
+    "metres": 167,
+    "east": 63,
+    "north": -155
+  },
+  {
+    "name": "Cha Bar",
+    "kind": "amenity=cafe",
+    "metres": 168,
+    "east": -80,
+    "north": 148
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 168,
+    "east": -122,
+    "north": 115
+  },
+  {
+    "name": "Cozy Box",
+    "kind": "amenity=restaurant",
+    "metres": 170,
+    "east": 62,
+    "north": -158
+  },
+  {
+    "name": "Silvora",
+    "kind": "amenity=restaurant",
+    "metres": 173,
+    "east": 167,
+    "north": 46
+  },
+  {
+    "name": "Papaya",
+    "kind": "amenity=restaurant",
+    "metres": 173,
+    "east": 61,
+    "north": -162
+  },
+  {
+    "name": "The Corporate",
+    "kind": "tourism=hotel",
+    "metres": 178,
+    "east": 172,
+    "north": 44
+  },
+  {
+    "name": "My Cube",
+    "kind": "amenity=coworking_space",
+    "metres": 178,
+    "east": 102,
+    "north": -146
+  },
+  {
+    "name": "Café Harmony",
+    "kind": "amenity=cafe",
+    "metres": 183,
+    "east": 178,
+    "north": 43
+  },
+  {
+    "name": "Royd Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 191,
+    "east": 176,
+    "north": 74
+  },
+  {
+    "name": "The Park",
+    "kind": "tourism=hotel",
+    "metres": 192,
+    "east": -78,
+    "north": 175
+  },
+  {
+    "name": "Royd Nursing Home and Healthcare Limited",
+    "kind": "amenity=hospital",
+    "metres": 196,
+    "east": 177,
+    "north": 84
+  },
+  {
+    "name": "Gangaur",
+    "kind": "amenity=restaurant",
+    "metres": 200,
+    "east": -199,
+    "north": 15
+  },
+  {
+    "name": "UCO Bank",
+    "kind": "amenity=bank",
+    "metres": 201,
+    "east": -157,
+    "north": 126
+  },
+  {
+    "name": "Jewish Girls' School",
+    "kind": "amenity=school",
+    "metres": 203,
+    "east": 200,
+    "north": 36
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 207,
+    "east": -206,
+    "north": -23
+  },
+  {
+    "name": "Big Max",
+    "kind": "amenity=restaurant",
+    "metres": 210,
+    "east": -156,
+    "north": 140
+  },
+  {
+    "name": "Trincas",
+    "kind": "amenity=restaurant",
+    "metres": 210,
+    "east": -107,
+    "north": 181
+  },
+  {
+    "name": "Barbeque Nation",
+    "kind": "amenity=restaurant",
+    "metres": 214,
+    "east": 139,
+    "north": -163
+  },
+  {
+    "name": "Kareem's",
+    "kind": "amenity=restaurant",
+    "metres": 220,
+    "east": 143,
+    "north": 167
+  },
+  {
+    "name": "Park Victoria Guest House",
+    "kind": "tourism=hotel",
+    "metres": 224,
+    "east": 143,
+    "north": 173
+  },
+  {
+    "name": "Taco Bell",
+    "kind": "amenity=fast_food",
+    "metres": 225,
+    "east": -150,
+    "north": 168
+  },
+  {
+    "name": "Sunflower Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 226,
+    "east": 214,
+    "north": 74
+  },
+  {
+    "name": "Arsalan",
+    "kind": "amenity=restaurant",
+    "metres": 229,
+    "east": 166,
+    "north": 158
+  },
+  {
+    "name": "Koshe Kosha",
+    "kind": "amenity=restaurant",
+    "metres": 229,
+    "east": 186,
+    "north": 133
+  },
+  {
+    "name": "Kati Rolls",
+    "kind": "amenity=fast_food",
+    "metres": 234,
+    "east": -132,
+    "north": 193
+  },
+  {
+    "name": "Corona",
+    "kind": "amenity=restaurant",
+    "metres": 236,
+    "east": 145,
+    "north": -186
+  },
+  {
+    "name": "Tea Junction",
+    "kind": "amenity=cafe",
+    "metres": 242,
+    "east": 182,
+    "north": -160
+  },
+  {
+    "name": "Union Bank of India",
+    "kind": "amenity=bank",
+    "metres": 244,
+    "east": 139,
+    "north": -200
+  },
+  {
+    "name": "Thandai Dhaba",
+    "kind": "amenity=fast_food",
+    "metres": 250,
+    "east": 208,
+    "north": 139
+  },
+  {
+    "name": "Indian Overseas Bank",
+    "kind": "amenity=bank",
+    "metres": 251,
+    "east": 250,
+    "north": 21
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 254,
+    "east": -168,
+    "north": 191
+  },
+  {
+    "name": "Saint Thomas' Catholic Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 262,
+    "east": -42,
+    "north": -259
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "kind": "amenity=bank",
+    "metres": 264,
+    "east": -127,
+    "north": 231
+  },
+  {
+    "name": "Lifeline",
+    "kind": "amenity=pharmacy",
+    "metres": 266,
+    "east": -175,
+    "north": 200
+  },
+  {
+    "name": "SN Shaw and BP Shaw",
+    "kind": "amenity=restaurant",
+    "metres": 273,
+    "east": 138,
+    "north": 236
+  },
+  {
+    "name": "AB's Absolute Barbeques",
+    "kind": "amenity=fast_food",
+    "metres": 277,
+    "east": -179,
+    "north": 212
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 277,
+    "east": 128,
+    "north": -246
+  },
+  {
+    "name": "Park Street Hotel",
+    "kind": "tourism=hotel",
+    "metres": 278,
+    "east": -151,
+    "north": 233
+  },
+  {
+    "name": "Hotel VIP International",
+    "kind": "tourism=hotel",
+    "metres": 280,
+    "east": 143,
+    "north": 241
+  },
+  {
+    "name": "Armenian College",
+    "kind": "amenity=college",
+    "metres": 285,
+    "east": 95,
+    "north": 269
+  },
+  {
+    "name": "Hotel Great Western",
+    "kind": "tourism=hotel",
+    "metres": 286,
+    "east": -158,
+    "north": 238
+  },
+  {
+    "name": "OYO Novus Guest House",
+    "kind": "tourism=hotel",
+    "metres": 287,
+    "east": 265,
+    "north": 110
+  }
+]
