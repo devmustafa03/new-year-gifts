@@ -1,0 +1,100 @@
+[
+  {
+    "name": "The Pahadi House",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "IMS boys hostel",
+    "kind": "tourism=hostel",
+    "metres": 118,
+    "east": -66,
+    "north": 98
+  },
+  {
+    "name": "BabaGz",
+    "kind": "amenity=restaurant",
+    "metres": 159,
+    "east": 92,
+    "north": 130
+  },
+  {
+    "name": "IMS Unison Unversity",
+    "kind": "amenity=university",
+    "metres": 186,
+    "east": -20,
+    "north": 185
+  },
+  {
+    "name": "Hayatt recedency resort and spa",
+    "kind": "leisure=resort",
+    "metres": 236,
+    "east": 143,
+    "north": -188
+  },
+  {
+    "name": "DIT University",
+    "kind": "amenity=university",
+    "metres": 257,
+    "east": -256,
+    "north": 18
+  },
+  {
+    "name": "Girls Hostel",
+    "kind": "tourism=hostel",
+    "metres": 274,
+    "east": -133,
+    "north": 239
+  },
+  {
+    "name": "DIT boys Hostel",
+    "kind": "tourism=hostel",
+    "metres": 362,
+    "east": -353,
+    "north": -78
+  },
+  {
+    "name": "Kala Gad",
+    "kind": "waterway=stream",
+    "metres": 614,
+    "east": -171,
+    "north": -590
+  },
+  {
+    "name": "Peer Baba Mazzar",
+    "kind": "amenity=place_of_worship",
+    "metres": 629,
+    "east": -461,
+    "north": -428
+  },
+  {
+    "name": "Union World School",
+    "kind": "amenity=school",
+    "metres": 641,
+    "east": 543,
+    "north": 340
+  },
+  {
+    "name": "Doon Boulevard",
+    "kind": "tourism=guest_house",
+    "metres": 829,
+    "east": 226,
+    "north": 798
+  },
+  {
+    "name": "Home in Hills Resort",
+    "kind": "leisure=resort",
+    "metres": 845,
+    "east": 777,
+    "north": 331
+  },
+  {
+    "name": "Civil Services Institute (CSI)",
+    "kind": "amenity=community_centre",
+    "metres": 865,
+    "east": 864,
+    "north": 41
+  }
+]

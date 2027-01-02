@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Anand Shree",
+    "kind": "tourism=guest_house",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Manang Social Service Committee",
+    "kind": "amenity=community_centre",
+    "metres": 19,
+    "east": -8,
+    "north": 17
+  },
+  {
+    "name": "Europ-Asian-Center",
+    "kind": "tourism=guest_house",
+    "metres": 49,
+    "east": 48,
+    "north": -8
+  },
+  {
+    "name": "Sangh Priya",
+    "kind": "tourism=guest_house",
+    "metres": 49,
+    "east": -46,
+    "north": 17
+  },
+  {
+    "name": "Premashram",
+    "kind": "tourism=guest_house",
+    "metres": 70,
+    "east": -17,
+    "north": -68
+  },
+  {
+    "name": "Park Redidency",
+    "kind": "tourism=guest_house",
+    "metres": 72,
+    "east": 8,
+    "north": -72
+  },
+  {
+    "name": "Sangh Shree",
+    "kind": "tourism=guest_house",
+    "metres": 75,
+    "east": 18,
+    "north": -73
+  },
+  {
+    "name": "Buddha Bhumi",
+    "kind": "tourism=guest_house",
+    "metres": 79,
+    "east": 26,
+    "north": -75
+  },
+  {
+    "name": "International Meditation Centre",
+    "kind": "amenity=place_of_worship",
+    "metres": 79,
+    "east": -59,
+    "north": -53
+  },
+  {
+    "name": "Wat Thai Bodhivihara",
+    "kind": "tourism=hotel",
+    "metres": 81,
+    "east": 79,
+    "north": -17
+  },
+  {
+    "name": "Happy International",
+    "kind": "tourism=guest_house",
+    "metres": 84,
+    "east": 74,
+    "north": 39
+  },
+  {
+    "name": "Sang Priya",
+    "kind": "tourism=guest_house",
+    "metres": 84,
+    "east": 37,
+    "north": -75
+  },
+  {
+    "name": "Shree Buddha",
+    "kind": "tourism=guest_house",
+    "metres": 89,
+    "east": 45,
+    "north": -77
+  },
+  {
+    "name": "Krishna",
+    "kind": "tourism=guest_house",
+    "metres": 95,
+    "east": 37,
+    "north": 88
+  },
+  {
+    "name": "Sanghmitra-1",
+    "kind": "tourism=guest_house",
+    "metres": 100,
+    "east": 55,
+    "north": -84
+  },
+  {
+    "name": "Bodhgaya",
+    "kind": "place=town",
+    "metres": 139,
+    "east": -136,
+    "north": 27
+  },
+  {
+    "name": "Ram's",
+    "kind": "tourism=guest_house",
+    "metres": 159,
+    "east": 95,
+    "north": -128
+  },
+  {
+    "name": "Ishika",
+    "kind": "tourism=guest_house",
+    "metres": 161,
+    "east": -143,
+    "north": -73
+  },
+  {
+    "name": "Akma Buddhist Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 163,
+    "east": -153,
+    "north": -56
+  },
+  {
+    "name": "Anand Vidya Peeth School",
+    "kind": "amenity=school",
+    "metres": 165,
+    "east": 163,
+    "north": 28
+  },
+  {
+    "name": "Maya Sarovar Park",
+    "kind": "leisure=park",
+    "metres": 180,
+    "east": -65,
+    "north": -168
+  },
+  {
+    "name": "Maya Sarovar",
+    "kind": "natural=water",
+    "metres": 181,
+    "east": -31,
+    "north": -178
+  },
+  {
+    "name": "Mohammad",
+    "kind": "tourism=guest_house",
+    "metres": 185,
+    "east": 144,
+    "north": 116
+  },
+  {
+    "name": "Taiwanese Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 187,
+    "east": 179,
+    "north": -55
+  },
+  {
+    "name": "Lucky",
+    "kind": "tourism=guest_house",
+    "metres": 203,
+    "east": 182,
+    "north": -91
+  },
+  {
+    "name": "New Mohammad",
+    "kind": "tourism=guest_house",
+    "metres": 212,
+    "east": 156,
+    "north": 143
+  },
+  {
+    "name": "Aiman",
+    "kind": "tourism=guest_house",
+    "metres": 232,
+    "east": 166,
+    "north": 162
+  },
+  {
+    "name": "Chinese Monastery",
+    "kind": "amenity=place_of_worship",
+    "metres": 232,
+    "east": 226,
+    "north": -51
+  },
+  {
+    "name": "Shechen Tibetan Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 240,
+    "east": 239,
+    "north": 16
+  },
+  {
+    "name": "Chinese Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 244,
+    "east": 229,
+    "north": -84
+  },
+  {
+    "name": "Ananda Buddha Vihar",
+    "kind": "amenity=place_of_worship",
+    "metres": 256,
+    "east": 125,
+    "north": 223
+  },
+  {
+    "name": "Embassy",
+    "kind": "tourism=hotel",
+    "metres": 258,
+    "east": 87,
+    "north": -243
+  },
+  {
+    "name": "Shechen Monastery",
+    "kind": "amenity=place_of_worship",
+    "metres": 259,
+    "east": 259,
+    "north": -7
+  },
+  {
+    "name": "Thai food",
+    "kind": "amenity=restaurant",
+    "metres": 266,
+    "east": 242,
+    "north": -111
+  },
+  {
+    "name": "Tushita",
+    "kind": "tourism=hotel",
+    "metres": 266,
+    "east": 107,
+    "north": -243
+  },
+  {
+    "name": "Vipassana",
+    "kind": "tourism=guest_house",
+    "metres": 267,
+    "east": 240,
+    "north": -118
+  },
+  {
+    "name": "Niranjana",
+    "kind": "tourism=hotel",
+    "metres": 267,
+    "east": 196,
+    "north": -181
+  },
+  {
+    "name": "Kadam stupa",
+    "kind": "amenity=place_of_worship",
+    "metres": 270,
+    "east": 265,
+    "north": -54
+  },
+  {
+    "name": "Shizu",
+    "kind": "amenity=restaurant",
+    "metres": 276,
+    "east": 224,
+    "north": -161
+  },
+  {
+    "name": "Ashok Road",
+    "kind": "bridge=yes",
+    "metres": 288,
+    "east": 162,
+    "north": -238
+  },
+  {
+    "name": "Taj Residency",
+    "kind": "tourism=hotel",
+    "metres": 293,
+    "east": 285,
+    "north": -66
+  },
+  {
+    "name": "Tourist Information Centre",
+    "kind": "tourism=information",
+    "metres": 301,
+    "east": -117,
+    "north": -277
+  },
+  {
+    "name": "Vien-Giak Vietnamese Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 302,
+    "east": 266,
+    "north": 143
+  },
+  {
+    "name": "Seven Inn",
+    "kind": "tourism=hotel",
+    "metres": 304,
+    "east": 280,
+    "north": 118
+  },
+  {
+    "name": "to kiy",
+    "kind": "amenity=restaurant",
+    "metres": 311,
+    "east": 306,
+    "north": 55
+  },
+  {
+    "name": "GoVeg",
+    "kind": "amenity=restaurant",
+    "metres": 315,
+    "east": 309,
+    "north": 62
+  },
+  {
+    "name": "Bangladesh Monastery",
+    "kind": "amenity=place_of_worship",
+    "metres": 320,
+    "east": 124,
+    "north": -295
+  },
+  {
+    "name": "Om International",
+    "kind": "tourism=hotel",
+    "metres": 329,
+    "east": 290,
+    "north": 156
+  },
+  {
+    "name": "Best momo in Bg",
+    "kind": "amenity=restaurant",
+    "metres": 330,
+    "east": 315,
+    "north": 98
+  },
+  {
+    "name": "Fujiya Green",
+    "kind": "amenity=restaurant",
+    "metres": 331,
+    "east": 319,
+    "north": 87
+  },
+  {
+    "name": "Ram Sewak",
+    "kind": "amenity=restaurant",
+    "metres": 332,
+    "east": 329,
+    "north": -46
+  },
+  {
+    "name": "RK International",
+    "kind": "tourism=hotel",
+    "metres": 333,
+    "east": 83,
+    "north": -322
+  },
+  {
+    "name": "Siddhartha Vihar",
+    "kind": "tourism=hotel",
+    "metres": 334,
+    "east": -223,
+    "north": -249
+  },
+  {
+    "name": "Sakura",
+    "kind": "tourism=guest_house",
+    "metres": 336,
+    "east": 102,
+    "north": -320
+  },
+  {
+    "name": "DO NOT BOOK THE BUS TO VARANASI, TAKE THE TRAIN",
+    "kind": "amenity=bus_station",
+    "metres": 338,
+    "east": 337,
+    "north": 22
+  },
+  {
+    "name": "Bodhgaya Bus Stand",
+    "kind": "amenity=bus_station",
+    "metres": 343,
+    "east": 339,
+    "north": 53
+  },
+  {
+    "name": "Be Happy",
+    "kind": "amenity=cafe",
+    "metres": 344,
+    "east": 326,
+    "north": 110
+  },
+  {
+    "name": "Thai Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 345,
+    "east": 1,
+    "north": -345
+  },
+  {
+    "name": "Convention Center",
+    "kind": "amenity=conference_centre",
+    "metres": 347,
+    "east": -335,
+    "north": -92
+  },
+  {
+    "name": "nagavanshi Buddha Statue",
+    "kind": "tourism=artwork",
+    "metres": 351,
+    "east": 344,
+    "north": 72
+  },
+  {
+    "name": "Drinking Water Station",
+    "kind": "amenity=drinking_water",
+    "metres": 356,
+    "east": 351,
+    "north": 61
+  },
+  {
+    "name": "Nagavanshi Buddha Statue",
+    "kind": "tourism=artwork",
+    "metres": 358,
+    "east": 351,
+    "north": 71
+  },
+  {
+    "name": "Archaeological Museum",
+    "kind": "tourism=museum",
+    "metres": 360,
+    "east": 253,
+    "north": -256
+  },
+  {
+    "name": "Lhasa Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 365,
+    "east": 320,
+    "north": 175
+  },
+  {
+    "name": "Tirupati South Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 369,
+    "east": 71,
+    "north": -362
+  },
+  {
+    "name": "Mahayana",
+    "kind": "tourism=hotel",
+    "metres": 373,
+    "east": 365,
+    "north": -78
+  },
+  {
+    "name": "Vip",
+    "kind": "tourism=guest_house",
+    "metres": 374,
+    "east": 323,
+    "north": 189
+  },
+  {
+    "name": "Sujata Vihar",
+    "kind": "tourism=hotel",
+    "metres": 377,
+    "east": -152,
+    "north": -345
+  },
+  {
+    "name": "Bodhi Chai",
+    "kind": "amenity=cafe",
+    "metres": 381,
+    "east": 77,
+    "north": -373
+  },
+  {
+    "name": "Araya complex",
+    "kind": "amenity=marketplace",
+    "metres": 386,
+    "east": 88,
+    "north": -376
+  },
+  {
+    "name": "Rose Appel",
+    "kind": "amenity=restaurant",
+    "metres": 390,
+    "east": 118,
+    "north": -372
+  },
+  {
+    "name": "Tibet Om",
+    "kind": "amenity=restaurant",
+    "metres": 392,
+    "east": 388,
+    "north": 56
+  },
+  {
+    "name": "Allahabad Bank",
+    "kind": "amenity=bank",
+    "metres": 393,
+    "east": 63,
+    "north": -388
+  },
+  {
+    "name": "The French Oven - Bakery & Cafe",
+    "kind": "amenity=cafe",
+    "metres": 396,
+    "east": 343,
+    "north": 198
+  },
+  {
+    "name": "Shree Birla Dharamshala",
+    "kind": "amenity=place_of_worship",
+    "metres": 401,
+    "east": 401,
+    "north": 12
+  },
+  {
+    "name": "Jyoti",
+    "kind": "tourism=guest_house",
+    "metres": 402,
+    "east": 394,
+    "north": -82
+  },
+  {
+    "name": "Swagat",
+    "kind": "tourism=guest_house",
+    "metres": 404,
+    "east": 349,
+    "north": 203
+  },
+  {
+    "name": "Authentic Japanese's Restaurant vegetarian",
+    "kind": "amenity=restaurant",
+    "metres": 406,
+    "east": 138,
+    "north": -382
+  },
+  {
+    "name": "Restaurant Baba",
+    "kind": "amenity=restaurant",
+    "metres": 408,
+    "east": 399,
+    "north": -83
+  },
+  {
+    "name": "Bodhi Raja Monastery",
+    "kind": "amenity=place_of_worship",
+    "metres": 408,
+    "east": 61,
+    "north": -403
+  },
+  {
+    "name": "Mumtaz",
+    "kind": "tourism=guest_house",
+    "metres": 409,
+    "east": 340,
+    "north": 228
+  },
+  {
+    "name": "Surya",
+    "kind": "tourism=guest_house",
+    "metres": 413,
+    "east": 405,
+    "north": -83
+  },
+  {
+    "name": "Kirti",
+    "kind": "tourism=guest_house",
+    "metres": 414,
+    "east": 411,
+    "north": -50
+  },
+  {
+    "name": "Indian",
+    "kind": "tourism=guest_house",
+    "metres": 420,
+    "east": 411,
+    "north": -85
+  },
+  {
+    "name": "Subhash",
+    "kind": "tourism=guest_house",
+    "metres": 420,
+    "east": 362,
+    "north": 213
+  },
+  {
+    "name": "Loyag",
+    "kind": "amenity=restaurant",
+    "metres": 423,
+    "east": 421,
+    "north": 43
+  },
+  {
+    "name": "Jaiprakash Park",
+    "kind": "leisure=park",
+    "metres": 424,
+    "east": 397,
+    "north": -149
+  },
+  {
+    "name": "Nirvana The Veg Café",
+    "kind": "amenity=cafe",
+    "metres": 428,
+    "east": 66,
+    "north": -423
+  },
+  {
+    "name": "Amrapali",
+    "kind": "tourism=guest_house",
+    "metres": 429,
+    "east": 420,
+    "north": -85
+  },
+  {
+    "name": "Deep Shikha",
+    "kind": "tourism=guest_house",
+    "metres": 431,
+    "east": 372,
+    "north": 217
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "ransi-house": {
+    "title": "A typical home, in Ransi village, in Garhwal, Uttarakhand",
+    "creator": "Varun Shiv Kapur",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_typical_home,_in_Ransi_village,_in_Garhwal,_Uttarakhand.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "mandua": {
+    "title": "EleusineCoracana2",
+    "creator": "L. Shyamal",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:EleusineCoracana2.jpg",
+    "width": 960,
+    "height": 720
+  },
+  "peaks": {
+    "title": "Mussoorie Peaks - Viewed from Dehradun",
+    "creator": "Editsoul",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mussoorie_Peaks_-_Viewed_from_Dehradun.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "village": {
+    "title": "आली बुग्याल, -- खैयुधार -- 2014-07-10 20-02",
+    "creator": "User:Vinod Ramola",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%E0%A4%86%E0%A4%B2%E0%A5%80_%E0%A4%AC%E0%A5%81%E0%A4%97%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2,_--_%E0%A4%96%E0%A5%88%E0%A4%AF%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0_--_2014-07-10_20-02.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

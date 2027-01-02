@@ -1,0 +1,38 @@
+{
+  "edwin-arnold": {
+    "title": "Picture of Edwin Arnold",
+    "creator": "Stereoscopic Co.",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Picture_of_Edwin_Arnold.jpg",
+    "width": 960,
+    "height": 1263
+  },
+  "japanese-temple": {
+    "title": "Bodhgaya (8717525122)",
+    "creator": "Matt Stabile",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bodhgaya_(8717525122).jpg",
+    "width": 960,
+    "height": 636
+  },
+  "great-buddha": {
+    "title": "Bodh Gaya - Buddha Statue - Front View (9224970905)",
+    "creator": "Photo Dharma from Penang, Malaysia",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bodh_Gaya_-_Buddha_Statue_-_Front_View_(9224970905).jpg",
+    "width": 1600,
+    "height": 2133
+  },
+  "bhutan-gate": {
+    "title": "Entrance gate of the Royal Bhutan Monastery, Bodh Gaya",
+    "creator": "Deepak-nsk",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Entrance_gate_of_the_Royal_Bhutan_Monastery,_Bodh_Gaya.jpg",
+    "width": 1600,
+    "height": 2132
+  }
+}

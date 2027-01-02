@@ -1,0 +1,47 @@
+{
+  "palm-leaf": {
+    "title": "Scenes from the Buddha's Life, Folio from a Prajnaparamita (The Perfection of Wisdom) LACMA M.72.1.23",
+    "creator": "",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Scenes_from_the_Buddha%27s_Life,_Folio_from_a_Prajnaparamita_(The_Perfection_of_Wisdom)_LACMA_M.72.1.23.jpg",
+    "width": 1600,
+    "height": 401
+  },
+  "thai-gate": {
+    "title": "Thai Temple Entrance @ Bodh Gaya",
+    "creator": "Neilsatyam",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thai_Temple_Entrance_@_Bodh_Gaya.jpg",
+    "width": 1280,
+    "height": 1707
+  },
+  "shechen": {
+    "title": "Bodhgaya 10a - Shechen Tennyi Dargyeling (33271650146)",
+    "creator": "juggadery",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bodhgaya_10a_-_Shechen_Tennyi_Dargyeling_(33271650146).jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "chinese-gate": {
+    "title": "Mahabodhi Chinese Temple - Bodh Gaya (12)",
+    "creator": "Sumitsurai",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mahabodhi_Chinese_Temple_-_Bodh_Gaya_(12).jpg",
+    "width": 1600,
+    "height": 1202
+  },
+  "mahabodhi": {
+    "title": "Mahabodhi Temple - Bodh Gaya (6)",
+    "creator": "Sumitsurai",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mahabodhi_Temple_-_Bodh_Gaya_(6).jpg",
+    "width": 1600,
+    "height": 2400
+  }
+}

@@ -1,0 +1,380 @@
+[
+  {
+    "name": "Kusumkhera",
+    "kind": "place=suburb",
+    "metres": 132,
+    "east": 125,
+    "north": 41
+  },
+  {
+    "name": "Aditya Banquet Hall",
+    "kind": "amenity=events_venue",
+    "metres": 170,
+    "east": 119,
+    "north": 122
+  },
+  {
+    "name": "Magpie Cafe",
+    "kind": "amenity=cafe",
+    "metres": 197,
+    "east": 111,
+    "north": 163
+  },
+  {
+    "name": "DSA Fitness",
+    "kind": "leisure=fitness_centre",
+    "metres": 294,
+    "east": 286,
+    "north": -66
+  },
+  {
+    "name": "Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 350,
+    "east": -216,
+    "north": 276
+  },
+  {
+    "name": "Jai Bhoomiya Banquet Hall",
+    "kind": "amenity=events_venue",
+    "metres": 365,
+    "east": -351,
+    "north": 100
+  },
+  {
+    "name": "Manthan Public School",
+    "kind": "amenity=school",
+    "metres": 368,
+    "east": 237,
+    "north": 281
+  },
+  {
+    "name": "Ujala Cygnus Cancer Hospital",
+    "kind": "amenity=hospital",
+    "metres": 435,
+    "east": -432,
+    "north": -47
+  },
+  {
+    "name": "IBL Bank Office",
+    "kind": "amenity=bank",
+    "metres": 438,
+    "east": 438,
+    "north": 7
+  },
+  {
+    "name": "Paathshala Pre School",
+    "kind": "amenity=kindergarten",
+    "metres": 450,
+    "east": 450,
+    "north": -11
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 463,
+    "east": -409,
+    "north": 217
+  },
+  {
+    "name": "India Post Payments Bank",
+    "kind": "amenity=bank",
+    "metres": 474,
+    "east": -408,
+    "north": 242
+  },
+  {
+    "name": "Uttarakhand Gramin Bank",
+    "kind": "amenity=bank",
+    "metres": 479,
+    "east": -414,
+    "north": 240
+  },
+  {
+    "name": "The Mukund Banquet Hall",
+    "kind": "amenity=events_venue",
+    "metres": 480,
+    "east": -450,
+    "north": -166
+  },
+  {
+    "name": "Deepti Public Senior Secondary School",
+    "kind": "amenity=school",
+    "metres": 488,
+    "east": -408,
+    "north": 268
+  },
+  {
+    "name": "Prem Vihar",
+    "kind": "bridge=yes",
+    "metres": 489,
+    "east": -334,
+    "north": -357
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 528,
+    "east": 155,
+    "north": 505
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 528,
+    "east": 183,
+    "north": 495
+  },
+  {
+    "name": "Darpan Children Garden",
+    "kind": "amenity=school",
+    "metres": 545,
+    "east": -443,
+    "north": 317
+  },
+  {
+    "name": "Dr. Archana Singh Hospital",
+    "kind": "amenity=hospital",
+    "metres": 549,
+    "east": 170,
+    "north": -522
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 550,
+    "east": 141,
+    "north": 532
+  },
+  {
+    "name": "Union Bank of India",
+    "kind": "amenity=bank",
+    "metres": 569,
+    "east": 311,
+    "north": 476
+  },
+  {
+    "name": "Government Primary School, Kusumkhera",
+    "kind": "amenity=school",
+    "metres": 575,
+    "east": 134,
+    "north": 559
+  },
+  {
+    "name": "Ujala Cygnus Central Hospital",
+    "kind": "amenity=hospital",
+    "metres": 579,
+    "east": 403,
+    "north": 416
+  },
+  {
+    "name": "Magic Resturant",
+    "kind": "amenity=restaurant",
+    "metres": 590,
+    "east": 377,
+    "north": 454
+  },
+  {
+    "name": "Vandana Tea Stall",
+    "kind": "amenity=restaurant",
+    "metres": 598,
+    "east": -523,
+    "north": -290
+  },
+  {
+    "name": "Brownies",
+    "kind": "amenity=cafe",
+    "metres": 608,
+    "east": 432,
+    "north": 428
+  },
+  {
+    "name": "IDBI Bank",
+    "kind": "amenity=bank",
+    "metres": 611,
+    "east": 474,
+    "north": 385
+  },
+  {
+    "name": "Jungle Fiesta",
+    "kind": "amenity=restaurant",
+    "metres": 620,
+    "east": 492,
+    "north": 377
+  },
+  {
+    "name": "Almora Urban Cooperative Bank Limited",
+    "kind": "amenity=bank",
+    "metres": 637,
+    "east": 37,
+    "north": 636
+  },
+  {
+    "name": "Har Saim Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 656,
+    "east": -234,
+    "north": -613
+  },
+  {
+    "name": "Kings Ford Public School",
+    "kind": "amenity=school",
+    "metres": 705,
+    "east": 114,
+    "north": -696
+  },
+  {
+    "name": "Café La Casa | The Continental Cafe",
+    "kind": "amenity=cafe",
+    "metres": 712,
+    "east": -166,
+    "north": 692
+  },
+  {
+    "name": "Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 753,
+    "east": 671,
+    "north": 342
+  },
+  {
+    "name": "Hargovind Suyal Inter Collage",
+    "kind": "amenity=school",
+    "metres": 761,
+    "east": 753,
+    "north": 109
+  },
+  {
+    "name": "Alchemy School",
+    "kind": "amenity=school",
+    "metres": 797,
+    "east": 55,
+    "north": -795
+  },
+  {
+    "name": "Pilikothi",
+    "kind": "place=suburb",
+    "metres": 803,
+    "east": 655,
+    "north": -465
+  },
+  {
+    "name": "Little Wings Play School",
+    "kind": "amenity=kindergarten",
+    "metres": 810,
+    "east": -96,
+    "north": 804
+  },
+  {
+    "name": "The Kurmanchal Nagar Sahkari Bank",
+    "kind": "amenity=bank",
+    "metres": 811,
+    "east": -265,
+    "north": 766
+  },
+  {
+    "name": "Raj Vihar Colony Phase 2",
+    "kind": "bridge=yes",
+    "metres": 820,
+    "east": 66,
+    "north": -817
+  },
+  {
+    "name": "Maa Bhagwati Vaishnavi Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 827,
+    "east": 772,
+    "north": 297
+  },
+  {
+    "name": "Sangam Marriage Place",
+    "kind": "amenity=events_venue",
+    "metres": 841,
+    "east": -828,
+    "north": 147
+  },
+  {
+    "name": "Singh Sports Complex",
+    "kind": "leisure=sports_centre",
+    "metres": 857,
+    "east": -735,
+    "north": -440
+  },
+  {
+    "name": "Shiv Shakti Dham",
+    "kind": "amenity=place_of_worship",
+    "metres": 871,
+    "east": -378,
+    "north": 785
+  },
+  {
+    "name": "Shiv Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 884,
+    "east": 495,
+    "north": -732
+  },
+  {
+    "name": "Kaladhungi Road",
+    "kind": "bridge=yes",
+    "metres": 887,
+    "east": 854,
+    "north": 238
+  },
+  {
+    "name": "Vaishnavi Banquet Hall And Party LAwn",
+    "kind": "amenity=events_venue",
+    "metres": 888,
+    "east": -879,
+    "north": 126
+  },
+  {
+    "name": "Unchapul",
+    "kind": "place=suburb",
+    "metres": 889,
+    "east": -374,
+    "north": 806
+  },
+  {
+    "name": "Soldiers Children Academy",
+    "kind": "amenity=school",
+    "metres": 906,
+    "east": -468,
+    "north": 776
+  },
+  {
+    "name": "Swim City Club",
+    "kind": "leisure=sports_centre",
+    "metres": 918,
+    "east": -367,
+    "north": 841
+  },
+  {
+    "name": "The Orion Stars School",
+    "kind": "amenity=school",
+    "metres": 933,
+    "east": -842,
+    "north": -402
+  },
+  {
+    "name": "Government Silk Farn (Resham Baag), Kusumkhera",
+    "kind": "leisure=garden",
+    "metres": 949,
+    "east": -657,
+    "north": -685
+  },
+  {
+    "name": "Government Inter College, Narayannagar",
+    "kind": "amenity=school",
+    "metres": 952,
+    "east": 374,
+    "north": 875
+  },
+  {
+    "name": "Rakasya Nala",
+    "kind": "waterway=stream",
+    "metres": 1456,
+    "east": 709,
+    "north": 1272
+  }
+]
