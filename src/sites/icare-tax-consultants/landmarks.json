@@ -1,0 +1,135 @@
+[
+  {
+    "name": "SBI Malkapuram",
+    "kind": "amenity=bank",
+    "metres": 29,
+    "east": 24,
+    "north": -16
+  },
+  {
+    "name": "Life Spring Hospital",
+    "kind": "amenity=hospital",
+    "metres": 87,
+    "east": -76,
+    "north": -42
+  },
+  {
+    "name": "Hanuman Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 108,
+    "east": 106,
+    "north": -22
+  },
+  {
+    "name": "Rakul Followers",
+    "kind": "tourism=guest_house",
+    "metres": 123,
+    "east": 51,
+    "north": -112
+  },
+  {
+    "name": "United Baptist Church Malkapuram",
+    "kind": "amenity=place_of_worship",
+    "metres": 172,
+    "east": -170,
+    "north": -25
+  },
+  {
+    "name": "Guntur Mess",
+    "kind": "amenity=restaurant",
+    "metres": 183,
+    "east": -182,
+    "north": 22
+  },
+  {
+    "name": "Malkapuram Post Office",
+    "kind": "amenity=post_office",
+    "metres": 212,
+    "east": -212,
+    "north": -9
+  },
+  {
+    "name": "Sudheer friends communication",
+    "kind": "amenity=internet_cafe",
+    "metres": 215,
+    "east": -214,
+    "north": 24
+  },
+  {
+    "name": "Andhra bank Malkapuram",
+    "kind": "amenity=bank",
+    "metres": 244,
+    "east": -242,
+    "north": 31
+  },
+  {
+    "name": "Sri Venkateshwara Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 257,
+    "east": -255,
+    "north": 33
+  },
+  {
+    "name": "Malkapuram",
+    "kind": "place=suburb",
+    "metres": 275,
+    "east": -178,
+    "north": -209
+  },
+  {
+    "name": "St.Ann's Convent",
+    "kind": "tourism=hostel",
+    "metres": 315,
+    "east": -250,
+    "north": -192
+  },
+  {
+    "name": "St. Joseph's Sec., School",
+    "kind": "amenity=school",
+    "metres": 365,
+    "east": -297,
+    "north": -212
+  },
+  {
+    "name": "HPCL lake",
+    "kind": "natural=water",
+    "metres": 464,
+    "east": -388,
+    "north": 255
+  },
+  {
+    "name": "CISF Quarters",
+    "kind": "place=neighbourhood",
+    "metres": 489,
+    "east": -56,
+    "north": -486
+  },
+  {
+    "name": "Janata Colony Bus Stop",
+    "kind": "amenity=bus_station",
+    "metres": 720,
+    "east": -353,
+    "north": -628
+  },
+  {
+    "name": "St Anns Jubilee Memorial Hospital",
+    "kind": "amenity=hospital",
+    "metres": 851,
+    "east": -699,
+    "north": -486
+  },
+  {
+    "name": "Saraswati School",
+    "kind": "amenity=school",
+    "metres": 854,
+    "east": -743,
+    "north": -422
+  },
+  {
+    "name": "St.Ann's Jubilee Memorial Hospital",
+    "kind": "amenity=hospital",
+    "metres": 858,
+    "east": -705,
+    "north": -489
+  }
+]

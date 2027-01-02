@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Malabar Paradise",
+    "kind": "amenity=restaurant",
+    "metres": 33,
+    "east": 33,
+    "north": 3
+  },
+  {
+    "name": "MEDCITY International",
+    "kind": "amenity=college",
+    "metres": 45,
+    "east": 39,
+    "north": -22
+  },
+  {
+    "name": "IDFC First Bank",
+    "kind": "amenity=bank",
+    "metres": 48,
+    "east": 33,
+    "north": 35
+  },
+  {
+    "name": "Bace academy PSC Coaching Centre",
+    "kind": "amenity=school",
+    "metres": 61,
+    "east": -15,
+    "north": -59
+  },
+  {
+    "name": "CSI Ascension church",
+    "kind": "amenity=place_of_worship",
+    "metres": 85,
+    "east": 73,
+    "north": -44
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 86,
+    "east": 85,
+    "north": 15
+  },
+  {
+    "name": "Aiswarya restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 93,
+    "east": 49,
+    "north": -79
+  },
+  {
+    "name": "Akshaya",
+    "kind": "amenity=internet_cafe",
+    "metres": 94,
+    "east": 59,
+    "north": -73
+  },
+  {
+    "name": "Kerala bank",
+    "kind": "amenity=bank",
+    "metres": 113,
+    "east": -9,
+    "north": 113
+  },
+  {
+    "name": "SJ restaurant & coolbar",
+    "kind": "amenity=food_court",
+    "metres": 129,
+    "east": 101,
+    "north": 81
+  },
+  {
+    "name": "Echayan's cafe",
+    "kind": "amenity=cafe",
+    "metres": 137,
+    "east": 74,
+    "north": 115
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 155,
+    "east": -99,
+    "north": -119
+  },
+  {
+    "name": "St Joseph's Girl's Higher Secondary School Kottayam",
+    "kind": "amenity=school",
+    "metres": 172,
+    "east": -35,
+    "north": 168
+  },
+  {
+    "name": "Police Parade Ground",
+    "kind": "tourism=camp_site",
+    "metres": 225,
+    "east": 207,
+    "north": 89
+  },
+  {
+    "name": "Mar Thoma Syrian Theological Seminary",
+    "kind": "amenity=college",
+    "metres": 234,
+    "east": -67,
+    "north": 224
+  },
+  {
+    "name": "Good Shepherd Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 235,
+    "east": 163,
+    "north": 169
+  },
+  {
+    "name": "Municipal Park",
+    "kind": "leisure=park",
+    "metres": 236,
+    "east": 132,
+    "north": -196
+  },
+  {
+    "name": "rajus coolbar",
+    "kind": "amenity=cafe",
+    "metres": 242,
+    "east": -149,
+    "north": -191
+  },
+  {
+    "name": "Safa Residency",
+    "kind": "tourism=guest_house",
+    "metres": 305,
+    "east": 1,
+    "north": 305
+  },
+  {
+    "name": "Neethi Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 306,
+    "east": 262,
+    "north": -158
+  },
+  {
+    "name": "Kottayam East Police Station",
+    "kind": "amenity=police",
+    "metres": 338,
+    "east": 296,
+    "north": -163
+  },
+  {
+    "name": "Third Place Cafe",
+    "kind": "amenity=cafe",
+    "metres": 342,
+    "east": -317,
+    "north": -128
+  },
+  {
+    "name": "uduppi vegetarians",
+    "kind": "tourism=hotel",
+    "metres": 343,
+    "east": -14,
+    "north": 343
+  },
+  {
+    "name": "Hotel Mali International",
+    "kind": "tourism=hotel",
+    "metres": 345,
+    "east": 10,
+    "north": 345
+  },
+  {
+    "name": "Kottayam District Jail",
+    "kind": "amenity=prison",
+    "metres": 350,
+    "east": 346,
+    "north": 54
+  },
+  {
+    "name": "Lourdes Forane Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 354,
+    "east": 230,
+    "north": -269
+  },
+  {
+    "name": "Meenachil Neethi Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 355,
+    "east": -311,
+    "north": -172
+  },
+  {
+    "name": "MT Higher Secondary School Kottayam",
+    "kind": "amenity=school",
+    "metres": 355,
+    "east": -144,
+    "north": 325
+  },
+  {
+    "name": "Vanitha Police Station , Kottayam",
+    "kind": "amenity=police",
+    "metres": 356,
+    "east": 309,
+    "north": -177
+  },
+  {
+    "name": "Chris Men's Hostel",
+    "kind": "tourism=hostel",
+    "metres": 360,
+    "east": -354,
+    "north": -64
+  },
+  {
+    "name": "The Ghats Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 369,
+    "east": -299,
+    "north": 216
+  },
+  {
+    "name": "Cyber Crime Police Station, Kottayam",
+    "kind": "amenity=police",
+    "metres": 372,
+    "east": 364,
+    "north": -77
+  },
+  {
+    "name": "Baselios College (Autonomous)",
+    "kind": "amenity=college",
+    "metres": 391,
+    "east": -337,
+    "north": -198
+  },
+  {
+    "name": "MT Lower Primary School Kottayam",
+    "kind": "amenity=school",
+    "metres": 394,
+    "east": -132,
+    "north": 371
+  },
+  {
+    "name": "Baselius College",
+    "kind": "amenity=college",
+    "metres": 400,
+    "east": -276,
+    "north": -290
+  },
+  {
+    "name": "kodimatha service co operative bank",
+    "kind": "amenity=bank",
+    "metres": 401,
+    "east": 380,
+    "north": 128
+  },
+  {
+    "name": "B.C.M. College Hostel",
+    "kind": "tourism=hostel",
+    "metres": 404,
+    "east": -403,
+    "north": -23
+  },
+  {
+    "name": "Crime branch of police, Kottayam",
+    "kind": "amenity=police",
+    "metres": 410,
+    "east": 408,
+    "north": 44
+  },
+  {
+    "name": "thadathil lodge",
+    "kind": "tourism=hostel",
+    "metres": 423,
+    "east": -36,
+    "north": 421
+  },
+  {
+    "name": "The city grill restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 423,
+    "east": 374,
+    "north": -197
+  },
+  {
+    "name": "harp`n lyre",
+    "kind": "amenity=music_school",
+    "metres": 429,
+    "east": -36,
+    "north": 427
+  },
+  {
+    "name": "Benjamin Bailey",
+    "kind": "tourism=artwork",
+    "metres": 434,
+    "east": -226,
+    "north": 371
+  },
+  {
+    "name": "South Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 438,
+    "east": 386,
+    "north": -208
+  },
+  {
+    "name": "aarya samrat",
+    "kind": "amenity=restaurant",
+    "metres": 441,
+    "east": -49,
+    "north": 438
+  },
+  {
+    "name": "Bishop Chulaparambil Memorial College",
+    "kind": "amenity=college",
+    "metres": 447,
+    "east": -444,
+    "north": -49
+  },
+  {
+    "name": "Railway Goods Shed Road",
+    "kind": "bridge=yes",
+    "metres": 449,
+    "east": 350,
+    "north": 281
+  },
+  {
+    "name": "police control room",
+    "kind": "amenity=police",
+    "metres": 452,
+    "east": 435,
+    "north": -123
+  },
+  {
+    "name": "Kottayam",
+    "kind": "railway=station",
+    "metres": 463,
+    "east": 39,
+    "north": 461
+  },
+  {
+    "name": "Induslnd Bank",
+    "kind": "amenity=bank",
+    "metres": 463,
+    "east": 433,
+    "north": -163
+  },
+  {
+    "name": "kaliyamman kovil kottayam",
+    "kind": "amenity=place_of_worship",
+    "metres": 471,
+    "east": 466,
+    "north": 71
+  },
+  {
+    "name": "MD Higher Secondary School Kottayam",
+    "kind": "amenity=school",
+    "metres": 472,
+    "east": -201,
+    "north": -427
+  },
+  {
+    "name": "Tunnel No 2",
+    "kind": "railway=rail",
+    "metres": 474,
+    "east": 461,
+    "north": 109
+  },
+  {
+    "name": "Muncipal Jubilee Park",
+    "kind": "leisure=park",
+    "metres": 482,
+    "east": -385,
+    "north": 290
+  },
+  {
+    "name": "S V V EM-Higher Secondary School Kottayam",
+    "kind": "amenity=school",
+    "metres": 485,
+    "east": -122,
+    "north": -469
+  },
+  {
+    "name": "suvartha chruch aradhanalayam",
+    "kind": "amenity=place_of_worship",
+    "metres": 494,
+    "east": 468,
+    "north": -159
+  },
+  {
+    "name": "MD Lower Primary School kottayam",
+    "kind": "amenity=school",
+    "metres": 499,
+    "east": -208,
+    "north": -454
+  },
+  {
+    "name": "S H Medical Center",
+    "kind": "amenity=hospital",
+    "metres": 505,
+    "east": -237,
+    "north": 446
+  },
+  {
+    "name": "ക്രൈസ്റ്റ് ദി കിംഗ് കത്തീഡ്രൽ",
+    "kind": "amenity=place_of_worship",
+    "metres": 509,
+    "east": -486,
+    "north": -151
+  },
+  {
+    "name": "SH Medical Centre",
+    "kind": "amenity=hospital",
+    "metres": 510,
+    "east": -299,
+    "north": 413
+  },
+  {
+    "name": "Platform 3",
+    "kind": "railway=rail",
+    "metres": 510,
+    "east": -35,
+    "north": 509
+  },
+  {
+    "name": "CSB Bank",
+    "kind": "amenity=bank",
+    "metres": 512,
+    "east": -462,
+    "north": 221
+  },
+  {
+    "name": "Lourdes Public School",
+    "kind": "amenity=school",
+    "metres": 512,
+    "east": 332,
+    "north": -390
+  },
+  {
+    "name": "St Anns Government Higher Secondary School Kottayam",
+    "kind": "amenity=school",
+    "metres": 515,
+    "east": -515,
+    "north": -17
+  },
+  {
+    "name": "RMS Kottayam",
+    "kind": "amenity=post_office",
+    "metres": 521,
+    "east": -91,
+    "north": 513
+  },
+  {
+    "name": "YMCA Bodinilayam",
+    "kind": "amenity=school",
+    "metres": 529,
+    "east": 126,
+    "north": 514
+  },
+  {
+    "name": "St Lazarus chruch",
+    "kind": "amenity=place_of_worship",
+    "metres": 530,
+    "east": 385,
+    "north": -364
+  },
+  {
+    "name": "KL-KEL-KMVD-50-AICS-05-243",
+    "kind": "man_made=surveillance",
+    "metres": 534,
+    "east": 498,
+    "north": -194
+  },
+  {
+    "name": "KK road Kanjikuzhi",
+    "kind": "man_made=surveillance",
+    "metres": 534,
+    "east": 498,
+    "north": -194
+  },
+  {
+    "name": "Meriz Cafe",
+    "kind": "amenity=cafe",
+    "metres": 535,
+    "east": -489,
+    "north": 218
+  },
+  {
+    "name": "chrysoberly hotel & convention centre",
+    "kind": "tourism=hotel",
+    "metres": 538,
+    "east": 490,
+    "north": -221
+  },
+  {
+    "name": "Platform 2",
+    "kind": "railway=rail",
+    "metres": 539,
+    "east": -71,
+    "north": 534
+  },
+  {
+    "name": "Central Bank of India",
+    "kind": "amenity=bank",
+    "metres": 548,
+    "east": 532,
+    "north": 133
+  },
+  {
+    "name": "Hind Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 554,
+    "east": -544,
+    "north": -104
+  },
+  {
+    "name": "Rajeev Ghandi International Indoor stadium",
+    "kind": "leisure=stadium",
+    "metres": 554,
+    "east": -469,
+    "north": 295
+  },
+  {
+    "name": "Karnataka Bank",
+    "kind": "amenity=bank",
+    "metres": 569,
+    "east": -256,
+    "north": 508
+  },
+  {
+    "name": "MGM Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 573,
+    "east": -565,
+    "north": -98
+  },
+  {
+    "name": "Reliable Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 582,
+    "east": -572,
+    "north": -110
+  },
+  {
+    "name": "F. R. U. District Hospital Kottayam",
+    "kind": "amenity=hospital",
+    "metres": 586,
+    "east": -579,
+    "north": -92
+  },
+  {
+    "name": "District TB Centre Kottayam",
+    "kind": "amenity=hospital",
+    "metres": 586,
+    "east": -578,
+    "north": 99
+  },
+  {
+    "name": "Platform 1",
+    "kind": "railway=rail",
+    "metres": 591,
+    "east": -140,
+    "north": 574
+  },
+  {
+    "name": "12 to 12 BAR -Be- Que",
+    "kind": "amenity=food_court",
+    "metres": 598,
+    "east": -556,
+    "north": 221
+  },
+  {
+    "name": "Deliverance chruch",
+    "kind": "amenity=place_of_worship",
+    "metres": 600,
+    "east": 596,
+    "north": -69
+  },
+  {
+    "name": "Red Cross Society Nyayavila Medical Shop",
+    "kind": "amenity=pharmacy",
+    "metres": 603,
+    "east": -600,
+    "north": -61
+  },
+  {
+    "name": "12 to 12 Downtown",
+    "kind": "amenity=food_court",
+    "metres": 609,
+    "east": -571,
+    "north": 212
+  },
+  {
+    "name": "Vanarodhanam",
+    "kind": "tourism=artwork",
+    "metres": 618,
+    "east": -547,
+    "north": 288
+  },
+  {
+    "name": "Hotel Ambassador",
+    "kind": "tourism=hotel",
+    "metres": 622,
+    "east": -614,
+    "north": -99
+  },
+  {
+    "name": "Akshara Shilpam",
+    "kind": "tourism=artwork",
+    "metres": 625,
+    "east": -563,
+    "north": 271
+  },
+  {
+    "name": "NH220",
+    "kind": "bridge=yes",
+    "metres": 625,
+    "east": 598,
+    "north": -182
+  },
+  {
+    "name": "Eerayil Kadavu",
+    "kind": "place=quarter",
+    "metres": 640,
+    "east": -326,
+    "north": -551
+  },
+  {
+    "name": "Mamman Mappila Town Hall",
+    "kind": "amenity=townhall",
+    "metres": 649,
+    "east": -637,
+    "north": -122
+  }
+]

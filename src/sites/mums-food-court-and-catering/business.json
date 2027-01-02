@@ -1,0 +1,59 @@
+{
+  "osm": "node/4614381293",
+  "name": "Mums food court & catering",
+  "country": "IN",
+  "kind": "amenity=restaurant",
+  "phone": "+91-7025674256",
+  "street": "Annamanada Ashtamichira Road",
+  "city": "Valiyaparambu",
+  "state": "Kerala",
+  "postcode": "680741",
+  "lat": 10.2387657,
+  "lon": 76.3267008,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "23:00"
+      ]
+    ]
+  ]
+}

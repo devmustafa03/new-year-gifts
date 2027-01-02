@@ -1,0 +1,415 @@
+[
+  {
+    "name": "Kalyani Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 43,
+    "east": 42,
+    "north": 11
+  },
+  {
+    "name": "Chhapra - Thawe railway",
+    "kind": "railway=rail",
+    "metres": 136,
+    "east": -52,
+    "north": 126
+  },
+  {
+    "name": "RAIN BASERA LINE HOTEL",
+    "kind": "tourism=hotel",
+    "metres": 162,
+    "east": 107,
+    "north": -121
+  },
+  {
+    "name": "Gorakhpur - Sonepur railway",
+    "kind": "railway=rail",
+    "metres": 190,
+    "east": -149,
+    "north": 118
+  },
+  {
+    "name": "Haweli Resturant",
+    "kind": "amenity=restaurant",
+    "metres": 248,
+    "east": 248,
+    "north": -4
+  },
+  {
+    "name": "Maa Sharda Library",
+    "kind": "amenity=library",
+    "metres": 248,
+    "east": 248,
+    "north": -4
+  },
+  {
+    "name": "THE MOM'S CAFE & DINE",
+    "kind": "amenity=restaurant",
+    "metres": 255,
+    "east": 255,
+    "north": 10
+  },
+  {
+    "name": "The Mom's Cafe & Dine",
+    "kind": "amenity=cafe",
+    "metres": 255,
+    "east": 255,
+    "north": -3
+  },
+  {
+    "name": "Salempur",
+    "kind": "place=neighbourhood",
+    "metres": 292,
+    "east": 224,
+    "north": -188
+  },
+  {
+    "name": "CHHAPRA KACHERI",
+    "kind": "railway=station",
+    "metres": 302,
+    "east": 293,
+    "north": 72
+  },
+  {
+    "name": "Chhapra Kacheri",
+    "kind": "railway=station",
+    "metres": 305,
+    "east": 292,
+    "north": 89
+  },
+  {
+    "name": "Hotel Siddharth",
+    "kind": "amenity=restaurant",
+    "metres": 310,
+    "east": -1,
+    "north": -310
+  },
+  {
+    "name": "शिव देव मंदिर",
+    "kind": "amenity=place_of_worship",
+    "metres": 325,
+    "east": -158,
+    "north": -284
+  },
+  {
+    "name": "Maa Sita Pharma",
+    "kind": "amenity=pharmacy",
+    "metres": 342,
+    "east": -246,
+    "north": -237
+  },
+  {
+    "name": "National Pharma",
+    "kind": "amenity=pharmacy",
+    "metres": 342,
+    "east": -245,
+    "north": -239
+  },
+  {
+    "name": "Sri Sai Medicine",
+    "kind": "amenity=pharmacy",
+    "metres": 343,
+    "east": -240,
+    "north": -245
+  },
+  {
+    "name": "VIDEO CARE MIXING LAB",
+    "kind": "amenity=internet_cafe",
+    "metres": 344,
+    "east": 301,
+    "north": -166
+  },
+  {
+    "name": "Hotel Ashoka Grand",
+    "kind": "tourism=hotel",
+    "metres": 344,
+    "east": 79,
+    "north": -335
+  },
+  {
+    "name": "Dr. Rajendra Prasad Memorial",
+    "kind": "historic=memorial",
+    "metres": 348,
+    "east": -5,
+    "north": -348
+  },
+  {
+    "name": "New Swastik Pharma",
+    "kind": "amenity=pharmacy",
+    "metres": 349,
+    "east": -253,
+    "north": -240
+  },
+  {
+    "name": "HOTEL CENTRE POINT",
+    "kind": "tourism=hotel",
+    "metres": 354,
+    "east": 302,
+    "north": -184
+  },
+  {
+    "name": "LITTI HOUSE",
+    "kind": "amenity=restaurant",
+    "metres": 374,
+    "east": 322,
+    "north": -190
+  },
+  {
+    "name": "SHIV MANDIR",
+    "kind": "amenity=place_of_worship",
+    "metres": 386,
+    "east": 293,
+    "north": -252
+  },
+  {
+    "name": "SRI JANAK DULARI MADIR",
+    "kind": "amenity=place_of_worship",
+    "metres": 388,
+    "east": 290,
+    "north": -258
+  },
+  {
+    "name": "ABHYAS LIBRARY",
+    "kind": "amenity=library",
+    "metres": 391,
+    "east": 290,
+    "north": -263
+  },
+  {
+    "name": "HOTEL MEHROTRA",
+    "kind": "tourism=hotel",
+    "metres": 408,
+    "east": 264,
+    "north": -311
+  },
+  {
+    "name": "Chapra Kalibadi",
+    "kind": "amenity=school",
+    "metres": 474,
+    "east": 474,
+    "north": -2
+  },
+  {
+    "name": "DR TAUHID ALAM",
+    "kind": "amenity=hospital",
+    "metres": 511,
+    "east": 427,
+    "north": 280
+  },
+  {
+    "name": "Shilpi Cinema Pokhra",
+    "kind": "natural=water",
+    "metres": 515,
+    "east": 464,
+    "north": -224
+  },
+  {
+    "name": "Rajendra Sarovar",
+    "kind": "leisure=park",
+    "metres": 520,
+    "east": -520,
+    "north": 10
+  },
+  {
+    "name": "MAA DURGA STHAN",
+    "kind": "amenity=place_of_worship",
+    "metres": 526,
+    "east": 489,
+    "north": 193
+  },
+  {
+    "name": "श्री महादेव मंदिर",
+    "kind": "amenity=place_of_worship",
+    "metres": 551,
+    "east": -548,
+    "north": -54
+  },
+  {
+    "name": "Holy Cross Prep. School",
+    "kind": "amenity=school",
+    "metres": 601,
+    "east": -219,
+    "north": -560
+  },
+  {
+    "name": "Brajkishore Kindergarten School",
+    "kind": "amenity=school",
+    "metres": 614,
+    "east": -343,
+    "north": -509
+  },
+  {
+    "name": "Mahadev Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 628,
+    "east": 623,
+    "north": 79
+  },
+  {
+    "name": "Kacheri Flyover",
+    "kind": "bridge=yes",
+    "metres": 636,
+    "east": 577,
+    "north": 268
+  },
+  {
+    "name": "Coxe Memorial Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 647,
+    "east": -244,
+    "north": -599
+  },
+  {
+    "name": "Tower Clock",
+    "kind": "historic=monument",
+    "metres": 671,
+    "east": -90,
+    "north": -665
+  },
+  {
+    "name": "IndusInd Bank",
+    "kind": "amenity=bank",
+    "metres": 672,
+    "east": -342,
+    "north": -579
+  },
+  {
+    "name": "Harilal's Sweets & Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 677,
+    "east": -377,
+    "north": -562
+  },
+  {
+    "name": "Moddy Moon",
+    "kind": "amenity=fast_food",
+    "metres": 691,
+    "east": -347,
+    "north": -598
+  },
+  {
+    "name": "Baidehi Aarogya Sadan",
+    "kind": "amenity=hospital",
+    "metres": 694,
+    "east": -653,
+    "north": -235
+  },
+  {
+    "name": "Spicy Window",
+    "kind": "amenity=fast_food",
+    "metres": 696,
+    "east": -361,
+    "north": -595
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 704,
+    "east": -437,
+    "north": -552
+  },
+  {
+    "name": "Sahyog Hospital",
+    "kind": "amenity=hospital",
+    "metres": 715,
+    "east": -678,
+    "north": -228
+  },
+  {
+    "name": "NARAYAN CYBER CAFE",
+    "kind": "amenity=internet_cafe",
+    "metres": 722,
+    "east": 673,
+    "north": 261
+  },
+  {
+    "name": "Ram Jayapal Singh Yadav",
+    "kind": "historic=memorial",
+    "metres": 727,
+    "east": -448,
+    "north": -573
+  },
+  {
+    "name": "Hathua Market",
+    "kind": "amenity=marketplace",
+    "metres": 743,
+    "east": -53,
+    "north": -741
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 747,
+    "east": 37,
+    "north": -746
+  },
+  {
+    "name": "Mirchi Veg Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 756,
+    "east": 53,
+    "north": -754
+  },
+  {
+    "name": "Eid Gah",
+    "kind": "amenity=place_of_worship",
+    "metres": 773,
+    "east": 742,
+    "north": 217
+  },
+  {
+    "name": "Shiv Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 781,
+    "east": 225,
+    "north": -748
+  },
+  {
+    "name": "Daawat Resturant",
+    "kind": "amenity=restaurant",
+    "metres": 783,
+    "east": -584,
+    "north": -521
+  },
+  {
+    "name": "The Prime Strong Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 784,
+    "east": -586,
+    "north": -521
+  },
+  {
+    "name": "Pankaj Cinema",
+    "kind": "amenity=cinema",
+    "metres": 815,
+    "east": -96,
+    "north": -809
+  },
+  {
+    "name": "JANA SMALL FINANCE BANK NABIGANJ",
+    "kind": "amenity=bank",
+    "metres": 820,
+    "east": 744,
+    "north": 344
+  },
+  {
+    "name": "Sneha Lassi & Ice Parlour",
+    "kind": "amenity=ice_cream",
+    "metres": 886,
+    "east": -731,
+    "north": -500
+  },
+  {
+    "name": "Jawaharlal Nehru Smarak",
+    "kind": "historic=memorial",
+    "metres": 899,
+    "east": -751,
+    "north": -495
+  },
+  {
+    "name": "Rajendra Stadium",
+    "kind": "leisure=stadium",
+    "metres": 947,
+    "east": -712,
+    "north": -625
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "pepper": {
+    "title": "Peppercorn",
+    "creator": "Aruna at Malayalam Wikipedia",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Peppercorn.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "river-reflection": {
+    "title": "The Mirror like reflection over the Chalakudy River from the Vettukadavu Bridge",
+    "creator": "Jan Joseph George",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Mirror_like_reflection_over_the_Chalakudy_River_from_the_Vettukadavu_Bridge.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "river-bend": {
+    "title": "Chalakudy river",
+    "creator": "Challiyan at ml.wikipedia",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Chalakudy_river.JPG",
+    "width": 1280,
+    "height": 939
+  }
+}

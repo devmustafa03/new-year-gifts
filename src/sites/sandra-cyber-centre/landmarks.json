@@ -1,0 +1,156 @@
+[
+  {
+    "name": "Sandra Cyber Centre CSC. SBI Customer Service Point",
+    "kind": "amenity=internet_cafe",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Govt. Engineering College Mens Hostel(annex)",
+    "kind": "tourism=hostel",
+    "metres": 116,
+    "east": -23,
+    "north": 114
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 159,
+    "east": -157,
+    "north": 27
+  },
+  {
+    "name": "Government Ayurveda Dispensary, Painavu",
+    "kind": "amenity=hospital",
+    "metres": 309,
+    "east": -130,
+    "north": 280
+  },
+  {
+    "name": "Government Upper Primary School Ground",
+    "kind": "amenity=school",
+    "metres": 324,
+    "east": -66,
+    "north": 317
+  },
+  {
+    "name": "Painavu",
+    "kind": "place=town",
+    "metres": 415,
+    "east": -399,
+    "north": 114
+  },
+  {
+    "name": "Idukki Medical College Staff Hostel",
+    "kind": "tourism=hostel",
+    "metres": 416,
+    "east": -113,
+    "north": 400
+  },
+  {
+    "name": "Government Engineering College Idukki Men's Hostel",
+    "kind": "tourism=hostel",
+    "metres": 465,
+    "east": -253,
+    "north": 390
+  },
+  {
+    "name": "Government Engineering College Idukki -  Men's Hostel -3",
+    "kind": "tourism=hostel",
+    "metres": 499,
+    "east": -346,
+    "north": 360
+  },
+  {
+    "name": "Annex Building of Men's Hostel",
+    "kind": "tourism=hostel",
+    "metres": 516,
+    "east": -370,
+    "north": 360
+  },
+  {
+    "name": "Idukki Police",
+    "kind": "tourism=guest_house",
+    "metres": 553,
+    "east": -405,
+    "north": 377
+  },
+  {
+    "name": "M H 2 Geci Mens Hostel",
+    "kind": "tourism=hostel",
+    "metres": 676,
+    "east": -84,
+    "north": 671
+  },
+  {
+    "name": "Geci Mens Hostel (SH)",
+    "kind": "tourism=hostel",
+    "metres": 723,
+    "east": -624,
+    "north": 365
+  },
+  {
+    "name": "Idukki Heritage Museum",
+    "kind": "tourism=museum",
+    "metres": 739,
+    "east": -691,
+    "north": -263
+  },
+  {
+    "name": "Kochupainavu Kuzhiyali pady",
+    "kind": "natural=water",
+    "metres": 779,
+    "east": 733,
+    "north": -263
+  },
+  {
+    "name": "Gillatin Tree",
+    "kind": "leisure=park",
+    "metres": 816,
+    "east": -790,
+    "north": -205
+  },
+  {
+    "name": "Kendriya Vidyalaya Idukki",
+    "kind": "amenity=school",
+    "metres": 835,
+    "east": -817,
+    "north": 174
+  },
+  {
+    "name": "Baghath Maram",
+    "kind": "leisure=park",
+    "metres": 881,
+    "east": -852,
+    "north": -225
+  },
+  {
+    "name": "Akshaya",
+    "kind": "amenity=internet_cafe",
+    "metres": 884,
+    "east": -684,
+    "north": -560
+  },
+  {
+    "name": "Government Engineering College, Idukki",
+    "kind": "amenity=college",
+    "metres": 991,
+    "east": -981,
+    "north": -137
+  },
+  {
+    "name": "Idukki Wildlife Sanctuary",
+    "kind": "leisure=nature_reserve",
+    "metres": 8630,
+    "east": 3463,
+    "north": -7905
+  },
+  {
+    "name": "Idukki reservoir",
+    "kind": "natural=water",
+    "metres": 9325,
+    "east": 3463,
+    "north": -8658
+  }
+]

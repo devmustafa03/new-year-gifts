@@ -1,0 +1,47 @@
+{
+  "dam-wall": {
+    "title": "Idukkidam",
+    "creator": "Jayeshj at Malayalam Wikipedia",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Idukkidam.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  "dam-from-above": {
+    "title": "Idukki arch Dam view 5945",
+    "creator": "Rameshng",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Idukki_arch_Dam_view_5945.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "painavu-road": {
+    "title": "Pynavu Center 2638",
+    "creator": "Rameshng",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pynavu_Center_2638.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "reservoir": {
+    "title": "2 Painavu, Idukki, Kerala, India",
+    "creator": "PranavMurali",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2_Painavu,_Idukki,_Kerala,_India.jpg",
+    "width": 960,
+    "height": 720
+  },
+  "viewpoint": {
+    "title": "1 Vaishali view point, Painavu, Idukki, Kerala, India",
+    "creator": "PranavMurali",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:1_Vaishali_view_point,_Painavu,_Idukki,_Kerala,_India.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

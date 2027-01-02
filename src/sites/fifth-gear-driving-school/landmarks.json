@@ -1,0 +1,401 @@
+[
+  {
+    "name": "Fifth Gear Driving School",
+    "kind": "amenity=driving_school",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Fifth Gear GM Driving School",
+    "kind": "amenity=driving_school",
+    "metres": 4,
+    "east": -1,
+    "north": -4
+  },
+  {
+    "name": "SIDCO Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 93,
+    "east": 5,
+    "north": 93
+  },
+  {
+    "name": "Deera HUT Girls PG",
+    "kind": "tourism=hostel",
+    "metres": 189,
+    "east": 30,
+    "north": -187
+  },
+  {
+    "name": "Sri Kamalvinayagar Aalayam",
+    "kind": "amenity=place_of_worship",
+    "metres": 350,
+    "east": 350,
+    "north": 13
+  },
+  {
+    "name": "Surveillance Camera",
+    "kind": "man_made=surveillance",
+    "metres": 354,
+    "east": 354,
+    "north": 8
+  },
+  {
+    "name": "Sri Azhagu Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 362,
+    "east": 361,
+    "north": 20
+  },
+  {
+    "name": "Thai Medical and Generals",
+    "kind": "amenity=pharmacy",
+    "metres": 421,
+    "east": 372,
+    "north": 198
+  },
+  {
+    "name": "Sri Kalyana Subramaniya Swamy Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 459,
+    "east": 453,
+    "north": -73
+  },
+  {
+    "name": "Villivakkam CTH Road",
+    "kind": "railway=station",
+    "metres": 472,
+    "east": -142,
+    "north": -450
+  },
+  {
+    "name": "Nathamuni Theatre",
+    "kind": "amenity=cinema",
+    "metres": 483,
+    "east": -51,
+    "north": -480
+  },
+  {
+    "name": "Baaliamman Kovil",
+    "kind": "amenity=place_of_worship",
+    "metres": 484,
+    "east": 471,
+    "north": -111
+  },
+  {
+    "name": "Sri Agastheeswarar Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 492,
+    "east": 388,
+    "north": -302
+  },
+  {
+    "name": "Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 515,
+    "east": -191,
+    "north": -478
+  },
+  {
+    "name": "Singaram Pillai Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 531,
+    "east": -292,
+    "north": -443
+  },
+  {
+    "name": "Agatheeswaran Koil Street Kulam",
+    "kind": "natural=water",
+    "metres": 534,
+    "east": 431,
+    "north": -316
+  },
+  {
+    "name": "Varasithi Vinayagar Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 544,
+    "east": 538,
+    "north": -78
+  },
+  {
+    "name": "MedPlus",
+    "kind": "amenity=pharmacy",
+    "metres": 548,
+    "east": 534,
+    "north": 124
+  },
+  {
+    "name": "ICF",
+    "kind": "railway=rail",
+    "metres": 548,
+    "east": 441,
+    "north": 325
+  },
+  {
+    "name": "Damodaran Perumal Koil Kulam",
+    "kind": "natural=water",
+    "metres": 548,
+    "east": 547,
+    "north": -35
+  },
+  {
+    "name": "North Jagannatha Nagar",
+    "kind": "place=locality",
+    "metres": 549,
+    "east": -58,
+    "north": 546
+  },
+  {
+    "name": "Full Time Public Library",
+    "kind": "amenity=library",
+    "metres": 562,
+    "east": 523,
+    "north": -206
+  },
+  {
+    "name": "Sri Bhagavan Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 568,
+    "east": 532,
+    "north": -198
+  },
+  {
+    "name": "Ambedkar Statue",
+    "kind": "historic=monument",
+    "metres": 598,
+    "east": 559,
+    "north": -213
+  },
+  {
+    "name": "Auto Stand",
+    "kind": "amenity=taxi",
+    "metres": 602,
+    "east": 556,
+    "north": -230
+  },
+  {
+    "name": "2nd Main Road",
+    "kind": "bridge=residential",
+    "metres": 604,
+    "east": 425,
+    "north": 429
+  },
+  {
+    "name": "Singaram Pillai Girls High School",
+    "kind": "amenity=school",
+    "metres": 624,
+    "east": 615,
+    "north": 108
+  },
+  {
+    "name": "Villivakkam Bus Terminus Metro",
+    "kind": "railway=station",
+    "metres": 625,
+    "east": 578,
+    "north": -237
+  },
+  {
+    "name": "Villivakkam MTC Bus Terminus",
+    "kind": "amenity=bus_station",
+    "metres": 650,
+    "east": 606,
+    "north": -236
+  },
+  {
+    "name": "Sri Shenbaga Vinayagar Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 655,
+    "east": 618,
+    "north": -217
+  },
+  {
+    "name": "Gurudev Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 675,
+    "east": 521,
+    "north": -429
+  },
+  {
+    "name": "Padma Sarangapani School",
+    "kind": "amenity=school",
+    "metres": 708,
+    "east": -392,
+    "north": -589
+  },
+  {
+    "name": "K.S.R. Hall",
+    "kind": "amenity=community_centre",
+    "metres": 708,
+    "east": 667,
+    "north": -238
+  },
+  {
+    "name": "Athi Villivakkam Eri",
+    "kind": "natural=water",
+    "metres": 738,
+    "east": -658,
+    "north": -334
+  },
+  {
+    "name": "GKS Santhi Bavan",
+    "kind": "amenity=restaurant",
+    "metres": 745,
+    "east": 565,
+    "north": -486
+  },
+  {
+    "name": "Thirunagar Park",
+    "kind": "leisure=park",
+    "metres": 753,
+    "east": 128,
+    "north": -742
+  },
+  {
+    "name": "Padi Flyover",
+    "kind": "bridge=yes",
+    "metres": 753,
+    "east": -552,
+    "north": -512
+  },
+  {
+    "name": "Villivakkam",
+    "kind": "railway=station",
+    "metres": 759,
+    "east": 691,
+    "north": 313
+  },
+  {
+    "name": "AGS Cinemas - Villivakkam",
+    "kind": "amenity=cinema",
+    "metres": 760,
+    "east": 692,
+    "north": -315
+  },
+  {
+    "name": "Jawaharlal Nehru Road (100 Feet Road)",
+    "kind": "bridge=yes",
+    "metres": 771,
+    "east": -600,
+    "north": 484
+  },
+  {
+    "name": "Villivakkam (suburb)",
+    "kind": "place=suburb",
+    "metres": 781,
+    "east": 679,
+    "north": -385
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 782,
+    "east": 760,
+    "north": -186
+  },
+  {
+    "name": "Overhead Tank",
+    "kind": "man_made=water_tower",
+    "metres": 794,
+    "east": -273,
+    "north": -746
+  },
+  {
+    "name": "VM Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 803,
+    "east": 775,
+    "north": -211
+  },
+  {
+    "name": "Sri Sowmya Damodara Perumal Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 810,
+    "east": 804,
+    "north": -102
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 843,
+    "east": 641,
+    "north": -547
+  },
+  {
+    "name": "Deera Home Girls PG",
+    "kind": "tourism=hostel",
+    "metres": 845,
+    "east": 49,
+    "north": -844
+  },
+  {
+    "name": "Amma Unavagam",
+    "kind": "amenity=restaurant",
+    "metres": 850,
+    "east": 690,
+    "north": -497
+  },
+  {
+    "name": "Line 5: Madhavaram → Shozhinganallur (u/c)",
+    "kind": "railway=construction",
+    "metres": 851,
+    "east": 190,
+    "north": 830
+  },
+  {
+    "name": "Line 5: Shozhinganallur → Madhavaram (u/c)",
+    "kind": "railway=construction",
+    "metres": 854,
+    "east": 185,
+    "north": 834
+  },
+  {
+    "name": "St. John Williams Matriculation School",
+    "kind": "amenity=school",
+    "metres": 855,
+    "east": 708,
+    "north": -480
+  },
+  {
+    "name": "Thathan Kuppam",
+    "kind": "place=neighbourhood",
+    "metres": 869,
+    "east": -259,
+    "north": 829
+  },
+  {
+    "name": "S.R. Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 873,
+    "east": 683,
+    "north": -543
+  },
+  {
+    "name": "KRM Public School",
+    "kind": "amenity=school",
+    "metres": 966,
+    "east": -749,
+    "north": -610
+  },
+  {
+    "name": "Line 5: Shozhinganallur → Madhavaram (u/c) (viaduct)",
+    "kind": "bridge=viaduct",
+    "metres": 2222,
+    "east": -634,
+    "north": -2130
+  },
+  {
+    "name": "Line 5: Madhavaram → Shozhinganallur (u/c) (viaduct)",
+    "kind": "bridge=viaduct",
+    "metres": 2223,
+    "east": -626,
+    "north": -2133
+  },
+  {
+    "name": "Chennai - Bengaluru High Speed Rail corridor",
+    "kind": "bridge=viaduct",
+    "metres": 4547,
+    "east": -3578,
+    "north": -2806
+  }
+]

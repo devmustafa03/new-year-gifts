@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Lala's Cafe",
+    "kind": "amenity=cafe",
+    "metres": 8,
+    "east": -2,
+    "north": -8
+  },
+  {
+    "name": "khan café",
+    "kind": "amenity=restaurant",
+    "metres": 13,
+    "east": 3,
+    "north": 13
+  },
+  {
+    "name": "Kharlam Cafe & Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 23,
+    "east": -23,
+    "north": -2
+  },
+  {
+    "name": "Ghulam Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 28,
+    "east": -27,
+    "north": 7
+  },
+  {
+    "name": "Tololing Tea Stall",
+    "kind": "amenity=cafe",
+    "metres": 30,
+    "east": -7,
+    "north": -29
+  },
+  {
+    "name": "Jama Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 65,
+    "east": -65,
+    "north": 8
+  },
+  {
+    "name": "Coffee Cave",
+    "kind": "amenity=cafe",
+    "metres": 68,
+    "east": -62,
+    "north": -28
+  },
+  {
+    "name": "Asian Corner",
+    "kind": "amenity=restaurant",
+    "metres": 71,
+    "east": -63,
+    "north": -33
+  },
+  {
+    "name": "Cafe Akbar",
+    "kind": "amenity=cafe",
+    "metres": 72,
+    "east": -62,
+    "north": -36
+  },
+  {
+    "name": "Lehvenda Cafe",
+    "kind": "amenity=cafe",
+    "metres": 82,
+    "east": -81,
+    "north": -15
+  },
+  {
+    "name": "Sol 101",
+    "kind": "amenity=cafe",
+    "metres": 86,
+    "east": -85,
+    "north": -16
+  },
+  {
+    "name": "Neha snacks",
+    "kind": "amenity=restaurant",
+    "metres": 96,
+    "east": -82,
+    "north": -50
+  },
+  {
+    "name": "Manna Cafe",
+    "kind": "amenity=cafe",
+    "metres": 97,
+    "east": -91,
+    "north": -33
+  },
+  {
+    "name": "Het Ram Vinay Kumar",
+    "kind": "amenity=pharmacy",
+    "metres": 98,
+    "east": -82,
+    "north": -54
+  },
+  {
+    "name": "Tak Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 99,
+    "east": 67,
+    "north": -73
+  },
+  {
+    "name": "Leh Palace",
+    "kind": "historic=castle",
+    "metres": 108,
+    "east": -10,
+    "north": 108
+  },
+  {
+    "name": "MyCafe",
+    "kind": "amenity=cafe",
+    "metres": 109,
+    "east": -104,
+    "north": -34
+  },
+  {
+    "name": "Gurdwara",
+    "kind": "amenity=place_of_worship",
+    "metres": 113,
+    "east": -109,
+    "north": 31
+  },
+  {
+    "name": "Ladakhi women's cafe",
+    "kind": "amenity=cafe",
+    "metres": 116,
+    "east": -111,
+    "north": -33
+  },
+  {
+    "name": "Thabtsang cafe",
+    "kind": "amenity=cafe",
+    "metres": 122,
+    "east": 120,
+    "north": 22
+  },
+  {
+    "name": "Pashmina house",
+    "kind": "amenity=restaurant",
+    "metres": 124,
+    "east": -123,
+    "north": -13
+  },
+  {
+    "name": "Old Ladakh Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 125,
+    "east": 87,
+    "north": -90
+  },
+  {
+    "name": "Masjid Shareef",
+    "kind": "amenity=place_of_worship",
+    "metres": 127,
+    "east": -120,
+    "north": 41
+  },
+  {
+    "name": "Soma Gompa",
+    "kind": "amenity=place_of_worship",
+    "metres": 129,
+    "east": 81,
+    "north": 100
+  },
+  {
+    "name": "Central Asian Museum",
+    "kind": "tourism=museum",
+    "metres": 133,
+    "east": -130,
+    "north": 30
+  },
+  {
+    "name": "Alchi kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 134,
+    "east": -105,
+    "north": 83
+  },
+  {
+    "name": "Gurudwara",
+    "kind": "amenity=place_of_worship",
+    "metres": 138,
+    "east": -60,
+    "north": -124
+  },
+  {
+    "name": "Mountain Brew",
+    "kind": "amenity=cafe",
+    "metres": 159,
+    "east": -159,
+    "north": -5
+  },
+  {
+    "name": "Leh",
+    "kind": "place=city",
+    "metres": 162,
+    "east": -138,
+    "north": -85
+  },
+  {
+    "name": "Leh City",
+    "kind": "amenity=post_office",
+    "metres": 162,
+    "east": -87,
+    "north": -137
+  },
+  {
+    "name": "LeHostel",
+    "kind": "tourism=hostel",
+    "metres": 163,
+    "east": 122,
+    "north": -108
+  },
+  {
+    "name": "Bodhi Terrace",
+    "kind": "amenity=cafe",
+    "metres": 165,
+    "east": -165,
+    "north": -10
+  },
+  {
+    "name": "I ❤️ Terrace",
+    "kind": "amenity=restaurant",
+    "metres": 171,
+    "east": -168,
+    "north": -33
+  },
+  {
+    "name": "Chandazik Gompa",
+    "kind": "tourism=attraction",
+    "metres": 174,
+    "east": 147,
+    "north": 93
+  },
+  {
+    "name": "Kafenio",
+    "kind": "amenity=cafe",
+    "metres": 176,
+    "east": -176,
+    "north": 13
+  },
+  {
+    "name": "Coffee Culture",
+    "kind": "amenity=cafe",
+    "metres": 177,
+    "east": -176,
+    "north": 16
+  },
+  {
+    "name": "English",
+    "kind": "tourism=artwork",
+    "metres": 177,
+    "east": -177,
+    "north": 4
+  },
+  {
+    "name": "Mujoo",
+    "kind": "tourism=guest_house",
+    "metres": 178,
+    "east": 128,
+    "north": -123
+  },
+  {
+    "name": "Chefs kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 179,
+    "east": -86,
+    "north": -157
+  },
+  {
+    "name": "Kaféino",
+    "kind": "amenity=cafe",
+    "metres": 181,
+    "east": -181,
+    "north": 2
+  },
+  {
+    "name": "Paul merchants",
+    "kind": "amenity=bureau_de_change",
+    "metres": 183,
+    "east": -180,
+    "north": -31
+  },
+  {
+    "name": "Tibetann Friend's Corner",
+    "kind": "amenity=restaurant",
+    "metres": 186,
+    "east": -60,
+    "north": -176
+  },
+  {
+    "name": "Hotel Ibex",
+    "kind": "amenity=bar",
+    "metres": 190,
+    "east": -144,
+    "north": -124
+  },
+  {
+    "name": "Leh Café and Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 192,
+    "east": -190,
+    "north": -29
+  },
+  {
+    "name": "Leh Cafe",
+    "kind": "amenity=restaurant;cafe",
+    "metres": 193,
+    "east": -191,
+    "north": -28
+  },
+  {
+    "name": "Khan Manzil",
+    "kind": "tourism=hotel",
+    "metres": 193,
+    "east": -151,
+    "north": 121
+  },
+  {
+    "name": "IndusInd Bank",
+    "kind": "amenity=bank",
+    "metres": 194,
+    "east": -192,
+    "north": 28
+  },
+  {
+    "name": "Babu Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 196,
+    "east": 93,
+    "north": -173
+  },
+  {
+    "name": "Dzomsa",
+    "kind": "amenity=drinking_water",
+    "metres": 199,
+    "east": -199,
+    "north": 7
+  },
+  {
+    "name": "Himalayan Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 199,
+    "east": -87,
+    "north": -179
+  },
+  {
+    "name": "Leh bites",
+    "kind": "amenity=restaurant",
+    "metres": 199,
+    "east": -189,
+    "north": 63
+  },
+  {
+    "name": "Rendevous Café & German Bakery",
+    "kind": "amenity=cafe",
+    "metres": 201,
+    "east": -201,
+    "north": -10
+  },
+  {
+    "name": "IL Forno",
+    "kind": "amenity=restaurant",
+    "metres": 201,
+    "east": -200,
+    "north": -16
+  },
+  {
+    "name": "Tibetan kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 201,
+    "east": -199,
+    "north": 27
+  },
+  {
+    "name": "Yum Yum Food & Cafe",
+    "kind": "amenity=cafe",
+    "metres": 204,
+    "east": -203,
+    "north": -15
+  },
+  {
+    "name": "Ladakhi kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 207,
+    "east": -206,
+    "north": -15
+  },
+  {
+    "name": "National Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 207,
+    "east": 2,
+    "north": -207
+  },
+  {
+    "name": "Barista",
+    "kind": "amenity=cafe",
+    "metres": 207,
+    "east": -204,
+    "north": -33
+  },
+  {
+    "name": "Apple tree restaurant German Bakery",
+    "kind": "amenity=restaurant",
+    "metres": 209,
+    "east": -209,
+    "north": 0
+  },
+  {
+    "name": "Tashi Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 209,
+    "east": -203,
+    "north": -49
+  },
+  {
+    "name": "Taxi Leh",
+    "kind": "amenity=taxi",
+    "metres": 211,
+    "east": -205,
+    "north": 49
+  },
+  {
+    "name": "Himalayan kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 212,
+    "east": -211,
+    "north": -18
+  },
+  {
+    "name": "Yoga Centre",
+    "kind": "leisure=fitness_centre",
+    "metres": 214,
+    "east": 22,
+    "north": 213
+  },
+  {
+    "name": "The Parantha",
+    "kind": "amenity=restaurant",
+    "metres": 215,
+    "east": -215,
+    "north": -12
+  },
+  {
+    "name": "Zomsa Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 217,
+    "east": -31,
+    "north": -215
+  },
+  {
+    "name": "KPG express",
+    "kind": "amenity=restaurant",
+    "metres": 217,
+    "east": -217,
+    "north": -10
+  },
+  {
+    "name": "Information Centre",
+    "kind": "tourism=information",
+    "metres": 226,
+    "east": -185,
+    "north": -130
+  },
+  {
+    "name": "Prayer Wheel",
+    "kind": "amenity=place_of_worship",
+    "metres": 230,
+    "east": 53,
+    "north": -224
+  },
+  {
+    "name": "Zangsti",
+    "kind": "place=quarter",
+    "metres": 237,
+    "east": -217,
+    "north": 95
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 239,
+    "east": -83,
+    "north": -224
+  },
+  {
+    "name": "Castle Cuisine",
+    "kind": "amenity=restaurant",
+    "metres": 240,
+    "east": 223,
+    "north": 88
+  },
+  {
+    "name": "Ree hostel",
+    "kind": "tourism=hostel",
+    "metres": 243,
+    "east": -16,
+    "north": 242
+  },
+  {
+    "name": "HAHA japanese Bakery and Cafe",
+    "kind": "amenity=cafe",
+    "metres": 245,
+    "east": -243,
+    "north": 31
+  },
+  {
+    "name": "Jammu and Kashmir Bank",
+    "kind": "amenity=bank",
+    "metres": 250,
+    "east": -181,
+    "north": -172
+  },
+  {
+    "name": "De Khambir (ladakhi food)",
+    "kind": "amenity=restaurant",
+    "metres": 252,
+    "east": -238,
+    "north": 83
+  },
+  {
+    "name": "Inner Space Cafe",
+    "kind": "amenity=cafe",
+    "metres": 254,
+    "east": -249,
+    "north": 51
+  },
+  {
+    "name": "De Khambir",
+    "kind": "amenity=restaurant",
+    "metres": 262,
+    "east": -245,
+    "north": 92
+  },
+  {
+    "name": "Hearth and Haven Homestay",
+    "kind": "tourism=hostel",
+    "metres": 262,
+    "east": -29,
+    "north": -260
+  },
+  {
+    "name": "Darjeeling restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 267,
+    "east": -37,
+    "north": -264
+  },
+  {
+    "name": "Blue stone",
+    "kind": "tourism=hotel",
+    "metres": 269,
+    "east": -267,
+    "north": -30
+  },
+  {
+    "name": "But Coffee First",
+    "kind": "amenity=cafe",
+    "metres": 272,
+    "east": -269,
+    "north": 39
+  },
+  {
+    "name": "Chai Shai? (Thali for 70)",
+    "kind": "amenity=restaurant",
+    "metres": 273,
+    "east": -249,
+    "north": 111
+  },
+  {
+    "name": "Kang-La-Chen",
+    "kind": "amenity=restaurant",
+    "metres": 278,
+    "east": -58,
+    "north": -272
+  },
+  {
+    "name": "Tibetian Market",
+    "kind": "amenity=marketplace",
+    "metres": 281,
+    "east": -223,
+    "north": -171
+  },
+  {
+    "name": "Kunga Hotel",
+    "kind": "tourism=hotel",
+    "metres": 284,
+    "east": -283,
+    "north": -24
+  },
+  {
+    "name": "Tibetan Refugee Market",
+    "kind": "amenity=marketplace",
+    "metres": 285,
+    "east": -278,
+    "north": 62
+  },
+  {
+    "name": "Grand Himalaya",
+    "kind": "tourism=hotel",
+    "metres": 287,
+    "east": 0,
+    "north": 287
+  },
+  {
+    "name": "Analog",
+    "kind": "amenity=cafe",
+    "metres": 293,
+    "east": -236,
+    "north": 174
+  },
+  {
+    "name": "Peace Guest House?",
+    "kind": "tourism=hotel",
+    "metres": 294,
+    "east": -293,
+    "north": 29
+  },
+  {
+    "name": "Jan Palace",
+    "kind": "tourism=hotel",
+    "metres": 298,
+    "east": -293,
+    "north": -56
+  }
+]

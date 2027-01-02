@@ -1,0 +1,38 @@
+{
+  "wide-street": {
+    "title": "Leh 70 (Friar's Balsam Flickr)",
+    "creator": "Christopher John SSF from Stroud, NSW, Australia",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Leh_70_(Friar%27s_Balsam_Flickr).jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "camels": {
+    "title": "Bactrian camels - Nubra",
+    "creator": "John Hill",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bactrian_camels_-_Nubra.jpg",
+    "width": 960,
+    "height": 563
+  },
+  "goat-and-kid": {
+    "title": "Pashmina Goat and kid",
+    "creator": "Rahul Ajmera",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pashmina_Goat_and_kid.jpg",
+    "width": 1600,
+    "height": 1068
+  },
+  "palace": {
+    "title": "The Leh Palace",
+    "creator": "NeerajVardhan",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Leh_Palace.jpg",
+    "width": 1600,
+    "height": 1038
+  }
+}

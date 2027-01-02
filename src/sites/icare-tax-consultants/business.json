@@ -1,0 +1,54 @@
+{
+  "osm": "node/5001866021",
+  "name": "icare Tax Consultants",
+  "country": "IN",
+  "kind": "office=company",
+  "phone": "7207838020",
+  "street": "61-1-6 main road malkapuram",
+  "city": "Mulagada",
+  "state": "Andhra Pradesh",
+  "postcode": "530011",
+  "lat": 17.6887146,
+  "lon": 83.2443175,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "10:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "18:00"
+      ]
+    ]
+  ]
+}

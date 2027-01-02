@@ -1,0 +1,254 @@
+[
+  {
+    "name": "Mums food court & catering",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Bhavana Bakery",
+    "kind": "amenity=cafe",
+    "metres": 43,
+    "east": 6,
+    "north": -43
+  },
+  {
+    "name": "annamanada",
+    "kind": "place=locality",
+    "metres": 44,
+    "east": -22,
+    "north": -38
+  },
+  {
+    "name": "Annamanada Ayush Phc (Homoeo)",
+    "kind": "amenity=hospital",
+    "metres": 52,
+    "east": 11,
+    "north": -51
+  },
+  {
+    "name": "Akshaya",
+    "kind": "amenity=internet_cafe",
+    "metres": 109,
+    "east": -104,
+    "north": 34
+  },
+  {
+    "name": "Annamanada Service Co-operative Bank Ltd. No. 159",
+    "kind": "amenity=bank",
+    "metres": 141,
+    "east": 82,
+    "north": -115
+  },
+  {
+    "name": "Neethi High-Tech Lab",
+    "kind": "amenity=hospital",
+    "metres": 157,
+    "east": 124,
+    "north": -97
+  },
+  {
+    "name": "Govt.Ayurveda Hospital,Annamanada",
+    "kind": "amenity=hospital",
+    "metres": 163,
+    "east": 154,
+    "north": 52
+  },
+  {
+    "name": "PK Driving School",
+    "kind": "amenity=driving_school",
+    "metres": 182,
+    "east": 182,
+    "north": -6
+  },
+  {
+    "name": "Federal Bank",
+    "kind": "amenity=bank",
+    "metres": 193,
+    "east": 193,
+    "north": -7
+  },
+  {
+    "name": "Mala Multi Purpose Co-operative Society Ltd. No. R. 1159",
+    "kind": "amenity=bank",
+    "metres": 198,
+    "east": 197,
+    "north": -24
+  },
+  {
+    "name": "Mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 199,
+    "east": -123,
+    "north": 156
+  },
+  {
+    "name": "Annamanada Bus Terminal",
+    "kind": "amenity=bus_station",
+    "metres": 206,
+    "east": 194,
+    "north": 69
+  },
+  {
+    "name": "Annamanada Panchayat Ground",
+    "kind": "leisure=playground",
+    "metres": 238,
+    "east": 178,
+    "north": 158
+  },
+  {
+    "name": "Pioneer",
+    "kind": "amenity=driving_school",
+    "metres": 252,
+    "east": 251,
+    "north": 24
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 288,
+    "east": 138,
+    "north": -253
+  },
+  {
+    "name": "Al Shawarmate",
+    "kind": "amenity=restaurant",
+    "metres": 297,
+    "east": 294,
+    "north": 45
+  },
+  {
+    "name": "Fish Market",
+    "kind": "amenity=marketplace",
+    "metres": 316,
+    "east": 303,
+    "north": 88
+  },
+  {
+    "name": "Vivekodayam Vidyamandir, Annamanada",
+    "kind": "amenity=school",
+    "metres": 396,
+    "east": 396,
+    "north": 19
+  },
+  {
+    "name": "Annammanada-Porkulam Palam-Vennur Thura Thodu",
+    "kind": "waterway=stream",
+    "metres": 403,
+    "east": -107,
+    "north": 389
+  },
+  {
+    "name": "VMT",
+    "kind": "amenity=events_venue",
+    "metres": 457,
+    "east": -308,
+    "north": 338
+  },
+  {
+    "name": "Christ King Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 477,
+    "east": -3,
+    "north": -477
+  },
+  {
+    "name": "christ king church",
+    "kind": "amenity=place_of_worship",
+    "metres": 498,
+    "east": 1,
+    "north": -498
+  },
+  {
+    "name": "Dhaba",
+    "kind": "tourism=hotel",
+    "metres": 513,
+    "east": 56,
+    "north": -510
+  },
+  {
+    "name": "KRISHNA MEDICALS",
+    "kind": "amenity=pharmacy",
+    "metres": 525,
+    "east": 233,
+    "north": -471
+  },
+  {
+    "name": "Ayurveda Hospital",
+    "kind": "amenity=hospital",
+    "metres": 544,
+    "east": 193,
+    "north": -509
+  },
+  {
+    "name": "Annamanada Pulikkadav Bridge",
+    "kind": "bridge=yes",
+    "metres": 549,
+    "east": 523,
+    "north": 168
+  },
+  {
+    "name": "Pulikkadavu Bridge",
+    "kind": "man_made=bridge",
+    "metres": 549,
+    "east": 522,
+    "north": 169
+  },
+  {
+    "name": "Park",
+    "kind": "leisure=park",
+    "metres": 566,
+    "east": 494,
+    "north": 277
+  },
+  {
+    "name": "Vivekodayam Vidyamandir School, Annamanada",
+    "kind": "amenity=school",
+    "metres": 585,
+    "east": 535,
+    "north": -237
+  },
+  {
+    "name": "Annamanada mahadeva temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 632,
+    "east": 457,
+    "north": -436
+  },
+  {
+    "name": "Clama thodu",
+    "kind": "waterway=stream",
+    "metres": 665,
+    "east": 79,
+    "north": 660
+  },
+  {
+    "name": "Annamanada Mahadeva Temple Pond, Annamanada",
+    "kind": "natural=water",
+    "metres": 702,
+    "east": 556,
+    "north": -428
+  },
+  {
+    "name": "Annammanada-Porkulam Palam Vennur Thura Thodu",
+    "kind": "waterway=stream",
+    "metres": 709,
+    "east": -669,
+    "north": -236
+  },
+  {
+    "name": "Chalakkudy",
+    "kind": "natural=water",
+    "metres": 1521,
+    "east": -711,
+    "north": 1345
+  },
+  {
+    "name": "Chalakudy River",
+    "kind": "waterway=river",
+    "metres": 1893,
+    "east": -1886,
+    "north": -168
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "litti": {
+    "title": "Fried Litti with Baigan Bharta",
+    "creator": "Neha Sonal",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fried_Litti_with_Baigan_Bharta.jpg",
+    "width": 960,
+    "height": 540
+  },
+  "chickpeas": {
+    "title": "Dry chickpea",
+    "creator": "No machine-readable author provided",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Dry_chickpea.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "ajwain": {
+    "title": "Carom",
+    "creator": "Sanjay Acharya",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Carom.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "mustard-field": {
+    "title": "Mustard 2PM",
+    "creator": "Shemaroo at English Wikipedia",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Mustard_2PM.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  "masoor": {
+    "title": "A mix of split lentils, masoor dal India",
+    "creator": "jasleen_kaur from USA",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_mix_of_split_lentils,_masoor_dal_India.jpg",
+    "width": 1600,
+    "height": 1165
+  }
+}

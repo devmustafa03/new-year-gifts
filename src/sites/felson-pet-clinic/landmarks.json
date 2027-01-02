@@ -1,0 +1,289 @@
+[
+  {
+    "name": "Cooks & Bakes homemade foods",
+    "kind": "amenity=restaurant",
+    "metres": 118,
+    "east": -4,
+    "north": -118
+  },
+  {
+    "name": "Thrissur Pentecostal church of god,Bethel hall",
+    "kind": "amenity=place_of_worship",
+    "metres": 203,
+    "east": -106,
+    "north": -173
+  },
+  {
+    "name": "Emirates food court",
+    "kind": "amenity=food_court",
+    "metres": 213,
+    "east": 34,
+    "north": -210
+  },
+  {
+    "name": "Arun ice creams",
+    "kind": "amenity=ice_cream",
+    "metres": 231,
+    "east": 84,
+    "north": -215
+  },
+  {
+    "name": "Manjilas medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 236,
+    "east": -116,
+    "north": -206
+  },
+  {
+    "name": "South Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 253,
+    "east": -82,
+    "north": -239
+  },
+  {
+    "name": "Mar Adhai Sleeha Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 297,
+    "east": -52,
+    "north": -292
+  },
+  {
+    "name": "Dum Biriyani",
+    "kind": "amenity=restaurant",
+    "metres": 302,
+    "east": 177,
+    "north": -245
+  },
+  {
+    "name": "Swadh Restaurent",
+    "kind": "amenity=restaurant",
+    "metres": 368,
+    "east": 299,
+    "north": -214
+  },
+  {
+    "name": "Sharon Fellowship Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 379,
+    "east": 197,
+    "north": -324
+  },
+  {
+    "name": "Skyline Axis",
+    "kind": "tourism=apartment",
+    "metres": 379,
+    "east": 279,
+    "north": -256
+  },
+  {
+    "name": "Thrissur corporation ground",
+    "kind": "leisure=playground",
+    "metres": 393,
+    "east": -141,
+    "north": -367
+  },
+  {
+    "name": "Goal face restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 438,
+    "east": -281,
+    "north": -336
+  },
+  {
+    "name": "goal face",
+    "kind": "amenity=restaurant",
+    "metres": 445,
+    "east": -286,
+    "north": -341
+  },
+  {
+    "name": "Panchayat Pond",
+    "kind": "natural=water",
+    "metres": 510,
+    "east": 509,
+    "north": 31
+  },
+  {
+    "name": "DISTRICT VETERINARY CENTRE THRISSUR",
+    "kind": "amenity=hospital",
+    "metres": 514,
+    "east": -91,
+    "north": -506
+  },
+  {
+    "name": "District veterinary centre",
+    "kind": "amenity=hospital",
+    "metres": 530,
+    "east": -87,
+    "north": -523
+  },
+  {
+    "name": "ANIMAL DISEASE CONTROL PROJECT THRISSUR",
+    "kind": "amenity=hospital",
+    "metres": 535,
+    "east": -90,
+    "north": -527
+  },
+  {
+    "name": "Klathode Juma Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 541,
+    "east": 455,
+    "north": -293
+  },
+  {
+    "name": "Parayil Subramanya Swamy Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 541,
+    "east": 541,
+    "north": -2
+  },
+  {
+    "name": "Malayalees",
+    "kind": "amenity=restaurant",
+    "metres": 572,
+    "east": 496,
+    "north": -285
+  },
+  {
+    "name": "Aided Lower Primary School, Kalathode",
+    "kind": "amenity=school",
+    "metres": 576,
+    "east": 522,
+    "north": -244
+  },
+  {
+    "name": "Paravattani LP School",
+    "kind": "amenity=school",
+    "metres": 588,
+    "east": -401,
+    "north": -430
+  },
+  {
+    "name": "The Cafe Shakespeare",
+    "kind": "amenity=cafe",
+    "metres": 620,
+    "east": -483,
+    "north": -388
+  },
+  {
+    "name": "Shanghai Speare",
+    "kind": "amenity=restaurant",
+    "metres": 625,
+    "east": -490,
+    "north": -388
+  },
+  {
+    "name": "Vimalanatha church",
+    "kind": "amenity=place_of_worship",
+    "metres": 633,
+    "east": -409,
+    "north": -483
+  },
+  {
+    "name": "Ollukara Post Office",
+    "kind": "amenity=post_office",
+    "metres": 634,
+    "east": 563,
+    "north": -291
+  },
+  {
+    "name": "Vimalanatha Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 636,
+    "east": -406,
+    "north": -490
+  },
+  {
+    "name": "IPC Immanuel Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 695,
+    "east": -39,
+    "north": -694
+  },
+  {
+    "name": "German cateres food outlet",
+    "kind": "amenity=restaurant",
+    "metres": 749,
+    "east": -55,
+    "north": -747
+  },
+  {
+    "name": "Mar Themotheos Hospital",
+    "kind": "amenity=hospital",
+    "metres": 757,
+    "east": -68,
+    "north": 754
+  },
+  {
+    "name": "priyadardhani park",
+    "kind": "leisure=park",
+    "metres": 783,
+    "east": -316,
+    "north": -716
+  },
+  {
+    "name": "GEM hospitals and research centre",
+    "kind": "amenity=hospital",
+    "metres": 785,
+    "east": -599,
+    "north": -508
+  },
+  {
+    "name": "Malabar Christian Assembly",
+    "kind": "amenity=place_of_worship",
+    "metres": 795,
+    "east": -659,
+    "north": -444
+  },
+  {
+    "name": "GEM hospital",
+    "kind": "amenity=hospital",
+    "metres": 797,
+    "east": -601,
+    "north": -523
+  },
+  {
+    "name": "Mar Themothious Chapel",
+    "kind": "amenity=place_of_worship",
+    "metres": 856,
+    "east": -537,
+    "north": -667
+  },
+  {
+    "name": "Mullampara Kulam",
+    "kind": "natural=water",
+    "metres": 864,
+    "east": -710,
+    "north": -493
+  },
+  {
+    "name": "Childrens Park",
+    "kind": "leisure=park",
+    "metres": 874,
+    "east": -700,
+    "north": -524
+  },
+  {
+    "name": "IPC immanuel church",
+    "kind": "amenity=place_of_worship",
+    "metres": 892,
+    "east": -51,
+    "north": -891
+  },
+  {
+    "name": "Sijis burger Street",
+    "kind": "amenity=restaurant",
+    "metres": 898,
+    "east": -704,
+    "north": -558
+  },
+  {
+    "name": "St Joseph Church ,kalathode",
+    "kind": "amenity=place_of_worship",
+    "metres": 908,
+    "east": 860,
+    "north": -292
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "assembly": {
+    "title": "Mahabodhi Temple with Monks",
+    "creator": "Evan-Lovely",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mahabodhi_Temple_with_Monks.jpg",
+    "width": 960,
+    "height": 720
+  },
+  "butter-lamps": {
+    "title": "Govaayu, Butter Lamp House in Bodh Gaya",
+    "creator": "govaayu",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Govaayu,_Butter_Lamp_House_in_Bodh_Gaya.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "lake-flags": {
+    "title": "Ktoya, Mucalinda Lake, Bodh Gaya 96",
+    "creator": "Ktoya",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ktoya,_Mucalinda_Lake,_Bodh_Gaya_96.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

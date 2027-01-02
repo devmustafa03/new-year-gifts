@@ -1,0 +1,338 @@
+[
+  {
+    "name": "TechSpot Ashraya Common Service Center",
+    "kind": "amenity=internet_cafe",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Nayarambalam public Library",
+    "kind": "amenity=library",
+    "metres": 50,
+    "east": -34,
+    "north": 37
+  },
+  {
+    "name": "Auto rickshaw",
+    "kind": "amenity=taxi",
+    "metres": 168,
+    "east": -9,
+    "north": 168
+  },
+  {
+    "name": "Sri Subhrahmaniah Temple Kochambalam",
+    "kind": "amenity=place_of_worship",
+    "metres": 175,
+    "east": -32,
+    "north": -172
+  },
+  {
+    "name": "Arpitha Turist Home",
+    "kind": "amenity=bar",
+    "metres": 191,
+    "east": 52,
+    "north": 184
+  },
+  {
+    "name": "SSV Sabha Hall",
+    "kind": "amenity=events_venue",
+    "metres": 195,
+    "east": -6,
+    "north": -195
+  },
+  {
+    "name": "Balaji's",
+    "kind": "amenity=restaurant",
+    "metres": 216,
+    "east": 6,
+    "north": 216
+  },
+  {
+    "name": "Nayarambalam",
+    "kind": "place=village",
+    "metres": 222,
+    "east": 206,
+    "north": -82
+  },
+  {
+    "name": "Nayarambalam Panchayath Playground or Nayarambalam Villege Ground",
+    "kind": "leisure=playground",
+    "metres": 237,
+    "east": 171,
+    "north": -164
+  },
+  {
+    "name": "Nayarambalam Market",
+    "kind": "amenity=marketplace",
+    "metres": 245,
+    "east": 11,
+    "north": 245
+  },
+  {
+    "name": "Nedungad Road",
+    "kind": "bridge=yes",
+    "metres": 255,
+    "east": 93,
+    "north": 237
+  },
+  {
+    "name": "milan",
+    "kind": "amenity=internet_cafe",
+    "metres": 256,
+    "east": 22,
+    "north": 255
+  },
+  {
+    "name": "Co-Operative bank Nayarambalam",
+    "kind": "amenity=bank",
+    "metres": 262,
+    "east": 49,
+    "north": 257
+  },
+  {
+    "name": "Karuna Special School",
+    "kind": "amenity=school",
+    "metres": 271,
+    "east": 269,
+    "north": 33
+  },
+  {
+    "name": "St. George Carmel Public School",
+    "kind": "amenity=school",
+    "metres": 277,
+    "east": 277,
+    "north": -8
+  },
+  {
+    "name": "Vypin - Pallippuram Road",
+    "kind": "bridge=yes",
+    "metres": 282,
+    "east": -23,
+    "north": 281
+  },
+  {
+    "name": "St. George Parish Hall",
+    "kind": "amenity=conference_centre",
+    "metres": 306,
+    "east": 248,
+    "north": -179
+  },
+  {
+    "name": "Mas food court",
+    "kind": "amenity=restaurant",
+    "metres": 325,
+    "east": -38,
+    "north": 323
+  },
+  {
+    "name": "St. George Church Vadel",
+    "kind": "amenity=place_of_worship",
+    "metres": 370,
+    "east": 322,
+    "north": -183
+  },
+  {
+    "name": "Velayudhan,Kaipparambil Vaka Kulam",
+    "kind": "natural=water",
+    "metres": 398,
+    "east": -168,
+    "north": -361
+  },
+  {
+    "name": "Sarada Hospital",
+    "kind": "amenity=hospital",
+    "metres": 483,
+    "east": -107,
+    "north": 471
+  },
+  {
+    "name": "navaneetham",
+    "kind": "amenity=driving_school",
+    "metres": 490,
+    "east": -67,
+    "north": 485
+  },
+  {
+    "name": "Lobella Higher Secondary School, Nayarambalam",
+    "kind": "amenity=school",
+    "metres": 505,
+    "east": 185,
+    "north": -470
+  },
+  {
+    "name": "cyber space",
+    "kind": "amenity=internet_cafe",
+    "metres": 510,
+    "east": 116,
+    "north": -497
+  },
+  {
+    "name": "Thomas-Pavathi thara Kulam 2",
+    "kind": "natural=water",
+    "metres": 536,
+    "east": 145,
+    "north": -516
+  },
+  {
+    "name": "Al waha mandi",
+    "kind": "amenity=restaurant",
+    "metres": 550,
+    "east": -79,
+    "north": 544
+  },
+  {
+    "name": "St. Joseph's Church Sanjopuram Nayarambalam",
+    "kind": "amenity=place_of_worship",
+    "metres": 557,
+    "east": 63,
+    "north": -553
+  },
+  {
+    "name": "Theeppori",
+    "kind": "amenity=restaurant",
+    "metres": 560,
+    "east": -80,
+    "north": 554
+  },
+  {
+    "name": "Sanjopuram Church Hall",
+    "kind": "amenity=events_venue",
+    "metres": 566,
+    "east": 35,
+    "north": -565
+  },
+  {
+    "name": "Nayarambalam (post_office)",
+    "kind": "amenity=post_office",
+    "metres": 587,
+    "east": 153,
+    "north": -567
+  },
+  {
+    "name": "Akshaya",
+    "kind": "amenity=internet_cafe",
+    "metres": 632,
+    "east": 116,
+    "north": -621
+  },
+  {
+    "name": "Sajith,Chandrasseri,Kadungasseri Vaka Kulam",
+    "kind": "natural=water",
+    "metres": 633,
+    "east": -87,
+    "north": -627
+  },
+  {
+    "name": "Durga Devi Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 667,
+    "east": -117,
+    "north": 657
+  },
+  {
+    "name": "elan",
+    "kind": "amenity=language_school",
+    "metres": 709,
+    "east": -105,
+    "north": 701
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 761,
+    "east": 165,
+    "north": -743
+  },
+  {
+    "name": "Prayaga College",
+    "kind": "amenity=college",
+    "metres": 765,
+    "east": -164,
+    "north": 747
+  },
+  {
+    "name": "Moraceae",
+    "kind": "natural=tree",
+    "metres": 789,
+    "east": -80,
+    "north": 785
+  },
+  {
+    "name": "Ambapadmam Auditorium",
+    "kind": "amenity=conference_centre",
+    "metres": 803,
+    "east": 56,
+    "north": 801
+  },
+  {
+    "name": "Bhagavathi Temple Nayarambalam",
+    "kind": "amenity=place_of_worship",
+    "metres": 819,
+    "east": -45,
+    "north": 818
+  },
+  {
+    "name": "Bhagavathi Vilasam Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 837,
+    "east": -66,
+    "north": 834
+  },
+  {
+    "name": "Nayarambalam temple -Pond",
+    "kind": "natural=water",
+    "metres": 837,
+    "east": -15,
+    "north": 837
+  },
+  {
+    "name": "Auto Taxi Stand",
+    "kind": "amenity=taxi",
+    "metres": 852,
+    "east": -132,
+    "north": 842
+  },
+  {
+    "name": "Akshaya Centre, B V Temple",
+    "kind": "amenity=internet_cafe",
+    "metres": 882,
+    "east": -148,
+    "north": 870
+  },
+  {
+    "name": "Autorickshaw",
+    "kind": "amenity=taxi",
+    "metres": 888,
+    "east": 218,
+    "north": -861
+  },
+  {
+    "name": "Grameena Vayanashala",
+    "kind": "amenity=library",
+    "metres": 901,
+    "east": -139,
+    "north": 890
+  },
+  {
+    "name": "Nedungad Puzha",
+    "kind": "waterway=river",
+    "metres": 914,
+    "east": 877,
+    "north": 259
+  },
+  {
+    "name": "Vypin",
+    "kind": "place=island",
+    "metres": 1786,
+    "east": -979,
+    "north": 1494
+  },
+  {
+    "name": "Vembanad Lake",
+    "kind": "natural=water",
+    "metres": 25917,
+    "east": 9803,
+    "north": -23992
+  }
+]

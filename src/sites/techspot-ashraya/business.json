@@ -1,0 +1,54 @@
+{
+  "osm": "node/8127760385",
+  "name": "TechSpot Ashraya Common Service Center",
+  "country": "IN",
+  "kind": "amenity=internet_cafe",
+  "phone": "+91-7034773863",
+  "street": "Vypin - Pallippuram Road",
+  "city": "Nayarambalam",
+  "state": "Kerala",
+  "postcode": "682509",
+  "lat": 10.0646814,
+  "lon": 76.2129684,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "08:30",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "08:30",
+        "20:00"
+      ]
+    ]
+  ]
+}

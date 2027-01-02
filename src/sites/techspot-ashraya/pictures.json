@@ -1,0 +1,47 @@
+{
+  "bridge": {
+    "title": "Goshree bridge kochi",
+    "creator": "Seny P from Ernakulam, India",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Goshree_bridge_kochi.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "boat": {
+    "title": "A boat sails through the Kochi backwaters shot from Vypeen - Fort Kochi Ferry 1",
+    "creator": "Rangan Datta Wiki",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_boat_sails_through_the_Kochi_backwaters_shot_from_Vypeen_-_Fort_Kochi_Ferry_1.jpg",
+    "width": 1600,
+    "height": 1060
+  },
+  "lighthouse": {
+    "title": "Vypin Lighthouse IMG20230722124823",
+    "creator": "Ranjithsiji",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vypin_Lighthouse_IMG20230722124823.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "fishing-net": {
+    "title": "Chinese net or Cheena Vala at Kayal near Cherai Beach 04",
+    "creator": "Navaneeth Krishnan S",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinese_net_or_Cheena_Vala_at_Kayal_near_Cherai_Beach_04.JPG",
+    "width": 1280,
+    "height": 960
+  },
+  "pokkali-field": {
+    "title": "Ernakulam KadamakkudyDSC00346",
+    "creator": "SYNAN",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ernakulam_KadamakkudyDSC00346.JPG",
+    "width": 1600,
+    "height": 1200
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "vechur-standing": {
+    "title": "Vechur 01",
+    "creator": "Pavanaja",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vechur_01.JPG",
+    "width": 1600,
+    "height": 1038
+  },
+  "vechur-red": {
+    "title": "Vechur 02",
+    "creator": "Pavanaja",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vechur_02.JPG",
+    "width": 1600,
+    "height": 1067
+  },
+  "vechur-calf": {
+    "title": "Vechur Cow",
+    "creator": "Mullookkaaran",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vechur_Cow.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "zoo-gate": {
+    "title": "Thrissur Museum and zoo - Dec2011- 0216",
+    "creator": "Rameshng",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thrissur_Museum_and_zoo_-_Dec2011-_0216.JPG",
+    "width": 1600,
+    "height": 1200
+  }
+}

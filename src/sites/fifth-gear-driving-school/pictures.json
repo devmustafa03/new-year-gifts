@@ -1,0 +1,29 @@
+{
+  "gearbox": {
+    "title": "Cambio H",
+    "creator": "A7N8X",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cambio_H.jpg",
+    "width": 1280,
+    "height": 861
+  },
+  "synchronizer": {
+    "title": "Sincronizzatore",
+    "creator": "A7N8X",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sincronizzatore.jpg",
+    "width": 960,
+    "height": 903
+  },
+  "station": {
+    "title": "VillivakkamStation Chennai FOB",
+    "creator": "Rasnaboy",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:VillivakkamStation_Chennai_FOB.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}
