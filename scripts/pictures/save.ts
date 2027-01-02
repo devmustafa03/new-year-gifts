@@ -33,7 +33,11 @@ interface Choice {
 function readChoice(argument: string): Choice {
   const match = /^(\d+)=([a-z0-9-]+)(?:@([\d.]+(?:,[\d.]+){3}))?$/.exec(argument);
   if (!match?.[1] || !match[2]) throw new Error(`Cannot read "${argument}": use id=file-name`);
-  return { id: Number(match[1]), file: match[2], crop: match[3]?.split(",").map(Number) ?? null };
+  const crop = match[3]?.split(",").map(Number) ?? null;
+  if (crop?.slice(2).some((side) => side <= 1)) {
+    throw new Error(`The crop of "${argument}" is in percent: write 85, not 0.85`);
+  }
+  return { id: Number(match[1]), file: match[2], crop };
 }
 
 async function cropped(image: Buffer, crop: Choice["crop"]): Promise<Buffer> {
