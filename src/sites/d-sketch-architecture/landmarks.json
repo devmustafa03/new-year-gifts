@@ -1,0 +1,184 @@
+[
+  {
+    "name": "Choice Bakery",
+    "kind": "amenity=cafe",
+    "metres": 68,
+    "east": -9,
+    "north": -67
+  },
+  {
+    "name": "Bangalathu Muhammadunni Kulam",
+    "kind": "natural=water",
+    "metres": 95,
+    "east": 58,
+    "north": 75
+  },
+  {
+    "name": "Federal Bank",
+    "kind": "amenity=bank",
+    "metres": 116,
+    "east": 8,
+    "north": -116
+  },
+  {
+    "name": "Mongam Urban coorperative society",
+    "kind": "amenity=bank",
+    "metres": 117,
+    "east": 56,
+    "north": -103
+  },
+  {
+    "name": "Variyath Muhammad Haji Kulam",
+    "kind": "natural=water",
+    "metres": 120,
+    "east": 120,
+    "north": -7
+  },
+  {
+    "name": "Mongam Pallikkulam",
+    "kind": "natural=water",
+    "metres": 152,
+    "east": 125,
+    "north": -86
+  },
+  {
+    "name": "Mongam",
+    "kind": "place=village",
+    "metres": 155,
+    "east": 52,
+    "north": -146
+  },
+  {
+    "name": "South Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 165,
+    "east": 108,
+    "north": -125
+  },
+  {
+    "name": "Bangalathu Usman Kulam",
+    "kind": "natural=water",
+    "metres": 178,
+    "east": 35,
+    "north": 175
+  },
+  {
+    "name": "Best bakery",
+    "kind": "amenity=restaurant",
+    "metres": 179,
+    "east": 90,
+    "north": -155
+  },
+  {
+    "name": "E-Tech Mongam",
+    "kind": "amenity=internet_cafe",
+    "metres": 210,
+    "east": 110,
+    "north": -179
+  },
+  {
+    "name": "Kilikkodu Kulam",
+    "kind": "natural=water",
+    "metres": 210,
+    "east": 196,
+    "north": -74
+  },
+  {
+    "name": "A M Upper Primary School, Mongam",
+    "kind": "amenity=school",
+    "metres": 222,
+    "east": -161,
+    "north": -153
+  },
+  {
+    "name": "Bangalathu Usman Chola",
+    "kind": "natural=water",
+    "metres": 230,
+    "east": 7,
+    "north": 230
+  },
+  {
+    "name": "Reydan Mandi",
+    "kind": "amenity=restaurant",
+    "metres": 249,
+    "east": 133,
+    "north": -211
+  },
+  {
+    "name": "Fish Market",
+    "kind": "amenity=marketplace",
+    "metres": 301,
+    "east": 237,
+    "north": -186
+  },
+  {
+    "name": "Malappuram District Coorperative bank",
+    "kind": "amenity=bank",
+    "metres": 315,
+    "east": 196,
+    "north": -247
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 322,
+    "east": 208,
+    "north": -246
+  },
+  {
+    "name": "Mahallu Juma Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 379,
+    "east": 353,
+    "north": -139
+  },
+  {
+    "name": "Mongam Post Office",
+    "kind": "amenity=post_office",
+    "metres": 469,
+    "east": 302,
+    "north": -359
+  },
+  {
+    "name": "Atlantis Football Arena, Hilltop",
+    "kind": "leisure=pitch",
+    "metres": 762,
+    "east": -760,
+    "north": 49
+  },
+  {
+    "name": "Alungapatta",
+    "kind": "place=hamlet",
+    "metres": 806,
+    "east": 596,
+    "north": -542
+  },
+  {
+    "name": "Kottammal Chola",
+    "kind": "natural=water",
+    "metres": 806,
+    "east": -373,
+    "north": -715
+  },
+  {
+    "name": "Hilltop Convection Center",
+    "kind": "amenity=conference_centre",
+    "metres": 806,
+    "east": -806,
+    "north": 4
+  },
+  {
+    "name": "Hilltop convection centre",
+    "kind": "amenity=events_venue",
+    "metres": 809,
+    "east": -809,
+    "north": -7
+  },
+  {
+    "name": "Cheruvathur",
+    "kind": "amenity=library",
+    "metres": 880,
+    "east": 437,
+    "north": 764
+  }
+]

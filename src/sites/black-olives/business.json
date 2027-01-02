@@ -1,0 +1,54 @@
+{
+  "osm": "node/5827301892",
+  "name": "Black Olives",
+  "country": "IN",
+  "kind": "shop=clothes",
+  "phone": "+919188844999",
+  "street": "39/ABC Thriprayar-Cherpu Road",
+  "city": "Cherpu",
+  "state": "Kerala",
+  "postcode": "680561",
+  "lat": 10.4202624,
+  "lon": 76.1863118,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ]
+  ]
+}

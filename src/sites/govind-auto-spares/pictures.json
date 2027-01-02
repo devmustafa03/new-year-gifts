@@ -1,0 +1,29 @@
+{
+  "workshop": {
+    "title": "Bosch first workshop in stuttgart 1886",
+    "creator": "Robert BOSCH GmbH",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Bosch_first_workshop_in_stuttgart_1886.jpg",
+    "width": 1280,
+    "height": 918
+  },
+  "tricycle": {
+    "title": "1900 De Dion-Bouton Tricycle photo2",
+    "creator": "Alf van Beem",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:1900_De_Dion-Bouton_Tricycle_photo2.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "plug-drawing": {
+    "title": "Common types of spark plug (Army Service Corps Training, Mechanical Transport, 1911)",
+    "creator": "Andy Dingley (scanner)",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Common_types_of_spark_plug_(Army_Service_Corps_Training,_Mechanical_Transport,_1911).jpg",
+    "width": 960,
+    "height": 549
+  }
+}

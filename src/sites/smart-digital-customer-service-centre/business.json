@@ -1,0 +1,54 @@
+{
+  "osm": "node/13042804820",
+  "name": "Smart Digital Customer Service Centre",
+  "country": "IN",
+  "kind": "amenity=internet_cafe",
+  "phone": "+91 79946 49504",
+  "street": "Vedivachan Koil to Vellayani, Mukaloormoola",
+  "city": "Thiruvananthapuram",
+  "state": "Kerala",
+  "postcode": "695001",
+  "lat": 8.4323135,
+  "lon": 77.0178429,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "09:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "18:00"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "alphabet-1846": {
+    "title": "Malayalam alphabet transliteration chart - Bailey 1846",
+    "creator": "Bailey, Benjamin [author]",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Malayalam_alphabet_transliteration_chart_-_Bailey_1846.jpg",
+    "width": 1280,
+    "height": 1809
+  },
+  "bailey-press": {
+    "title": "BenjaminBaileysPrintingPress",
+    "creator": "BeNiza",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:BenjaminBaileysPrintingPress.jpg",
+    "width": 1600,
+    "height": 2143
+  },
+  "cms-press": {
+    "title": "C.M.S. Press, Kottayam 03",
+    "creator": "Vis M",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:C.M.S._Press,_Kottayam_03.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

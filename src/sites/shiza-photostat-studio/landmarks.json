@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Belgian Waffle Co",
+    "kind": "amenity=fast_food",
+    "metres": 3,
+    "east": -3,
+    "north": 1
+  },
+  {
+    "name": "Scandy",
+    "kind": "amenity=ice_cream",
+    "metres": 9,
+    "east": -1,
+    "north": -9
+  },
+  {
+    "name": "Bodhi School for Painting and Music",
+    "kind": "amenity=music_school",
+    "metres": 22,
+    "east": 22,
+    "north": 0
+  },
+  {
+    "name": "Chinese Wok",
+    "kind": "amenity=fast_food",
+    "metres": 37,
+    "east": 35,
+    "north": -13
+  },
+  {
+    "name": "Santa Monica",
+    "kind": "amenity=bureau_de_change",
+    "metres": 39,
+    "east": -18,
+    "north": 35
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 40,
+    "east": 30,
+    "north": 26
+  },
+  {
+    "name": "Street Menu",
+    "kind": "amenity=fast_food",
+    "metres": 45,
+    "east": 7,
+    "north": -44
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 46,
+    "east": -25,
+    "north": 39
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 50,
+    "east": 25,
+    "north": 43
+  },
+  {
+    "name": "Roof Garden",
+    "kind": "amenity=bar",
+    "metres": 57,
+    "east": -44,
+    "north": 36
+  },
+  {
+    "name": "Frozen Bottle",
+    "kind": "amenity=cafe",
+    "metres": 59,
+    "east": 24,
+    "north": 54
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 65,
+    "east": 21,
+    "north": 62
+  },
+  {
+    "name": "Golden Dragon",
+    "kind": "amenity=restaurant",
+    "metres": 65,
+    "east": 56,
+    "north": -33
+  },
+  {
+    "name": "Haji Ali",
+    "kind": "amenity=fast_food",
+    "metres": 70,
+    "east": 21,
+    "north": -67
+  },
+  {
+    "name": "Chiramel Business Centre",
+    "kind": "amenity=internet_cafe",
+    "metres": 72,
+    "east": 65,
+    "north": -32
+  },
+  {
+    "name": "Silica",
+    "kind": "amenity=bar",
+    "metres": 73,
+    "east": -65,
+    "north": 33
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 81,
+    "east": 59,
+    "north": -55
+  },
+  {
+    "name": "The Mercy",
+    "kind": "tourism=hotel",
+    "metres": 87,
+    "east": -73,
+    "north": 47
+  },
+  {
+    "name": "Standard Chartered",
+    "kind": "amenity=bank",
+    "metres": 91,
+    "east": 17,
+    "north": 89
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 94,
+    "east": 14,
+    "north": 93
+  },
+  {
+    "name": "Caves & Waves",
+    "kind": "amenity=bar",
+    "metres": 100,
+    "east": -86,
+    "north": 52
+  },
+  {
+    "name": "Hotel Saffron",
+    "kind": "amenity=restaurant",
+    "metres": 127,
+    "east": -45,
+    "north": 119
+  },
+  {
+    "name": "Sanil's Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 128,
+    "east": 119,
+    "north": -47
+  },
+  {
+    "name": "St Paul's Lutheran Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 128,
+    "east": 3,
+    "north": 128
+  },
+  {
+    "name": "Union Bank of India",
+    "kind": "amenity=bank",
+    "metres": 154,
+    "east": 59,
+    "north": 142
+  },
+  {
+    "name": "Daily Dose",
+    "kind": "amenity=restaurant",
+    "metres": 155,
+    "east": 95,
+    "north": 123
+  },
+  {
+    "name": "Shalom Gents hostel",
+    "kind": "tourism=hostel",
+    "metres": 158,
+    "east": -120,
+    "north": 103
+  },
+  {
+    "name": "Hotel Krishnavilas",
+    "kind": "amenity=restaurant",
+    "metres": 159,
+    "east": 99,
+    "north": 124
+  },
+  {
+    "name": "Global Business Centre",
+    "kind": "amenity=coworking_space",
+    "metres": 160,
+    "east": 71,
+    "north": 143
+  },
+  {
+    "name": "Orbit Gbts hostel",
+    "kind": "tourism=hostel",
+    "metres": 165,
+    "east": -130,
+    "north": 102
+  },
+  {
+    "name": "Ravipuram",
+    "kind": "place=neighbourhood",
+    "metres": 179,
+    "east": 16,
+    "north": 178
+  },
+  {
+    "name": "Kanoos Cinema",
+    "kind": "amenity=cinema",
+    "metres": 189,
+    "east": 5,
+    "north": 189
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "kind": "amenity=bank",
+    "metres": 190,
+    "east": 149,
+    "north": -118
+  },
+  {
+    "name": "Elite Plastic",
+    "kind": "amenity=warehouse",
+    "metres": 198,
+    "east": 196,
+    "north": -28
+  },
+  {
+    "name": "Vismaya Ladies' Hostel",
+    "kind": "tourism=hostel",
+    "metres": 198,
+    "east": 195,
+    "north": -32
+  },
+  {
+    "name": "Cafe 17",
+    "kind": "amenity=restaurant",
+    "metres": 199,
+    "east": -157,
+    "north": 123
+  },
+  {
+    "name": "Bank of India",
+    "kind": "amenity=bank",
+    "metres": 199,
+    "east": -11,
+    "north": 199
+  },
+  {
+    "name": "Sree Krishnaswami Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 221,
+    "east": 178,
+    "north": 131
+  },
+  {
+    "name": "Orient Exchange",
+    "kind": "amenity=bureau_de_change",
+    "metres": 222,
+    "east": -27,
+    "north": 220
+  },
+  {
+    "name": "UCO Bank",
+    "kind": "amenity=bank",
+    "metres": 229,
+    "east": -67,
+    "north": 219
+  },
+  {
+    "name": "Mecotronics",
+    "kind": "amenity=warehouse",
+    "metres": 231,
+    "east": 223,
+    "north": -59
+  },
+  {
+    "name": "Chaitanya Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 237,
+    "east": 116,
+    "north": 207
+  },
+  {
+    "name": "IDFC First Bank",
+    "kind": "amenity=bank",
+    "metres": 244,
+    "east": -35,
+    "north": 241
+  },
+  {
+    "name": "Real Arabia",
+    "kind": "amenity=fast_food",
+    "metres": 255,
+    "east": 209,
+    "north": -146
+  },
+  {
+    "name": "Curry World",
+    "kind": "amenity=restaurant",
+    "metres": 257,
+    "east": 79,
+    "north": 245
+  },
+  {
+    "name": "Chai Bay",
+    "kind": "amenity=cafe",
+    "metres": 262,
+    "east": 214,
+    "north": -151
+  },
+  {
+    "name": "Aashirwad",
+    "kind": "tourism=hostel",
+    "metres": 266,
+    "east": 244,
+    "north": 105
+  },
+  {
+    "name": "Amma",
+    "kind": "tourism=hostel",
+    "metres": 268,
+    "east": 243,
+    "north": 114
+  },
+  {
+    "name": "Shalom Ladies Hostel",
+    "kind": "tourism=hostel",
+    "metres": 272,
+    "east": 80,
+    "north": 260
+  },
+  {
+    "name": "Loop Skatepark",
+    "kind": "leisure=pitch",
+    "metres": 276,
+    "east": 259,
+    "north": -95
+  },
+  {
+    "name": "Pizza Hut",
+    "kind": "amenity=restaurant",
+    "metres": 286,
+    "east": -40,
+    "north": 283
+  },
+  {
+    "name": "Sree Yogadarshan",
+    "kind": "leisure=fitness_centre",
+    "metres": 293,
+    "east": -125,
+    "north": 265
+  },
+  {
+    "name": "Ammachi Kada",
+    "kind": "amenity=fast_food",
+    "metres": 312,
+    "east": 312,
+    "north": -14
+  },
+  {
+    "name": "National Academy Of Music",
+    "kind": "amenity=music_school",
+    "metres": 321,
+    "east": 141,
+    "north": 288
+  },
+  {
+    "name": "vegetation",
+    "kind": "natural=wood",
+    "metres": 337,
+    "east": -179,
+    "north": 285
+  },
+  {
+    "name": "Yes Bank",
+    "kind": "amenity=bank",
+    "metres": 356,
+    "east": -52,
+    "north": 352
+  },
+  {
+    "name": "South Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 365,
+    "east": -51,
+    "north": 361
+  },
+  {
+    "name": "Octane",
+    "kind": "leisure=fitness_centre",
+    "metres": 369,
+    "east": 368,
+    "north": -27
+  },
+  {
+    "name": "Nikhil Homely Meals",
+    "kind": "amenity=fast_food",
+    "metres": 370,
+    "east": 298,
+    "north": -220
+  },
+  {
+    "name": "Hotel Dhanya",
+    "kind": "amenity=restaurant",
+    "metres": 403,
+    "east": 85,
+    "north": 394
+  },
+  {
+    "name": "Our Home",
+    "kind": "tourism=hostel",
+    "metres": 406,
+    "east": 115,
+    "north": 389
+  },
+  {
+    "name": "Medical Trust Hospital",
+    "kind": "amenity=hospital",
+    "metres": 410,
+    "east": -40,
+    "north": 408
+  },
+  {
+    "name": "Florys Homely Meals",
+    "kind": "amenity=restaurant",
+    "metres": 411,
+    "east": 355,
+    "north": -207
+  },
+  {
+    "name": "Atlantis",
+    "kind": "place=neighbourhood",
+    "metres": 414,
+    "east": 292,
+    "north": -293
+  },
+  {
+    "name": "Wakf Tribunal",
+    "kind": "amenity=courthouse",
+    "metres": 415,
+    "east": 318,
+    "north": 267
+  },
+  {
+    "name": "Anugraha Gents Hostel",
+    "kind": "tourism=hostel",
+    "metres": 420,
+    "east": 169,
+    "north": 384
+  },
+  {
+    "name": "Saraf Hospital",
+    "kind": "amenity=hospital",
+    "metres": 421,
+    "east": -167,
+    "north": 386
+  },
+  {
+    "name": "Additional District & Sessions Court",
+    "kind": "amenity=courthouse",
+    "metres": 424,
+    "east": 323,
+    "north": 275
+  },
+  {
+    "name": "In Out Burger",
+    "kind": "amenity=fast_food",
+    "metres": 427,
+    "east": 362,
+    "north": -227
+  },
+  {
+    "name": "Milano Ice Cream",
+    "kind": "amenity=ice_cream",
+    "metres": 427,
+    "east": -69,
+    "north": 421
+  },
+  {
+    "name": "Maharaja Roller Skating Academy",
+    "kind": "leisure=pitch",
+    "metres": 437,
+    "east": 368,
+    "north": 235
+  },
+  {
+    "name": "Perumanoor",
+    "kind": "place=suburb",
+    "metres": 446,
+    "east": 184,
+    "north": -406
+  },
+  {
+    "name": "Hotel Punnoose",
+    "kind": "amenity=restaurant",
+    "metres": 452,
+    "east": 206,
+    "north": 402
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 455,
+    "east": -117,
+    "north": 440
+  },
+  {
+    "name": "Toddy Shop",
+    "kind": "amenity=pub",
+    "metres": 461,
+    "east": 388,
+    "north": -249
+  },
+  {
+    "name": "Hotel Centre Point",
+    "kind": "tourism=hotel",
+    "metres": 471,
+    "east": -35,
+    "north": 470
+  },
+  {
+    "name": "Tristar Presidency",
+    "kind": "tourism=hotel",
+    "metres": 471,
+    "east": 464,
+    "north": 79
+  },
+  {
+    "name": "Jayadevan Stores & Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 474,
+    "east": 385,
+    "north": 277
+  },
+  {
+    "name": "Cochin Shipyard Limited",
+    "kind": "waterway=boatyard",
+    "metres": 475,
+    "east": 279,
+    "north": -384
+  },
+  {
+    "name": "Mia Ladies Hostel",
+    "kind": "tourism=hostel",
+    "metres": 484,
+    "east": 181,
+    "north": 449
+  },
+  {
+    "name": "Foodies Hub 001",
+    "kind": "amenity=fast_food",
+    "metres": 489,
+    "east": 420,
+    "north": -251
+  },
+  {
+    "name": "Corporation Bank",
+    "kind": "amenity=bank",
+    "metres": 490,
+    "east": -85,
+    "north": 483
+  },
+  {
+    "name": "Raj Electrical & Engineering Industries",
+    "kind": "man_made=works",
+    "metres": 490,
+    "east": 484,
+    "north": -74
+  },
+  {
+    "name": "Lucky",
+    "kind": "amenity=fast_food",
+    "metres": 492,
+    "east": 423,
+    "north": -251
+  },
+  {
+    "name": "Kowdi House",
+    "kind": "tourism=guest_house",
+    "metres": 523,
+    "east": -267,
+    "north": 450
+  },
+  {
+    "name": "Royal Brothers",
+    "kind": "amenity=motorcycle_rental",
+    "metres": 529,
+    "east": 334,
+    "north": 410
+  },
+  {
+    "name": "Cochin Shipyard Historic Line",
+    "kind": "railway=disused",
+    "metres": 529,
+    "east": 429,
+    "north": -310
+  },
+  {
+    "name": "Arameka",
+    "kind": "tourism=hotel",
+    "metres": 538,
+    "east": 514,
+    "north": 158
+  },
+  {
+    "name": "Vasan Eye Care Hospital",
+    "kind": "amenity=hospital",
+    "metres": 538,
+    "east": 390,
+    "north": -371
+  },
+  {
+    "name": "GS Coffee House",
+    "kind": "amenity=fast_food",
+    "metres": 544,
+    "east": -279,
+    "north": 467
+  }
+]

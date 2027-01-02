@@ -1,0 +1,38 @@
+{
+  "lighthouse": {
+    "title": "Tangasseri Lighthouse",
+    "creator": "ANOOP R",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tangasseri_Lighthouse.jpg",
+    "width": 1280,
+    "height": 1707
+  },
+  "laterite": {
+    "title": "Laterite quarry, Malappuram, Kerala, India",
+    "creator": "Praveenp",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Laterite_quarry,_Malappuram,_Kerala,_India.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  "cashew": {
+    "title": "Cashewnuts hanging on a Cashew Tree",
+    "creator": "Vinayaraj",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cashewnuts_hanging_on_a_Cashew_Tree.jpg",
+    "width": 1600,
+    "height": 1116
+  },
+  "pond": {
+    "title": "Punthalathazham mangalathu pond",
+    "creator": "Vinodquilon",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Punthalathazham_mangalathu_pond.JPG",
+    "width": 1600,
+    "height": 900
+  }
+}

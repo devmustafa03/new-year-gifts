@@ -1,0 +1,422 @@
+[
+  {
+    "name": "Main market, Vandiperiyar",
+    "kind": "amenity=marketplace",
+    "metres": 45,
+    "east": -23,
+    "north": 39
+  },
+  {
+    "name": "2K Cafe",
+    "kind": "amenity=cafe",
+    "metres": 56,
+    "east": -17,
+    "north": 53
+  },
+  {
+    "name": "Unoin Bank and ATM",
+    "kind": "amenity=bank",
+    "metres": 60,
+    "east": -52,
+    "north": 30
+  },
+  {
+    "name": "Vasan Hospital",
+    "kind": "amenity=hospital",
+    "metres": 71,
+    "east": -44,
+    "north": 56
+  },
+  {
+    "name": "Black and White",
+    "kind": "amenity=cafe",
+    "metres": 82,
+    "east": -49,
+    "north": 66
+  },
+  {
+    "name": "Thattukada",
+    "kind": "amenity=fast_food",
+    "metres": 83,
+    "east": -62,
+    "north": 55
+  },
+  {
+    "name": "High Range English Medium School Vandiperiyar",
+    "kind": "amenity=school",
+    "metres": 91,
+    "east": -76,
+    "north": -50
+  },
+  {
+    "name": "Vandiperiyar",
+    "kind": "place=town",
+    "metres": 95,
+    "east": -84,
+    "north": 45
+  },
+  {
+    "name": "Sabu Coffee Bar",
+    "kind": "amenity=cafe",
+    "metres": 98,
+    "east": -26,
+    "north": 94
+  },
+  {
+    "name": "Bismi Broilers",
+    "kind": "amenity=fast_food",
+    "metres": 119,
+    "east": -118,
+    "north": 18
+  },
+  {
+    "name": "Pranab Hospital",
+    "kind": "amenity=hospital",
+    "metres": 129,
+    "east": -61,
+    "north": 114
+  },
+  {
+    "name": "Assumption Roman Catholic Latin Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 132,
+    "east": -102,
+    "north": 83
+  },
+  {
+    "name": "Mubarak Spices",
+    "kind": "tourism=information",
+    "metres": 141,
+    "east": 14,
+    "north": 140
+  },
+  {
+    "name": "ICDB Bank",
+    "kind": "amenity=bank",
+    "metres": 154,
+    "east": -11,
+    "north": 154
+  },
+  {
+    "name": "Idukki District Co-Operative Bank Ltd",
+    "kind": "amenity=bank",
+    "metres": 160,
+    "east": 1,
+    "north": 160
+  },
+  {
+    "name": "Taj Resturant",
+    "kind": "amenity=restaurant",
+    "metres": 165,
+    "east": 9,
+    "north": 165
+  },
+  {
+    "name": "Vandiperiyar Old Bridge",
+    "kind": "bridge=yes",
+    "metres": 168,
+    "east": -167,
+    "north": 14
+  },
+  {
+    "name": "Vandiperiyar Bridge",
+    "kind": "man_made=bridge",
+    "metres": 168,
+    "east": -166,
+    "north": 28
+  },
+  {
+    "name": "Government Lower Primary School Vandiperiyar",
+    "kind": "amenity=school",
+    "metres": 170,
+    "east": -11,
+    "north": -170
+  },
+  {
+    "name": "NH220",
+    "kind": "bridge=yes",
+    "metres": 173,
+    "east": -171,
+    "north": 27
+  },
+  {
+    "name": "OYO 10840 Hotel Periyar Towers",
+    "kind": "leisure=resort",
+    "metres": 186,
+    "east": -86,
+    "north": 165
+  },
+  {
+    "name": "Residential Road",
+    "kind": "bridge=yes",
+    "metres": 206,
+    "east": -55,
+    "north": 199
+  },
+  {
+    "name": "Kerala State Electricity Board",
+    "kind": "place=locality",
+    "metres": 216,
+    "east": 64,
+    "north": 206
+  },
+  {
+    "name": "ST Joseph English Medium High School Vandiperiyar",
+    "kind": "amenity=school",
+    "metres": 241,
+    "east": -185,
+    "north": 154
+  },
+  {
+    "name": "Chandra residency",
+    "kind": "tourism=hotel",
+    "metres": 246,
+    "east": 66,
+    "north": 237
+  },
+  {
+    "name": "Muthoottu Mini Financiers Ltd",
+    "kind": "amenity=bank",
+    "metres": 248,
+    "east": 81,
+    "north": 234
+  },
+  {
+    "name": "St. Joseph's English Medium High School",
+    "kind": "amenity=school",
+    "metres": 282,
+    "east": -67,
+    "north": 274
+  },
+  {
+    "name": "Jay yem Lodge",
+    "kind": "tourism=motel",
+    "metres": 287,
+    "east": -283,
+    "north": 46
+  },
+  {
+    "name": "Springdale hotel",
+    "kind": "amenity=bar",
+    "metres": 299,
+    "east": -295,
+    "north": 48
+  },
+  {
+    "name": "Pasumala jn. Market",
+    "kind": "amenity=marketplace",
+    "metres": 311,
+    "east": -303,
+    "north": -72
+  },
+  {
+    "name": "Hotel Arya",
+    "kind": "tourism=hotel",
+    "metres": 339,
+    "east": -336,
+    "north": -42
+  },
+  {
+    "name": "Community Health Centre Vandiperyar",
+    "kind": "amenity=hospital",
+    "metres": 341,
+    "east": -338,
+    "north": -47
+  },
+  {
+    "name": "Saranya Sweets",
+    "kind": "amenity=cafe",
+    "metres": 361,
+    "east": -355,
+    "north": -66
+  },
+  {
+    "name": "Mar Thoma Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 388,
+    "east": -385,
+    "north": -50
+  },
+  {
+    "name": "Sree Coffee Bar Vandiperiyar",
+    "kind": "amenity=cafe",
+    "metres": 389,
+    "east": -379,
+    "north": -87
+  },
+  {
+    "name": "Spring Dale",
+    "kind": "leisure=resort",
+    "metres": 392,
+    "east": -377,
+    "north": 108
+  },
+  {
+    "name": "Post Office,Vandiperiyar",
+    "kind": "amenity=post_office",
+    "metres": 402,
+    "east": -381,
+    "north": -127
+  },
+  {
+    "name": "Vishnu & Vignesh Tea Stall",
+    "kind": "amenity=cafe",
+    "metres": 404,
+    "east": -392,
+    "north": -96
+  },
+  {
+    "name": "Akshaya Centre, Vandipperiyar",
+    "kind": "amenity=internet_cafe",
+    "metres": 404,
+    "east": -395,
+    "north": -85
+  },
+  {
+    "name": "Zigma Audios, Vandiperiyar",
+    "kind": "amenity=studio",
+    "metres": 408,
+    "east": -400,
+    "north": -82
+  },
+  {
+    "name": "Vandiperiyar (bus_station)",
+    "kind": "amenity=bus_station",
+    "metres": 424,
+    "east": -409,
+    "north": -111
+  },
+  {
+    "name": "factory",
+    "kind": "man_made=works",
+    "metres": 425,
+    "east": -318,
+    "north": -282
+  },
+  {
+    "name": "volleyball ground",
+    "kind": "leisure=pitch",
+    "metres": 436,
+    "east": -430,
+    "north": -72
+  },
+  {
+    "name": "KL-KEL-KMVD-50-AICS-06-308",
+    "kind": "man_made=surveillance",
+    "metres": 437,
+    "east": -421,
+    "north": -116
+  },
+  {
+    "name": "Panchayath Library",
+    "kind": "amenity=library",
+    "metres": 457,
+    "east": -448,
+    "north": -91
+  },
+  {
+    "name": "Poabs Estate Kulam, Vandiperiyar",
+    "kind": "natural=water",
+    "metres": 461,
+    "east": 455,
+    "north": 75
+  },
+  {
+    "name": "Essar Global Fund Limited Finance Vandiperiyar",
+    "kind": "amenity=bank",
+    "metres": 495,
+    "east": -465,
+    "north": -171
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 501,
+    "east": -450,
+    "north": -220
+  },
+  {
+    "name": "New Life AG Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 565,
+    "east": -509,
+    "north": -246
+  },
+  {
+    "name": "Mini stadium,Vandiperiyar",
+    "kind": "leisure=playground",
+    "metres": 607,
+    "east": -570,
+    "north": -209
+  },
+  {
+    "name": "Mohydeen Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 634,
+    "east": 378,
+    "north": 509
+  },
+  {
+    "name": "Poabs estate Inchikadu Kulam",
+    "kind": "natural=water",
+    "metres": 641,
+    "east": 415,
+    "north": -488
+  },
+  {
+    "name": "Inchikadu Kulam",
+    "kind": "natural=water",
+    "metres": 647,
+    "east": 646,
+    "north": -31
+  },
+  {
+    "name": "MUHYIDHEEN JUMA MASJID",
+    "kind": "amenity=place_of_worship",
+    "metres": 678,
+    "east": 386,
+    "north": 558
+  },
+  {
+    "name": "Vandiperiyar Service Co-operative Bank",
+    "kind": "amenity=bank",
+    "metres": 703,
+    "east": -631,
+    "north": -309
+  },
+  {
+    "name": "Kakki Kavala",
+    "kind": "place=hamlet",
+    "metres": 766,
+    "east": 483,
+    "north": 594
+  },
+  {
+    "name": "Police Station ,Vandipeiyar",
+    "kind": "amenity=police",
+    "metres": 774,
+    "east": -677,
+    "north": -376
+  },
+  {
+    "name": "LIC Building",
+    "kind": "place=locality",
+    "metres": 804,
+    "east": -713,
+    "north": -372
+  },
+  {
+    "name": "Government Upper Primary Schooo Vandiperiyar",
+    "kind": "amenity=school",
+    "metres": 996,
+    "east": -971,
+    "north": 220
+  },
+  {
+    "name": "Periyar",
+    "kind": "waterway=river",
+    "metres": 5568,
+    "east": -1450,
+    "north": 5376
+  }
+]

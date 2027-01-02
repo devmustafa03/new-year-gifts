@@ -1,0 +1,611 @@
+[
+  {
+    "name": "Kuttichira Junction",
+    "kind": "place=neighbourhood",
+    "metres": 39,
+    "east": 39,
+    "north": 4
+  },
+  {
+    "name": "auto taxi stand",
+    "kind": "amenity=taxi",
+    "metres": 141,
+    "east": 141,
+    "north": 10
+  },
+  {
+    "name": "Matrix online service center,kuttichira",
+    "kind": "amenity=internet_cafe",
+    "metres": 159,
+    "east": 157,
+    "north": -25
+  },
+  {
+    "name": "Keralodayam Public Library",
+    "kind": "amenity=library",
+    "metres": 166,
+    "east": 165,
+    "north": 13
+  },
+  {
+    "name": "Zam zam bakery സം സം ബേക്കറി",
+    "kind": "amenity=cafe",
+    "metres": 180,
+    "east": 173,
+    "north": 48
+  },
+  {
+    "name": "Mohanan Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 206,
+    "east": 206,
+    "north": 6
+  },
+  {
+    "name": "Kuttichira Fish and Vegetables Market",
+    "kind": "amenity=marketplace",
+    "metres": 221,
+    "east": 221,
+    "north": 12
+  },
+  {
+    "name": "Kuttichira rifayi masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 275,
+    "east": 177,
+    "north": -211
+  },
+  {
+    "name": "welding workshop",
+    "kind": "man_made=works",
+    "metres": 299,
+    "east": 298,
+    "north": 20
+  },
+  {
+    "name": "kuttichira mosques",
+    "kind": "amenity=place_of_worship",
+    "metres": 312,
+    "east": 54,
+    "north": 307
+  },
+  {
+    "name": "Punneth MahaGanapathy Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 376,
+    "east": -368,
+    "north": 79
+  },
+  {
+    "name": "Harijan L.P.S",
+    "kind": "amenity=school",
+    "metres": 385,
+    "east": 32,
+    "north": -384
+  },
+  {
+    "name": "Golden Jubilee Hostel",
+    "kind": "tourism=hostel",
+    "metres": 405,
+    "east": -338,
+    "north": 223
+  },
+  {
+    "name": "Pournamy Auditorium",
+    "kind": "amenity=events_venue",
+    "metres": 408,
+    "east": 378,
+    "north": -153
+  },
+  {
+    "name": "Anganvadi No 69",
+    "kind": "amenity=kindergarten",
+    "metres": 411,
+    "east": 385,
+    "north": 144
+  },
+  {
+    "name": "Pentex studio",
+    "kind": "amenity=studio",
+    "metres": 443,
+    "east": 440,
+    "north": 52
+  },
+  {
+    "name": "Crescent home",
+    "kind": "tourism=motel",
+    "metres": 450,
+    "east": 161,
+    "north": 420
+  },
+  {
+    "name": "kOCHUKAVU BHAGAVATHI TEMPLE",
+    "kind": "amenity=place_of_worship",
+    "metres": 461,
+    "east": 433,
+    "north": 157
+  },
+  {
+    "name": "Pandarakulam Thodu",
+    "kind": "waterway=stream",
+    "metres": 473,
+    "east": 469,
+    "north": 62
+  },
+  {
+    "name": "Anganvadi No 174",
+    "kind": "amenity=kindergarten",
+    "metres": 493,
+    "east": 147,
+    "north": -471
+  },
+  {
+    "name": "Peroor Sreekrishna Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 526,
+    "east": 114,
+    "north": 513
+  },
+  {
+    "name": "Golden Jubilee Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 527,
+    "east": -249,
+    "north": 465
+  },
+  {
+    "name": "Golden Jubilee C Block",
+    "kind": "tourism=hostel",
+    "metres": 527,
+    "east": -263,
+    "north": 457
+  },
+  {
+    "name": "Golden jubilee B Block",
+    "kind": "tourism=hostel",
+    "metres": 530,
+    "east": -242,
+    "north": 471
+  },
+  {
+    "name": "Golden Jubilee Mess",
+    "kind": "amenity=food_court",
+    "metres": 531,
+    "east": -238,
+    "north": 475
+  },
+  {
+    "name": "TKM Golden Jubilee Hostel",
+    "kind": "amenity=college",
+    "metres": 543,
+    "east": -254,
+    "north": 480
+  },
+  {
+    "name": "Golden Jubilee D Block",
+    "kind": "tourism=hostel",
+    "metres": 553,
+    "east": -222,
+    "north": 506
+  },
+  {
+    "name": "Golden Jubilee A Block",
+    "kind": "tourism=hostel",
+    "metres": 565,
+    "east": -280,
+    "north": 491
+  },
+  {
+    "name": "UGC ladies hostel C-block",
+    "kind": "tourism=hostel",
+    "metres": 568,
+    "east": -369,
+    "north": 432
+  },
+  {
+    "name": "Erattakulangara temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 593,
+    "east": -585,
+    "north": -95
+  },
+  {
+    "name": "temple lake",
+    "kind": "natural=water",
+    "metres": 602,
+    "east": -597,
+    "north": -78
+  },
+  {
+    "name": "Trust Hostel Annex 2",
+    "kind": "tourism=hostel",
+    "metres": 605,
+    "east": 184,
+    "north": 576
+  },
+  {
+    "name": "hotel",
+    "kind": "amenity=restaurant",
+    "metres": 607,
+    "east": 594,
+    "north": 124
+  },
+  {
+    "name": "UGC hostel ground",
+    "kind": "amenity=college",
+    "metres": 607,
+    "east": -402,
+    "north": 455
+  },
+  {
+    "name": "TKM UGC hostel",
+    "kind": "amenity=college",
+    "metres": 607,
+    "east": -402,
+    "north": 455
+  },
+  {
+    "name": "The Thangal Kunju Musaliar College of Engineering",
+    "kind": "tourism=hostel",
+    "metres": 608,
+    "east": 199,
+    "north": 574
+  },
+  {
+    "name": "TKMCE Annex-2 Block B",
+    "kind": "tourism=hostel",
+    "metres": 610,
+    "east": 212,
+    "north": 572
+  },
+  {
+    "name": "UGC ladies hostel D- block",
+    "kind": "tourism=hostel",
+    "metres": 614,
+    "east": -391,
+    "north": 474
+  },
+  {
+    "name": "Amrita Vidyalayam",
+    "kind": "amenity=school",
+    "metres": 615,
+    "east": 84,
+    "north": 609
+  },
+  {
+    "name": "Thangak Kunju Musliyaar College Of Engineering Annex-2 Block A",
+    "kind": "tourism=hostel",
+    "metres": 616,
+    "east": 225,
+    "north": 573
+  },
+  {
+    "name": "UGC ladies hostel B-block",
+    "kind": "tourism=hostel",
+    "metres": 631,
+    "east": -432,
+    "north": 460
+  },
+  {
+    "name": "sarangi music school",
+    "kind": "amenity=music_school",
+    "metres": 635,
+    "east": -44,
+    "north": 633
+  },
+  {
+    "name": "UGC ladies hostel A-block",
+    "kind": "tourism=hostel",
+    "metres": 635,
+    "east": -415,
+    "north": 481
+  },
+  {
+    "name": "Anganvadi No 70",
+    "kind": "amenity=kindergarten",
+    "metres": 657,
+    "east": 192,
+    "north": 628
+  },
+  {
+    "name": "Anganvadi No 67",
+    "kind": "amenity=kindergarten",
+    "metres": 664,
+    "east": 478,
+    "north": -461
+  },
+  {
+    "name": "burger hub",
+    "kind": "amenity=cafe",
+    "metres": 673,
+    "east": -51,
+    "north": 671
+  },
+  {
+    "name": "Peroor karunallor bhagavati temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 685,
+    "east": 539,
+    "north": 422
+  },
+  {
+    "name": "Taiba hostel",
+    "kind": "tourism=hostel",
+    "metres": 686,
+    "east": 41,
+    "north": 685
+  },
+  {
+    "name": "Campus hostel block 5",
+    "kind": "tourism=hostel",
+    "metres": 689,
+    "east": -259,
+    "north": 639
+  },
+  {
+    "name": "HALASTHANAM",
+    "kind": "tourism=hostel",
+    "metres": 689,
+    "east": -480,
+    "north": 494
+  },
+  {
+    "name": "Dheshasevaka grandhashala",
+    "kind": "amenity=library",
+    "metres": 697,
+    "east": 258,
+    "north": 647
+  },
+  {
+    "name": "Anzar Hostel",
+    "kind": "tourism=hostel",
+    "metres": 697,
+    "east": -111,
+    "north": 688
+  },
+  {
+    "name": "Puthucherikulam",
+    "kind": "natural=water",
+    "metres": 698,
+    "east": 683,
+    "north": 145
+  },
+  {
+    "name": "Campus hostel block 4",
+    "kind": "tourism=hostel",
+    "metres": 699,
+    "east": -298,
+    "north": 632
+  },
+  {
+    "name": "Aaniyil Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 700,
+    "east": -656,
+    "north": -245
+  },
+  {
+    "name": "Campus Hostel Mess",
+    "kind": "amenity=food_court",
+    "metres": 708,
+    "east": -335,
+    "north": 624
+  },
+  {
+    "name": "Peroor karunallor bhagavati temple, Auditorium",
+    "kind": "amenity=conference_centre",
+    "metres": 708,
+    "east": 531,
+    "north": 468
+  },
+  {
+    "name": "TKM Ladies hostel",
+    "kind": "tourism=hostel",
+    "metres": 716,
+    "east": -35,
+    "north": 715
+  },
+  {
+    "name": "Working womens Hostel",
+    "kind": "tourism=hostel",
+    "metres": 716,
+    "east": -434,
+    "north": 570
+  },
+  {
+    "name": "LMSBBH Kundara",
+    "kind": "amenity=hospital",
+    "metres": 717,
+    "east": 463,
+    "north": 547
+  },
+  {
+    "name": "Campus hostel block 3",
+    "kind": "tourism=hostel",
+    "metres": 722,
+    "east": -363,
+    "north": 624
+  },
+  {
+    "name": "Tkm Ladies Hostel",
+    "kind": "tourism=hostel",
+    "metres": 725,
+    "east": -47,
+    "north": 723
+  },
+  {
+    "name": "Sharaful Islam Madrasa",
+    "kind": "amenity=place_of_worship",
+    "metres": 733,
+    "east": -471,
+    "north": 562
+  },
+  {
+    "name": "TKM swimming pool",
+    "kind": "leisure=swimming_pool",
+    "metres": 735,
+    "east": 32,
+    "north": 734
+  },
+  {
+    "name": "Campus hostel block 2",
+    "kind": "tourism=hostel",
+    "metres": 737,
+    "east": -398,
+    "north": 620
+  },
+  {
+    "name": "Campus Hostel volleyball court",
+    "kind": "leisure=pitch",
+    "metres": 748,
+    "east": -417,
+    "north": 621
+  },
+  {
+    "name": "karunallor temple pond",
+    "kind": "natural=water",
+    "metres": 749,
+    "east": 613,
+    "north": 431
+  },
+  {
+    "name": "vellavil shree dhurga devi temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 752,
+    "east": 585,
+    "north": -472
+  },
+  {
+    "name": "Campus hostel block 1",
+    "kind": "tourism=hostel",
+    "metres": 754,
+    "east": -434,
+    "north": 616
+  },
+  {
+    "name": "Al Hostel",
+    "kind": "tourism=hostel",
+    "metres": 760,
+    "east": -193,
+    "north": 735
+  },
+  {
+    "name": "chemical square",
+    "kind": "leisure=park",
+    "metres": 776,
+    "east": -398,
+    "north": 666
+  },
+  {
+    "name": "king roshan's house",
+    "kind": "amenity=place_of_worship",
+    "metres": 797,
+    "east": 749,
+    "north": -271
+  },
+  {
+    "name": "Pandaarakulam Thodu",
+    "kind": "waterway=stream",
+    "metres": 800,
+    "east": 528,
+    "north": 601
+  },
+  {
+    "name": "TKMCPS ground",
+    "kind": "amenity=school",
+    "metres": 802,
+    "east": -49,
+    "north": 801
+  },
+  {
+    "name": "Mechanical Square",
+    "kind": "amenity=conference_centre",
+    "metres": 813,
+    "east": -378,
+    "north": 720
+  },
+  {
+    "name": "bridge connecting mech block",
+    "kind": "man_made=bridge",
+    "metres": 858,
+    "east": -384,
+    "north": 767
+  },
+  {
+    "name": "Anganvadi No 66",
+    "kind": "amenity=kindergarten",
+    "metres": 867,
+    "east": 630,
+    "north": 595
+  },
+  {
+    "name": "canteen",
+    "kind": "amenity=food_court",
+    "metres": 872,
+    "east": -300,
+    "north": 819
+  },
+  {
+    "name": "TKM College of Engineering",
+    "kind": "amenity=college",
+    "metres": 875,
+    "east": -334,
+    "north": 809
+  },
+  {
+    "name": "ithaas chayakada",
+    "kind": "amenity=cafe",
+    "metres": 876,
+    "east": -399,
+    "north": 780
+  },
+  {
+    "name": "Thekkedathu Sree Bhagavathy Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 881,
+    "east": -671,
+    "north": -571
+  },
+  {
+    "name": "Peroor Shree Meenakshi Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 892,
+    "east": 328,
+    "north": -830
+  },
+  {
+    "name": "Kairali Pond",
+    "kind": "natural=water",
+    "metres": 907,
+    "east": 637,
+    "north": 646
+  },
+  {
+    "name": "Thangal Kunju Musliyar Civil Engineering Library",
+    "kind": "amenity=library",
+    "metres": 915,
+    "east": -249,
+    "north": 880
+  },
+  {
+    "name": "SMD public school play ground",
+    "kind": "amenity=school",
+    "metres": 934,
+    "east": 457,
+    "north": -814
+  },
+  {
+    "name": "TKM Higher Secondary School Karicode",
+    "kind": "amenity=school",
+    "metres": 955,
+    "east": -193,
+    "north": 935
+  },
+  {
+    "name": "Kollam – Sengottai railway line",
+    "kind": "railway=rail",
+    "metres": 1473,
+    "east": 243,
+    "north": 1453
+  }
+]

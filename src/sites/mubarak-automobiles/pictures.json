@@ -1,0 +1,47 @@
+{
+  "river": {
+    "title": "Periyar River @ Vandiperiyar - panoramio",
+    "creator": "Jaseem Hamza",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Periyar_River_@_Vandiperiyar_-_panoramio.jpg",
+    "width": 960,
+    "height": 720
+  },
+  "tea-road": {
+    "title": "Tea plantations in Periyar - panoramio (3)",
+    "creator": "Jaseem Hamza",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tea_plantations_in_Periyar_-_panoramio_(3).jpg",
+    "width": 960,
+    "height": 720
+  },
+  "mist": {
+    "title": "Landscape of kerala 14",
+    "creator": "Joffon008",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Landscape_of_kerala_14.jpg",
+    "width": 1600,
+    "height": 900
+  },
+  "ghat-road": {
+    "title": "Idukki Ghat Road - panoramio (1)",
+    "creator": "Jaseem Hamza",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Idukki_Ghat_Road_-_panoramio_(1).jpg",
+    "width": 960,
+    "height": 720
+  },
+  "tea-hill": {
+    "title": "Tea Plantation near Vandiperiyar",
+    "creator": "Sibyperiyar",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tea_Plantation_near_Vandiperiyar.JPG",
+    "width": 1600,
+    "height": 1200
+  }
+}

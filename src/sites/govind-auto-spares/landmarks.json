@@ -1,0 +1,331 @@
+[
+  {
+    "name": "padheyam food court",
+    "kind": "amenity=restaurant",
+    "metres": 58,
+    "east": 50,
+    "north": -30
+  },
+  {
+    "name": "Patheyam Food Court",
+    "kind": "amenity=restaurant",
+    "metres": 60,
+    "east": 50,
+    "north": -34
+  },
+  {
+    "name": "state bank of travancore",
+    "kind": "amenity=bank",
+    "metres": 117,
+    "east": 117,
+    "north": 4
+  },
+  {
+    "name": "Thuruvakulam (thuruvakkal temple kulam)",
+    "kind": "natural=water",
+    "metres": 151,
+    "east": -56,
+    "north": -140
+  },
+  {
+    "name": "thuruvila sree dharma sastha temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 156,
+    "east": -93,
+    "north": -125
+  },
+  {
+    "name": "devi studio",
+    "kind": "amenity=studio",
+    "metres": 179,
+    "east": 177,
+    "north": 26
+  },
+  {
+    "name": "peadikkadu panjiyamma bhagavathi temple and trust",
+    "kind": "amenity=place_of_worship",
+    "metres": 216,
+    "east": -88,
+    "north": -197
+  },
+  {
+    "name": "IDBI Bank",
+    "kind": "amenity=bank",
+    "metres": 238,
+    "east": 229,
+    "north": 63
+  },
+  {
+    "name": "idiyadikode devi temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 260,
+    "east": -212,
+    "north": -150
+  },
+  {
+    "name": "Prashant Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 264,
+    "east": -71,
+    "north": 254
+  },
+  {
+    "name": "K S Chapati Kada",
+    "kind": "amenity=fast_food",
+    "metres": 294,
+    "east": -219,
+    "north": -196
+  },
+  {
+    "name": "sasi's tea shop",
+    "kind": "amenity=restaurant",
+    "metres": 322,
+    "east": 307,
+    "north": 98
+  },
+  {
+    "name": "sree narayanaguru mandiram",
+    "kind": "amenity=place_of_worship",
+    "metres": 323,
+    "east": 314,
+    "north": 74
+  },
+  {
+    "name": "Sree Chitira Thirunal Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 327,
+    "east": -324,
+    "north": -43
+  },
+  {
+    "name": "Centre For Development Studies",
+    "kind": "amenity=college",
+    "metres": 330,
+    "east": 41,
+    "north": 327
+  },
+  {
+    "name": "prasanth nagar football ground",
+    "kind": "leisure=playground",
+    "metres": 469,
+    "east": -100,
+    "north": 458
+  },
+  {
+    "name": "AIM FIT Combat and fitness centre",
+    "kind": "leisure=fitness_centre",
+    "metres": 503,
+    "east": 209,
+    "north": 458
+  },
+  {
+    "name": "HDFC Bank ATM",
+    "kind": "amenity=bank",
+    "metres": 514,
+    "east": -435,
+    "north": -273
+  },
+  {
+    "name": "new kerala hotel",
+    "kind": "tourism=hotel",
+    "metres": 530,
+    "east": -451,
+    "north": -278
+  },
+  {
+    "name": "Hotel Palace",
+    "kind": "amenity=restaurant",
+    "metres": 530,
+    "east": 212,
+    "north": 486
+  },
+  {
+    "name": "prasanth nagar post office",
+    "kind": "amenity=post_office",
+    "metres": 552,
+    "east": -2,
+    "north": 552
+  },
+  {
+    "name": "omanakulam",
+    "kind": "natural=water",
+    "metres": 552,
+    "east": -537,
+    "north": 129
+  },
+  {
+    "name": "prasanth nagar allottees club and park",
+    "kind": "leisure=park",
+    "metres": 556,
+    "east": 13,
+    "north": 556
+  },
+  {
+    "name": "Prasanth Nagar Badminton Court",
+    "kind": "leisure=pitch",
+    "metres": 567,
+    "east": 32,
+    "north": 566
+  },
+  {
+    "name": "Akkulam co-operative society limited",
+    "kind": "amenity=bank",
+    "metres": 572,
+    "east": -507,
+    "north": -264
+  },
+  {
+    "name": "aroma fast food restaurant",
+    "kind": "amenity=fast_food",
+    "metres": 572,
+    "east": -505,
+    "north": -269
+  },
+  {
+    "name": "thuruvikal branch post office",
+    "kind": "amenity=post_office",
+    "metres": 580,
+    "east": -497,
+    "north": -299
+  },
+  {
+    "name": "gurudeva mandiram(statue)",
+    "kind": "amenity=place_of_worship",
+    "metres": 596,
+    "east": -518,
+    "north": -294
+  },
+  {
+    "name": "aroma fast food",
+    "kind": "amenity=fast_food",
+    "metres": 600,
+    "east": -532,
+    "north": -277
+  },
+  {
+    "name": "Akkulam Co-operative Society Limited",
+    "kind": "amenity=bank",
+    "metres": 605,
+    "east": -540,
+    "north": -272
+  },
+  {
+    "name": "Medical College, Thiruvananthapuram",
+    "kind": "amenity=hospital",
+    "metres": 650,
+    "east": 408,
+    "north": -506
+  },
+  {
+    "name": "Medical College Ladies Hostal",
+    "kind": "tourism=hostel",
+    "metres": 668,
+    "east": 650,
+    "north": -152
+  },
+  {
+    "name": "Immunisation Clinic",
+    "kind": "amenity=hospital",
+    "metres": 694,
+    "east": 669,
+    "north": -184
+  },
+  {
+    "name": "St. Jude Malankara Catholic Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 694,
+    "east": -587,
+    "north": -370
+  },
+  {
+    "name": "Medical College Ground",
+    "kind": "leisure=pitch",
+    "metres": 698,
+    "east": 547,
+    "north": -434
+  },
+  {
+    "name": "Sree Avittam Thirunnal Hospital, Thiruvananthapuram",
+    "kind": "amenity=hospital",
+    "metres": 703,
+    "east": 639,
+    "north": -292
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 715,
+    "east": -627,
+    "north": -343
+  },
+  {
+    "name": "Akshaya E Centre, Ulloor",
+    "kind": "amenity=internet_cafe",
+    "metres": 719,
+    "east": 691,
+    "north": 199
+  },
+  {
+    "name": "St. Antony's Malankara Catholic Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 723,
+    "east": 178,
+    "north": 701
+  },
+  {
+    "name": "KL-KEL-KMVD-50-AICS-01-50",
+    "kind": "man_made=surveillance",
+    "metres": 780,
+    "east": -731,
+    "north": -271
+  },
+  {
+    "name": "Kottamukk,Aakkulam",
+    "kind": "man_made=surveillance",
+    "metres": 780,
+    "east": -731,
+    "north": -271
+  },
+  {
+    "name": "IRIS",
+    "kind": "amenity=hospital",
+    "metres": 797,
+    "east": -622,
+    "north": 499
+  },
+  {
+    "name": "Government Medical College, Thiruvananthapuram",
+    "kind": "amenity=college",
+    "metres": 807,
+    "east": 705,
+    "north": -392
+  },
+  {
+    "name": "Regional Cancer Centre",
+    "kind": "amenity=hospital",
+    "metres": 821,
+    "east": 618,
+    "north": -541
+  },
+  {
+    "name": "Bapuji Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 859,
+    "east": -228,
+    "north": 828
+  },
+  {
+    "name": "temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 877,
+    "east": -735,
+    "north": -478
+  },
+  {
+    "name": "Chest Diseases Hospital, Pulayanarkottah",
+    "kind": "amenity=hospital",
+    "metres": 888,
+    "east": -565,
+    "north": -685
+  }
+]

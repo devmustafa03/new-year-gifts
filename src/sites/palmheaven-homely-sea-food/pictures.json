@@ -1,0 +1,65 @@
+{
+  "boats": {
+    "title": "Marari Beach 16",
+    "creator": "Vis M",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marari_Beach_16.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "fisherman": {
+    "title": "Marari Beach Fisherman",
+    "creator": "Mahendra M",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marari_Beach_Fisherman.JPG",
+    "width": 1600,
+    "height": 1067
+  },
+  "palms": {
+    "title": "Mararikulam - panoramio (5)",
+    "creator": "Pavan Lulla",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mararikulam_-_panoramio_(5).jpg",
+    "width": 1600,
+    "height": 1048
+  },
+  "sardine": {
+    "title": "Clupea longiceps Achilles 161",
+    "creator": "C. Achilles",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Clupea_longiceps_Achilles_161.jpg",
+    "width": 1600,
+    "height": 623
+  },
+  "tuna": {
+    "title": "Thynnus thunnina Ford 54",
+    "creator": "George Henry Ford",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Thynnus_thunnina_Ford_54.jpg",
+    "width": 1280,
+    "height": 642
+  },
+  "squid": {
+    "title": "Loligo pealeii from Goode 1884",
+    "creator": "G. B. Goode",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Loligo_pealeii_from_Goode_1884.jpg",
+    "width": 960,
+    "height": 476
+  },
+  "rope": {
+    "title": "Mararikulam - panoramio (11)",
+    "creator": "Pavan Lulla",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mararikulam_-_panoramio_(11).jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

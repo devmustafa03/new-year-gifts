@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Guest hotel",
+    "kind": "tourism=hotel",
+    "metres": 12,
+    "east": -12,
+    "north": -3
+  },
+  {
+    "name": "Kariyil medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 22,
+    "east": 21,
+    "north": -7
+  },
+  {
+    "name": "Kanjirappally service cooperative bank",
+    "kind": "amenity=bank",
+    "metres": 36,
+    "east": -36,
+    "north": 4
+  },
+  {
+    "name": "Mozart school of music kanjirappally",
+    "kind": "amenity=music_school",
+    "metres": 42,
+    "east": -23,
+    "north": -35
+  },
+  {
+    "name": "Kottaram Family Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 52,
+    "east": -29,
+    "north": -43
+  },
+  {
+    "name": "ICU",
+    "kind": "amenity=hospital",
+    "metres": 67,
+    "east": -17,
+    "north": -65
+  },
+  {
+    "name": "St.Mary's Grotto",
+    "kind": "amenity=place_of_worship",
+    "metres": 68,
+    "east": -67,
+    "north": 12
+  },
+  {
+    "name": "Auto stand",
+    "kind": "amenity=taxi",
+    "metres": 69,
+    "east": -33,
+    "north": -61
+  },
+  {
+    "name": "Casualty",
+    "kind": "amenity=hospital",
+    "metres": 74,
+    "east": -13,
+    "north": -73
+  },
+  {
+    "name": "Fit n fine",
+    "kind": "leisure=fitness_station",
+    "metres": 78,
+    "east": -77,
+    "north": -9
+  },
+  {
+    "name": "Coffeio",
+    "kind": "amenity=cafe",
+    "metres": 86,
+    "east": -85,
+    "north": 10
+  },
+  {
+    "name": "CSB Bank",
+    "kind": "amenity=bank",
+    "metres": 94,
+    "east": -92,
+    "north": 20
+  },
+  {
+    "name": "Lourde Parish Hall",
+    "kind": "amenity=conference_centre",
+    "metres": 97,
+    "east": -77,
+    "north": 59
+  },
+  {
+    "name": "St Dominic's H.S.S",
+    "kind": "leisure=playground",
+    "metres": 117,
+    "east": 101,
+    "north": -60
+  },
+  {
+    "name": "Caslo",
+    "kind": "amenity=bank",
+    "metres": 121,
+    "east": -113,
+    "north": 44
+  },
+  {
+    "name": "Kadamapuzha Hospital",
+    "kind": "amenity=hospital",
+    "metres": 121,
+    "east": -2,
+    "north": -121
+  },
+  {
+    "name": "Saint Dominic's Boys Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 122,
+    "east": 104,
+    "north": -64
+  },
+  {
+    "name": "The Kanjirappally Co-operative Agriculture and Rural Developement Bank",
+    "kind": "amenity=bank",
+    "metres": 134,
+    "east": 63,
+    "north": -118
+  },
+  {
+    "name": "J.J Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 137,
+    "east": 22,
+    "north": -135
+  },
+  {
+    "name": "Sahyadri Cooperative Bank",
+    "kind": "amenity=bank",
+    "metres": 149,
+    "east": -70,
+    "north": 131
+  },
+  {
+    "name": "Federal Bank",
+    "kind": "amenity=bank",
+    "metres": 172,
+    "east": -153,
+    "north": 78
+  },
+  {
+    "name": "Hotel Hilltop",
+    "kind": "amenity=pub",
+    "metres": 181,
+    "east": 154,
+    "north": -96
+  },
+  {
+    "name": "Samanvaya Jesuit House Kanjirappally",
+    "kind": "amenity=place_of_worship",
+    "metres": 193,
+    "east": -193,
+    "north": 9
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 195,
+    "east": -171,
+    "north": 94
+  },
+  {
+    "name": "Kottayam District Cooperative Bank",
+    "kind": "amenity=bank",
+    "metres": 196,
+    "east": 92,
+    "north": -173
+  },
+  {
+    "name": "Kanjirappally Post Office",
+    "kind": "amenity=post_office",
+    "metres": 214,
+    "east": 71,
+    "north": -202
+  },
+  {
+    "name": "Kanjirappally",
+    "kind": "place=town",
+    "metres": 216,
+    "east": 180,
+    "north": 120
+  },
+  {
+    "name": "South Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 221,
+    "east": 166,
+    "north": 146
+  },
+  {
+    "name": "St. Dominic's Cathedral Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 225,
+    "east": -66,
+    "north": 215
+  },
+  {
+    "name": "Kanjirapally",
+    "kind": "amenity=bus_station",
+    "metres": 227,
+    "east": 211,
+    "north": 83
+  },
+  {
+    "name": "കാഞ്ഞിരപ്പള്ളി",
+    "kind": "amenity=bus_station",
+    "metres": 227,
+    "east": 211,
+    "north": 84
+  },
+  {
+    "name": "Corporate bank",
+    "kind": "amenity=bank",
+    "metres": 230,
+    "east": 147,
+    "north": -177
+  },
+  {
+    "name": "Elavumkel Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 231,
+    "east": 44,
+    "north": -227
+  },
+  {
+    "name": "Police Station, Kanjirappally",
+    "kind": "amenity=police",
+    "metres": 234,
+    "east": 165,
+    "north": -166
+  },
+  {
+    "name": "Police Station, Kanjirapally",
+    "kind": "amenity=police",
+    "metres": 243,
+    "east": 221,
+    "north": -102
+  },
+  {
+    "name": "kanjirappally Service Co-Operaive bank",
+    "kind": "amenity=bank",
+    "metres": 251,
+    "east": 78,
+    "north": -239
+  },
+  {
+    "name": "UAE Exchange",
+    "kind": "amenity=bureau_de_change",
+    "metres": 256,
+    "east": 255,
+    "north": 20
+  },
+  {
+    "name": "Grand opera",
+    "kind": "amenity=cinema",
+    "metres": 265,
+    "east": -61,
+    "north": -258
+  },
+  {
+    "name": "Grand Opera Theater",
+    "kind": "amenity=cinema",
+    "metres": 266,
+    "east": -60,
+    "north": -259
+  },
+  {
+    "name": "Maha Jubilee Hall",
+    "kind": "amenity=conference_centre",
+    "metres": 275,
+    "east": -152,
+    "north": 229
+  },
+  {
+    "name": "Conference hall",
+    "kind": "amenity=conference_centre",
+    "metres": 276,
+    "east": 249,
+    "north": -119
+  },
+  {
+    "name": "Neeti Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 279,
+    "east": 279,
+    "north": -5
+  },
+  {
+    "name": "Queens",
+    "kind": "amenity=restaurant",
+    "metres": 285,
+    "east": 280,
+    "north": 53
+  },
+  {
+    "name": "Sahrudaya public library & reading room",
+    "kind": "amenity=library",
+    "metres": 287,
+    "east": 8,
+    "north": -287
+  },
+  {
+    "name": "P V Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 295,
+    "east": 275,
+    "north": 107
+  },
+  {
+    "name": "K R Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 319,
+    "east": 297,
+    "north": -116
+  },
+  {
+    "name": "DTDC",
+    "kind": "amenity=post_box",
+    "metres": 327,
+    "east": 277,
+    "north": -174
+  },
+  {
+    "name": "Tharavadu",
+    "kind": "amenity=restaurant",
+    "metres": 333,
+    "east": 291,
+    "north": -162
+  },
+  {
+    "name": "Church of God",
+    "kind": "amenity=place_of_worship",
+    "metres": 333,
+    "east": 304,
+    "north": -136
+  },
+  {
+    "name": "Kanjirappally Panchayat Town hall",
+    "kind": "amenity=townhall",
+    "metres": 333,
+    "east": 134,
+    "north": -305
+  },
+  {
+    "name": "St. Mary's Girls Higher Secondary School Kanjirappally",
+    "kind": "amenity=school",
+    "metres": 344,
+    "east": -44,
+    "north": 341
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 345,
+    "east": -263,
+    "north": 223
+  },
+  {
+    "name": "Christ academy",
+    "kind": "amenity=language_school",
+    "metres": 345,
+    "east": -268,
+    "north": 217
+  },
+  {
+    "name": "Baby theatre",
+    "kind": "amenity=cinema",
+    "metres": 355,
+    "east": 268,
+    "north": -233
+  },
+  {
+    "name": "Church bells",
+    "kind": "leisure=resort",
+    "metres": 362,
+    "east": -322,
+    "north": 165
+  },
+  {
+    "name": "Infant Jesus Public School Kanjirappally",
+    "kind": "amenity=school",
+    "metres": 365,
+    "east": -198,
+    "north": 307
+  },
+  {
+    "name": "SBI SME branch",
+    "kind": "amenity=bank",
+    "metres": 383,
+    "east": -255,
+    "north": 286
+  },
+  {
+    "name": "ഇൻഫന്റ് ജീസസ് പബ്ലിക് സ്കൂൾ",
+    "kind": "amenity=school",
+    "metres": 384,
+    "east": -215,
+    "north": 318
+  },
+  {
+    "name": "Lamp",
+    "kind": "historic=wayside_shrine",
+    "metres": 386,
+    "east": 132,
+    "north": 363
+  },
+  {
+    "name": "Akkarappally",
+    "kind": "amenity=place_of_worship",
+    "metres": 406,
+    "east": 177,
+    "north": 365
+  },
+  {
+    "name": "Anganwadi No.66, KURISUMKAL JUNCTION",
+    "kind": "amenity=kindergarten",
+    "metres": 407,
+    "east": -19,
+    "north": -407
+  },
+  {
+    "name": "Al Manama",
+    "kind": "amenity=restaurant",
+    "metres": 409,
+    "east": 305,
+    "north": 273
+  },
+  {
+    "name": "Viyani Priest Home",
+    "kind": "amenity=monastery",
+    "metres": 426,
+    "east": -168,
+    "north": 392
+  },
+  {
+    "name": "AKJM Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 433,
+    "east": -353,
+    "north": -251
+  },
+  {
+    "name": "AKJM School Chapel , Kanjirappally",
+    "kind": "amenity=place_of_worship",
+    "metres": 437,
+    "east": -390,
+    "north": -197
+  },
+  {
+    "name": "Hotel Elegance Beer And Wine",
+    "kind": "tourism=hotel",
+    "metres": 463,
+    "east": -84,
+    "north": -455
+  },
+  {
+    "name": "Town Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 465,
+    "east": 304,
+    "north": 352
+  },
+  {
+    "name": "M. A. M. Hospital",
+    "kind": "amenity=hospital",
+    "metres": 467,
+    "east": 228,
+    "north": 407
+  },
+  {
+    "name": "NH183",
+    "kind": "bridge=yes",
+    "metres": 469,
+    "east": 382,
+    "north": 272
+  },
+  {
+    "name": "chik chik fried chickn",
+    "kind": "amenity=fast_food",
+    "metres": 478,
+    "east": 397,
+    "north": 266
+  },
+  {
+    "name": "Mary Matha Hospital",
+    "kind": "amenity=hospital",
+    "metres": 484,
+    "east": -230,
+    "north": -426
+  },
+  {
+    "name": "Puthuparambil Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 495,
+    "east": 315,
+    "north": 382
+  },
+  {
+    "name": "Parambil restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 499,
+    "east": 296,
+    "north": 402
+  },
+  {
+    "name": "City Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 500,
+    "east": 384,
+    "north": 320
+  },
+  {
+    "name": "Aswas Community Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 531,
+    "east": 464,
+    "north": 259
+  },
+  {
+    "name": "Anakkuzhiyil Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 534,
+    "east": 452,
+    "north": 285
+  },
+  {
+    "name": "Ali Travels Kanjirapally",
+    "kind": "amenity=taxi",
+    "metres": 542,
+    "east": 229,
+    "north": 491
+  },
+  {
+    "name": "Badusha Goldstorage",
+    "kind": "leisure=fishing",
+    "metres": 554,
+    "east": 229,
+    "north": 504
+  },
+  {
+    "name": "MESHWI FFOOD HUB",
+    "kind": "amenity=food_court",
+    "metres": 563,
+    "east": 281,
+    "north": 488
+  },
+  {
+    "name": "St Marta's Convent",
+    "kind": "amenity=monastery",
+    "metres": 565,
+    "east": -489,
+    "north": 283
+  },
+  {
+    "name": "Sporthood Highrange Sports Arena",
+    "kind": "leisure=pitch",
+    "metres": 582,
+    "east": -277,
+    "north": 512
+  },
+  {
+    "name": "ESAF",
+    "kind": "amenity=bank",
+    "metres": 584,
+    "east": 513,
+    "north": 280
+  },
+  {
+    "name": "N.H.A. Upper Primary School, Kanjirappally",
+    "kind": "amenity=school",
+    "metres": 587,
+    "east": 452,
+    "north": 375
+  },
+  {
+    "name": "SNDP Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 588,
+    "east": -549,
+    "north": -211
+  },
+  {
+    "name": "madura meenakshi temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 592,
+    "east": 310,
+    "north": 504
+  },
+  {
+    "name": "Jeerakathil Bankers",
+    "kind": "amenity=bank",
+    "metres": 611,
+    "east": 234,
+    "north": 564
+  },
+  {
+    "name": "Kingdom Hall of Jehovah's Witnesses",
+    "kind": "amenity=place_of_worship",
+    "metres": 617,
+    "east": 608,
+    "north": 105
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 627,
+    "east": 551,
+    "north": 300
+  },
+  {
+    "name": "Madhura Meenakshi Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 628,
+    "east": 334,
+    "north": 532
+  },
+  {
+    "name": "Kairali fresh chips",
+    "kind": "amenity=fast_food",
+    "metres": 633,
+    "east": 576,
+    "north": 262
+  }
+]

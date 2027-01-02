@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Smart Digital Customer Service Centre",
+    "kind": "amenity=internet_cafe",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Ravi Memorial Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 31,
+    "east": -24,
+    "north": -20
+  },
+  {
+    "name": "CSI Kalliyoor",
+    "kind": "amenity=place_of_worship",
+    "metres": 94,
+    "east": -82,
+    "north": 46
+  },
+  {
+    "name": "Government Model Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 121,
+    "east": 107,
+    "north": 56
+  },
+  {
+    "name": "Kalliyoor",
+    "kind": "place=suburb",
+    "metres": 127,
+    "east": -120,
+    "north": 42
+  },
+  {
+    "name": "Government Model Higher Secondary School - Punnamoodu",
+    "kind": "amenity=school",
+    "metres": 128,
+    "east": 115,
+    "north": 57
+  },
+  {
+    "name": "Adonai Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 139,
+    "east": -95,
+    "north": 101
+  },
+  {
+    "name": "Akshaya e Centre, Vellayani",
+    "kind": "amenity=internet_cafe",
+    "metres": 336,
+    "east": -334,
+    "north": -33
+  },
+  {
+    "name": "Akshaya e Centre, Poonamoodu",
+    "kind": "amenity=internet_cafe",
+    "metres": 448,
+    "east": -442,
+    "north": -73
+  },
+  {
+    "name": "Al-Ahsan Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 546,
+    "east": 297,
+    "north": 458
+  },
+  {
+    "name": "Millenium Driving School",
+    "kind": "amenity=driving_school",
+    "metres": 575,
+    "east": 553,
+    "north": 156
+  },
+  {
+    "name": "Sreekrishna Thattuakda",
+    "kind": "amenity=restaurant",
+    "metres": 662,
+    "east": 660,
+    "north": -53
+  },
+  {
+    "name": "Saint Sebastiano Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 681,
+    "east": 618,
+    "north": -286
+  },
+  {
+    "name": "Saint Sebastiano Church Punnamoodu",
+    "kind": "amenity=place_of_worship",
+    "metres": 686,
+    "east": 624,
+    "north": -286
+  },
+  {
+    "name": "Seventh day adventist church",
+    "kind": "amenity=place_of_worship",
+    "metres": 694,
+    "east": 647,
+    "north": -250
+  },
+  {
+    "name": "Priya Hospital",
+    "kind": "amenity=hospital",
+    "metres": 703,
+    "east": 677,
+    "north": -188
+  },
+  {
+    "name": "Sreehari Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 724,
+    "east": 718,
+    "north": -90
+  },
+  {
+    "name": "Punnamoodu Market",
+    "kind": "amenity=marketplace",
+    "metres": 732,
+    "east": 721,
+    "north": -126
+  },
+  {
+    "name": "Sree Sairam Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 736,
+    "east": 729,
+    "north": -98
+  },
+  {
+    "name": "Neyyattinkara Taluk Scheduled Caste Welfare Co-operative Society",
+    "kind": "amenity=bank",
+    "metres": 800,
+    "east": 570,
+    "north": 561
+  },
+  {
+    "name": "Leisure  Park",
+    "kind": "leisure=park",
+    "metres": 821,
+    "east": -785,
+    "north": -240
+  },
+  {
+    "name": "Paroorkuzhi Colony",
+    "kind": "place=neighbourhood",
+    "metres": 866,
+    "east": 661,
+    "north": 560
+  },
+  {
+    "name": "Canal Bridge",
+    "kind": "bridge=yes",
+    "metres": 879,
+    "east": 856,
+    "north": 198
+  },
+  {
+    "name": "Punnamoodu- Palarakkulam Road",
+    "kind": "bridge=yes",
+    "metres": 886,
+    "east": 878,
+    "north": 122
+  },
+  {
+    "name": "Dhanalakshmi Auditorium",
+    "kind": "amenity=conference_centre",
+    "metres": 892,
+    "east": 130,
+    "north": 882
+  }
+]

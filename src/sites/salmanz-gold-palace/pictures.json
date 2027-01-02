@@ -1,0 +1,38 @@
+{
+  "coin-face": {
+    "title": "MSR 2000 14 65 DM D",
+    "creator": "Daniel Martin",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:MSR-2000-14-65-DM-D.jpg",
+    "width": 1600,
+    "height": 1602
+  },
+  "coin-back": {
+    "title": "MSR 2000 14 65 DM R",
+    "creator": "Daniel Martin",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:MSR-2000-14-65-DM-R.jpg",
+    "width": 1600,
+    "height": 1598
+  },
+  "pepper-plate": {
+    "title": "Köhler's Medizinal-Pflanzen in naturgetreuen Abbildungen mit kurz erläuterndem Texte (Plate 144) (8231737637)",
+    "creator": "Brandt, Wilhelm; Gürke, M.; Köhler, F",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_144)_(8231737637).jpg",
+    "width": 1280,
+    "height": 1806
+  },
+  "pepper-malabar": {
+    "title": "Molago-codi, Hortus Indicus Malabaricus Wellcome L0038482",
+    "creator": "",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Molago-codi,_Hortus_Indicus_Malabaricus_Wellcome_L0038482.jpg",
+    "width": 1600,
+    "height": 1313
+  }
+}

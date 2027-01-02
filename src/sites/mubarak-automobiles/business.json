@@ -1,0 +1,59 @@
+{
+  "osm": "node/4163653091",
+  "name": "Mubarak Automobiles",
+  "country": "IN",
+  "kind": "shop=car_repair",
+  "phone": "+91-9446522116",
+  "street": "Kollam-Teni Highway",
+  "city": "Vandiperiyar",
+  "state": "Kerala",
+  "postcode": "685533",
+  "lat": 9.5725193,
+  "lon": 77.0926548,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "name": "Palmheaven Homely Sea Food",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Marari Beach",
+    "kind": "place=quarter",
+    "metres": 17,
+    "east": -5,
+    "north": -16
+  },
+  {
+    "name": "CoCo Fresh Tea & Juice",
+    "kind": "amenity=cafe",
+    "metres": 40,
+    "east": 38,
+    "north": -14
+  },
+  {
+    "name": "Marari Beach hut Resto Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 129,
+    "east": -18,
+    "north": -128
+  },
+  {
+    "name": "Marari Beach Road",
+    "kind": "bridge=yes",
+    "metres": 224,
+    "east": 224,
+    "north": 11
+  },
+  {
+    "name": "Marari beach safari home stay",
+    "kind": "leisure=resort",
+    "metres": 250,
+    "east": 245,
+    "north": -51
+  },
+  {
+    "name": "15 Rupee to Alleppey",
+    "kind": "tourism=information",
+    "metres": 409,
+    "east": 407,
+    "north": 41
+  },
+  {
+    "name": "Shoreline Marari Beach Villa At Golden Beach Mararikulam",
+    "kind": "tourism=hotel",
+    "metres": 427,
+    "east": 81,
+    "north": -419
+  },
+  {
+    "name": "Marari Anandu Beach Villa",
+    "kind": "tourism=hotel",
+    "metres": 438,
+    "east": 75,
+    "north": -432
+  },
+  {
+    "name": "Marari Neena Beach Homestay",
+    "kind": "tourism=guest_house",
+    "metres": 438,
+    "east": 194,
+    "north": -393
+  },
+  {
+    "name": "Rahmaniya Food Court",
+    "kind": "tourism=hotel",
+    "metres": 446,
+    "east": 443,
+    "north": 48
+  },
+  {
+    "name": "Akshaya Centre ,Mararikulam",
+    "kind": "amenity=internet_cafe",
+    "metres": 454,
+    "east": 447,
+    "north": -78
+  },
+  {
+    "name": "St. Augustine's High School",
+    "kind": "amenity=school",
+    "metres": 499,
+    "east": 483,
+    "north": 127
+  },
+  {
+    "name": "Xandhari perl resort",
+    "kind": "leisure=resort",
+    "metres": 514,
+    "east": 312,
+    "north": 408
+  },
+  {
+    "name": "Xanadu marari villas",
+    "kind": "leisure=resort",
+    "metres": 566,
+    "east": 256,
+    "north": 505
+  },
+  {
+    "name": "pathirikada",
+    "kind": "amenity=restaurant",
+    "metres": 582,
+    "east": 581,
+    "north": 32
+  },
+  {
+    "name": "The Marine Treat Marari",
+    "kind": "amenity=restaurant",
+    "metres": 591,
+    "east": 447,
+    "north": -387
+  },
+  {
+    "name": "Mahari Beach Villas",
+    "kind": "tourism=guest_house",
+    "metres": 632,
+    "east": 474,
+    "north": -418
+  },
+  {
+    "name": "Mararikkulam Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 660,
+    "east": 532,
+    "north": -390
+  },
+  {
+    "name": "Marari shangrila homestay",
+    "kind": "leisure=resort",
+    "metres": 668,
+    "east": 327,
+    "north": 582
+  },
+  {
+    "name": "Marari Dreamz",
+    "kind": "tourism=guest_house",
+    "metres": 761,
+    "east": 587,
+    "north": -485
+  },
+  {
+    "name": "Marari Beach (beach_resort)",
+    "kind": "leisure=beach_resort",
+    "metres": 767,
+    "east": 492,
+    "north": -588
+  },
+  {
+    "name": "Alappuzha - Arthunkal - Chellanam - Thoppumpady Road",
+    "kind": "bridge=yes",
+    "metres": 839,
+    "east": 520,
+    "north": -659
+  },
+  {
+    "name": "Laccadive Sea",
+    "kind": "place=sea",
+    "metres": 287346,
+    "east": -17008,
+    "north": -286842
+  }
+]

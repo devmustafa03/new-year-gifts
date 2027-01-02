@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Mohan Cool Bar",
+    "kind": "amenity=cafe",
+    "metres": 18,
+    "east": 16,
+    "north": 8
+  },
+  {
+    "name": "Kunnamkulam Police Station",
+    "kind": "amenity=police",
+    "metres": 25,
+    "east": 20,
+    "north": -15
+  },
+  {
+    "name": "Janananma Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 76,
+    "east": 38,
+    "north": 66
+  },
+  {
+    "name": "barhi dates, nuts, chocolate",
+    "kind": "amenity=food_court",
+    "metres": 78,
+    "east": 45,
+    "north": 64
+  },
+  {
+    "name": "Friends Fast Food",
+    "kind": "amenity=restaurant",
+    "metres": 90,
+    "east": -57,
+    "north": 70
+  },
+  {
+    "name": "Salafi Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 103,
+    "east": 66,
+    "north": 79
+  },
+  {
+    "name": "Kunnamkulam Municipal Town Hall",
+    "kind": "amenity=townhall",
+    "metres": 103,
+    "east": -48,
+    "north": 91
+  },
+  {
+    "name": "Thavoos",
+    "kind": "amenity=cinema",
+    "metres": 103,
+    "east": 41,
+    "north": 95
+  },
+  {
+    "name": "Mujahid Juma Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 108,
+    "east": 62,
+    "north": 88
+  },
+  {
+    "name": "Friends Fast Food Shawarma Centre",
+    "kind": "amenity=restaurant",
+    "metres": 141,
+    "east": -102,
+    "north": 98
+  },
+  {
+    "name": "tutor mantra college",
+    "kind": "amenity=college",
+    "metres": 153,
+    "east": 111,
+    "north": -106
+  },
+  {
+    "name": "Berry Fresh Care",
+    "kind": "amenity=cafe",
+    "metres": 155,
+    "east": -116,
+    "north": 103
+  },
+  {
+    "name": "victoria college",
+    "kind": "amenity=college",
+    "metres": 169,
+    "east": -66,
+    "north": -156
+  },
+  {
+    "name": "Kunnamkulam New Bus Stand",
+    "kind": "amenity=bus_station",
+    "metres": 178,
+    "east": -55,
+    "north": 169
+  },
+  {
+    "name": "Kunnamkulam Salafi Mujahid Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 186,
+    "east": -4,
+    "north": 186
+  },
+  {
+    "name": "Kunnamkulam bus stand",
+    "kind": "amenity=bus_station",
+    "metres": 191,
+    "east": -59,
+    "north": 182
+  },
+  {
+    "name": "RC Park",
+    "kind": "amenity=bar",
+    "metres": 193,
+    "east": -177,
+    "north": 76
+  },
+  {
+    "name": "Royal Hospital's Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 199,
+    "east": -27,
+    "north": -197
+  },
+  {
+    "name": "Daya Royal Hospital",
+    "kind": "amenity=hospital",
+    "metres": 201,
+    "east": -19,
+    "north": -200
+  },
+  {
+    "name": "UCO Bank",
+    "kind": "amenity=bank",
+    "metres": 201,
+    "east": 167,
+    "north": -112
+  },
+  {
+    "name": "Municipal Childrens Park",
+    "kind": "leisure=park",
+    "metres": 205,
+    "east": 204,
+    "north": -24
+  },
+  {
+    "name": "Hotel Bharath",
+    "kind": "amenity=restaurant",
+    "metres": 209,
+    "east": 122,
+    "north": 170
+  },
+  {
+    "name": "Rajeev Gandhi Municipal Town Hall",
+    "kind": "amenity=community_centre",
+    "metres": 213,
+    "east": -127,
+    "north": 171
+  },
+  {
+    "name": "akkins music academy",
+    "kind": "amenity=college",
+    "metres": 221,
+    "east": 166,
+    "north": -146
+  },
+  {
+    "name": "Catholic Syrian Bank",
+    "kind": "amenity=bank",
+    "metres": 225,
+    "east": 124,
+    "north": 188
+  },
+  {
+    "name": "galaxy tuition",
+    "kind": "amenity=college",
+    "metres": 230,
+    "east": 226,
+    "north": -45
+  },
+  {
+    "name": "Kakkassery Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 233,
+    "east": 145,
+    "north": 183
+  },
+  {
+    "name": "Oushada Kendra",
+    "kind": "amenity=pharmacy",
+    "metres": 237,
+    "east": 147,
+    "north": 186
+  },
+  {
+    "name": "municipality",
+    "kind": "amenity=townhall",
+    "metres": 246,
+    "east": 237,
+    "north": 66
+  },
+  {
+    "name": "MF Joseph & MF Johnson Hinduatan",
+    "kind": "man_made=pumping_station",
+    "metres": 252,
+    "east": 134,
+    "north": 213
+  },
+  {
+    "name": "KL-KEL-KMVD-50-AICS-08-414",
+    "kind": "man_made=surveillance",
+    "metres": 252,
+    "east": -202,
+    "north": -151
+  },
+  {
+    "name": "Kunnamkulam",
+    "kind": "man_made=surveillance",
+    "metres": 252,
+    "east": -202,
+    "north": -151
+  },
+  {
+    "name": "vingcoz technologies",
+    "kind": "amenity=college",
+    "metres": 254,
+    "east": 254,
+    "north": 2
+  },
+  {
+    "name": "aryavaidya pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 263,
+    "east": 150,
+    "north": 216
+  },
+  {
+    "name": "Muncipal Library And Reading Room",
+    "kind": "amenity=library",
+    "metres": 266,
+    "east": -186,
+    "north": 190
+  },
+  {
+    "name": "Kunnamkulam Government Hospital",
+    "kind": "amenity=hospital",
+    "metres": 267,
+    "east": 228,
+    "north": 138
+  },
+  {
+    "name": "Adais Dtp and Designing",
+    "kind": "amenity=cafe",
+    "metres": 269,
+    "east": 108,
+    "north": 246
+  },
+  {
+    "name": "The Juicy Hut",
+    "kind": "amenity=food_court",
+    "metres": 273,
+    "east": 138,
+    "north": 235
+  },
+  {
+    "name": "Euro Academy",
+    "kind": "amenity=college",
+    "metres": 279,
+    "east": 160,
+    "north": 229
+  },
+  {
+    "name": "Kunnamkulam Juma Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 285,
+    "east": -105,
+    "north": 265
+  },
+  {
+    "name": "TTC college",
+    "kind": "amenity=college",
+    "metres": 285,
+    "east": 284,
+    "north": 27
+  },
+  {
+    "name": "Kosamattam Finance,Kunnamkulam Branch",
+    "kind": "amenity=bank",
+    "metres": 296,
+    "east": 126,
+    "north": 268
+  },
+  {
+    "name": "Remya Consultancy And Information",
+    "kind": "amenity=internet_cafe",
+    "metres": 297,
+    "east": -172,
+    "north": 242
+  },
+  {
+    "name": "Kunnamkulam Town Sunni Juma Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 300,
+    "east": -109,
+    "north": 279
+  },
+  {
+    "name": "Hotel Plaza",
+    "kind": "amenity=restaurant",
+    "metres": 307,
+    "east": 150,
+    "north": 268
+  },
+  {
+    "name": "KUNNAMKULAM TALUK HOSPITAL",
+    "kind": "amenity=hospital",
+    "metres": 312,
+    "east": 248,
+    "north": 189
+  },
+  {
+    "name": "United Fried Chicken Kunnamkulam",
+    "kind": "amenity=food_court",
+    "metres": 314,
+    "east": -275,
+    "north": 151
+  },
+  {
+    "name": "thalakottukara temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 319,
+    "east": 309,
+    "north": 78
+  },
+  {
+    "name": "Thalakkottukara Siva Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 319,
+    "east": 309,
+    "north": 81
+  },
+  {
+    "name": "Kerala Medical Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 336,
+    "east": 151,
+    "north": 300
+  },
+  {
+    "name": "jawaharlal indoor stadium,",
+    "kind": "leisure=stadium",
+    "metres": 339,
+    "east": 313,
+    "north": 130
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 342,
+    "east": 188,
+    "north": 286
+  },
+  {
+    "name": "VM Loans Financial Consultancy",
+    "kind": "amenity=bank",
+    "metres": 343,
+    "east": 234,
+    "north": 251
+  },
+  {
+    "name": "Cafe Ti Amo",
+    "kind": "amenity=cafe",
+    "metres": 350,
+    "east": -81,
+    "north": 340
+  },
+  {
+    "name": "Hotel Bright",
+    "kind": "amenity=restaurant",
+    "metres": 350,
+    "east": 198,
+    "north": 289
+  },
+  {
+    "name": "Madhura Kulam",
+    "kind": "natural=water",
+    "metres": 350,
+    "east": 303,
+    "north": -175
+  },
+  {
+    "name": "hotel bright",
+    "kind": "tourism=hotel",
+    "metres": 351,
+    "east": 184,
+    "north": 299
+  },
+  {
+    "name": "South Zone Eye & Diabetes Hospital",
+    "kind": "amenity=hospital",
+    "metres": 352,
+    "east": -254,
+    "north": -244
+  },
+  {
+    "name": "Mother's",
+    "kind": "amenity=restaurant",
+    "metres": 355,
+    "east": -155,
+    "north": 319
+  },
+  {
+    "name": "DOSA HUT",
+    "kind": "amenity=restaurant",
+    "metres": 358,
+    "east": 200,
+    "north": 297
+  },
+  {
+    "name": "Burger Cafe",
+    "kind": "amenity=cafe",
+    "metres": 359,
+    "east": -101,
+    "north": 344
+  },
+  {
+    "name": "U B Grills",
+    "kind": "amenity=restaurant",
+    "metres": 359,
+    "east": -200,
+    "north": -298
+  },
+  {
+    "name": "food magic",
+    "kind": "amenity=restaurant",
+    "metres": 363,
+    "east": 214,
+    "north": 293
+  },
+  {
+    "name": "Manna Food Corner",
+    "kind": "amenity=restaurant",
+    "metres": 364,
+    "east": 206,
+    "north": 300
+  },
+  {
+    "name": "liwa tower",
+    "kind": "amenity=restaurant",
+    "metres": 379,
+    "east": -189,
+    "north": 329
+  },
+  {
+    "name": "Police Station,Kunnamkulam",
+    "kind": "amenity=police",
+    "metres": 380,
+    "east": 324,
+    "north": 198
+  },
+  {
+    "name": "swadhi foods",
+    "kind": "amenity=restaurant",
+    "metres": 382,
+    "east": 363,
+    "north": 120
+  },
+  {
+    "name": "Puthen Pally",
+    "kind": "amenity=place_of_worship",
+    "metres": 383,
+    "east": -382,
+    "north": 32
+  },
+  {
+    "name": "Kunnamkulam (town)",
+    "kind": "place=town",
+    "metres": 385,
+    "east": 184,
+    "north": 338
+  },
+  {
+    "name": "dysp ofiice",
+    "kind": "amenity=police",
+    "metres": 385,
+    "east": 321,
+    "north": 212
+  },
+  {
+    "name": "St. Thomas Orthodox New Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 385,
+    "east": -382,
+    "north": 44
+  },
+  {
+    "name": "Thrissur District Coperative Bank",
+    "kind": "amenity=bank",
+    "metres": 387,
+    "east": -91,
+    "north": 376
+  },
+  {
+    "name": "sasi ettans shop",
+    "kind": "amenity=cafe",
+    "metres": 396,
+    "east": -18,
+    "north": 396
+  },
+  {
+    "name": "Little Bhavana 2K 3D",
+    "kind": "amenity=cinema",
+    "metres": 398,
+    "east": -34,
+    "north": 397
+  },
+  {
+    "name": "Municipal Bus Stand Kunnamkulam",
+    "kind": "amenity=bus_station",
+    "metres": 398,
+    "east": 262,
+    "north": 300
+  },
+  {
+    "name": "Ittimani Hospital",
+    "kind": "amenity=hospital",
+    "metres": 401,
+    "east": -193,
+    "north": -351
+  },
+  {
+    "name": "massi",
+    "kind": "tourism=hotel",
+    "metres": 403,
+    "east": 398,
+    "north": 65
+  },
+  {
+    "name": "Tea Shop 24/7",
+    "kind": "amenity=cafe",
+    "metres": 404,
+    "east": 202,
+    "north": 350
+  },
+  {
+    "name": "Liwa Tower Auditorium",
+    "kind": "amenity=events_venue",
+    "metres": 408,
+    "east": -225,
+    "north": 340
+  },
+  {
+    "name": "NEW MAN'S",
+    "kind": "amenity=school",
+    "metres": 409,
+    "east": 23,
+    "north": 408
+  },
+  {
+    "name": "St. Thomas Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 410,
+    "east": 56,
+    "north": 406
+  },
+  {
+    "name": "Indian Overseas Bank",
+    "kind": "amenity=bank",
+    "metres": 412,
+    "east": 391,
+    "north": 131
+  },
+  {
+    "name": "kunnamkulam bus stand",
+    "kind": "amenity=bus_station",
+    "metres": 412,
+    "east": 223,
+    "north": 347
+  },
+  {
+    "name": "seiko restaurent",
+    "kind": "amenity=restaurant",
+    "metres": 415,
+    "east": 196,
+    "north": 366
+  },
+  {
+    "name": "hotel oneiro",
+    "kind": "tourism=hotel",
+    "metres": 417,
+    "east": 397,
+    "north": 127
+  },
+  {
+    "name": "south indian bank atm",
+    "kind": "amenity=bank",
+    "metres": 417,
+    "east": 213,
+    "north": 359
+  },
+  {
+    "name": "Church Of Assyrian Christian Of India",
+    "kind": "amenity=place_of_worship",
+    "metres": 418,
+    "east": -267,
+    "north": 321
+  },
+  {
+    "name": "Akshaya Centre, Chowannur Junction",
+    "kind": "amenity=internet_cafe",
+    "metres": 420,
+    "east": 225,
+    "north": 355
+  },
+  {
+    "name": "Hotel Komala",
+    "kind": "amenity=restaurant",
+    "metres": 421,
+    "east": -238,
+    "north": -347
+  },
+  {
+    "name": "Bavana Theater Cinema 2K 3D",
+    "kind": "amenity=theatre",
+    "metres": 421,
+    "east": -38,
+    "north": 419
+  }
+]

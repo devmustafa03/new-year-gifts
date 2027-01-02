@@ -1,0 +1,79 @@
+[
+  {
+    "name": "abdullakutty arakkaveettil vaka kulam",
+    "kind": "natural=water",
+    "metres": 78,
+    "east": -43,
+    "north": 65
+  },
+  {
+    "name": "konkothrapoulase vaka kulam",
+    "kind": "natural=water",
+    "metres": 83,
+    "east": 57,
+    "north": 60
+  },
+  {
+    "name": "Moyaruveettil mohammed vaka kulam",
+    "kind": "natural=water",
+    "metres": 140,
+    "east": -139,
+    "north": 15
+  },
+  {
+    "name": "Fishmarket",
+    "kind": "amenity=marketplace",
+    "metres": 253,
+    "east": 164,
+    "north": 192
+  },
+  {
+    "name": "Global Public school",
+    "kind": "amenity=school",
+    "metres": 312,
+    "east": 311,
+    "north": 21
+  },
+  {
+    "name": "Kanal Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 369,
+    "east": -250,
+    "north": -271
+  },
+  {
+    "name": "KKBMPL GAIL Pipeline",
+    "kind": "man_made=pipeline",
+    "metres": 407,
+    "east": 321,
+    "north": -251
+  },
+  {
+    "name": "Karuvannur-Ettumuna Road",
+    "kind": "bridge=yes",
+    "metres": 555,
+    "east": -51,
+    "north": -553
+  },
+  {
+    "name": "Kulam -Jose Alukkas, Maripadam, Inchamudi, Pazhuvil",
+    "kind": "natural=water",
+    "metres": 575,
+    "east": -534,
+    "north": -212
+  },
+  {
+    "name": "Nanma Gramina Vayanasala",
+    "kind": "amenity=library",
+    "metres": 630,
+    "east": 461,
+    "north": 430
+  },
+  {
+    "name": "Kulam -Dr.Ramachandran, Kannoli, Maripadam, Inchamudi, Pazhuvil",
+    "kind": "natural=water",
+    "metres": 863,
+    "east": -844,
+    "north": -178
+  }
+]

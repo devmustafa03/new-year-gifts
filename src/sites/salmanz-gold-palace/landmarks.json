@@ -1,0 +1,205 @@
+[
+  {
+    "name": "Rajasheel Hospital",
+    "kind": "amenity=hospital",
+    "metres": 125,
+    "east": -115,
+    "north": 48
+  },
+  {
+    "name": "Chicken Plus",
+    "kind": "amenity=restaurant",
+    "metres": 127,
+    "east": 127,
+    "north": 11
+  },
+  {
+    "name": "Chaithanya Auditorium",
+    "kind": "amenity=events_venue",
+    "metres": 146,
+    "east": 142,
+    "north": -33
+  },
+  {
+    "name": "Muthoot Finance Ltd",
+    "kind": "amenity=bank",
+    "metres": 192,
+    "east": 192,
+    "north": -1
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 205,
+    "east": 203,
+    "north": 27
+  },
+  {
+    "name": "Oyur Town Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 235,
+    "east": 235,
+    "north": -8
+  },
+  {
+    "name": "OMJ Convention Centre",
+    "kind": "amenity=conference_centre",
+    "metres": 245,
+    "east": 13,
+    "north": -245
+  },
+  {
+    "name": "Federal Bank",
+    "kind": "amenity=bank",
+    "metres": 275,
+    "east": 273,
+    "north": 34
+  },
+  {
+    "name": "Kollam District Cooperative Bank",
+    "kind": "amenity=bank",
+    "metres": 298,
+    "east": -296,
+    "north": -37
+  },
+  {
+    "name": "Payyakodu Juma Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 329,
+    "east": -36,
+    "north": -327
+  },
+  {
+    "name": "Puthuvila Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 333,
+    "east": 333,
+    "north": 7
+  },
+  {
+    "name": "Naseela Auditorium",
+    "kind": "amenity=conference_centre",
+    "metres": 351,
+    "east": -349,
+    "north": -40
+  },
+  {
+    "name": "Oyoor Market",
+    "kind": "amenity=marketplace",
+    "metres": 381,
+    "east": 365,
+    "north": -109
+  },
+  {
+    "name": "Oyoor Taxi Stand",
+    "kind": "amenity=taxi",
+    "metres": 391,
+    "east": 390,
+    "north": 22
+  },
+  {
+    "name": "DM Hospital",
+    "kind": "amenity=hospital",
+    "metres": 412,
+    "east": 390,
+    "north": 134
+  },
+  {
+    "name": "Oyoor",
+    "kind": "place=town",
+    "metres": 423,
+    "east": 422,
+    "north": 34
+  },
+  {
+    "name": "Thirichancavu Bhagavathi Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 447,
+    "east": -414,
+    "north": 168
+  },
+  {
+    "name": "KL-KEL-KMVD-50-AICS-02-101",
+    "kind": "man_made=surveillance",
+    "metres": 465,
+    "east": 464,
+    "north": 28
+  },
+  {
+    "name": "Oyoor Jn, Poyappally road",
+    "kind": "man_made=surveillance",
+    "metres": 465,
+    "east": 464,
+    "north": 28
+  },
+  {
+    "name": "Akshaya Centre, Oyoor",
+    "kind": "amenity=internet_cafe",
+    "metres": 498,
+    "east": 498,
+    "north": -2
+  },
+  {
+    "name": "Noureen Fast Food",
+    "kind": "amenity=restaurant",
+    "metres": 498,
+    "east": 497,
+    "north": -27
+  },
+  {
+    "name": "NVP Cinemas 4K 3D",
+    "kind": "amenity=cinema",
+    "metres": 535,
+    "east": 534,
+    "north": 30
+  },
+  {
+    "name": "Ayanthiara Bhadhra Devi Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 698,
+    "east": 633,
+    "north": -294
+  },
+  {
+    "name": "Government Lower Primary School Velinalloor",
+    "kind": "amenity=school",
+    "metres": 707,
+    "east": 706,
+    "north": 27
+  },
+  {
+    "name": "Sankhaditha Help Desk IT Unit",
+    "kind": "amenity=internet_cafe",
+    "metres": 714,
+    "east": 713,
+    "north": -27
+  },
+  {
+    "name": "Vishnu Hotel",
+    "kind": "tourism=hotel",
+    "metres": 723,
+    "east": 723,
+    "north": -19
+  },
+  {
+    "name": "Juice Art",
+    "kind": "tourism=hotel",
+    "metres": 787,
+    "east": 787,
+    "north": -25
+  },
+  {
+    "name": "Sahakarana Urban Bank",
+    "kind": "amenity=bank",
+    "metres": 817,
+    "east": 817,
+    "north": -26
+  },
+  {
+    "name": "Community Health Centre,Velinalloor",
+    "kind": "amenity=hospital",
+    "metres": 929,
+    "east": 927,
+    "north": 63
+  }
+]

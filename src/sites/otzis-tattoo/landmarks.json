@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Cochin biriyani house",
+    "kind": "tourism=hotel",
+    "metres": 8,
+    "east": 8,
+    "north": 1
+  },
+  {
+    "name": "Paul's Café",
+    "kind": "amenity=restaurant",
+    "metres": 8,
+    "east": 2,
+    "north": -8
+  },
+  {
+    "name": "Khubuz",
+    "kind": "amenity=restaurant",
+    "metres": 67,
+    "east": 67,
+    "north": -4
+  },
+  {
+    "name": "CSI All Saint's Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 73,
+    "east": -73,
+    "north": 3
+  },
+  {
+    "name": "Government ITI",
+    "kind": "amenity=college",
+    "metres": 76,
+    "east": 19,
+    "north": 74
+  },
+  {
+    "name": "Saint Paul's Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 110,
+    "east": 100,
+    "north": 46
+  },
+  {
+    "name": "Government ITI Kalamassery",
+    "kind": "amenity=college",
+    "metres": 146,
+    "east": -28,
+    "north": 143
+  },
+  {
+    "name": "Saint Paul's International School",
+    "kind": "amenity=school",
+    "metres": 188,
+    "east": 169,
+    "north": 82
+  },
+  {
+    "name": "Saint Thomas Mar Thoma Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 210,
+    "east": -206,
+    "north": 40
+  },
+  {
+    "name": "St. Paul's College",
+    "kind": "amenity=college",
+    "metres": 211,
+    "east": 94,
+    "north": -189
+  },
+  {
+    "name": "Jesus Youth",
+    "kind": "amenity=place_of_worship",
+    "metres": 213,
+    "east": 100,
+    "north": 188
+  },
+  {
+    "name": "Government ITI for Women",
+    "kind": "amenity=college",
+    "metres": 236,
+    "east": 25,
+    "north": 235
+  },
+  {
+    "name": "Periyar Boys Hostel Polytechnic Kalamassery",
+    "kind": "tourism=hostel",
+    "metres": 248,
+    "east": -79,
+    "north": 235
+  },
+  {
+    "name": "Kamarudeen Erachamveettil",
+    "kind": "tourism=guest_house",
+    "metres": 291,
+    "east": -275,
+    "north": -96
+  },
+  {
+    "name": "Taboon Mandi",
+    "kind": "amenity=restaurant",
+    "metres": 328,
+    "east": -315,
+    "north": 92
+  },
+  {
+    "name": "Albertian Sports Complex",
+    "kind": "leisure=sports_centre",
+    "metres": 339,
+    "east": 227,
+    "north": -252
+  },
+  {
+    "name": "Basket ball Court",
+    "kind": "leisure=pitch",
+    "metres": 347,
+    "east": -263,
+    "north": 226
+  },
+  {
+    "name": "College Library",
+    "kind": "amenity=library",
+    "metres": 350,
+    "east": 233,
+    "north": 261
+  },
+  {
+    "name": "ASC fitness centre",
+    "kind": "leisure=fitness_centre",
+    "metres": 352,
+    "east": 248,
+    "north": -250
+  },
+  {
+    "name": "Polytechnic Ground",
+    "kind": "leisure=playground",
+    "metres": 364,
+    "east": -104,
+    "north": 349
+  },
+  {
+    "name": "Thaal Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 367,
+    "east": -352,
+    "north": 104
+  },
+  {
+    "name": "കളമശേരി പോളിടെക്നിക് കോളജ്",
+    "kind": "amenity=college",
+    "metres": 368,
+    "east": -303,
+    "north": 209
+  },
+  {
+    "name": "Government Polytechnic College Kalamassery",
+    "kind": "amenity=college",
+    "metres": 388,
+    "east": -274,
+    "north": 275
+  },
+  {
+    "name": "down hill cafe",
+    "kind": "amenity=cafe",
+    "metres": 402,
+    "east": 362,
+    "north": -174
+  },
+  {
+    "name": "Hotel Empire",
+    "kind": "amenity=fast_food",
+    "metres": 421,
+    "east": 380,
+    "north": -182
+  },
+  {
+    "name": "Bismi Coffee Shop",
+    "kind": "amenity=fast_food",
+    "metres": 424,
+    "east": 397,
+    "north": -148
+  },
+  {
+    "name": "Tree Cup",
+    "kind": "amenity=cafe",
+    "metres": 426,
+    "east": 330,
+    "north": -269
+  },
+  {
+    "name": "Albertian Institute of Science and Technology",
+    "kind": "amenity=college",
+    "metres": 434,
+    "east": 197,
+    "north": -387
+  },
+  {
+    "name": "GPTC Canteen",
+    "kind": "amenity=food_court",
+    "metres": 457,
+    "east": -303,
+    "north": 342
+  },
+  {
+    "name": "Fresh and Spicy",
+    "kind": "amenity=fast_food",
+    "metres": 489,
+    "east": 370,
+    "north": -320
+  },
+  {
+    "name": "Women's Polytechnic College",
+    "kind": "amenity=college",
+    "metres": 504,
+    "east": -367,
+    "north": 346
+  },
+  {
+    "name": "Saint George Orthodox Syrian Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 514,
+    "east": 492,
+    "north": -150
+  },
+  {
+    "name": "Next Meal",
+    "kind": "amenity=restaurant",
+    "metres": 521,
+    "east": 377,
+    "north": -359
+  },
+  {
+    "name": "Micro tools",
+    "kind": "man_made=works",
+    "metres": 530,
+    "east": 522,
+    "north": -89
+  },
+  {
+    "name": "Men's Hostel",
+    "kind": "amenity=student_accommodation",
+    "metres": 537,
+    "east": 456,
+    "north": -284
+  },
+  {
+    "name": "Omeozone",
+    "kind": "amenity=pharmacy",
+    "metres": 553,
+    "east": -542,
+    "north": 108
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 559,
+    "east": 349,
+    "north": -437
+  },
+  {
+    "name": "Hisham Regency",
+    "kind": "tourism=motel",
+    "metres": 563,
+    "east": -276,
+    "north": 491
+  },
+  {
+    "name": "Delta engineering company",
+    "kind": "man_made=works",
+    "metres": 567,
+    "east": 563,
+    "north": -66
+  },
+  {
+    "name": "Royal Men's Hostel",
+    "kind": "tourism=hostel",
+    "metres": 587,
+    "east": -579,
+    "north": 94
+  },
+  {
+    "name": "National Institute of Technical Teachers Training and Research Extension Centre",
+    "kind": "amenity=college",
+    "metres": 590,
+    "east": -505,
+    "north": 306
+  },
+  {
+    "name": "STJ's Engineers",
+    "kind": "man_made=works",
+    "metres": 591,
+    "east": 590,
+    "north": -36
+  },
+  {
+    "name": "Manappatt Centre",
+    "kind": "amenity=community_centre",
+    "metres": 601,
+    "east": -592,
+    "north": 106
+  },
+  {
+    "name": "Kalamassery ITI auto stand",
+    "kind": "amenity=taxi",
+    "metres": 625,
+    "east": -605,
+    "north": 157
+  },
+  {
+    "name": "Vimukti Special School",
+    "kind": "amenity=school",
+    "metres": 626,
+    "east": 522,
+    "north": -346
+  },
+  {
+    "name": "HMT Ring Road",
+    "kind": "bridge=yes",
+    "metres": 681,
+    "east": -643,
+    "north": 225
+  },
+  {
+    "name": "School of Engineering CUSAT",
+    "kind": "amenity=college",
+    "metres": 707,
+    "east": 420,
+    "north": -569
+  },
+  {
+    "name": "Happy Ending",
+    "kind": "amenity=ice_cream",
+    "metres": 715,
+    "east": -642,
+    "north": 315
+  },
+  {
+    "name": "Hotel Aryas",
+    "kind": "amenity=restaurant",
+    "metres": 722,
+    "east": -644,
+    "north": 327
+  },
+  {
+    "name": "HMT colony post office",
+    "kind": "amenity=post_office",
+    "metres": 722,
+    "east": 698,
+    "north": -183
+  },
+  {
+    "name": "Fire and Safety Ground",
+    "kind": "leisure=pitch",
+    "metres": 724,
+    "east": 311,
+    "north": -654
+  },
+  {
+    "name": "Mezban",
+    "kind": "amenity=restaurant",
+    "metres": 724,
+    "east": -635,
+    "north": 347
+  },
+  {
+    "name": "safety ground",
+    "kind": "leisure=pitch",
+    "metres": 730,
+    "east": 316,
+    "north": -658
+  },
+  {
+    "name": "Arabim Ottakom",
+    "kind": "tourism=hotel",
+    "metres": 731,
+    "east": -633,
+    "north": 365
+  },
+  {
+    "name": "Government Lower Primary School,Pallikara",
+    "kind": "amenity=school",
+    "metres": 737,
+    "east": 694,
+    "north": -248
+  },
+  {
+    "name": "Salem - Kochi - Kanyakumari Highway",
+    "kind": "bridge=yes",
+    "metres": 740,
+    "east": -731,
+    "north": 114
+  },
+  {
+    "name": "സൽക്കാരം",
+    "kind": "amenity=cafe",
+    "metres": 750,
+    "east": 633,
+    "north": -402
+  },
+  {
+    "name": "Ashi's Convention Centre",
+    "kind": "amenity=conference_centre",
+    "metres": 750,
+    "east": -711,
+    "north": -238
+  },
+  {
+    "name": "Bodystreet",
+    "kind": "leisure=fitness_centre",
+    "metres": 760,
+    "east": 601,
+    "north": -466
+  },
+  {
+    "name": "St Joseph hss",
+    "kind": "amenity=school",
+    "metres": 762,
+    "east": 91,
+    "north": -757
+  },
+  {
+    "name": "Achor Industries",
+    "kind": "man_made=works",
+    "metres": 763,
+    "east": 761,
+    "north": -61
+  },
+  {
+    "name": "Twaiba",
+    "kind": "amenity=restaurant",
+    "metres": 764,
+    "east": 594,
+    "north": -481
+  },
+  {
+    "name": "St.Joseph's English Medium Higher Secondary School, Thrikkakkara",
+    "kind": "amenity=school",
+    "metres": 768,
+    "east": 116,
+    "north": -759
+  },
+  {
+    "name": "T Fix CUSAT",
+    "kind": "amenity=internet_cafe",
+    "metres": 776,
+    "east": 591,
+    "north": -503
+  },
+  {
+    "name": "Hidayathul Islam Madrassa",
+    "kind": "amenity=school",
+    "metres": 777,
+    "east": 674,
+    "north": -386
+  },
+  {
+    "name": "Kalamassery Town",
+    "kind": "railway=station",
+    "metres": 778,
+    "east": -582,
+    "north": 517
+  },
+  {
+    "name": "Fino Payments Bank",
+    "kind": "amenity=bank",
+    "metres": 779,
+    "east": 628,
+    "north": -461
+  },
+  {
+    "name": "Brew Tales",
+    "kind": "amenity=cafe",
+    "metres": 779,
+    "east": 627,
+    "north": -462
+  },
+  {
+    "name": "ChicKing",
+    "kind": "amenity=fast_food",
+    "metres": 784,
+    "east": -591,
+    "north": 515
+  },
+  {
+    "name": "St Joseph'S Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 785,
+    "east": -727,
+    "north": 295
+  },
+  {
+    "name": "Baba tea",
+    "kind": "amenity=restaurant",
+    "metres": 787,
+    "east": 605,
+    "north": -503
+  },
+  {
+    "name": "Q Café",
+    "kind": "amenity=cafe",
+    "metres": 791,
+    "east": 691,
+    "north": -384
+  },
+  {
+    "name": "Siberia Hostel",
+    "kind": "tourism=hostel",
+    "metres": 795,
+    "east": 303,
+    "north": -735
+  },
+  {
+    "name": "auto stand",
+    "kind": "amenity=taxi",
+    "metres": 812,
+    "east": -585,
+    "north": 563
+  },
+  {
+    "name": "Kochi Metro Rail",
+    "kind": "bridge=yes",
+    "metres": 819,
+    "east": -807,
+    "north": -139
+  },
+  {
+    "name": "SOE Canteen",
+    "kind": "amenity=restaurant",
+    "metres": 827,
+    "east": 484,
+    "north": -671
+  },
+  {
+    "name": "Tranz Cars",
+    "kind": "amenity=car_rental",
+    "metres": 844,
+    "east": -811,
+    "north": -233
+  },
+  {
+    "name": "South Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 849,
+    "east": -609,
+    "north": 592
+  },
+  {
+    "name": "Pratheeksha Nagar Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 852,
+    "east": 689,
+    "north": 502
+  },
+  {
+    "name": "Kalamassery",
+    "kind": "place=town",
+    "metres": 853,
+    "east": -831,
+    "north": -192
+  },
+  {
+    "name": "Sparta",
+    "kind": "leisure=pitch",
+    "metres": 854,
+    "east": -851,
+    "north": -73
+  },
+  {
+    "name": "RW Park",
+    "kind": "leisure=park",
+    "metres": 854,
+    "east": -147,
+    "north": -841
+  },
+  {
+    "name": "Government Vocational Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 857,
+    "east": -809,
+    "north": 283
+  },
+  {
+    "name": "CSIS Childrens Science Park",
+    "kind": "leisure=park",
+    "metres": 859,
+    "east": 39,
+    "north": -858
+  },
+  {
+    "name": "Al Taza",
+    "kind": "amenity=cafe",
+    "metres": 862,
+    "east": -856,
+    "north": -103
+  },
+  {
+    "name": "Metro Mind - Psychiatric Hospital",
+    "kind": "amenity=hospital",
+    "metres": 866,
+    "east": -863,
+    "north": 72
+  },
+  {
+    "name": "SRP Tea Shop",
+    "kind": "amenity=cafe",
+    "metres": 867,
+    "east": 496,
+    "north": -711
+  },
+  {
+    "name": "Sarovar Mess",
+    "kind": "amenity=restaurant",
+    "metres": 870,
+    "east": 301,
+    "north": -816
+  },
+  {
+    "name": "SBI Kalamassery Main",
+    "kind": "amenity=bank",
+    "metres": 872,
+    "east": -633,
+    "north": 600
+  },
+  {
+    "name": "Sara's Lodge",
+    "kind": "tourism=hotel",
+    "metres": 873,
+    "east": 695,
+    "north": -528
+  }
+]

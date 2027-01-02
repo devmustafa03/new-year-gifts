@@ -1,0 +1,38 @@
+{
+  "golden-slipper": {
+    "title": "Paphiopedilum druryi (flower) (cropped)",
+    "creator": "Hans Hillewaert",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paphiopedilum_druryi_(flower)_(cropped).jpg",
+    "width": 1600,
+    "height": 1600
+  },
+  "whole-plant": {
+    "title": "Paphiopedilum druryi 'Sun Elf' (Bedd.) Stein in Orchid.-Buch- 466 (1892) 20260617 010532",
+    "creator": "Motohiro Sunouchi",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paphiopedilum_druryi_%27Sun_Elf%27_(Bedd.)_Stein_in_Orchid.-Buch-_466_(1892)_20260617_010532.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "pouch": {
+    "title": "Paphiopedilum druryi 'Sun Elf' (Bedd.) Stein in Orchid.-Buch- 466 (1892) 20260617 011352",
+    "creator": "Motohiro Sunouchi",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paphiopedilum_druryi_%27Sun_Elf%27_(Bedd.)_Stein_in_Orchid.-Buch-_466_(1892)_20260617_011352.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "alpine-plate": {
+    "title": "Cypripedium calceolus Atlas Alpenflora",
+    "creator": "Anton Hartinger",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Cypripedium_calceolus_Atlas_Alpenflora.jpg",
+    "width": 960,
+    "height": 1384
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "laterite-brick": {
+    "title": "Sample of laterite brickstone. 012",
+    "creator": "Werner Schellmann",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sample_of_laterite_brickstone._012.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "quarry": {
+    "title": "Abandoned laterite quarry. C 014",
+    "creator": "Werner Schellmann",
+    "licence": "CC BY-SA 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Abandoned_laterite_quarry._C_014.jpg",
+    "width": 1280,
+    "height": 830
+  },
+  "monument": {
+    "title": "GSI monument",
+    "creator": "Chakkiar",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:GSI_monument.jpg",
+    "width": 1280,
+    "height": 1707
+  },
+  "courtyard": {
+    "title": "Chazhur Kovilakam Nalukettu",
+    "creator": "HARISREE",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chazhur_Kovilakam_Nalukettu.JPG",
+    "width": 1600,
+    "height": 1067
+  },
+  "veranda": {
+    "title": "Varanda nalukettu",
+    "creator": "Sankarkeloth",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Varanda_nalukettu.jpg",
+    "width": 1600,
+    "height": 1067
+  }
+}

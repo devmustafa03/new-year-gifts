@@ -1,0 +1,54 @@
+{
+  "osm": "node/14074416901",
+  "name": "Lekka Electricals / Plumbing",
+  "country": "IN",
+  "kind": "shop=electrical",
+  "phone": "",
+  "street": "Service Road",
+  "city": "Palakkad",
+  "state": "Kerala",
+  "postcode": "678007",
+  "lat": 10.772002,
+  "lon": 76.6863625,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "09:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "18:00"
+      ]
+    ]
+  ]
+}

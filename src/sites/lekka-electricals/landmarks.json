@@ -1,0 +1,275 @@
+[
+  {
+    "name": "Bank of India",
+    "kind": "amenity=bank",
+    "metres": 76,
+    "east": 46,
+    "north": 61
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 112,
+    "east": 94,
+    "north": 60
+  },
+  {
+    "name": "Ganapathy Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 128,
+    "east": -126,
+    "north": -23
+  },
+  {
+    "name": "Milma",
+    "kind": "amenity=cafe",
+    "metres": 167,
+    "east": -152,
+    "north": 68
+  },
+  {
+    "name": "Salafi Juma Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 168,
+    "east": -168,
+    "north": 1
+  },
+  {
+    "name": "Piruvushala Foot overbridge",
+    "kind": "bridge=yes",
+    "metres": 182,
+    "east": -176,
+    "north": 45
+  },
+  {
+    "name": "Shishya School Chandaranagar",
+    "kind": "amenity=school",
+    "metres": 192,
+    "east": -149,
+    "north": 121
+  },
+  {
+    "name": "Yes Bank",
+    "kind": "amenity=bank",
+    "metres": 202,
+    "east": -202,
+    "north": 11
+  },
+  {
+    "name": "POND 23",
+    "kind": "natural=water",
+    "metres": 204,
+    "east": -103,
+    "north": 176
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 288,
+    "east": 286,
+    "north": 35
+  },
+  {
+    "name": "Hotel Hill Top",
+    "kind": "amenity=restaurant",
+    "metres": 305,
+    "east": 302,
+    "north": -43
+  },
+  {
+    "name": "Government Lower Primary School Kunnanur",
+    "kind": "amenity=school",
+    "metres": 320,
+    "east": -304,
+    "north": -100
+  },
+  {
+    "name": "Sreechakra",
+    "kind": "tourism=hotel",
+    "metres": 363,
+    "east": -342,
+    "north": 123
+  },
+  {
+    "name": "Palakkad Service Co-operative Bank",
+    "kind": "amenity=bank",
+    "metres": 382,
+    "east": 381,
+    "north": 21
+  },
+  {
+    "name": "Akshara School Marutharoad",
+    "kind": "amenity=school",
+    "metres": 397,
+    "east": -298,
+    "north": 263
+  },
+  {
+    "name": "Nakshatra Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 407,
+    "east": -321,
+    "north": -251
+  },
+  {
+    "name": "Akshaya",
+    "kind": "amenity=internet_cafe",
+    "metres": 410,
+    "east": 410,
+    "north": 6
+  },
+  {
+    "name": "Salem - Kochi - Kanyakumari Highway",
+    "kind": "bridge=yes",
+    "metres": 415,
+    "east": 414,
+    "north": -22
+  },
+  {
+    "name": "Restaurent",
+    "kind": "amenity=restaurant",
+    "metres": 451,
+    "east": 451,
+    "north": -3
+  },
+  {
+    "name": "N.S.S Balaniketh English Medium School Marutharoad",
+    "kind": "amenity=school",
+    "metres": 519,
+    "east": 507,
+    "north": -111
+  },
+  {
+    "name": "Hotel Chanakya",
+    "kind": "tourism=hotel",
+    "metres": 549,
+    "east": -549,
+    "north": 5
+  },
+  {
+    "name": "POND 24",
+    "kind": "natural=water",
+    "metres": 559,
+    "east": -209,
+    "north": 518
+  },
+  {
+    "name": "Esaf",
+    "kind": "amenity=bank",
+    "metres": 581,
+    "east": -570,
+    "north": 115
+  },
+  {
+    "name": "Palakkad Tourist Lodge",
+    "kind": "tourism=guest_house",
+    "metres": 618,
+    "east": -617,
+    "north": -43
+  },
+  {
+    "name": "Muncipality Recyling Palakkad",
+    "kind": "amenity=recycling",
+    "metres": 627,
+    "east": 183,
+    "north": -600
+  },
+  {
+    "name": "Karumariamman Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 637,
+    "east": -364,
+    "north": -523
+  },
+  {
+    "name": "Chandranagar Colony Kulam",
+    "kind": "natural=water",
+    "metres": 641,
+    "east": -523,
+    "north": 370
+  },
+  {
+    "name": "indusland",
+    "kind": "amenity=bank",
+    "metres": 669,
+    "east": -669,
+    "north": 11
+  },
+  {
+    "name": "Aahara Pure Veg Resturant",
+    "kind": "amenity=restaurant",
+    "metres": 689,
+    "east": -689,
+    "north": 5
+  },
+  {
+    "name": "Thuppalumkaadu Pond",
+    "kind": "natural=water",
+    "metres": 702,
+    "east": 503,
+    "north": -489
+  },
+  {
+    "name": "Bismi Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 737,
+    "east": -733,
+    "north": 72
+  },
+  {
+    "name": "Chandranagar",
+    "kind": "place=suburb",
+    "metres": 762,
+    "east": -667,
+    "north": 369
+  },
+  {
+    "name": "Chandranagar Junction",
+    "kind": "leisure=garden",
+    "metres": 763,
+    "east": -762,
+    "north": 34
+  },
+  {
+    "name": "Chandroth Lodge",
+    "kind": "tourism=motel",
+    "metres": 838,
+    "east": 777,
+    "north": -314
+  },
+  {
+    "name": "Union Bank of India",
+    "kind": "amenity=bank",
+    "metres": 865,
+    "east": -862,
+    "north": 76
+  },
+  {
+    "name": "Government Technical High School Marutharoad",
+    "kind": "amenity=school",
+    "metres": 873,
+    "east": 834,
+    "north": 257
+  },
+  {
+    "name": "Queen's Pharma",
+    "kind": "amenity=pharmacy",
+    "metres": 874,
+    "east": -873,
+    "north": 45
+  },
+  {
+    "name": "POND 37",
+    "kind": "natural=water",
+    "metres": 875,
+    "east": -83,
+    "north": 871
+  },
+  {
+    "name": "Kanji Kulam",
+    "kind": "natural=water",
+    "metres": 917,
+    "east": 866,
+    "north": -303
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "osm": "node/14517477501",
+  "name": "D-Sketch Architecture",
+  "country": "IN",
+  "kind": "office=architect",
+  "phone": "94447357775",
+  "street": "Kanhirathingal - Mongam Road",
+  "city": "Valluvambram Junction",
+  "state": "Kerala",
+  "postcode": "673642",
+  "lat": 11.1352889,
+  "lon": 76.0339065,
+  "social": "d_sketch_architecture",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "09:00",
+        "17:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "17:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "17:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "17:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "17:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "17:00"
+      ]
+    ]
+  ]
+}
