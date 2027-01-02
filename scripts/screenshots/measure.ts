@@ -26,6 +26,11 @@ async function faultsInPage(): Promise<string[]> {
     const lines = tops.filter((top, index) => top - (tops[index - 1] ?? -Infinity) > SLACK).length;
     if (lines > MOST_LINES) faults.push(`${lines} lines: ${quote(heading)}`);
   }
+  // The check of flowing words further down leaves pinned sections out, but their titles stay put too.
+  for (const line of document.querySelectorAll("main :is(h2, h2 + p)")) {
+    const { left, right } = textIn(line).getBoundingClientRect();
+    if (left < 0 || right > page.clientWidth) faults.push(`runs off the screen: ${quote(line)}`);
+  }
 
   const isPainted = (element: Element) =>
     element.matches("img, svg, video") ||
