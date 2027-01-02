@@ -1,0 +1,59 @@
+{
+  "osm": "node/11763256457",
+  "name": "New Swastik Bakery",
+  "country": "IN",
+  "kind": "shop=bakery",
+  "phone": "+919424959926",
+  "street": "MD4223",
+  "city": "Chhindwara",
+  "state": "Madhya Pradesh",
+  "postcode": "480001",
+  "lat": 22.0647213,
+  "lon": 78.9472705,
+  "social": "https://www.facebook.com/people/newswastikbakery9424/100066680775586/",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "10:00",
+        "22:30"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "22:30"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "22:30"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "22:30"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "22:30"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "22:30"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "22:30"
+      ]
+    ]
+  ]
+}

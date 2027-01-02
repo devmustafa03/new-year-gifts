@@ -1,0 +1,59 @@
+{
+  "osm": "node/5567529321",
+  "name": "Ladakh Travel Point LTP",
+  "country": "IN",
+  "kind": "shop=travel_agency",
+  "phone": "00919419233031",
+  "street": "Padum Kargil Road",
+  "city": "Padum",
+  "state": "Ladakh",
+  "postcode": "194302",
+  "lat": 33.4700974,
+  "lon": 76.8767503,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "09:00",
+        "19:30"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "19:30"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "19:30"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "19:30"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "19:30"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "19:30"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "19:30"
+      ]
+    ]
+  ]
+}

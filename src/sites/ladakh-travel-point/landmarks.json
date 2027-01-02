@@ -1,0 +1,163 @@
+[
+  {
+    "name": "District Hospital Zanskar",
+    "kind": "amenity=hospital",
+    "metres": 45,
+    "east": 38,
+    "north": 24
+  },
+  {
+    "name": "Padum",
+    "kind": "place=town",
+    "metres": 170,
+    "east": 132,
+    "north": -107
+  },
+  {
+    "name": "Padum Camp Site",
+    "kind": "tourism=camp_site",
+    "metres": 215,
+    "east": -49,
+    "north": -209
+  },
+  {
+    "name": "Jio sim here",
+    "kind": "amenity=internet_cafe",
+    "metres": 220,
+    "east": 139,
+    "north": -170
+  },
+  {
+    "name": "Kailash Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 234,
+    "east": 184,
+    "north": -144
+  },
+  {
+    "name": "Best Thukpa (100Rs)",
+    "kind": "amenity=restaurant",
+    "metres": 238,
+    "east": 95,
+    "north": -218
+  },
+  {
+    "name": "Ibex Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 260,
+    "east": 141,
+    "north": -219
+  },
+  {
+    "name": "Uttarakhand Restaurant & Sweet Shop",
+    "kind": "amenity=restaurant",
+    "metres": 273,
+    "east": 145,
+    "north": -231
+  },
+  {
+    "name": "Marq Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 281,
+    "east": 147,
+    "north": -240
+  },
+  {
+    "name": "Zambala Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 294,
+    "east": 275,
+    "north": -103
+  },
+  {
+    "name": "Lhasa Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 316,
+    "east": 143,
+    "north": -282
+  },
+  {
+    "name": "Mentckling Hotel",
+    "kind": "tourism=hotel",
+    "metres": 368,
+    "east": -170,
+    "north": -326
+  },
+  {
+    "name": "Zanskar Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 384,
+    "east": 161,
+    "north": -349
+  },
+  {
+    "name": "Marq hotel",
+    "kind": "tourism=hotel",
+    "metres": 403,
+    "east": 255,
+    "north": -312
+  },
+  {
+    "name": "JK Bank",
+    "kind": "amenity=bank",
+    "metres": 409,
+    "east": 177,
+    "north": -369
+  },
+  {
+    "name": "J&K Bank",
+    "kind": "amenity=bank",
+    "metres": 411,
+    "east": 163,
+    "north": -377
+  },
+  {
+    "name": "D Yak Guesthouse (500Rs double room)",
+    "kind": "tourism=guest_house",
+    "metres": 494,
+    "east": 140,
+    "north": -474
+  },
+  {
+    "name": "Himalayan Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 525,
+    "east": 210,
+    "north": -481
+  },
+  {
+    "name": "Kailash Bar",
+    "kind": "amenity=bar",
+    "metres": 657,
+    "east": 656,
+    "north": 44
+  },
+  {
+    "name": "Yangchen guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 669,
+    "east": -121,
+    "north": -658
+  },
+  {
+    "name": "Kishrak",
+    "kind": "place=village",
+    "metres": 773,
+    "east": 719,
+    "north": -285
+  },
+  {
+    "name": "Jama Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 878,
+    "east": 267,
+    "north": -836
+  },
+  {
+    "name": "Gompe Tokpo",
+    "kind": "waterway=stream",
+    "metres": 2328,
+    "east": -1843,
+    "north": -1422
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "frozen-gorge": {
+    "title": "Frozen Zanskar River Gorge",
+    "creator": "Bodhisattwa",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frozen_Zanskar_River_Gorge.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "frozen-river": {
+    "title": "Frozen River (59715670)",
+    "creator": "Raja Selvaraj",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frozen_River_(59715670).jpeg",
+    "width": 1280,
+    "height": 852
+  },
+  "pensi-la": {
+    "title": "Pensi La Pass",
+    "creator": "Narender9",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pensi_La_Pass.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "glacier": {
+    "title": "Drang Drung glacier seen from the Pensi La pass",
+    "creator": "Malikbek",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Drang_Drung_glacier_seen_from_the_Pensi_La_pass.JPG",
+    "width": 1280,
+    "height": 960
+  },
+  "zangla": {
+    "title": "Zangla SE Mountains Zanskar Ladakh Jun24 A7CR 00990",
+    "creator": "This Photo was taken by Timothy A",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zangla_SE_Mountains_Zanskar_Ladakh_Jun24_A7CR_00990.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "padum": {
+    "title": "Padum View From Stakrimo Oct22 A7C 03831",
+    "creator": "This Photo was taken by Timothy A",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Padum_View_From_Stakrimo_Oct22_A7C_03831.jpg",
+    "width": 1600,
+    "height": 900
+  }
+}

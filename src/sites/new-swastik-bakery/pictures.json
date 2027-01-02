@@ -1,0 +1,29 @@
+{
+  "wheat": {
+    "title": "1-53 Blé d'automne rouge barbu Vilmorin",
+    "creator": "Vilmorin-Andrieux",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:1-53_Bl%C3%A9_d%27automne_rouge_barbu_Vilmorin.jpg",
+    "width": 1600,
+    "height": 2407
+  },
+  "sugarcane": {
+    "title": "Flore médicale des Antilles, ou, Traité des plantes usuelles (8261829176)",
+    "creator": "Descourtilz, J. Theodore.; Descourtilz, M. E.; Pichard.",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Flore_m%C3%A9dicale_des_Antilles,_ou,_Trait%C3%A9_des_plantes_usuelles_(8261829176).jpg",
+    "width": 1280,
+    "height": 2101
+  },
+  "cardamom": {
+    "title": "Köhler's Medizinal-Pflanzen in naturgetreuen Abbildungen mit kurz erläuterndem Texte (Plate 186) (8232821584)",
+    "creator": "Brandt, Wilhelm; Gürke, M.; Köhler, F",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_186)_(8232821584).jpg",
+    "width": 1280,
+    "height": 1677
+  }
+}

@@ -1,0 +1,156 @@
+[
+  {
+    "name": "Vasan Eye Care Hospital",
+    "kind": "amenity=hospital",
+    "metres": 561,
+    "east": -100,
+    "north": -552
+  },
+  {
+    "name": "Alka Talkies",
+    "kind": "amenity=cinema",
+    "metres": 619,
+    "east": 96,
+    "north": -612
+  },
+  {
+    "name": "Nagpur Hospital",
+    "kind": "amenity=hospital",
+    "metres": 692,
+    "east": 316,
+    "north": -616
+  },
+  {
+    "name": "St. Joseph School",
+    "kind": "amenity=school",
+    "metres": 797,
+    "east": -669,
+    "north": -433
+  },
+  {
+    "name": "PG College Chhindwara",
+    "kind": "amenity=school",
+    "metres": 810,
+    "east": 585,
+    "north": 560
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 888,
+    "east": -724,
+    "north": -514
+  },
+  {
+    "name": "Kendriya Vidyalaya No.1",
+    "kind": "amenity=school",
+    "metres": 993,
+    "east": 307,
+    "north": 944
+  },
+  {
+    "name": "Chhindwara Junction",
+    "kind": "railway=station",
+    "metres": 1020,
+    "east": 671,
+    "north": -768
+  },
+  {
+    "name": "Chhindwara",
+    "kind": "place=city",
+    "metres": 1177,
+    "east": -892,
+    "north": -768
+  },
+  {
+    "name": "Kulbehera",
+    "kind": "waterway=river",
+    "metres": 8561,
+    "east": 5551,
+    "north": -6518
+  },
+  {
+    "name": "Sikarpur Halt",
+    "kind": "railway=station",
+    "metres": 8884,
+    "east": -128,
+    "north": -8883
+  },
+  {
+    "name": "Gangiwara Town",
+    "kind": "railway=station",
+    "metres": 10843,
+    "east": -10275,
+    "north": 3462
+  },
+  {
+    "name": "Ghatparsia Halt",
+    "kind": "railway=halt",
+    "metres": 10956,
+    "east": 10943,
+    "north": -529
+  },
+  {
+    "name": "Linga",
+    "kind": "railway=station",
+    "metres": 11171,
+    "east": -1036,
+    "north": -11123
+  },
+  {
+    "name": "Bisapur Kalan Halt",
+    "kind": "railway=station",
+    "metres": 17022,
+    "east": -2558,
+    "north": -16829
+  },
+  {
+    "name": "Khirsadoh",
+    "kind": "railway=station",
+    "metres": 21826,
+    "east": -17934,
+    "north": 12440
+  },
+  {
+    "name": "Umra Nala",
+    "kind": "railway=station",
+    "metres": 22147,
+    "east": -6879,
+    "north": -21052
+  },
+  {
+    "name": "Parasia",
+    "kind": "railway=station",
+    "metres": 23714,
+    "east": -18906,
+    "north": 14315
+  },
+  {
+    "name": "Parasia (town)",
+    "kind": "place=town",
+    "metres": 23949,
+    "east": -19326,
+    "north": 14144
+  },
+  {
+    "name": "Bhandarkund",
+    "kind": "railway=station",
+    "metres": 25605,
+    "east": -2975,
+    "north": -25432
+  },
+  {
+    "name": "Iklehra",
+    "kind": "railway=station",
+    "metres": 29311,
+    "east": -24594,
+    "north": 15945
+  },
+  {
+    "name": "Pench",
+    "kind": "waterway=river",
+    "metres": 36624,
+    "east": 12575,
+    "north": -34397
+  }
+]
