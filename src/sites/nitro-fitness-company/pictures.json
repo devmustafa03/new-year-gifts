@@ -1,0 +1,47 @@
+{
+  "nitrogen-glow": {
+    "title": "Nitrogen glow",
+    "creator": "Jurii",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nitrogen-glow.jpg",
+    "width": 960,
+    "height": 960
+  },
+  "rutherford": {
+    "title": "Daniel Rutherford (1749-1819)",
+    "creator": "Henry Wright Kerr",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Daniel_Rutherford_(1749-1819).jpg",
+    "width": 960,
+    "height": 1187
+  },
+  "dal": {
+    "title": "CLIMG 20150614 222039",
+    "creator": "Surajpwr",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CLIMG_20150614_222039.jpg",
+    "width": 1600,
+    "height": 900
+  },
+  "root-nodule": {
+    "title": "Closeup of a Dissected Medicago Root Nodule 1",
+    "creator": "Ninjatacoshell",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Closeup_of_a_Dissected_Medicago_Root_Nodule_1.JPG",
+    "width": 1600,
+    "height": 1061
+  },
+  "versova": {
+    "title": "Versova3",
+    "creator": "Averylrodrigues",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Versova3.JPG",
+    "width": 1600,
+    "height": 1200
+  }
+}

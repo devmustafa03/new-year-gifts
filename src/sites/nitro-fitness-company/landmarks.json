@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Nitro Fitness Company",
+    "kind": "leisure=fitness_centre",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Gupta Vadapav Center",
+    "kind": "amenity=fast_food",
+    "metres": 8,
+    "east": 4,
+    "north": 7
+  },
+  {
+    "name": "The Trans Café",
+    "kind": "amenity=fast_food",
+    "metres": 9,
+    "east": -7,
+    "north": -6
+  },
+  {
+    "name": "Trimurti Medico and General Store",
+    "kind": "amenity=pharmacy",
+    "metres": 9,
+    "east": 9,
+    "north": 3
+  },
+  {
+    "name": "Gupta Juice Center",
+    "kind": "amenity=fast_food",
+    "metres": 10,
+    "east": 5,
+    "north": 9
+  },
+  {
+    "name": "Jai Bajrang Bali",
+    "kind": "amenity=fast_food",
+    "metres": 14,
+    "east": 7,
+    "north": 12
+  },
+  {
+    "name": "Shri Ichhapurti Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 24,
+    "east": 4,
+    "north": 24
+  },
+  {
+    "name": "Chamunda Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 33,
+    "east": 22,
+    "north": 25
+  },
+  {
+    "name": "Mohini Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 59,
+    "east": 32,
+    "north": 49
+  },
+  {
+    "name": "A1 Films Private Limited",
+    "kind": "amenity=studio",
+    "metres": 66,
+    "east": -48,
+    "north": 45
+  },
+  {
+    "name": "Bharatratna Doctor Babasaheb Ambedkar Kridangan",
+    "kind": "leisure=park",
+    "metres": 80,
+    "east": -31,
+    "north": 74
+  },
+  {
+    "name": "Mumbai Coastal Road - Phase II",
+    "kind": "bridge=yes",
+    "metres": 85,
+    "east": -65,
+    "north": 54
+  },
+  {
+    "name": "Maharashtra Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 102,
+    "east": -82,
+    "north": -60
+  },
+  {
+    "name": "Swatantryavir Savarkar Vyayamshala",
+    "kind": "leisure=fitness_centre",
+    "metres": 109,
+    "east": -69,
+    "north": 84
+  },
+  {
+    "name": "Saint Mary's High School",
+    "kind": "amenity=school",
+    "metres": 130,
+    "east": -70,
+    "north": -109
+  },
+  {
+    "name": "Hotel Amber Paramount",
+    "kind": "tourism=hotel",
+    "metres": 134,
+    "east": -133,
+    "north": 14
+  },
+  {
+    "name": "Ambika Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 153,
+    "east": 91,
+    "north": -123
+  },
+  {
+    "name": "Vighneshwar Udyan",
+    "kind": "leisure=playground",
+    "metres": 169,
+    "east": 33,
+    "north": -166
+  },
+  {
+    "name": "Paras Medical and General Store",
+    "kind": "amenity=pharmacy",
+    "metres": 182,
+    "east": 182,
+    "north": 11
+  },
+  {
+    "name": "Art Hotel",
+    "kind": "tourism=hotel",
+    "metres": 191,
+    "east": 173,
+    "north": 81
+  },
+  {
+    "name": "Rigga Inn",
+    "kind": "tourism=hotel",
+    "metres": 192,
+    "east": 177,
+    "north": 74
+  },
+  {
+    "name": "Satya Audio Visuals and Entertainment",
+    "kind": "amenity=studio",
+    "metres": 193,
+    "east": -10,
+    "north": -193
+  },
+  {
+    "name": "Stellar",
+    "kind": "leisure=sports_centre",
+    "metres": 201,
+    "east": -111,
+    "north": 167
+  },
+  {
+    "name": "Sonnet Digital Media",
+    "kind": "amenity=studio",
+    "metres": 202,
+    "east": 3,
+    "north": -202
+  },
+  {
+    "name": "Deluxe Comfort",
+    "kind": "tourism=hotel",
+    "metres": 203,
+    "east": 169,
+    "north": 113
+  },
+  {
+    "name": "Hotel Signature Inn",
+    "kind": "tourism=hotel",
+    "metres": 203,
+    "east": 165,
+    "north": 119
+  },
+  {
+    "name": "Roshan Taneja School of Acting",
+    "kind": "amenity=college",
+    "metres": 205,
+    "east": 178,
+    "north": 102
+  },
+  {
+    "name": "New Mhada",
+    "kind": "place=neighbourhood",
+    "metres": 333,
+    "east": 278,
+    "north": 184
+  },
+  {
+    "name": "S.V. Patel Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 336,
+    "east": -94,
+    "north": 323
+  },
+  {
+    "name": "Space Music Studio",
+    "kind": "amenity=studio",
+    "metres": 343,
+    "east": -6,
+    "north": 343
+  },
+  {
+    "name": "Indu Child Care Center",
+    "kind": "amenity=hospital",
+    "metres": 364,
+    "east": 297,
+    "north": -211
+  },
+  {
+    "name": "Montessori Pre-School",
+    "kind": "amenity=kindergarten",
+    "metres": 381,
+    "east": -69,
+    "north": 375
+  },
+  {
+    "name": "Model Town",
+    "kind": "place=neighbourhood",
+    "metres": 384,
+    "east": 180,
+    "north": -339
+  },
+  {
+    "name": "National Institute of Oceanography",
+    "kind": "amenity=university",
+    "metres": 388,
+    "east": 379,
+    "north": 82
+  },
+  {
+    "name": "Jankidevi Public School",
+    "kind": "amenity=school",
+    "metres": 393,
+    "east": -207,
+    "north": 334
+  },
+  {
+    "name": "MG365",
+    "kind": "amenity=pharmacy",
+    "metres": 409,
+    "east": 373,
+    "north": -169
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 431,
+    "east": 414,
+    "north": 120
+  },
+  {
+    "name": "Union Bank of India",
+    "kind": "amenity=bank",
+    "metres": 438,
+    "east": 413,
+    "north": 146
+  },
+  {
+    "name": "Gym Spirit",
+    "kind": "leisure=fitness_centre",
+    "metres": 441,
+    "east": 401,
+    "north": -183
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "kind": "amenity=bank",
+    "metres": 442,
+    "east": 414,
+    "north": 155
+  },
+  {
+    "name": "Kishore Namit Kapoor Acting Institute",
+    "kind": "amenity=school",
+    "metres": 453,
+    "east": -219,
+    "north": 397
+  },
+  {
+    "name": "Bharat",
+    "kind": "amenity=restaurant",
+    "metres": 459,
+    "east": 408,
+    "north": -211
+  },
+  {
+    "name": "De Mantraa",
+    "kind": "amenity=spa",
+    "metres": 472,
+    "east": -225,
+    "north": 415
+  },
+  {
+    "name": "Chacha Nehru Park",
+    "kind": "leisure=park",
+    "metres": 482,
+    "east": 127,
+    "north": -465
+  },
+  {
+    "name": "Amba Mata Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 484,
+    "east": 411,
+    "north": -255
+  },
+  {
+    "name": "Awfis",
+    "kind": "amenity=coworking_space",
+    "metres": 489,
+    "east": 473,
+    "north": 124
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 503,
+    "east": 490,
+    "north": 112
+  },
+  {
+    "name": "Hotel Astro",
+    "kind": "tourism=hotel",
+    "metres": 519,
+    "east": -145,
+    "north": 498
+  },
+  {
+    "name": "Walawalkar Udyan",
+    "kind": "leisure=park",
+    "metres": 519,
+    "east": 135,
+    "north": 501
+  },
+  {
+    "name": "Urban Tadka",
+    "kind": "amenity=restaurant",
+    "metres": 530,
+    "east": 486,
+    "north": -211
+  },
+  {
+    "name": "svp garden",
+    "kind": "leisure=park",
+    "metres": 543,
+    "east": 481,
+    "north": -252
+  },
+  {
+    "name": "De Classico Hotel",
+    "kind": "tourism=hotel",
+    "metres": 550,
+    "east": -163,
+    "north": 525
+  },
+  {
+    "name": "Some Like It Hot",
+    "kind": "amenity=restaurant",
+    "metres": 553,
+    "east": 510,
+    "north": -215
+  },
+  {
+    "name": "Sunder Wadi",
+    "kind": "place=hamlet",
+    "metres": 556,
+    "east": -530,
+    "north": -167
+  },
+  {
+    "name": "Health & More",
+    "kind": "amenity=pharmacy",
+    "metres": 556,
+    "east": 421,
+    "north": -363
+  },
+  {
+    "name": "Gyan Kendra Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 562,
+    "east": 349,
+    "north": -440
+  },
+  {
+    "name": "Namah Bengaluru Coffee House",
+    "kind": "amenity=fast_food",
+    "metres": 563,
+    "east": 461,
+    "north": -323
+  },
+  {
+    "name": "Yes Bank",
+    "kind": "amenity=bank",
+    "metres": 568,
+    "east": 418,
+    "north": -384
+  },
+  {
+    "name": "Badminton",
+    "kind": "leisure=pitch",
+    "metres": 574,
+    "east": -553,
+    "north": 153
+  },
+  {
+    "name": "Chai Gaadi",
+    "kind": "amenity=cafe",
+    "metres": 576,
+    "east": -184,
+    "north": 546
+  },
+  {
+    "name": "Hotel Yashodha Residency",
+    "kind": "tourism=hotel",
+    "metres": 581,
+    "east": -183,
+    "north": 551
+  },
+  {
+    "name": "Ganesh Maidan",
+    "kind": "leisure=park",
+    "metres": 588,
+    "east": 272,
+    "north": 521
+  },
+  {
+    "name": "Cafe Coffee Day",
+    "kind": "amenity=cafe",
+    "metres": 607,
+    "east": 594,
+    "north": 123
+  },
+  {
+    "name": "7 Bungalows Bus Depot",
+    "kind": "amenity=bus_station",
+    "metres": 611,
+    "east": -170,
+    "north": -587
+  },
+  {
+    "name": "Axis Orthopaedic Hospital",
+    "kind": "amenity=hospital",
+    "metres": 614,
+    "east": 614,
+    "north": -1
+  },
+  {
+    "name": "Oshiwara Police Station",
+    "kind": "amenity=police",
+    "metres": 614,
+    "east": 455,
+    "north": 412
+  },
+  {
+    "name": "Punjab & Sind Bank",
+    "kind": "amenity=bank",
+    "metres": 617,
+    "east": 457,
+    "north": -415
+  },
+  {
+    "name": "Swatantra Senani Janardan Rama Patil Park",
+    "kind": "leisure=park",
+    "metres": 621,
+    "east": -601,
+    "north": 157
+  },
+  {
+    "name": "Que Sera Sera",
+    "kind": "amenity=restaurant",
+    "metres": 624,
+    "east": 623,
+    "north": 30
+  },
+  {
+    "name": "Suresh Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 640,
+    "east": 569,
+    "north": -293
+  },
+  {
+    "name": "Lebanese Point",
+    "kind": "amenity=restaurant",
+    "metres": 644,
+    "east": 352,
+    "north": 539
+  },
+  {
+    "name": "Punjab Sweet House",
+    "kind": "amenity=fast_food",
+    "metres": 644,
+    "east": 464,
+    "north": 447
+  },
+  {
+    "name": "sathya udaiyar",
+    "kind": "amenity=hospital",
+    "metres": 644,
+    "east": 308,
+    "north": -566
+  },
+  {
+    "name": "Kokilaben Dhirubhai Ambani Hospital, Mumbai",
+    "kind": "amenity=hospital",
+    "metres": 645,
+    "east": 325,
+    "north": -557
+  },
+  {
+    "name": "Kokilaben Dhirubhai Ambani Hospital",
+    "kind": "amenity=hospital",
+    "metres": 646,
+    "east": 317,
+    "north": -563
+  },
+  {
+    "name": "Central Institute of Fisheries Education",
+    "kind": "amenity=college",
+    "metres": 647,
+    "east": -551,
+    "north": 339
+  },
+  {
+    "name": "Versova",
+    "kind": "railway=subway_entrance",
+    "metres": 652,
+    "east": -93,
+    "north": -645
+  },
+  {
+    "name": "Mumbai Metro Line 1",
+    "kind": "bridge=viaduct",
+    "metres": 659,
+    "east": -144,
+    "north": -643
+  },
+  {
+    "name": "Made Of Milk",
+    "kind": "amenity=fast_food",
+    "metres": 663,
+    "east": 444,
+    "north": 492
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 663,
+    "east": 346,
+    "north": 565
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 665,
+    "east": 490,
+    "north": 449
+  },
+  {
+    "name": "Starbucks",
+    "kind": "amenity=cafe",
+    "metres": 667,
+    "east": 60,
+    "north": -664
+  },
+  {
+    "name": "Lil Gamby Pizza Shop",
+    "kind": "amenity=fast_food",
+    "metres": 669,
+    "east": 64,
+    "north": -666
+  },
+  {
+    "name": "Bombay Brioche",
+    "kind": "amenity=fast_food",
+    "metres": 670,
+    "east": 67,
+    "north": -667
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 678,
+    "east": 413,
+    "north": 538
+  },
+  {
+    "name": "Svenska Design Hotel",
+    "kind": "tourism=hotel",
+    "metres": 679,
+    "east": 679,
+    "north": 13
+  },
+  {
+    "name": "The Berliner Bar",
+    "kind": "amenity=restaurant",
+    "metres": 680,
+    "east": 99,
+    "north": -673
+  },
+  {
+    "name": "Oh Calcutta! Express",
+    "kind": "amenity=restaurant",
+    "metres": 683,
+    "east": 574,
+    "north": 370
+  },
+  {
+    "name": "Game Glaze",
+    "kind": "leisure=amusement_arcade",
+    "metres": 683,
+    "east": 464,
+    "north": 501
+  },
+  {
+    "name": "IDFC First Bank",
+    "kind": "amenity=bank",
+    "metres": 684,
+    "east": 454,
+    "north": -511
+  }
+]

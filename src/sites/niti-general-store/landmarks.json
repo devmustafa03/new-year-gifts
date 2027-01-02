@@ -1,0 +1,345 @@
+[
+  {
+    "name": "Sattva Pediatric - Dr. Rishabh K. Shah",
+    "kind": "amenity=hospital",
+    "metres": 41,
+    "east": -15,
+    "north": -38
+  },
+  {
+    "name": "Ambewadi",
+    "kind": "place=neighbourhood",
+    "metres": 59,
+    "east": -38,
+    "north": 45
+  },
+  {
+    "name": "Aryan Hospital and Icu",
+    "kind": "amenity=hospital",
+    "metres": 62,
+    "east": -42,
+    "north": -45
+  },
+  {
+    "name": "Abhyudaya Nagar Municipal School",
+    "kind": "amenity=school",
+    "metres": 141,
+    "east": 136,
+    "north": 39
+  },
+  {
+    "name": "Kalachowki",
+    "kind": "place=neighbourhood",
+    "metres": 241,
+    "east": 238,
+    "north": -35
+  },
+  {
+    "name": "Western India Spinning and Weaving Mills",
+    "kind": "historic=industrial",
+    "metres": 252,
+    "east": -231,
+    "north": -100
+  },
+  {
+    "name": "food dudes",
+    "kind": "amenity=cafe",
+    "metres": 253,
+    "east": -21,
+    "north": -252
+  },
+  {
+    "name": "high protein",
+    "kind": "amenity=cafe",
+    "metres": 255,
+    "east": -200,
+    "north": -158
+  },
+  {
+    "name": "poonam park",
+    "kind": "leisure=park",
+    "metres": 312,
+    "east": 278,
+    "north": -142
+  },
+  {
+    "name": "poonaam park",
+    "kind": "leisure=park",
+    "metres": 313,
+    "east": 276,
+    "north": -147
+  },
+  {
+    "name": "Abhyudaya Nagar",
+    "kind": "place=suburb",
+    "metres": 324,
+    "east": 324,
+    "north": -15
+  },
+  {
+    "name": "Lal Baug",
+    "kind": "place=suburb",
+    "metres": 372,
+    "east": 83,
+    "north": 363
+  },
+  {
+    "name": "Finlay Mills",
+    "kind": "historic=industrial",
+    "metres": 391,
+    "east": -90,
+    "north": 381
+  },
+  {
+    "name": "Dock Labour Colony",
+    "kind": "place=neighbourhood",
+    "metres": 404,
+    "east": 398,
+    "north": -72
+  },
+  {
+    "name": "Cotton Green",
+    "kind": "railway=station",
+    "metres": 418,
+    "east": 239,
+    "north": -343
+  },
+  {
+    "name": "India United Mills no.2-3",
+    "kind": "historic=industrial",
+    "metres": 441,
+    "east": -193,
+    "north": -397
+  },
+  {
+    "name": "Central Railway (Harbour Line)",
+    "kind": "railway=rail",
+    "metres": 463,
+    "east": 204,
+    "north": -416
+  },
+  {
+    "name": "Astha Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 477,
+    "east": -414,
+    "north": -236
+  },
+  {
+    "name": "Digvijay Mills",
+    "kind": "historic=industrial",
+    "metres": 489,
+    "east": -482,
+    "north": -83
+  },
+  {
+    "name": "Mint Colony",
+    "kind": "railway=stop",
+    "metres": 504,
+    "east": 177,
+    "north": 472
+  },
+  {
+    "name": "India United Mills no.4",
+    "kind": "historic=industrial",
+    "metres": 527,
+    "east": -382,
+    "north": -363
+  },
+  {
+    "name": "Cotton Exchange",
+    "kind": "historic=building",
+    "metres": 531,
+    "east": 416,
+    "north": -330
+  },
+  {
+    "name": "Lalbaug",
+    "kind": "place=suburb",
+    "metres": 558,
+    "east": -543,
+    "north": 129
+  },
+  {
+    "name": "GaramKhada Maidan",
+    "kind": "leisure=park",
+    "metres": 588,
+    "east": -586,
+    "north": 54
+  },
+  {
+    "name": "Chintamani Ganesh Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 629,
+    "east": -183,
+    "north": -602
+  },
+  {
+    "name": "Lalbaug Flyover",
+    "kind": "bridge=yes",
+    "metres": 629,
+    "east": -613,
+    "north": -141
+  },
+  {
+    "name": "New City of Bombay Mills",
+    "kind": "historic=industrial",
+    "metres": 691,
+    "east": -341,
+    "north": -601
+  },
+  {
+    "name": "Mahatma Gandhi Udyan",
+    "kind": "leisure=park",
+    "metres": 691,
+    "east": -683,
+    "north": -102
+  },
+  {
+    "name": "Ferbandar",
+    "kind": "place=neighbourhood",
+    "metres": 734,
+    "east": -128,
+    "north": -723
+  },
+  {
+    "name": "Jam Mills",
+    "kind": "historic=industrial",
+    "metres": 736,
+    "east": -673,
+    "north": 298
+  },
+  {
+    "name": "Mahatma Gandhi Memorial Hospital",
+    "kind": "amenity=hospital",
+    "metres": 754,
+    "east": 48,
+    "north": 752
+  },
+  {
+    "name": "Damji Lakshmichand Jain Dharm Sthanak",
+    "kind": "amenity=place_of_worship",
+    "metres": 756,
+    "east": -700,
+    "north": -285
+  },
+  {
+    "name": "BMC Chinchpokli Sewage Water Pumping Station",
+    "kind": "man_made=pumping_station",
+    "metres": 768,
+    "east": -497,
+    "north": -586
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 774,
+    "east": -482,
+    "north": 606
+  },
+  {
+    "name": "ESI-PGIMSR, MGM Hospital Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 775,
+    "east": 140,
+    "north": 762
+  },
+  {
+    "name": "Diamond",
+    "kind": "tourism=hotel",
+    "metres": 793,
+    "east": 740,
+    "north": 284
+  },
+  {
+    "name": "Napoo High School",
+    "kind": "amenity=school",
+    "metres": 802,
+    "east": -721,
+    "north": -352
+  },
+  {
+    "name": "VLN High School",
+    "kind": "amenity=school",
+    "metres": 817,
+    "east": -723,
+    "north": -380
+  },
+  {
+    "name": "Bharat Mata Cinema",
+    "kind": "historic=cinema",
+    "metres": 822,
+    "east": -564,
+    "north": 598
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 829,
+    "east": -450,
+    "north": 696
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 833,
+    "east": -446,
+    "north": 703
+  },
+  {
+    "name": "IDFC First Bank",
+    "kind": "amenity=bank",
+    "metres": 853,
+    "east": -427,
+    "north": 739
+  },
+  {
+    "name": "India United Mills no.5",
+    "kind": "historic=industrial",
+    "metres": 875,
+    "east": -428,
+    "north": -763
+  },
+  {
+    "name": "Chinchpokli Flyover",
+    "kind": "bridge=yes",
+    "metres": 916,
+    "east": -889,
+    "north": -219
+  },
+  {
+    "name": "Eastern Freeway",
+    "kind": "bridge=yes",
+    "metres": 920,
+    "east": 919,
+    "north": -39
+  },
+  {
+    "name": "Ghodapdeo",
+    "kind": "place=neighbourhood",
+    "metres": 981,
+    "east": -236,
+    "north": -952
+  },
+  {
+    "name": "India United Mills No.1",
+    "kind": "historic=industrial",
+    "metres": 984,
+    "east": -667,
+    "north": 724
+  },
+  {
+    "name": "Mumbai Port Trust Railway",
+    "kind": "railway=rail",
+    "metres": 2193,
+    "east": 1384,
+    "north": 1701
+  },
+  {
+    "name": "Mumbai Monorail Line 1",
+    "kind": "bridge=yes",
+    "metres": 2462,
+    "east": 980,
+    "north": 2259
+  }
+]
