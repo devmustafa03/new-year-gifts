@@ -1,0 +1,436 @@
+[
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 104,
+    "east": -68,
+    "north": 79
+  },
+  {
+    "name": "Sai baba mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 119,
+    "east": -112,
+    "north": 41
+  },
+  {
+    "name": "Jaitai mata mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 123,
+    "east": -43,
+    "north": 115
+  },
+  {
+    "name": "Shetkari mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 231,
+    "east": -198,
+    "north": -119
+  },
+  {
+    "name": "Gajanan Bhojanalay",
+    "kind": "amenity=restaurant",
+    "metres": 257,
+    "east": -218,
+    "north": 136
+  },
+  {
+    "name": "Vasant ginning lawn",
+    "kind": "leisure=garden",
+    "metres": 271,
+    "east": -255,
+    "north": -91
+  },
+  {
+    "name": "7star cafe & bakery",
+    "kind": "amenity=restaurant",
+    "metres": 276,
+    "east": -237,
+    "north": 142
+  },
+  {
+    "name": "Aaswad rooftop restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 279,
+    "east": -259,
+    "north": 105
+  },
+  {
+    "name": "Wani bus stand",
+    "kind": "amenity=bus_station",
+    "metres": 292,
+    "east": 248,
+    "north": -155
+  },
+  {
+    "name": "Shetkari mandir hall",
+    "kind": "amenity=community_centre",
+    "metres": 296,
+    "east": -266,
+    "north": -129
+  },
+  {
+    "name": "Ganesh mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 332,
+    "east": 267,
+    "north": -197
+  },
+  {
+    "name": "Government hospital wani",
+    "kind": "amenity=hospital",
+    "metres": 345,
+    "east": -80,
+    "north": -336
+  },
+  {
+    "name": "Police station wani",
+    "kind": "amenity=police",
+    "metres": 440,
+    "east": 177,
+    "north": -403
+  },
+  {
+    "name": "Court",
+    "kind": "amenity=courthouse",
+    "metres": 463,
+    "east": 258,
+    "north": -384
+  },
+  {
+    "name": "Nana nani park",
+    "kind": "leisure=park",
+    "metres": 486,
+    "east": 477,
+    "north": -92
+  },
+  {
+    "name": "Traffic police",
+    "kind": "amenity=police",
+    "metres": 503,
+    "east": 205,
+    "north": -459
+  },
+  {
+    "name": "Free methodist church",
+    "kind": "amenity=place_of_worship",
+    "metres": 544,
+    "east": 517,
+    "north": -170
+  },
+  {
+    "name": "Police ground",
+    "kind": "leisure=pitch",
+    "metres": 585,
+    "east": 182,
+    "north": -556
+  },
+  {
+    "name": "Private bus stand",
+    "kind": "amenity=bus_station",
+    "metres": 613,
+    "east": 482,
+    "north": -379
+  },
+  {
+    "name": "SPM School ground",
+    "kind": "amenity=school",
+    "metres": 615,
+    "east": 80,
+    "north": -610
+  },
+  {
+    "name": "Hotel ashirwad and bar",
+    "kind": "tourism=hotel",
+    "metres": 631,
+    "east": 568,
+    "north": -275
+  },
+  {
+    "name": "Hanuman mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 633,
+    "east": -205,
+    "north": -599
+  },
+  {
+    "name": "Vyanketesh chinese",
+    "kind": "amenity=fast_food",
+    "metres": 637,
+    "east": 531,
+    "north": -351
+  },
+  {
+    "name": "Tilak chowk",
+    "kind": "place=square",
+    "metres": 642,
+    "east": 358,
+    "north": -533
+  },
+  {
+    "name": "Shivaji square",
+    "kind": "place=square",
+    "metres": 642,
+    "east": 357,
+    "north": -533
+  },
+  {
+    "name": "Shivaji square fountain",
+    "kind": "amenity=fountain",
+    "metres": 645,
+    "east": 358,
+    "north": -536
+  },
+  {
+    "name": "Sanskar vollyball club",
+    "kind": "leisure=pitch",
+    "metres": 645,
+    "east": 180,
+    "north": -619
+  },
+  {
+    "name": "Chhatrapati Shivaji Maharaj Square",
+    "kind": "place=square",
+    "metres": 645,
+    "east": 358,
+    "north": -536
+  },
+  {
+    "name": "Vatika bar and restaurant",
+    "kind": "tourism=hotel",
+    "metres": 647,
+    "east": 594,
+    "north": -257
+  },
+  {
+    "name": "Chatrapati Shivaji maharaj statue",
+    "kind": "tourism=artwork",
+    "metres": 649,
+    "east": 356,
+    "north": -543
+  },
+  {
+    "name": "Mahalaxmi medicine",
+    "kind": "amenity=pharmacy",
+    "metres": 654,
+    "east": 436,
+    "north": -487
+  },
+  {
+    "name": "V9 Bar and Restaurant",
+    "kind": "tourism=hotel",
+    "metres": 654,
+    "east": 610,
+    "north": -235
+  },
+  {
+    "name": "Hotel lords and bar",
+    "kind": "tourism=hotel",
+    "metres": 664,
+    "east": 625,
+    "north": -225
+  },
+  {
+    "name": "Gaurakshan cow shelter",
+    "kind": "amenity=animal_shelter",
+    "metres": 667,
+    "east": -201,
+    "north": -636
+  },
+  {
+    "name": "Government school",
+    "kind": "amenity=school",
+    "metres": 678,
+    "east": -84,
+    "north": -673
+  },
+  {
+    "name": "Macaroon stundents academy old branch",
+    "kind": "amenity=kindergarten",
+    "metres": 686,
+    "east": 566,
+    "north": -387
+  },
+  {
+    "name": "Post office wani",
+    "kind": "amenity=post_office",
+    "metres": 687,
+    "east": 325,
+    "north": -605
+  },
+  {
+    "name": "Zilla parishad school ground",
+    "kind": "leisure=playground",
+    "metres": 713,
+    "east": 274,
+    "north": -658
+  },
+  {
+    "name": "Doordarshan",
+    "kind": "amenity=studio",
+    "metres": 721,
+    "east": 41,
+    "north": -720
+  },
+  {
+    "name": "Lokmanya Tilak college",
+    "kind": "amenity=college",
+    "metres": 724,
+    "east": 713,
+    "north": -127
+  },
+  {
+    "name": "Yash lawn",
+    "kind": "leisure=garden",
+    "metres": 731,
+    "east": 609,
+    "north": -404
+  },
+  {
+    "name": "Arfat biryani center",
+    "kind": "amenity=restaurant",
+    "metres": 758,
+    "east": 339,
+    "north": -678
+  },
+  {
+    "name": "Water pump",
+    "kind": "man_made=pumping_station",
+    "metres": 765,
+    "east": -416,
+    "north": -642
+  },
+  {
+    "name": "Durga mata mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 772,
+    "east": 271,
+    "north": -723
+  },
+  {
+    "name": "Baade hanuman mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 775,
+    "east": 291,
+    "north": -718
+  },
+  {
+    "name": "Bajoriya lawn",
+    "kind": "amenity=events_venue",
+    "metres": 781,
+    "east": 776,
+    "north": -92
+  },
+  {
+    "name": "Choriya swimming pool",
+    "kind": "leisure=sports_centre",
+    "metres": 791,
+    "east": -679,
+    "north": -405
+  },
+  {
+    "name": "Nagar vaachnalaya",
+    "kind": "amenity=library",
+    "metres": 793,
+    "east": 321,
+    "north": -725
+  },
+  {
+    "name": "Water dam",
+    "kind": "waterway=dam",
+    "metres": 794,
+    "east": -430,
+    "north": -668
+  },
+  {
+    "name": "S B Lawn",
+    "kind": "amenity=events_venue",
+    "metres": 795,
+    "east": 795,
+    "north": -3
+  },
+  {
+    "name": "Bank of Maharashtra",
+    "kind": "amenity=bank",
+    "metres": 798,
+    "east": -636,
+    "north": 482
+  },
+  {
+    "name": "Water treatment plant",
+    "kind": "man_made=water_works",
+    "metres": 798,
+    "east": -3,
+    "north": -798
+  },
+  {
+    "name": "Jaganath baba mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 803,
+    "east": 782,
+    "north": -181
+  },
+  {
+    "name": "Smt. Nusabai Chopane vidhyalay ground",
+    "kind": "amenity=school",
+    "metres": 808,
+    "east": 807,
+    "north": -40
+  },
+  {
+    "name": "Ambedkar chowk",
+    "kind": "place=square",
+    "metres": 830,
+    "east": 346,
+    "north": -754
+  },
+  {
+    "name": "DR. B.R Ambedkar statue",
+    "kind": "tourism=artwork",
+    "metres": 831,
+    "east": 333,
+    "north": -761
+  },
+  {
+    "name": "Fire safety department",
+    "kind": "amenity=fire_station",
+    "metres": 860,
+    "east": -10,
+    "north": -860
+  },
+  {
+    "name": "Sarthak lawn",
+    "kind": "leisure=garden",
+    "metres": 864,
+    "east": 751,
+    "north": -427
+  },
+  {
+    "name": "Wani",
+    "kind": "place=town",
+    "metres": 875,
+    "east": 766,
+    "north": -423
+  },
+  {
+    "name": "Ajay medical",
+    "kind": "amenity=pharmacy",
+    "metres": 890,
+    "east": 330,
+    "north": -827
+  },
+  {
+    "name": "Nehru park",
+    "kind": "leisure=park",
+    "metres": 928,
+    "east": -14,
+    "north": -928
+  },
+  {
+    "name": "Nirguda",
+    "kind": "waterway=river",
+    "metres": 8415,
+    "east": -1304,
+    "north": -8313
+  }
+]

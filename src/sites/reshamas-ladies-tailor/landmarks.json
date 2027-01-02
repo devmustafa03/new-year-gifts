@@ -1,0 +1,541 @@
+[
+  {
+    "name": "Aapulaki",
+    "kind": "amenity=restaurant",
+    "metres": 6,
+    "east": 6,
+    "north": 0
+  },
+  {
+    "name": "Food Junction",
+    "kind": "amenity=restaurant",
+    "metres": 7,
+    "east": 6,
+    "north": 3
+  },
+  {
+    "name": "Anand Pav Bhaji",
+    "kind": "amenity=restaurant",
+    "metres": 10,
+    "east": 10,
+    "north": 3
+  },
+  {
+    "name": "Pune People's Bank",
+    "kind": "amenity=bank",
+    "metres": 37,
+    "east": 34,
+    "north": 15
+  },
+  {
+    "name": "Amul Ice-cream Parlour",
+    "kind": "amenity=ice_cream",
+    "metres": 38,
+    "east": 36,
+    "north": -12
+  },
+  {
+    "name": "Sanman",
+    "kind": "amenity=restaurant",
+    "metres": 46,
+    "east": 44,
+    "north": -15
+  },
+  {
+    "name": "ICICI Bank - Karve Nagar Branch",
+    "kind": "amenity=bank",
+    "metres": 132,
+    "east": -115,
+    "north": 65
+  },
+  {
+    "name": "Natraj Society",
+    "kind": "place=neighbourhood",
+    "metres": 153,
+    "east": 69,
+    "north": 136
+  },
+  {
+    "name": "Yash Laxmi Numismatic Museum",
+    "kind": "tourism=museum",
+    "metres": 162,
+    "east": 77,
+    "north": 143
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 167,
+    "east": -150,
+    "north": 73
+  },
+  {
+    "name": "my daBBa",
+    "kind": "amenity=restaurant",
+    "metres": 205,
+    "east": 109,
+    "north": 174
+  },
+  {
+    "name": "Kumudini",
+    "kind": "amenity=fast_food",
+    "metres": 211,
+    "east": 188,
+    "north": 95
+  },
+  {
+    "name": "Karve Nagar",
+    "kind": "place=suburb",
+    "metres": 220,
+    "east": -166,
+    "north": -144
+  },
+  {
+    "name": "Sugran Swayapakghar",
+    "kind": "amenity=restaurant",
+    "metres": 227,
+    "east": 193,
+    "north": 119
+  },
+  {
+    "name": "GR Palkar Primary School",
+    "kind": "amenity=school",
+    "metres": 241,
+    "east": 8,
+    "north": 241
+  },
+  {
+    "name": "Moraya Krupa Society",
+    "kind": "place=neighbourhood",
+    "metres": 267,
+    "east": 247,
+    "north": 102
+  },
+  {
+    "name": "Patanjali",
+    "kind": "amenity=pharmacy",
+    "metres": 271,
+    "east": 197,
+    "north": 186
+  },
+  {
+    "name": "Prosperity Society",
+    "kind": "place=neighbourhood",
+    "metres": 274,
+    "east": 274,
+    "north": 0
+  },
+  {
+    "name": "tree house play group",
+    "kind": "amenity=school",
+    "metres": 291,
+    "east": -270,
+    "north": -109
+  },
+  {
+    "name": "Natraj Society Ground",
+    "kind": "leisure=pitch",
+    "metres": 295,
+    "east": 142,
+    "north": 259
+  },
+  {
+    "name": "Potoba",
+    "kind": "amenity=restaurant",
+    "metres": 296,
+    "east": 247,
+    "north": 163
+  },
+  {
+    "name": "dnyanda nutan balvikas",
+    "kind": "amenity=school",
+    "metres": 302,
+    "east": -282,
+    "north": -107
+  },
+  {
+    "name": "blue bird nursey school",
+    "kind": "amenity=school",
+    "metres": 304,
+    "east": -228,
+    "north": -201
+  },
+  {
+    "name": "Cheesy Bites",
+    "kind": "amenity=fast_food",
+    "metres": 308,
+    "east": 250,
+    "north": 180
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 309,
+    "east": 224,
+    "north": 213
+  },
+  {
+    "name": "Lokmanya Multipurpose Co-Op Society",
+    "kind": "amenity=bank",
+    "metres": 311,
+    "east": 251,
+    "north": 184
+  },
+  {
+    "name": "Mayur Pavbhaji",
+    "kind": "amenity=restaurant",
+    "metres": 338,
+    "east": 232,
+    "north": 246
+  },
+  {
+    "name": "Bangalore canteen karve nagar",
+    "kind": "amenity=cafe",
+    "metres": 353,
+    "east": 236,
+    "north": 263
+  },
+  {
+    "name": "Pegasus Health Club",
+    "kind": "leisure=swimming_pool",
+    "metres": 361,
+    "east": 205,
+    "north": 297
+  },
+  {
+    "name": "Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 382,
+    "east": 372,
+    "north": -89
+  },
+  {
+    "name": "Manisha Bhel",
+    "kind": "amenity=restaurant",
+    "metres": 399,
+    "east": 304,
+    "north": 259
+  },
+  {
+    "name": "Saraswat Bank",
+    "kind": "amenity=bank",
+    "metres": 400,
+    "east": 241,
+    "north": 319
+  },
+  {
+    "name": "Shabda Sneha Library",
+    "kind": "amenity=library",
+    "metres": 408,
+    "east": 245,
+    "north": 326
+  },
+  {
+    "name": "Samartha Pav Bhaji And Juice Cetner",
+    "kind": "amenity=restaurant",
+    "metres": 409,
+    "east": 247,
+    "north": 326
+  },
+  {
+    "name": "Chintamani Cooperative Housing Society",
+    "kind": "place=neighbourhood",
+    "metres": 419,
+    "east": -319,
+    "north": 271
+  },
+  {
+    "name": "Venkateshwara Bhuwan",
+    "kind": "amenity=restaurant",
+    "metres": 432,
+    "east": 250,
+    "north": 352
+  },
+  {
+    "name": "Girija Matoshree",
+    "kind": "amenity=restaurant",
+    "metres": 441,
+    "east": 434,
+    "north": -78
+  },
+  {
+    "name": "Bhagirathi Children's Hospital",
+    "kind": "amenity=hospital",
+    "metres": 446,
+    "east": -2,
+    "north": 446
+  },
+  {
+    "name": "Agraj Health Secrets",
+    "kind": "amenity=pharmacy",
+    "metres": 452,
+    "east": 263,
+    "north": 367
+  },
+  {
+    "name": "Sadguru Snacks & Catering",
+    "kind": "amenity=cafe",
+    "metres": 456,
+    "east": 294,
+    "north": 349
+  },
+  {
+    "name": "Royal Investments",
+    "kind": "amenity=financial_advice",
+    "metres": 461,
+    "east": 267,
+    "north": 376
+  },
+  {
+    "name": "Aashirwad Complex",
+    "kind": "tourism=apartment",
+    "metres": 462,
+    "east": 22,
+    "north": -461
+  },
+  {
+    "name": "Venkatesh Heritage",
+    "kind": "tourism=apartment",
+    "metres": 465,
+    "east": 123,
+    "north": -448
+  },
+  {
+    "name": "Kidzee karve nagar",
+    "kind": "amenity=school",
+    "metres": 510,
+    "east": -341,
+    "north": -379
+  },
+  {
+    "name": "Major Tathawade Udyan",
+    "kind": "leisure=park",
+    "metres": 549,
+    "east": 465,
+    "north": 291
+  },
+  {
+    "name": "Exit",
+    "kind": "tourism=information",
+    "metres": 555,
+    "east": 555,
+    "north": 15
+  },
+  {
+    "name": "Chhatrapati Rajaram Maharaj Bridge",
+    "kind": "bridge=yes",
+    "metres": 558,
+    "east": 498,
+    "north": -252
+  },
+  {
+    "name": "Mahalaxmi Lawns",
+    "kind": "amenity=events_venue",
+    "metres": 588,
+    "east": 255,
+    "north": -530
+  },
+  {
+    "name": "Bank of Maharashtra",
+    "kind": "amenity=bank",
+    "metres": 614,
+    "east": 328,
+    "north": 519
+  },
+  {
+    "name": "काकडे पॅलेस मंगल कार्यालय",
+    "kind": "amenity=events_venue",
+    "metres": 638,
+    "east": -636,
+    "north": 52
+  },
+  {
+    "name": "Banyan Tree",
+    "kind": "amenity=restaurant",
+    "metres": 668,
+    "east": 649,
+    "north": 158
+  },
+  {
+    "name": "Ganesh Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 669,
+    "east": 31,
+    "north": 668
+  },
+  {
+    "name": "bharatratna dr.APJ abdul kalam e-learning school",
+    "kind": "amenity=school",
+    "metres": 676,
+    "east": -180,
+    "north": -652
+  },
+  {
+    "name": "Sarda Math",
+    "kind": "amenity=place_of_worship",
+    "metres": 696,
+    "east": 664,
+    "north": -209
+  },
+  {
+    "name": "Mavale vasti",
+    "kind": "place=neighbourhood",
+    "metres": 709,
+    "east": -709,
+    "north": -9
+  },
+  {
+    "name": "Swastishri Sabhagruha - Badmintan Hall",
+    "kind": "amenity=community_centre",
+    "metres": 726,
+    "east": 174,
+    "north": 705
+  },
+  {
+    "name": "Pandit Farms",
+    "kind": "amenity=events_venue",
+    "metres": 734,
+    "east": 704,
+    "north": 208
+  },
+  {
+    "name": "Rajaram Pul",
+    "kind": "railway=proposed",
+    "metres": 743,
+    "east": 684,
+    "north": -290
+  },
+  {
+    "name": "Sinhagad Road Flyover",
+    "kind": "bridge=yes",
+    "metres": 759,
+    "east": 664,
+    "north": -368
+  },
+  {
+    "name": "Shetala Dev Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 783,
+    "east": -782,
+    "north": -42
+  },
+  {
+    "name": "G. A. Kulkarni Path",
+    "kind": "bridge=yes",
+    "metres": 808,
+    "east": 57,
+    "north": 806
+  },
+  {
+    "name": "Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 840,
+    "east": 288,
+    "north": -789
+  },
+  {
+    "name": "Vanadevi Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 859,
+    "east": -834,
+    "north": 205
+  },
+  {
+    "name": "Gunjarav School of Music",
+    "kind": "amenity=music_school",
+    "metres": 860,
+    "east": 510,
+    "north": 693
+  },
+  {
+    "name": "Bindu Madhav Thakarey Hospital",
+    "kind": "amenity=hospital",
+    "metres": 861,
+    "east": -614,
+    "north": 603
+  },
+  {
+    "name": "Kothrud",
+    "kind": "bridge=yes",
+    "metres": 873,
+    "east": -386,
+    "north": 783
+  },
+  {
+    "name": "Cummins College of Engineering for Women",
+    "kind": "amenity=school",
+    "metres": 874,
+    "east": -706,
+    "north": -516
+  },
+  {
+    "name": "Shabdasneha vachnalaya",
+    "kind": "amenity=library",
+    "metres": 886,
+    "east": -875,
+    "north": 139
+  },
+  {
+    "name": "Navasahyadri Society",
+    "kind": "place=neighbourhood",
+    "metres": 891,
+    "east": 737,
+    "north": 500
+  },
+  {
+    "name": "Nana Nani park",
+    "kind": "leisure=park",
+    "metres": 933,
+    "east": 929,
+    "north": 86
+  },
+  {
+    "name": "Pune Metreo Line 4A",
+    "kind": "bridge=viaduct",
+    "metres": 951,
+    "east": -824,
+    "north": -474
+  },
+  {
+    "name": "Pune Metro Line 4A",
+    "kind": "bridge=viaduct",
+    "metres": 954,
+    "east": -818,
+    "north": -490
+  },
+  {
+    "name": "Karvenagar Flyover",
+    "kind": "bridge=yes",
+    "metres": 961,
+    "east": -934,
+    "north": -226
+  },
+  {
+    "name": "Mutha",
+    "kind": "waterway=river",
+    "metres": 1204,
+    "east": -1140,
+    "north": -388
+  },
+  {
+    "name": "Mutha Right Bank Canal",
+    "kind": "waterway=canal",
+    "metres": 1424,
+    "east": 1151,
+    "north": -839
+  },
+  {
+    "name": "Khadakwasla Pune Water Pipeline",
+    "kind": "man_made=pipeline",
+    "metres": 1586,
+    "east": 196,
+    "north": -1574
+  },
+  {
+    "name": "Pune Metro Line 4",
+    "kind": "bridge=viaduct",
+    "metres": 3686,
+    "east": 3288,
+    "north": -1667
+  }
+]

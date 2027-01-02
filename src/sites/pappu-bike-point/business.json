@@ -1,0 +1,59 @@
+{
+  "osm": "node/13678652102",
+  "name": "Pappu bike point",
+  "country": "IN",
+  "kind": "shop=motorcycle_repair",
+  "phone": "",
+  "street": "yawatmal wani road",
+  "city": "Wani",
+  "state": "Maharashtra",
+  "postcode": "445304",
+  "lat": 20.0612017,
+  "lon": 78.9491717,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "20:00"
+      ]
+    ]
+  ]
+}

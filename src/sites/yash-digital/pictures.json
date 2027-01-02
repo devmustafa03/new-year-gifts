@@ -1,0 +1,29 @@
+{
+  "cat-stone": {
+    "title": "Klingenberg Lithostein",
+    "creator": "Unknown author",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Klingenberg_Lithostein.jpg",
+    "width": 595,
+    "height": 625
+  },
+  "mirror-stone": {
+    "title": "Litography negative stone and positive paper",
+    "creator": "Chris 73",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Litography_negative_stone_and_positive_paper.jpg",
+    "width": 1600,
+    "height": 715
+  },
+  "label-stone": {
+    "title": "Lithographic stone",
+    "creator": "Edinburgh City of Print",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lithographic_stone.jpg",
+    "width": 1600,
+    "height": 983
+  }
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Chat Bazar Chowpati - The Lake Side Cafe",
+    "kind": "amenity=cafe",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Wrong Turn",
+    "kind": "amenity=bar",
+    "metres": 32,
+    "east": 30,
+    "north": 10
+  },
+  {
+    "name": "Thikana",
+    "kind": "amenity=bar",
+    "metres": 110,
+    "east": -87,
+    "north": -68
+  },
+  {
+    "name": "90 Degree",
+    "kind": "amenity=bar",
+    "metres": 305,
+    "east": -34,
+    "north": -303
+  },
+  {
+    "name": "Manas Lake",
+    "kind": "natural=water",
+    "metres": 322,
+    "east": 289,
+    "north": -142
+  },
+  {
+    "name": "New Saiba",
+    "kind": "amenity=bar",
+    "metres": 330,
+    "east": -100,
+    "north": 315
+  },
+  {
+    "name": "Thalasso",
+    "kind": "amenity=bar",
+    "metres": 339,
+    "east": 36,
+    "north": -337
+  },
+  {
+    "name": "Manas Multicuisine Restaurant and Bar",
+    "kind": "amenity=restaurant",
+    "metres": 381,
+    "east": 348,
+    "north": 154
+  },
+  {
+    "name": "CO2",
+    "kind": "amenity=bar",
+    "metres": 546,
+    "east": 198,
+    "north": -509
+  },
+  {
+    "name": "Ganesh Bhel",
+    "kind": "amenity=fast_food",
+    "metres": 655,
+    "east": 548,
+    "north": 358
+  },
+  {
+    "name": "New Sarovar",
+    "kind": "amenity=bar",
+    "metres": 700,
+    "east": 613,
+    "north": -337
+  },
+  {
+    "name": "Forest Trails Road",
+    "kind": "bridge=yes",
+    "metres": 798,
+    "east": 557,
+    "north": 572
+  },
+  {
+    "name": "Forest Trails",
+    "kind": "bridge=yes",
+    "metres": 799,
+    "east": 564,
+    "north": 566
+  },
+  {
+    "name": "Paud Road",
+    "kind": "bridge=yes",
+    "metres": 813,
+    "east": 712,
+    "north": 393
+  },
+  {
+    "name": "Ramnadi",
+    "kind": "waterway=river",
+    "metres": 2426,
+    "east": 2292,
+    "north": 794
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Ritz Hotel",
+    "kind": "tourism=hotel",
+    "metres": 88,
+    "east": 11,
+    "north": 87
+  },
+  {
+    "name": "Pune General Post Office",
+    "kind": "amenity=post_office",
+    "metres": 89,
+    "east": -84,
+    "north": 29
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 101,
+    "east": -6,
+    "north": -101
+  },
+  {
+    "name": "Blue Nile",
+    "kind": "amenity=restaurant",
+    "metres": 149,
+    "east": 108,
+    "north": -103
+  },
+  {
+    "name": "Sadhu Vaswani Mission",
+    "kind": "amenity=school",
+    "metres": 198,
+    "east": 78,
+    "north": 182
+  },
+  {
+    "name": "Sadhu Vaswani Statue",
+    "kind": "historic=memorial",
+    "metres": 243,
+    "east": 25,
+    "north": 242
+  },
+  {
+    "name": "Sagar Plaza",
+    "kind": "tourism=hotel",
+    "metres": 278,
+    "east": 17,
+    "north": -277
+  },
+  {
+    "name": "Macchi Garden Talav",
+    "kind": "natural=water",
+    "metres": 278,
+    "east": -238,
+    "north": -144
+  },
+  {
+    "name": "Swaadah Veg All Day Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 292,
+    "east": -105,
+    "north": 272
+  },
+  {
+    "name": "Sardar Dastur High School",
+    "kind": "amenity=school",
+    "metres": 293,
+    "east": 172,
+    "north": -237
+  },
+  {
+    "name": "Hotel Woodland",
+    "kind": "tourism=hotel",
+    "metres": 302,
+    "east": -113,
+    "north": 280
+  },
+  {
+    "name": "cafe  coffee  day",
+    "kind": "amenity=cafe",
+    "metres": 315,
+    "east": 292,
+    "north": -119
+  },
+  {
+    "name": "Council Hall Police Station",
+    "kind": "amenity=police",
+    "metres": 320,
+    "east": 254,
+    "north": 195
+  },
+  {
+    "name": "Nehru Memorial Hall",
+    "kind": "amenity=theatre",
+    "metres": 322,
+    "east": -66,
+    "north": -315
+  },
+  {
+    "name": "Poona Music Society",
+    "kind": "amenity=theatre",
+    "metres": 339,
+    "east": 240,
+    "north": -240
+  },
+  {
+    "name": "Susie Sorabjee Auditorium",
+    "kind": "amenity=theatre",
+    "metres": 346,
+    "east": -327,
+    "north": 112
+  },
+  {
+    "name": "Mazda Hall",
+    "kind": "amenity=theatre",
+    "metres": 354,
+    "east": 246,
+    "north": -254
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 358,
+    "east": -17,
+    "north": 358
+  },
+  {
+    "name": "Sasoon Hospital",
+    "kind": "amenity=hospital",
+    "metres": 362,
+    "east": -351,
+    "north": -89
+  },
+  {
+    "name": "Mahadji Shinde Bhavan",
+    "kind": "amenity=public_building",
+    "metres": 380,
+    "east": 378,
+    "north": -42
+  },
+  {
+    "name": "Judicial Canteen",
+    "kind": "amenity=cafe",
+    "metres": 387,
+    "east": -341,
+    "north": 183
+  },
+  {
+    "name": "Sri Sri RadhaKunjbihari Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 393,
+    "east": 287,
+    "north": -269
+  },
+  {
+    "name": "best cafe",
+    "kind": "amenity=cafe",
+    "metres": 398,
+    "east": -51,
+    "north": -395
+  },
+  {
+    "name": "Wellesley Hotel",
+    "kind": "tourism=hotel",
+    "metres": 398,
+    "east": 29,
+    "north": 397
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 401,
+    "east": 101,
+    "north": -388
+  },
+  {
+    "name": "B.J. Medical College Girls Hostel",
+    "kind": "tourism=hostel",
+    "metres": 403,
+    "east": -390,
+    "north": -101
+  },
+  {
+    "name": "Anaaj Bistro",
+    "kind": "amenity=cafe",
+    "metres": 405,
+    "east": 54,
+    "north": 401
+  },
+  {
+    "name": "Pizza Hut",
+    "kind": "amenity=restaurant",
+    "metres": 409,
+    "east": 114,
+    "north": -393
+  },
+  {
+    "name": "Ohel David Synagogue",
+    "kind": "amenity=place_of_worship",
+    "metres": 417,
+    "east": -195,
+    "north": -369
+  },
+  {
+    "name": "ISKCON Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 431,
+    "east": 316,
+    "north": -293
+  },
+  {
+    "name": "Pune Railway Station Bus Depot",
+    "kind": "amenity=bus_station",
+    "metres": 435,
+    "east": 73,
+    "north": 429
+  },
+  {
+    "name": "Iskcon Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 435,
+    "east": 320,
+    "north": -295
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 439,
+    "east": -28,
+    "north": 438
+  },
+  {
+    "name": "Coffee House",
+    "kind": "amenity=cafe",
+    "metres": 442,
+    "east": 84,
+    "north": -434
+  },
+  {
+    "name": "St. Mathew's Marathi Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 442,
+    "east": -377,
+    "north": -230
+  },
+  {
+    "name": "sd library",
+    "kind": "amenity=library",
+    "metres": 443,
+    "east": 317,
+    "north": -310
+  },
+  {
+    "name": "Vidhan Bhavan",
+    "kind": "amenity=public_building",
+    "metres": 448,
+    "east": 326,
+    "north": 308
+  },
+  {
+    "name": "Ram Krishna",
+    "kind": "amenity=restaurant",
+    "metres": 454,
+    "east": 223,
+    "north": -396
+  },
+  {
+    "name": "Mahesh Lunch Home",
+    "kind": "amenity=restaurant",
+    "metres": 457,
+    "east": -411,
+    "north": -199
+  },
+  {
+    "name": "PVR Cinemas",
+    "kind": "amenity=cinema",
+    "metres": 483,
+    "east": 149,
+    "north": 459
+  },
+  {
+    "name": "Inox",
+    "kind": "amenity=cinema",
+    "metres": 487,
+    "east": 149,
+    "north": 464
+  },
+  {
+    "name": "West End",
+    "kind": "amenity=cinema",
+    "metres": 488,
+    "east": 160,
+    "north": -461
+  },
+  {
+    "name": "J J Garden",
+    "kind": "leisure=park",
+    "metres": 489,
+    "east": -459,
+    "north": -170
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 501,
+    "east": 18,
+    "north": 501
+  },
+  {
+    "name": "Hotel Station",
+    "kind": "amenity=restaurant",
+    "metres": 504,
+    "east": -22,
+    "north": 504
+  },
+  {
+    "name": "Hotel Gulmohr",
+    "kind": "tourism=hotel",
+    "metres": 506,
+    "east": 25,
+    "north": 505
+  },
+  {
+    "name": "signature",
+    "kind": "amenity=restaurant",
+    "metres": 508,
+    "east": -496,
+    "north": -112
+  },
+  {
+    "name": "Amruttulya and Alpopahar",
+    "kind": "amenity=cafe",
+    "metres": 510,
+    "east": -22,
+    "north": 510
+  },
+  {
+    "name": "City Hospital",
+    "kind": "amenity=hospital",
+    "metres": 512,
+    "east": 378,
+    "north": -345
+  },
+  {
+    "name": "11 East Street Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 520,
+    "east": 422,
+    "north": -304
+  },
+  {
+    "name": "Jayprakash Narayan Udyan",
+    "kind": "leisure=park",
+    "metres": 524,
+    "east": -219,
+    "north": 476
+  },
+  {
+    "name": "Nehru Park",
+    "kind": "leisure=park",
+    "metres": 526,
+    "east": -351,
+    "north": -392
+  },
+  {
+    "name": "mahatma phule",
+    "kind": "amenity=library",
+    "metres": 535,
+    "east": 410,
+    "north": -343
+  },
+  {
+    "name": "Flags",
+    "kind": "amenity=restaurant",
+    "metres": 540,
+    "east": 163,
+    "north": 515
+  },
+  {
+    "name": "Apple Chemist",
+    "kind": "amenity=pharmacy",
+    "metres": 543,
+    "east": -26,
+    "north": 542
+  },
+  {
+    "name": "Readers Club Library",
+    "kind": "amenity=library",
+    "metres": 545,
+    "east": 190,
+    "north": -511
+  },
+  {
+    "name": "Dr. Babasaheb Ambedkar",
+    "kind": "historic=memorial",
+    "metres": 555,
+    "east": 293,
+    "north": -471
+  },
+  {
+    "name": "Lemon Tree Premier Pune",
+    "kind": "tourism=hotel",
+    "metres": 557,
+    "east": 18,
+    "north": 557
+  },
+  {
+    "name": "Aurora Towers",
+    "kind": "tourism=hotel",
+    "metres": 563,
+    "east": 254,
+    "north": -503
+  },
+  {
+    "name": "SS garden",
+    "kind": "leisure=park",
+    "metres": 568,
+    "east": 451,
+    "north": -346
+  },
+  {
+    "name": "Nityashraddha super speciality hospital",
+    "kind": "amenity=hospital",
+    "metres": 577,
+    "east": -38,
+    "north": 576
+  },
+  {
+    "name": "Dr Ambedkar Udyan",
+    "kind": "leisure=park",
+    "metres": 578,
+    "east": -526,
+    "north": 239
+  },
+  {
+    "name": "Coronation Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 582,
+    "east": -41,
+    "north": 581
+  },
+  {
+    "name": "Barista Lavazza",
+    "kind": "amenity=cafe",
+    "metres": 583,
+    "east": 304,
+    "north": -498
+  },
+  {
+    "name": "Central Park",
+    "kind": "tourism=hotel",
+    "metres": 583,
+    "east": 228,
+    "north": 537
+  },
+  {
+    "name": "HSBC",
+    "kind": "amenity=bank",
+    "metres": 591,
+    "east": 268,
+    "north": 527
+  },
+  {
+    "name": "J.J Garden",
+    "kind": "leisure=park",
+    "metres": 592,
+    "east": 127,
+    "north": -578
+  },
+  {
+    "name": "Eddie's Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 598,
+    "east": -168,
+    "north": -574
+  },
+  {
+    "name": "Hotel Mukesh",
+    "kind": "tourism=motel",
+    "metres": 603,
+    "east": -205,
+    "north": -567
+  },
+  {
+    "name": "Akshay",
+    "kind": "amenity=restaurant",
+    "metres": 616,
+    "east": 1,
+    "north": 616
+  },
+  {
+    "name": "Diamond Queen",
+    "kind": "amenity=cafe",
+    "metres": 619,
+    "east": 379,
+    "north": -489
+  },
+  {
+    "name": "Hotel Ashirwad",
+    "kind": "tourism=hotel",
+    "metres": 620,
+    "east": 19,
+    "north": 620
+  },
+  {
+    "name": "Shri Samarth Vadapav Center",
+    "kind": "amenity=fast_food",
+    "metres": 625,
+    "east": -371,
+    "north": 503
+  },
+  {
+    "name": "Gajendra Tea Center",
+    "kind": "amenity=cafe",
+    "metres": 626,
+    "east": -370,
+    "north": 505
+  },
+  {
+    "name": "Sasoon Sarvopchar Hospital Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 627,
+    "east": -501,
+    "north": 377
+  },
+  {
+    "name": "Gajendra Vadapav Center",
+    "kind": "amenity=fast_food",
+    "metres": 628,
+    "east": -368,
+    "north": 509
+  },
+  {
+    "name": "Kalpana Tea Center",
+    "kind": "amenity=cafe",
+    "metres": 633,
+    "east": -365,
+    "north": 517
+  },
+  {
+    "name": "Alpabachat Bhavan",
+    "kind": "amenity=community_centre",
+    "metres": 637,
+    "east": 467,
+    "north": 433
+  },
+  {
+    "name": "Pune Station Bus Stand",
+    "kind": "amenity=bus_station",
+    "metres": 660,
+    "east": -389,
+    "north": 533
+  },
+  {
+    "name": "BJ Medical College",
+    "kind": "amenity=college",
+    "metres": 665,
+    "east": -478,
+    "north": 463
+  },
+  {
+    "name": "Jayprakash Narayan Path",
+    "kind": "bridge=yes",
+    "metres": 668,
+    "east": -326,
+    "north": 583
+  },
+  {
+    "name": "George",
+    "kind": "amenity=restaurant",
+    "metres": 673,
+    "east": 313,
+    "north": -596
+  },
+  {
+    "name": "Indian Railways Institute of Civil Engineering",
+    "kind": "amenity=college",
+    "metres": 677,
+    "east": -96,
+    "north": 670
+  },
+  {
+    "name": "Alankar Cinema",
+    "kind": "amenity=cinema",
+    "metres": 677,
+    "east": 15,
+    "north": 677
+  },
+  {
+    "name": "His Highness The Prince Aga Khan Marg",
+    "kind": "bridge=yes",
+    "metres": 678,
+    "east": -299,
+    "north": 609
+  },
+  {
+    "name": "Sassoon Marg",
+    "kind": "bridge=yes",
+    "metres": 681,
+    "east": -346,
+    "north": 586
+  },
+  {
+    "name": "B.J.Medical College and Sassoon Hospital",
+    "kind": "amenity=hospital",
+    "metres": 684,
+    "east": -558,
+    "north": 396
+  },
+  {
+    "name": "Ruby Hall Clinic",
+    "kind": "amenity=pharmacy",
+    "metres": 686,
+    "east": -144,
+    "north": 671
+  },
+  {
+    "name": "Station Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 687,
+    "east": -463,
+    "north": 508
+  },
+  {
+    "name": "Meridian Ice Cream",
+    "kind": "amenity=restaurant",
+    "metres": 688,
+    "east": 321,
+    "north": -608
+  }
+]

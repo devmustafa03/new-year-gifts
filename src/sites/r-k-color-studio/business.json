@@ -1,0 +1,54 @@
+{
+  "osm": "node/13954126590",
+  "name": "R.K. Color Studio",
+  "country": "IN",
+  "kind": "shop=copyshop",
+  "phone": "+91-82628-52529",
+  "street": "Sadhu Vaswani Path",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "postcode": "411001",
+  "lat": 18.5226743,
+  "lon": 73.8764479,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "09:30",
+        "19:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "19:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "19:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "19:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "19:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "19:30"
+      ]
+    ]
+  ]
+}

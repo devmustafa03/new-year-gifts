@@ -1,0 +1,38 @@
+{
+  "zero-stone": {
+    "title": "Pune Zero Stone",
+    "creator": "DesiBoy101",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pune_Zero_Stone.jpg",
+    "width": 1600,
+    "height": 2298
+  },
+  "stone-markers": {
+    "title": "Direction markers at Pune Zero Stone",
+    "creator": "DesiBoy101",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Direction_markers_at_Pune_Zero_Stone.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "survey-towers": {
+    "title": "Survey towers GTS",
+    "creator": "C. Strahan",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Survey_towers_GTS.jpg",
+    "width": 960,
+    "height": 1394
+  },
+  "survey-index": {
+    "title": "Index to the Great Trigonometrical Survey of India, to the Year 1860",
+    "creator": "Survey Of India",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Index_to_the_Great_Trigonometrical_Survey_of_India,_to_the_Year_1860.tif",
+    "width": 1600,
+    "height": 1413
+  }
+}
