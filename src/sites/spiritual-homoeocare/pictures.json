@@ -1,0 +1,29 @@
+{
+  "katol-road": {
+    "title": "Nagpur-Katol Road - panoramio",
+    "creator": "Ganesh Dhamodkar",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nagpur-Katol_Road_-_panoramio.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "footpath": {
+    "title": "A footpath on Walker's Road - panoramio",
+    "creator": "Ganesh Dhamodkar",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_footpath_on_Walker%27s_Road_-_panoramio.jpg",
+    "width": 1280,
+    "height": 1707
+  },
+  "futala": {
+    "title": "Futala Lake, Nagpur",
+    "creator": "Adikarmore",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Futala_Lake,_Nagpur.jpg",
+    "width": 1600,
+    "height": 900
+  }
+}

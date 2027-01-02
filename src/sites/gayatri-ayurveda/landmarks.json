@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Cuppa Coffee",
+    "kind": "amenity=cafe",
+    "metres": 9,
+    "east": 1,
+    "north": 9
+  },
+  {
+    "name": "Sunkissed Plaza",
+    "kind": "tourism=hotel",
+    "metres": 15,
+    "east": -14,
+    "north": 5
+  },
+  {
+    "name": "Shree Sagar",
+    "kind": "amenity=restaurant",
+    "metres": 40,
+    "east": 40,
+    "north": -3
+  },
+  {
+    "name": "Cuppa coffee",
+    "kind": "amenity=cafe",
+    "metres": 44,
+    "east": 3,
+    "north": 44
+  },
+  {
+    "name": "Venkys chicken Express",
+    "kind": "amenity=fast_food",
+    "metres": 46,
+    "east": 10,
+    "north": 45
+  },
+  {
+    "name": "10 Calangute A Boutique Hotel",
+    "kind": "tourism=hotel",
+    "metres": 49,
+    "east": -9,
+    "north": 48
+  },
+  {
+    "name": "Clare's Store",
+    "kind": "amenity=bureau_de_change",
+    "metres": 57,
+    "east": 36,
+    "north": 44
+  },
+  {
+    "name": "Kombo",
+    "kind": "amenity=cafe",
+    "metres": 63,
+    "east": 37,
+    "north": 51
+  },
+  {
+    "name": "Banyan",
+    "kind": "natural=tree",
+    "metres": 76,
+    "east": 67,
+    "north": -35
+  },
+  {
+    "name": "Sophie's restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 100,
+    "east": 0,
+    "north": 100
+  },
+  {
+    "name": "Rent a car and bike",
+    "kind": "amenity=car_rental",
+    "metres": 110,
+    "east": 17,
+    "north": -109
+  },
+  {
+    "name": "Tamarin",
+    "kind": "amenity=restaurant",
+    "metres": 117,
+    "east": 39,
+    "north": -110
+  },
+  {
+    "name": "Sushi Bar",
+    "kind": "amenity=restaurant",
+    "metres": 122,
+    "east": -99,
+    "north": -71
+  },
+  {
+    "name": "Hotel Dona Terezinha",
+    "kind": "amenity=restaurant",
+    "metres": 136,
+    "east": 43,
+    "north": 129
+  },
+  {
+    "name": "Kerkar",
+    "kind": "tourism=guest_house",
+    "metres": 140,
+    "east": -120,
+    "north": -72
+  },
+  {
+    "name": "Manvin’s Inn Calangute",
+    "kind": "tourism=guest_house",
+    "metres": 146,
+    "east": -139,
+    "north": 46
+  },
+  {
+    "name": "Taste of India",
+    "kind": "amenity=restaurant",
+    "metres": 147,
+    "east": 11,
+    "north": 147
+  },
+  {
+    "name": "Waves",
+    "kind": "amenity=restaurant",
+    "metres": 157,
+    "east": -139,
+    "north": -74
+  },
+  {
+    "name": "Resort De tio Camino",
+    "kind": "tourism=hotel",
+    "metres": 157,
+    "east": 12,
+    "north": -157
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 167,
+    "east": 35,
+    "north": -163
+  },
+  {
+    "name": "Roland Place",
+    "kind": "amenity=restaurant",
+    "metres": 175,
+    "east": -147,
+    "north": -95
+  },
+  {
+    "name": "Gaurav Vaddo",
+    "kind": "place=neighbourhood",
+    "metres": 178,
+    "east": -138,
+    "north": -113
+  },
+  {
+    "name": "Rice Bowl",
+    "kind": "amenity=restaurant",
+    "metres": 180,
+    "east": 30,
+    "north": 177
+  },
+  {
+    "name": "Seagull",
+    "kind": "tourism=hotel",
+    "metres": 184,
+    "east": -167,
+    "north": -77
+  },
+  {
+    "name": "Shruti Resort",
+    "kind": "tourism=guest_house",
+    "metres": 184,
+    "east": -158,
+    "north": -95
+  },
+  {
+    "name": "Svelton Manor",
+    "kind": "tourism=hotel",
+    "metres": 189,
+    "east": -112,
+    "north": 152
+  },
+  {
+    "name": "Koi",
+    "kind": "amenity=restaurant",
+    "metres": 190,
+    "east": -31,
+    "north": -187
+  },
+  {
+    "name": "sharanam Green Resort",
+    "kind": "tourism=hotel",
+    "metres": 196,
+    "east": 51,
+    "north": -189
+  },
+  {
+    "name": "De Curacao",
+    "kind": "tourism=hotel",
+    "metres": 197,
+    "east": 31,
+    "north": 195
+  },
+  {
+    "name": "Moon shine",
+    "kind": "amenity=cafe",
+    "metres": 198,
+    "east": 170,
+    "north": 101
+  },
+  {
+    "name": "Ocean Palms",
+    "kind": "amenity=restaurant",
+    "metres": 202,
+    "east": 173,
+    "north": -105
+  },
+  {
+    "name": "Collen's resort",
+    "kind": "tourism=hotel",
+    "metres": 207,
+    "east": -194,
+    "north": -73
+  },
+  {
+    "name": "Calangute 3br Luxury Villa Limelight with private pool",
+    "kind": "tourism=guest_house",
+    "metres": 222,
+    "east": 216,
+    "north": -50
+  },
+  {
+    "name": "Calangute's Nat Villa",
+    "kind": "tourism=guest_house",
+    "metres": 237,
+    "east": -226,
+    "north": -70
+  },
+  {
+    "name": "Sharanam Green Resort",
+    "kind": "tourism=hotel",
+    "metres": 240,
+    "east": 50,
+    "north": -235
+  },
+  {
+    "name": "Moonlight",
+    "kind": "amenity=restaurant",
+    "metres": 247,
+    "east": 22,
+    "north": -246
+  },
+  {
+    "name": "Mystery Rooms - A Real lifescape experience",
+    "kind": "leisure=escape_game",
+    "metres": 249,
+    "east": 11,
+    "north": 249
+  },
+  {
+    "name": "Kanha Pure Veg",
+    "kind": "amenity=restaurant",
+    "metres": 253,
+    "east": -243,
+    "north": -70
+  },
+  {
+    "name": "Chawla",
+    "kind": "amenity=restaurant",
+    "metres": 253,
+    "east": 38,
+    "north": -250
+  },
+  {
+    "name": "Villa Calangute",
+    "kind": "tourism=hotel",
+    "metres": 255,
+    "east": -251,
+    "north": -44
+  },
+  {
+    "name": "Nav Rata Veg Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 255,
+    "east": 39,
+    "north": 252
+  },
+  {
+    "name": "Nordest Lemonmint Beach Resort",
+    "kind": "tourism=guest_house",
+    "metres": 264,
+    "east": -255,
+    "north": -70
+  },
+  {
+    "name": "Bangaluru Cafe",
+    "kind": "amenity=cafe",
+    "metres": 283,
+    "east": 37,
+    "north": 281
+  },
+  {
+    "name": "St. Antony's Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 288,
+    "east": -3,
+    "north": 288
+  },
+  {
+    "name": "Sher-a-Punjab",
+    "kind": "amenity=restaurant",
+    "metres": 290,
+    "east": 22,
+    "north": -289
+  },
+  {
+    "name": "Hilton Garden Inn Goa Calangute",
+    "kind": "tourism=hotel",
+    "metres": 294,
+    "east": 63,
+    "north": -287
+  },
+  {
+    "name": "Epitacio's",
+    "kind": "tourism=hotel",
+    "metres": 296,
+    "east": -4,
+    "north": -296
+  },
+  {
+    "name": "Ondas Do Mar",
+    "kind": "tourism=hotel",
+    "metres": 297,
+    "east": -295,
+    "north": -36
+  },
+  {
+    "name": "Kake Di Hatti",
+    "kind": "amenity=restaurant",
+    "metres": 302,
+    "east": 25,
+    "north": -301
+  },
+  {
+    "name": "The Place",
+    "kind": "amenity=restaurant",
+    "metres": 309,
+    "east": 51,
+    "north": 305
+  },
+  {
+    "name": "St Antony Chapel",
+    "kind": "amenity=place_of_worship",
+    "metres": 310,
+    "east": 17,
+    "north": 310
+  },
+  {
+    "name": "Casa Severina",
+    "kind": "tourism=hotel",
+    "metres": 312,
+    "east": -266,
+    "north": 164
+  },
+  {
+    "name": "Burger King",
+    "kind": "amenity=fast_food",
+    "metres": 314,
+    "east": 24,
+    "north": -313
+  },
+  {
+    "name": "Atlanta Beach Resort",
+    "kind": "tourism=hotel",
+    "metres": 317,
+    "east": -23,
+    "north": 316
+  },
+  {
+    "name": "Travel bar",
+    "kind": "amenity=bar",
+    "metres": 319,
+    "east": 34,
+    "north": -317
+  },
+  {
+    "name": "Tukaram Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 325,
+    "east": 47,
+    "north": -322
+  },
+  {
+    "name": "Spuntini",
+    "kind": "amenity=fast_food",
+    "metres": 337,
+    "east": -5,
+    "north": 337
+  },
+  {
+    "name": "Abracadabra - The Persian Charcoal Grill",
+    "kind": "amenity=restaurant",
+    "metres": 345,
+    "east": -343,
+    "north": -41
+  },
+  {
+    "name": "Laterite Faces",
+    "kind": "tourism=artwork",
+    "metres": 345,
+    "east": 42,
+    "north": 342
+  },
+  {
+    "name": "RiiO",
+    "kind": "amenity=restaurant",
+    "metres": 353,
+    "east": -17,
+    "north": 353
+  },
+  {
+    "name": "Princess Dona",
+    "kind": "tourism=guest_house",
+    "metres": 355,
+    "east": -274,
+    "north": 225
+  },
+  {
+    "name": "Over the Flames",
+    "kind": "amenity=restaurant",
+    "metres": 356,
+    "east": 61,
+    "north": -351
+  },
+  {
+    "name": "Sinq Beach Resort",
+    "kind": "tourism=hotel",
+    "metres": 359,
+    "east": -146,
+    "north": 328
+  },
+  {
+    "name": "Seby",
+    "kind": "tourism=guest_house",
+    "metres": 360,
+    "east": -296,
+    "north": 205
+  },
+  {
+    "name": "Don Bosco",
+    "kind": "tourism=guest_house",
+    "metres": 372,
+    "east": -135,
+    "north": 347
+  },
+  {
+    "name": "All Seasons Beach Classic",
+    "kind": "tourism=hotel",
+    "metres": 376,
+    "east": 35,
+    "north": -374
+  },
+  {
+    "name": "Velvet Inn",
+    "kind": "tourism=guest_house",
+    "metres": 376,
+    "east": -44,
+    "north": 373
+  },
+  {
+    "name": "Art Chamber",
+    "kind": "tourism=artwork",
+    "metres": 377,
+    "east": 377,
+    "north": 4
+  },
+  {
+    "name": "Mia Goa",
+    "kind": "amenity=restaurant",
+    "metres": 377,
+    "east": -376,
+    "north": -29
+  },
+  {
+    "name": "Bardays Inn",
+    "kind": "tourism=hotel",
+    "metres": 379,
+    "east": -3,
+    "north": 379
+  },
+  {
+    "name": "Bar & Bistro",
+    "kind": "amenity=restaurant",
+    "metres": 383,
+    "east": -3,
+    "north": 383
+  },
+  {
+    "name": "Dona Julia",
+    "kind": "tourism=hotel",
+    "metres": 388,
+    "east": -387,
+    "north": 28
+  },
+  {
+    "name": "Calangute 6br Luxury Villa with private pool",
+    "kind": "tourism=guest_house",
+    "metres": 389,
+    "east": -381,
+    "north": -76
+  },
+  {
+    "name": "Princessa De Goa Hotel",
+    "kind": "tourism=hotel",
+    "metres": 399,
+    "east": 25,
+    "north": -398
+  },
+  {
+    "name": "A Reverie",
+    "kind": "tourism=hotel",
+    "metres": 412,
+    "east": -412,
+    "north": 3
+  },
+  {
+    "name": "Toto's",
+    "kind": "amenity=restaurant",
+    "metres": 412,
+    "east": 37,
+    "north": -410
+  },
+  {
+    "name": "Maggie’s beach resort",
+    "kind": "tourism=hotel",
+    "metres": 413,
+    "east": -413,
+    "north": -16
+  },
+  {
+    "name": "Sea Breeze Beach Resort",
+    "kind": "tourism=hotel",
+    "metres": 422,
+    "east": -233,
+    "north": 352
+  },
+  {
+    "name": "St. Joseph's High School & Boys' Home",
+    "kind": "amenity=school",
+    "metres": 437,
+    "east": -138,
+    "north": 415
+  },
+  {
+    "name": "Sea Breeze beach resort",
+    "kind": "tourism=hotel",
+    "metres": 438,
+    "east": -238,
+    "north": 368
+  },
+  {
+    "name": "Ospy's Shelter",
+    "kind": "tourism=guest_house",
+    "metres": 439,
+    "east": -398,
+    "north": 186
+  },
+  {
+    "name": "Le Jardin",
+    "kind": "amenity=restaurant",
+    "metres": 441,
+    "east": -441,
+    "north": -12
+  },
+  {
+    "name": "Kingstork",
+    "kind": "tourism=hotel",
+    "metres": 442,
+    "east": -442,
+    "north": 12
+  },
+  {
+    "name": "Revolution",
+    "kind": "amenity=pub",
+    "metres": 447,
+    "east": 32,
+    "north": 446
+  },
+  {
+    "name": "Jomac",
+    "kind": "tourism=guest_house",
+    "metres": 450,
+    "east": -400,
+    "north": 206
+  },
+  {
+    "name": "The White House",
+    "kind": "tourism=hotel",
+    "metres": 452,
+    "east": -452,
+    "north": 17
+  },
+  {
+    "name": "Luxury Private Pool Villa Diva Goa",
+    "kind": "tourism=guest_house",
+    "metres": 452,
+    "east": 199,
+    "north": -406
+  },
+  {
+    "name": "Le Coast",
+    "kind": "amenity=restaurant",
+    "metres": 454,
+    "east": 32,
+    "north": 453
+  },
+  {
+    "name": "Seby's",
+    "kind": "amenity=restaurant",
+    "metres": 459,
+    "east": -456,
+    "north": -49
+  },
+  {
+    "name": "Mahek-E-Punjab",
+    "kind": "amenity=restaurant",
+    "metres": 460,
+    "east": 3,
+    "north": 460
+  }
+]

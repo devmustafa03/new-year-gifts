@@ -1,0 +1,632 @@
+[
+  {
+    "name": "RESPIRO GARDEN RESTRO AND LOUNGE",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Jagannath Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 178,
+    "east": 31,
+    "north": -175
+  },
+  {
+    "name": "Khapri Raja",
+    "kind": "place=village",
+    "metres": 753,
+    "east": 318,
+    "north": 683
+  },
+  {
+    "name": "Umred Road",
+    "kind": "bridge=yes",
+    "metres": 828,
+    "east": 285,
+    "north": -777
+  },
+  {
+    "name": "Dighori Buzurg",
+    "kind": "railway=station",
+    "metres": 11699,
+    "east": 4681,
+    "north": 10722
+  },
+  {
+    "name": "Nag River",
+    "kind": "waterway=river",
+    "metres": 11711,
+    "east": 7046,
+    "north": 9354
+  },
+  {
+    "name": "Pohara River",
+    "kind": "waterway=stream",
+    "metres": 13072,
+    "east": -9922,
+    "north": 8511
+  },
+  {
+    "name": "Bhandewadi Halt",
+    "kind": "railway=halt",
+    "metres": 14573,
+    "east": -2740,
+    "north": 14313
+  },
+  {
+    "name": "New Airport",
+    "kind": "railway=station",
+    "metres": 14743,
+    "east": -13494,
+    "north": 5938
+  },
+  {
+    "name": "Khapri",
+    "kind": "railway=station",
+    "metres": 14894,
+    "east": -14324,
+    "north": 4080
+  },
+  {
+    "name": "Airport South",
+    "kind": "railway=station",
+    "metres": 14958,
+    "east": -13007,
+    "north": 7387
+  },
+  {
+    "name": "Airport",
+    "kind": "railway=station",
+    "metres": 15082,
+    "east": -12668,
+    "north": 8184
+  },
+  {
+    "name": "Vidarbha Cricket Association Stadium",
+    "kind": "leisure=stadium",
+    "metres": 15178,
+    "east": -15178,
+    "north": 99
+  },
+  {
+    "name": "Baradwari Lake",
+    "kind": "natural=water",
+    "metres": 15230,
+    "east": -609,
+    "north": 15218
+  },
+  {
+    "name": "Heritage Stepwell",
+    "kind": "historic=heritage",
+    "metres": 15369,
+    "east": -6657,
+    "north": 13852
+  },
+  {
+    "name": "Ujjwal Nagar",
+    "kind": "railway=station",
+    "metres": 15512,
+    "east": -12405,
+    "north": 9313
+  },
+  {
+    "name": "Prajapati Nagar",
+    "kind": "railway=station",
+    "metres": 15773,
+    "east": -3831,
+    "north": 15301
+  },
+  {
+    "name": "Jaiprakash Nagar",
+    "kind": "railway=station",
+    "metres": 15862,
+    "east": -12211,
+    "north": 10124
+  },
+  {
+    "name": "Vaishnodevi Square",
+    "kind": "railway=station",
+    "metres": 15912,
+    "east": -5121,
+    "north": 15065
+  },
+  {
+    "name": "Ambedkar Square",
+    "kind": "railway=station",
+    "metres": 16188,
+    "east": -5840,
+    "north": 15098
+  },
+  {
+    "name": "Gumgaon",
+    "kind": "railway=station",
+    "metres": 16300,
+    "east": -16166,
+    "north": -2089
+  },
+  {
+    "name": "Ajni",
+    "kind": "railway=station",
+    "metres": 16629,
+    "east": -10715,
+    "north": 12716
+  },
+  {
+    "name": "Ajni Square",
+    "kind": "railway=station",
+    "metres": 16652,
+    "east": -11803,
+    "north": 11746
+  },
+  {
+    "name": "East West Corridor (Aqua Line)",
+    "kind": "bridge=yes",
+    "metres": 16667,
+    "east": -7258,
+    "north": 15004
+  },
+  {
+    "name": "Telephone Exchange",
+    "kind": "railway=station",
+    "metres": 16695,
+    "east": -7009,
+    "north": 15153
+  },
+  {
+    "name": "Congress Nagar",
+    "kind": "railway=station",
+    "metres": 16739,
+    "east": -10718,
+    "north": 12858
+  },
+  {
+    "name": "Kuhi",
+    "kind": "railway=station",
+    "metres": 17117,
+    "east": 17106,
+    "north": -622
+  },
+  {
+    "name": "Chitaroli Square",
+    "kind": "railway=station",
+    "metres": 17135,
+    "east": -7824,
+    "north": 15245
+  },
+  {
+    "name": "Rahate Colony",
+    "kind": "railway=station",
+    "metres": 17157,
+    "east": -11461,
+    "north": 12767
+  },
+  {
+    "name": "Sitabuldi",
+    "kind": "railway=station",
+    "metres": 17504,
+    "east": -10239,
+    "north": 14197
+  },
+  {
+    "name": "Itwari Junction",
+    "kind": "railway=station",
+    "metres": 17554,
+    "east": -6948,
+    "north": 16120
+  },
+  {
+    "name": "Agrasen Square",
+    "kind": "railway=station",
+    "metres": 17641,
+    "east": -8602,
+    "north": 15402
+  },
+  {
+    "name": "Yashwant Stadium",
+    "kind": "leisure=stadium",
+    "metres": 17722,
+    "east": -10750,
+    "north": 14089
+  },
+  {
+    "name": "Deekshabhoomi",
+    "kind": "historic=monument",
+    "metres": 17822,
+    "east": -12341,
+    "north": 12858
+  },
+  {
+    "name": "Kalamna",
+    "kind": "railway=station",
+    "metres": 17888,
+    "east": -4654,
+    "north": 17272
+  },
+  {
+    "name": "Jhasi Rani Square",
+    "kind": "railway=station",
+    "metres": 18132,
+    "east": -11209,
+    "north": 14252
+  },
+  {
+    "name": "Lendi Talav",
+    "kind": "natural=water",
+    "metres": 18199,
+    "east": -7825,
+    "north": 16431
+  },
+  {
+    "name": "Barbeque Nation",
+    "kind": "amenity=restaurant",
+    "metres": 18216,
+    "east": -10976,
+    "north": 14538
+  },
+  {
+    "name": "Dosar Vaisya Square",
+    "kind": "railway=station",
+    "metres": 18244,
+    "east": -9433,
+    "north": 15616
+  },
+  {
+    "name": "नागपुर रेल्वे स्टेशन",
+    "kind": "railway=station",
+    "metres": 18339,
+    "east": -9898,
+    "north": 15438
+  },
+  {
+    "name": "Sitabuldi Fort",
+    "kind": "historic=castle",
+    "metres": 18433,
+    "east": -10562,
+    "north": 15107
+  },
+  {
+    "name": "Institute of Engineers",
+    "kind": "railway=station",
+    "metres": 18435,
+    "east": -12012,
+    "north": 13984
+  },
+  {
+    "name": "Zero Mile",
+    "kind": "railway=station",
+    "metres": 18485,
+    "east": -10917,
+    "north": 14917
+  },
+  {
+    "name": "Nagpur Junction railway station",
+    "kind": "railway=station",
+    "metres": 18556,
+    "east": -10127,
+    "north": 15549
+  },
+  {
+    "name": "Nagpur",
+    "kind": "place=city",
+    "metres": 18680,
+    "east": -10769,
+    "north": 15264
+  },
+  {
+    "name": "Zero Mile Stone",
+    "kind": "historic=monument",
+    "metres": 18761,
+    "east": -10912,
+    "north": 15261
+  },
+  {
+    "name": "Vasantrao Naik Government Institute of Arts and Social Sciences",
+    "kind": "amenity=college",
+    "metres": 18830,
+    "east": -10769,
+    "north": 15446
+  },
+  {
+    "name": "Shankar Nagar Square",
+    "kind": "railway=station",
+    "metres": 18847,
+    "east": -12890,
+    "north": 13750
+  },
+  {
+    "name": "Visvesvaraya National Institute of Technology",
+    "kind": "amenity=university",
+    "metres": 18858,
+    "east": -13990,
+    "north": 12645
+  },
+  {
+    "name": "Nagpur Central Museum",
+    "kind": "tourism=museum",
+    "metres": 19023,
+    "east": -11184,
+    "north": 15388
+  },
+  {
+    "name": "Meetha Neem Dargah",
+    "kind": "amenity=place_of_worship",
+    "metres": 19055,
+    "east": -11133,
+    "north": 15464
+  },
+  {
+    "name": "LAD College",
+    "kind": "railway=station",
+    "metres": 19082,
+    "east": -13602,
+    "north": 13383
+  },
+  {
+    "name": "Kasturchand Park",
+    "kind": "railway=station",
+    "metres": 19131,
+    "east": -10829,
+    "north": 15771
+  },
+  {
+    "name": "Subhash Nagar",
+    "kind": "railway=station",
+    "metres": 19350,
+    "east": -14926,
+    "north": 12314
+  },
+  {
+    "name": "Ambazari Lake",
+    "kind": "railway=station",
+    "metres": 19449,
+    "east": -14543,
+    "north": 12913
+  },
+  {
+    "name": "Gaddi Godam Square",
+    "kind": "railway=station",
+    "metres": 19676,
+    "east": -10596,
+    "north": 16579
+  },
+  {
+    "name": "Vidharhba Cricket Association Stadium",
+    "kind": "leisure=stadium",
+    "metres": 19682,
+    "east": -11340,
+    "north": 16087
+  },
+  {
+    "name": "Kadvi Square",
+    "kind": "railway=station",
+    "metres": 19885,
+    "east": -9692,
+    "north": 17363
+  },
+  {
+    "name": "Indora Square",
+    "kind": "railway=station",
+    "metres": 19979,
+    "east": -8829,
+    "north": 17922
+  },
+  {
+    "name": "Nari Road",
+    "kind": "railway=station",
+    "metres": 20175,
+    "east": -7888,
+    "north": 18569
+  },
+  {
+    "name": "Rachna Ring Road",
+    "kind": "railway=station",
+    "metres": 20261,
+    "east": -16240,
+    "north": 12115
+  },
+  {
+    "name": "Suraj Eye Institute Om Drishti Trust",
+    "kind": "amenity=hospital",
+    "metres": 20389,
+    "east": -10610,
+    "north": 17411
+  },
+  {
+    "name": "Automotive Square",
+    "kind": "railway=station",
+    "metres": 20459,
+    "east": -6877,
+    "north": 19269
+  },
+  {
+    "name": "Buti Bori",
+    "kind": "railway=station",
+    "metres": 20760,
+    "east": -17916,
+    "north": -10487
+  },
+  {
+    "name": "Vasudev Nagar",
+    "kind": "railway=station",
+    "metres": 20924,
+    "east": -17273,
+    "north": 11810
+  },
+  {
+    "name": "Rashtrasant Tukadoji Maharaj Nagpur University",
+    "kind": "amenity=university",
+    "metres": 21310,
+    "east": -15137,
+    "north": 15000
+  },
+  {
+    "name": "Bansi Nagar",
+    "kind": "railway=station",
+    "metres": 21361,
+    "east": -17987,
+    "north": 11522
+  },
+  {
+    "name": "Maharashtra Animal and Fishery Sciences University",
+    "kind": "amenity=university",
+    "metres": 21709,
+    "east": -14542,
+    "north": 16118
+  },
+  {
+    "name": "Lokmanya Nagar",
+    "kind": "railway=station",
+    "metres": 22014,
+    "east": -19114,
+    "north": 10922
+  },
+  {
+    "name": "Kamptee",
+    "kind": "railway=station",
+    "metres": 22085,
+    "east": 1069,
+    "north": 22059
+  },
+  {
+    "name": "East West Corridor (Aqua Line) (subway)",
+    "kind": "railway=subway",
+    "metres": 22287,
+    "east": -19924,
+    "north": 9988
+  },
+  {
+    "name": "Kamptee (town)",
+    "kind": "place=town",
+    "metres": 22777,
+    "east": 1115,
+    "north": 22750
+  },
+  {
+    "name": "Umred",
+    "kind": "place=town",
+    "metres": 23403,
+    "east": 14452,
+    "north": -18408
+  },
+  {
+    "name": "Umred (station)",
+    "kind": "railway=station",
+    "metres": 23490,
+    "east": 15123,
+    "north": -17974
+  },
+  {
+    "name": "Hingna",
+    "kind": "place=town",
+    "metres": 23630,
+    "east": -22583,
+    "north": 6955
+  },
+  {
+    "name": "Pivli Nadi",
+    "kind": "waterway=river",
+    "metres": 23867,
+    "east": -16221,
+    "north": 17508
+  },
+  {
+    "name": "Wadi",
+    "kind": "place=neighbourhood",
+    "metres": 24203,
+    "east": -18423,
+    "north": 15697
+  },
+  {
+    "name": "Kanhan Junction",
+    "kind": "railway=station",
+    "metres": 24211,
+    "east": 5312,
+    "north": 23621
+  },
+  {
+    "name": "Kanhan",
+    "kind": "place=town",
+    "metres": 24728,
+    "east": 5607,
+    "north": 24084
+  },
+  {
+    "name": "Godhani",
+    "kind": "railway=station",
+    "metres": 25261,
+    "east": -12164,
+    "north": 22140
+  },
+  {
+    "name": "Mauda",
+    "kind": "place=town",
+    "metres": 26245,
+    "east": 21811,
+    "north": 14597
+  },
+  {
+    "name": "Salwa",
+    "kind": "railway=station",
+    "metres": 27266,
+    "east": 11142,
+    "north": 24886
+  },
+  {
+    "name": "Borkhedi",
+    "kind": "railway=station",
+    "metres": 27728,
+    "east": -21948,
+    "north": -16945
+  },
+  {
+    "name": "Stone Circles of Junapani",
+    "kind": "historic=archaeological_site",
+    "metres": 28151,
+    "east": -19381,
+    "north": 20417
+  },
+  {
+    "name": "Kapri Kheda",
+    "kind": "railway=station",
+    "metres": 29352,
+    "east": -6985,
+    "north": 28509
+  },
+  {
+    "name": "Mandhal",
+    "kind": "place=village",
+    "metres": 29399,
+    "east": 28620,
+    "north": -6724
+  },
+  {
+    "name": "Bharatwada",
+    "kind": "railway=station",
+    "metres": 30020,
+    "east": -17560,
+    "north": 24349
+  },
+  {
+    "name": "Suraburdi Dam",
+    "kind": "natural=water",
+    "metres": 30279,
+    "east": -25518,
+    "north": 16299
+  },
+  {
+    "name": "Kolar",
+    "kind": "waterway=river",
+    "metres": 33649,
+    "east": -14005,
+    "north": 30596
+  },
+  {
+    "name": "Umred Karhandla WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 38220,
+    "east": 32804,
+    "north": -19612
+  }
+]

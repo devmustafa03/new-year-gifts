@@ -1,0 +1,296 @@
+[
+  {
+    "name": "Hotel Indian Tandoori",
+    "kind": "amenity=restaurant",
+    "metres": 17,
+    "east": 16,
+    "north": -7
+  },
+  {
+    "name": "Dorlikar Lawn",
+    "kind": "amenity=events_venue",
+    "metres": 127,
+    "east": -115,
+    "north": 55
+  },
+  {
+    "name": "Tandoori Villa",
+    "kind": "amenity=restaurant",
+    "metres": 132,
+    "east": -119,
+    "north": 57
+  },
+  {
+    "name": "Tajkrupa Hospital",
+    "kind": "amenity=hospital",
+    "metres": 169,
+    "east": 152,
+    "north": -74
+  },
+  {
+    "name": "Abhi Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 339,
+    "east": 306,
+    "north": -146
+  },
+  {
+    "name": "Pivli Nadi",
+    "kind": "waterway=river",
+    "metres": 366,
+    "east": 337,
+    "north": -143
+  },
+  {
+    "name": "Ambika Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 397,
+    "east": -378,
+    "north": -122
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 452,
+    "east": 405,
+    "north": -200
+  },
+  {
+    "name": "Podar Jumbo Kids",
+    "kind": "amenity=kindergarten",
+    "metres": 504,
+    "east": -463,
+    "north": 200
+  },
+  {
+    "name": "Ketan Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 506,
+    "east": 38,
+    "north": -505
+  },
+  {
+    "name": "Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 508,
+    "east": 454,
+    "north": -228
+  },
+  {
+    "name": "जोशी फरसान",
+    "kind": "amenity=fast_food",
+    "metres": 516,
+    "east": 466,
+    "north": -221
+  },
+  {
+    "name": "Kunda Fitness Centre",
+    "kind": "leisure=fitness_centre",
+    "metres": 524,
+    "east": 243,
+    "north": -464
+  },
+  {
+    "name": "Kamal Farsan",
+    "kind": "amenity=fast_food",
+    "metres": 530,
+    "east": 466,
+    "north": -253
+  },
+  {
+    "name": "Syndicate Bank",
+    "kind": "amenity=bank",
+    "metres": 531,
+    "east": 448,
+    "north": -285
+  },
+  {
+    "name": "Patol Saoji Chinese Point",
+    "kind": "amenity=fast_food",
+    "metres": 531,
+    "east": -485,
+    "north": 215
+  },
+  {
+    "name": "D Chinese Hot Corner",
+    "kind": "amenity=fast_food",
+    "metres": 547,
+    "east": -60,
+    "north": -544
+  },
+  {
+    "name": "HERD Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 555,
+    "east": 496,
+    "north": -249
+  },
+  {
+    "name": "Amrut Chai",
+    "kind": "amenity=cafe",
+    "metres": 555,
+    "east": 493,
+    "north": -254
+  },
+  {
+    "name": "IndusInd Bank",
+    "kind": "amenity=bank",
+    "metres": 557,
+    "east": 481,
+    "north": -280
+  },
+  {
+    "name": "Shrisant Kirpa Family Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 562,
+    "east": 465,
+    "north": -315
+  },
+  {
+    "name": "All About Coffee",
+    "kind": "amenity=cafe",
+    "metres": 565,
+    "east": 370,
+    "north": -427
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 566,
+    "east": 475,
+    "north": -308
+  },
+  {
+    "name": "DInshaw's Ice Cream shop",
+    "kind": "amenity=ice_cream",
+    "metres": 595,
+    "east": 424,
+    "north": -417
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 601,
+    "east": 540,
+    "north": -264
+  },
+  {
+    "name": "Cyber Valley Internet Cafe",
+    "kind": "amenity=internet_cafe",
+    "metres": 611,
+    "east": -183,
+    "north": -583
+  },
+  {
+    "name": "Makardhokda School",
+    "kind": "amenity=school",
+    "metres": 613,
+    "east": -552,
+    "north": -267
+  },
+  {
+    "name": "Anjali Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 624,
+    "east": -570,
+    "north": 253
+  },
+  {
+    "name": "Nisarg Garden Lawn",
+    "kind": "amenity=events_venue",
+    "metres": 628,
+    "east": -290,
+    "north": -557
+  },
+  {
+    "name": "Shri Navdurga Jagrut Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 632,
+    "east": -558,
+    "north": -297
+  },
+  {
+    "name": "Prime Fitness Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 667,
+    "east": 592,
+    "north": -308
+  },
+  {
+    "name": "City Cafe",
+    "kind": "amenity=internet_cafe",
+    "metres": 679,
+    "east": 606,
+    "north": -307
+  },
+  {
+    "name": "Shashi's Barbeque Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 686,
+    "east": 613,
+    "north": -309
+  },
+  {
+    "name": "Hanuman Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 696,
+    "east": -623,
+    "north": 311
+  },
+  {
+    "name": "Siddharth Aata Chakki",
+    "kind": "amenity=flour_mill",
+    "metres": 706,
+    "east": 635,
+    "north": -308
+  },
+  {
+    "name": "Hot Chips",
+    "kind": "amenity=fast_food",
+    "metres": 725,
+    "east": 654,
+    "north": -313
+  },
+  {
+    "name": "Mother's Home Builders & Developers",
+    "kind": "amenity=construction",
+    "metres": 730,
+    "east": 658,
+    "north": -316
+  },
+  {
+    "name": "Gurunanak Medical Store",
+    "kind": "amenity=pharmacy",
+    "metres": 758,
+    "east": -696,
+    "north": 301
+  },
+  {
+    "name": "Pandit Nehru High School",
+    "kind": "amenity=school",
+    "metres": 764,
+    "east": -643,
+    "north": -413
+  },
+  {
+    "name": "Shubham Diabetic and Medical Centre",
+    "kind": "amenity=hospital",
+    "metres": 805,
+    "east": -23,
+    "north": -805
+  },
+  {
+    "name": "Friends Food Joint",
+    "kind": "amenity=fast_food",
+    "metres": 808,
+    "east": 726,
+    "north": -354
+  },
+  {
+    "name": "Havmor Ice Cream",
+    "kind": "amenity=ice_cream",
+    "metres": 809,
+    "east": 726,
+    "north": -357
+  }
+]

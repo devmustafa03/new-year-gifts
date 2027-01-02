@@ -1,0 +1,506 @@
+[
+  {
+    "name": "Somanayakkanpatti",
+    "kind": "railway=station",
+    "metres": 5353,
+    "east": 2937,
+    "north": -4475
+  },
+  {
+    "name": "Patchur",
+    "kind": "railway=station",
+    "metres": 5884,
+    "east": -4941,
+    "north": -3195
+  },
+  {
+    "name": "Bharathidasan Engineering College",
+    "kind": "amenity=college",
+    "metres": 5942,
+    "east": -3696,
+    "north": -4653
+  },
+  {
+    "name": "Kettandapatti",
+    "kind": "railway=station",
+    "metres": 6152,
+    "east": 6049,
+    "north": 1119
+  },
+  {
+    "name": "Jolarpettai Junction",
+    "kind": "railway=station",
+    "metres": 8924,
+    "east": 6863,
+    "north": -5704
+  },
+  {
+    "name": "Jolarpet",
+    "kind": "place=town",
+    "metres": 9012,
+    "east": 7007,
+    "north": -5668
+  },
+  {
+    "name": "Adavi Budugur",
+    "kind": "place=village",
+    "metres": 10143,
+    "east": -9049,
+    "north": 4583
+  },
+  {
+    "name": "Mulanur",
+    "kind": "railway=station",
+    "metres": 12907,
+    "east": -11783,
+    "north": 5267
+  },
+  {
+    "name": "Yelagiri",
+    "kind": "place=town",
+    "metres": 13048,
+    "east": 12725,
+    "north": -2885
+  },
+  {
+    "name": "Vaniyambadi",
+    "kind": "place=town",
+    "metres": 13397,
+    "east": 11382,
+    "north": 7067
+  },
+  {
+    "name": "Vaniyambadi (station)",
+    "kind": "railway=station",
+    "metres": 13689,
+    "east": 11681,
+    "north": 7137
+  },
+  {
+    "name": "Tirupattur",
+    "kind": "railway=station",
+    "metres": 13961,
+    "east": 5062,
+    "north": -13011
+  },
+  {
+    "name": "Mittapalle",
+    "kind": "place=village",
+    "metres": 14450,
+    "east": -11707,
+    "north": 8471
+  },
+  {
+    "name": "Tirupattur (town)",
+    "kind": "place=town",
+    "metres": 14848,
+    "east": 5376,
+    "north": -13841
+  },
+  {
+    "name": "Kanamapacharla Palle",
+    "kind": "place=hamlet",
+    "metres": 15723,
+    "east": -14800,
+    "north": 5307
+  },
+  {
+    "name": "Chekkunatham",
+    "kind": "place=village",
+    "metres": 16331,
+    "east": -15188,
+    "north": 6001
+  },
+  {
+    "name": "Kothapalle",
+    "kind": "place=village",
+    "metres": 16445,
+    "east": -12234,
+    "north": 10989
+  },
+  {
+    "name": "Tayalūr",
+    "kind": "place=village",
+    "metres": 16550,
+    "east": 16064,
+    "north": -3981
+  },
+  {
+    "name": "Kuttiganipalle",
+    "kind": "place=hamlet",
+    "metres": 16679,
+    "east": -11951,
+    "north": 11635
+  },
+  {
+    "name": "Kakimadugu",
+    "kind": "place=village",
+    "metres": 16798,
+    "east": -13231,
+    "north": 10349
+  },
+  {
+    "name": "Noolakunta",
+    "kind": "place=village",
+    "metres": 16892,
+    "east": -11766,
+    "north": 12120
+  },
+  {
+    "name": "Peddagopanapalle",
+    "kind": "place=hamlet",
+    "metres": 16982,
+    "east": -14256,
+    "north": 9228
+  },
+  {
+    "name": "Kungegowniyur",
+    "kind": "place=hamlet",
+    "metres": 17434,
+    "east": -13439,
+    "north": 11106
+  },
+  {
+    "name": "Molakarampatti",
+    "kind": "railway=station",
+    "metres": 17884,
+    "east": 2153,
+    "north": -17754
+  },
+  {
+    "name": "Veeranamala",
+    "kind": "place=village",
+    "metres": 17965,
+    "east": 2008,
+    "north": 17852
+  },
+  {
+    "name": "Bargur",
+    "kind": "place=town",
+    "metres": 19023,
+    "east": -17218,
+    "north": -8087
+  },
+  {
+    "name": "Paipalyam",
+    "kind": "place=village",
+    "metres": 19127,
+    "east": -17530,
+    "north": 7650
+  },
+  {
+    "name": "Vasanadu",
+    "kind": "place=village",
+    "metres": 19313,
+    "east": -17028,
+    "north": 9112
+  },
+  {
+    "name": "Vasanadugolla Palle",
+    "kind": "place=hamlet",
+    "metres": 19487,
+    "east": -17278,
+    "north": 9011
+  },
+  {
+    "name": "Pedda Bangarunatham",
+    "kind": "place=village",
+    "metres": 19676,
+    "east": -16153,
+    "north": 11235
+  },
+  {
+    "name": "Ekarlapalle",
+    "kind": "place=hamlet",
+    "metres": 19938,
+    "east": -15009,
+    "north": 13124
+  },
+  {
+    "name": "Nadimur",
+    "kind": "place=village",
+    "metres": 20640,
+    "east": -18859,
+    "north": 8388
+  },
+  {
+    "name": "Dasegowniyur",
+    "kind": "place=village",
+    "metres": 21119,
+    "east": -14628,
+    "north": 15232
+  },
+  {
+    "name": "Government Engineering College",
+    "kind": "amenity=college",
+    "metres": 21508,
+    "east": -20003,
+    "north": -7905
+  },
+  {
+    "name": "Vinnamangalam",
+    "kind": "railway=station",
+    "metres": 21754,
+    "east": 17750,
+    "north": 12577
+  },
+  {
+    "name": "Vendugampalle",
+    "kind": "place=village",
+    "metres": 21997,
+    "east": -18685,
+    "north": 11608
+  },
+  {
+    "name": "Peddur",
+    "kind": "place=village",
+    "metres": 22063,
+    "east": 5589,
+    "north": 21343
+  },
+  {
+    "name": "Kamathamur",
+    "kind": "place=village",
+    "metres": 22149,
+    "east": -16893,
+    "north": 14325
+  },
+  {
+    "name": "Balla",
+    "kind": "place=village",
+    "metres": 22598,
+    "east": -4587,
+    "north": 22128
+  },
+  {
+    "name": "Kagankarai",
+    "kind": "railway=station",
+    "metres": 22839,
+    "east": -728,
+    "north": -22827
+  },
+  {
+    "name": "Gonugur",
+    "kind": "place=village",
+    "metres": 23157,
+    "east": -20402,
+    "north": 10954
+  },
+  {
+    "name": "Kuppam",
+    "kind": "place=town",
+    "metres": 23538,
+    "east": -18564,
+    "north": 14471
+  },
+  {
+    "name": "Urlaobanapalle",
+    "kind": "place=village",
+    "metres": 23546,
+    "east": -21219,
+    "north": 10206
+  },
+  {
+    "name": "Singasamudram",
+    "kind": "place=village",
+    "metres": 23814,
+    "east": -1121,
+    "north": 23788
+  },
+  {
+    "name": "Vinnamangalam (village)",
+    "kind": "place=village",
+    "metres": 23907,
+    "east": 19275,
+    "north": 14142
+  },
+  {
+    "name": "Kuppam (station)",
+    "kind": "railway=station",
+    "metres": 24018,
+    "east": -18995,
+    "north": 14699
+  },
+  {
+    "name": "Unisigani Palle",
+    "kind": "place=hamlet",
+    "metres": 24071,
+    "east": -5609,
+    "north": 23408
+  },
+  {
+    "name": "Chammaguttapalle",
+    "kind": "place=hamlet",
+    "metres": 24297,
+    "east": -17473,
+    "north": 16883
+  },
+  {
+    "name": "Nanjampeta",
+    "kind": "place=village",
+    "metres": 24607,
+    "east": -7934,
+    "north": 23293
+  },
+  {
+    "name": "Kenchanaballa",
+    "kind": "place=village",
+    "metres": 24679,
+    "east": -4239,
+    "north": 24312
+  },
+  {
+    "name": "Vijalapuram",
+    "kind": "place=village",
+    "metres": 24984,
+    "east": -5578,
+    "north": 24353
+  },
+  {
+    "name": "Beggilipalle",
+    "kind": "place=village",
+    "metres": 25024,
+    "east": -16182,
+    "north": 19088
+  },
+  {
+    "name": "Sivaramapuram",
+    "kind": "place=hamlet",
+    "metres": 25394,
+    "east": -8641,
+    "north": 23879
+  },
+  {
+    "name": "Settipalle",
+    "kind": "place=village",
+    "metres": 25674,
+    "east": -17436,
+    "north": 18845
+  },
+  {
+    "name": "Achamangalam",
+    "kind": "place=village",
+    "metres": 25704,
+    "east": -21283,
+    "north": -14412
+  },
+  {
+    "name": "Alangayam",
+    "kind": "place=town",
+    "metres": 25790,
+    "east": 25777,
+    "north": 828
+  },
+  {
+    "name": "Gundlasagaram",
+    "kind": "place=village",
+    "metres": 26120,
+    "east": -19902,
+    "north": 16917
+  },
+  {
+    "name": "Kanamanapalle",
+    "kind": "place=village",
+    "metres": 27363,
+    "east": -20254,
+    "north": 18398
+  },
+  {
+    "name": "Kolamadugu",
+    "kind": "place=hamlet",
+    "metres": 27479,
+    "east": -8532,
+    "north": 26121
+  },
+  {
+    "name": "Kadapalle",
+    "kind": "place=village",
+    "metres": 27715,
+    "east": -15198,
+    "north": 23176
+  },
+  {
+    "name": "Mathur",
+    "kind": "place=village",
+    "metres": 28212,
+    "east": -11188,
+    "north": -25899
+  },
+  {
+    "name": "Muddanapalle",
+    "kind": "place=village",
+    "metres": 28762,
+    "east": -1374,
+    "north": 28729
+  },
+  {
+    "name": "Yamaganipalle",
+    "kind": "place=village",
+    "metres": 29058,
+    "east": -21182,
+    "north": 19892
+  },
+  {
+    "name": "Ambur",
+    "kind": "place=town",
+    "metres": 29268,
+    "east": 22118,
+    "north": 19168
+  },
+  {
+    "name": "Ambur (station)",
+    "kind": "railway=station",
+    "metres": 29271,
+    "east": 22440,
+    "north": 18794
+  },
+  {
+    "name": "Manendram",
+    "kind": "place=village",
+    "metres": 29427,
+    "east": -3556,
+    "north": 29211
+  },
+  {
+    "name": "Karlagatta",
+    "kind": "place=village",
+    "metres": 29490,
+    "east": -16520,
+    "north": 24428
+  },
+  {
+    "name": "Dandikuppam",
+    "kind": "place=village",
+    "metres": 29565,
+    "east": -8309,
+    "north": 28373
+  },
+  {
+    "name": "Morasanapalle",
+    "kind": "place=village",
+    "metres": 29759,
+    "east": -14628,
+    "north": 25916
+  },
+  {
+    "name": "Donkumanipalle",
+    "kind": "place=hamlet",
+    "metres": 29984,
+    "east": -13210,
+    "north": 26917
+  },
+  {
+    "name": "Dravidian University",
+    "kind": "amenity=university",
+    "metres": 30637,
+    "east": -22923,
+    "north": 20327
+  },
+  {
+    "name": "Palar",
+    "kind": "waterway=river",
+    "metres": 68202,
+    "east": 59689,
+    "north": 32997
+  }
+]

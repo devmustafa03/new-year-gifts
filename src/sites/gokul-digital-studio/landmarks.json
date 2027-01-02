@@ -1,0 +1,317 @@
+[
+  {
+    "name": "ஸ்ரீ சித்தி விநாயகர் ஆலயம்",
+    "kind": "amenity=place_of_worship",
+    "metres": 32,
+    "east": -10,
+    "north": 30
+  },
+  {
+    "name": "பாப்புலர் மெடிக்கல்ஸ்",
+    "kind": "amenity=pharmacy",
+    "metres": 70,
+    "east": -54,
+    "north": 44
+  },
+  {
+    "name": "Sulochana Kalyana Mandapam",
+    "kind": "amenity=community_centre",
+    "metres": 73,
+    "east": -10,
+    "north": 72
+  },
+  {
+    "name": "Union Bank of India",
+    "kind": "amenity=bank",
+    "metres": 106,
+    "east": 93,
+    "north": -50
+  },
+  {
+    "name": "Polar Bear",
+    "kind": "amenity=ice_cream",
+    "metres": 108,
+    "east": 105,
+    "north": -24
+  },
+  {
+    "name": "Marrybrown",
+    "kind": "amenity=fast_food",
+    "metres": 142,
+    "east": 127,
+    "north": -63
+  },
+  {
+    "name": "Devibala Maternity",
+    "kind": "amenity=hospital",
+    "metres": 156,
+    "east": -75,
+    "north": -137
+  },
+  {
+    "name": "Arvind Sai Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 159,
+    "east": -150,
+    "north": 52
+  },
+  {
+    "name": "சுபிக்ஷா மருத்துவமனை",
+    "kind": "amenity=hospital",
+    "metres": 161,
+    "east": 27,
+    "north": 159
+  },
+  {
+    "name": "Padma Naban Street",
+    "kind": "bridge=yes",
+    "metres": 179,
+    "east": 174,
+    "north": 44
+  },
+  {
+    "name": "JIP Hospital",
+    "kind": "amenity=hospital",
+    "metres": 255,
+    "east": 243,
+    "north": -76
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 257,
+    "east": 238,
+    "north": -98
+  },
+  {
+    "name": "Pammal Sub Post Office",
+    "kind": "amenity=post_office",
+    "metres": 269,
+    "east": 238,
+    "north": 125
+  },
+  {
+    "name": "MedPlus",
+    "kind": "amenity=pharmacy",
+    "metres": 305,
+    "east": 293,
+    "north": -84
+  },
+  {
+    "name": "F7 Gym",
+    "kind": "leisure=sports_centre",
+    "metres": 308,
+    "east": 296,
+    "north": -84
+  },
+  {
+    "name": "Indian Overseas Bank",
+    "kind": "amenity=bank",
+    "metres": 311,
+    "east": 299,
+    "north": -85
+  },
+  {
+    "name": "Thirupunanthal Lake",
+    "kind": "natural=water",
+    "metres": 314,
+    "east": -288,
+    "north": -124
+  },
+  {
+    "name": "City Union Bank",
+    "kind": "amenity=bank",
+    "metres": 317,
+    "east": 305,
+    "north": -86
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 353,
+    "east": 340,
+    "north": -95
+  },
+  {
+    "name": "Nadar Sangam Matric Hr Sec School",
+    "kind": "amenity=school",
+    "metres": 389,
+    "east": -36,
+    "north": 387
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 391,
+    "east": 370,
+    "north": -126
+  },
+  {
+    "name": "IDBI Bank",
+    "kind": "amenity=bank",
+    "metres": 421,
+    "east": 399,
+    "north": -133
+  },
+  {
+    "name": "Corporation Bank",
+    "kind": "amenity=bank",
+    "metres": 442,
+    "east": 420,
+    "north": -137
+  },
+  {
+    "name": "Pammal",
+    "kind": "place=suburb",
+    "metres": 459,
+    "east": -233,
+    "north": 396
+  },
+  {
+    "name": "ibaco",
+    "kind": "amenity=ice_cream",
+    "metres": 466,
+    "east": 443,
+    "north": -144
+  },
+  {
+    "name": "B.P. Jain Hospital (Sri Sankara Health Centre)",
+    "kind": "amenity=hospital",
+    "metres": 495,
+    "east": -493,
+    "north": 44
+  },
+  {
+    "name": "Sooriamman Koil pond",
+    "kind": "tourism=attraction",
+    "metres": 623,
+    "east": -623,
+    "north": -5
+  },
+  {
+    "name": "Muthamizh Nagar",
+    "kind": "place=locality",
+    "metres": 636,
+    "east": 567,
+    "north": -288
+  },
+  {
+    "name": "Treebo Golden Swan",
+    "kind": "tourism=hotel",
+    "metres": 640,
+    "east": -170,
+    "north": 617
+  },
+  {
+    "name": "Pammal Post Office",
+    "kind": "amenity=post_office",
+    "metres": 643,
+    "east": -632,
+    "north": 119
+  },
+  {
+    "name": "Sooriamman Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 655,
+    "east": -651,
+    "north": -71
+  },
+  {
+    "name": "Shadithya Hospital",
+    "kind": "amenity=hospital",
+    "metres": 660,
+    "east": 654,
+    "north": -87
+  },
+  {
+    "name": "Mars Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 685,
+    "east": 649,
+    "north": -220
+  },
+  {
+    "name": "Chennai Emergency Care Centre",
+    "kind": "amenity=hospital",
+    "metres": 688,
+    "east": -670,
+    "north": -155
+  },
+  {
+    "name": "Hotel Mars",
+    "kind": "tourism=hotel",
+    "metres": 697,
+    "east": 654,
+    "north": -240
+  },
+  {
+    "name": "Mars Marriage Hall",
+    "kind": "amenity=community_centre",
+    "metres": 708,
+    "east": 668,
+    "north": -234
+  },
+  {
+    "name": "St. Theresa Girls' Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 745,
+    "east": 740,
+    "north": -86
+  },
+  {
+    "name": "Deenan Health Care",
+    "kind": "amenity=hospital",
+    "metres": 767,
+    "east": -755,
+    "north": 135
+  },
+  {
+    "name": "Fazari Multi Cuisine Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 831,
+    "east": 788,
+    "north": -263
+  },
+  {
+    "name": "இனாயத் மஹால்",
+    "kind": "amenity=community_centre",
+    "metres": 840,
+    "east": 778,
+    "north": -316
+  },
+  {
+    "name": "Chennai Hospital",
+    "kind": "amenity=hospital",
+    "metres": 841,
+    "east": -836,
+    "north": 89
+  },
+  {
+    "name": "Park",
+    "kind": "tourism=picnic_site",
+    "metres": 848,
+    "east": -842,
+    "north": -99
+  },
+  {
+    "name": "St. Sebastian Matriculation Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 871,
+    "east": 871,
+    "north": 7
+  },
+  {
+    "name": "ஸ்ரீ சுந்தர மூர்த்தி விநாயகர் ஆலயம்",
+    "kind": "amenity=place_of_worship",
+    "metres": 875,
+    "east": 860,
+    "north": -161
+  },
+  {
+    "name": "St. Francis Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 892,
+    "east": 891,
+    "north": -33
+  }
+]

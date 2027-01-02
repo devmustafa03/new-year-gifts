@@ -1,0 +1,38 @@
+{
+  "verse": {
+    "title": "Gayatri mantra devanagari",
+    "creator": "Symphing12",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gayatri-mantra-devanagari.png",
+    "width": 960,
+    "height": 960
+  },
+  "palm-leaf": {
+    "title": "16th century Vedas palm leaf manuscript, Malayalam Script, Sanskrit, Kerala",
+    "creator": "Ms Sarah Welch",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:16th_century_Vedas_palm_leaf_manuscript,_Malayalam_Script,_Sanskrit,_Kerala.jpg",
+    "width": 1600,
+    "height": 842
+  },
+  "sunrise": {
+    "title": "The Sunrise of Yoga at Goa",
+    "creator": "Rohit Kumar Batra",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Sunrise_of_Yoga_at_Goa.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "boats": {
+    "title": "Boats on the Calangute beach, Goa",
+    "creator": "Lian Chang from New York City",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Boats_on_the_Calangute_beach,_Goa.jpg",
+    "width": 1600,
+    "height": 1067
+  }
+}

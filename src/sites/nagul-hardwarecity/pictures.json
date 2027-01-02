@@ -1,0 +1,38 @@
+{
+  "hill-road": {
+    "title": "Yelagiri Hill",
+    "creator": "L.vivian.richard",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Yelagiri_Hill.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "farms": {
+    "title": "Farms in Tamil Nadu from Yelagiri hills",
+    "creator": "Arul Prasad on Flickr",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Farms_in_Tamil_Nadu_from_Yelagiri_hills.jpg",
+    "width": 960,
+    "height": 720
+  },
+  "junction": {
+    "title": "Jolarpettai Railway Junction and Yelagiri hills JEG1301",
+    "creator": "PJeganathan",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jolarpettai_Railway_Junction_and_Yelagiri_hills_JEG1301.jpg",
+    "width": 1600,
+    "height": 1060
+  },
+  "hill-water": {
+    "title": "Enroute to Jalagamparai Falls Karnataka India",
+    "creator": "Ashwin Kumar from Bangalore, India",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Enroute_to_Jalagamparai_Falls_Karnataka_India.jpg",
+    "width": 1600,
+    "height": 902
+  }
+}
