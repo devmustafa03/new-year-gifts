@@ -1,0 +1,170 @@
+[
+  {
+    "name": "Melrose Park",
+    "kind": "leisure=park",
+    "metres": 134,
+    "east": 93,
+    "north": -97
+  },
+  {
+    "name": "Melrose Park Center",
+    "kind": "amenity=community_centre",
+    "metres": 144,
+    "east": 107,
+    "north": -96
+  },
+  {
+    "name": "Forest Hills",
+    "kind": "place=suburb",
+    "metres": 275,
+    "east": -120,
+    "north": 247
+  },
+  {
+    "name": "Victory Church Our Lord Jesus",
+    "kind": "amenity=place_of_worship",
+    "metres": 315,
+    "east": -243,
+    "north": -201
+  },
+  {
+    "name": "Melrose Heights",
+    "kind": "place=suburb",
+    "metres": 395,
+    "east": 137,
+    "north": -371
+  },
+  {
+    "name": "\"Diamond Hill\"",
+    "kind": "historic=memorial",
+    "metres": 457,
+    "east": -299,
+    "north": 345
+  },
+  {
+    "name": "Bethel Holiness Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 613,
+    "east": -604,
+    "north": -106
+  },
+  {
+    "name": "Roberson Memorial Holiness Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 624,
+    "east": -523,
+    "north": -341
+  },
+  {
+    "name": "Friendship Baptist Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 625,
+    "east": -625,
+    "north": -6
+  },
+  {
+    "name": "St. Anna's Park",
+    "kind": "leisure=park",
+    "metres": 695,
+    "east": -693,
+    "north": 55
+  },
+  {
+    "name": "Mouse Trap",
+    "kind": "amenity=restaurant",
+    "metres": 718,
+    "east": 65,
+    "north": 715
+  },
+  {
+    "name": "Taylor Memorial Baptist Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 793,
+    "east": -622,
+    "north": -492
+  },
+  {
+    "name": "Crave Artisan Specialty Market",
+    "kind": "amenity=restaurant",
+    "metres": 813,
+    "east": 316,
+    "north": -749
+  },
+  {
+    "name": "WFMV Columbia's Inspiration Station",
+    "kind": "amenity=studio",
+    "metres": 833,
+    "east": -735,
+    "north": -392
+  },
+  {
+    "name": "China Hut II",
+    "kind": "amenity=fast_food",
+    "metres": 846,
+    "east": -803,
+    "north": -265
+  },
+  {
+    "name": "Richland Library Wheatley",
+    "kind": "amenity=library",
+    "metres": 863,
+    "east": -136,
+    "north": -852
+  },
+  {
+    "name": "WCOS-AM (Columbia)",
+    "kind": "man_made=tower",
+    "metres": 897,
+    "east": -739,
+    "north": -508
+  },
+  {
+    "name": "Tiger Field",
+    "kind": "leisure=stadium",
+    "metres": 903,
+    "east": -365,
+    "north": 826
+  },
+  {
+    "name": "Eastminster Presbyterian Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 930,
+    "east": 908,
+    "north": -203
+  },
+  {
+    "name": "MUSC Health Columbia Medical Center Downtown",
+    "kind": "amenity=hospital",
+    "metres": 1014,
+    "east": -830,
+    "north": 583
+  },
+  {
+    "name": "Epworth Children's Home of the Methodist Church",
+    "kind": "amenity=school",
+    "metres": 1030,
+    "east": 307,
+    "north": -983
+  },
+  {
+    "name": "Benedict College",
+    "kind": "amenity=university",
+    "metres": 1055,
+    "east": -625,
+    "north": 850
+  },
+  {
+    "name": "Forest Acres",
+    "kind": "place=city",
+    "metres": 5232,
+    "east": 3406,
+    "north": 3972
+  },
+  {
+    "name": "Columbia",
+    "kind": "place=city",
+    "metres": 6875,
+    "east": 6153,
+    "north": 3066
+  }
+]

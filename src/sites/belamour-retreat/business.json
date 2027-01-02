@@ -1,0 +1,59 @@
+{
+  "osm": "node/11053130408",
+  "name": "Belamour Retreat",
+  "country": "IN",
+  "kind": "leisure=resort",
+  "phone": "",
+  "street": "458/1/17 Patalpani Road, gram Chordiya",
+  "city": "mhow",
+  "state": "Madhya Pradesh",
+  "postcode": "453441",
+  "lat": 22.5102644,
+  "lon": 75.7915438,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ]
+  ]
+}

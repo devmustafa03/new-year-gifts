@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Vinayak Guest House",
+    "kind": "tourism=hostel",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Royal Aashiyana",
+    "kind": "tourism=hotel",
+    "metres": 28,
+    "east": 4,
+    "north": 28
+  },
+  {
+    "name": "Maggie rooftop restaurant , Jaipur",
+    "kind": "amenity=restaurant",
+    "metres": 29,
+    "east": -29,
+    "north": -4
+  },
+  {
+    "name": "Ritu",
+    "kind": "tourism=hotel",
+    "metres": 57,
+    "east": 56,
+    "north": 11
+  },
+  {
+    "name": "Anjani",
+    "kind": "amenity=restaurant",
+    "metres": 61,
+    "east": 51,
+    "north": 34
+  },
+  {
+    "name": "Shreesha",
+    "kind": "tourism=hotel",
+    "metres": 64,
+    "east": 30,
+    "north": -57
+  },
+  {
+    "name": "Galaxy Inn",
+    "kind": "tourism=hotel",
+    "metres": 67,
+    "east": 66,
+    "north": 14
+  },
+  {
+    "name": "Shree Sanwariya Sarkar",
+    "kind": "amenity=restaurant",
+    "metres": 69,
+    "east": -6,
+    "north": 69
+  },
+  {
+    "name": "Satkar",
+    "kind": "tourism=hotel",
+    "metres": 69,
+    "east": 42,
+    "north": -55
+  },
+  {
+    "name": "medkart",
+    "kind": "amenity=pharmacy",
+    "metres": 80,
+    "east": 11,
+    "north": 79
+  },
+  {
+    "name": "Shri Shyam Pavitra Bhojnalaya",
+    "kind": "amenity=restaurant",
+    "metres": 84,
+    "east": 61,
+    "north": 58
+  },
+  {
+    "name": "Shah Hospital, Jaipur",
+    "kind": "amenity=hospital",
+    "metres": 87,
+    "east": -84,
+    "north": 23
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 97,
+    "east": 36,
+    "north": 90
+  },
+  {
+    "name": "street food",
+    "kind": "amenity=fast_food",
+    "metres": 97,
+    "east": -91,
+    "north": 33
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 99,
+    "east": 40,
+    "north": 91
+  },
+  {
+    "name": "Mahatma Gandhi Ground , Jaipur",
+    "kind": "amenity=school",
+    "metres": 126,
+    "east": 9,
+    "north": -126
+  },
+  {
+    "name": "Atithiya",
+    "kind": "amenity=restaurant",
+    "metres": 159,
+    "east": 86,
+    "north": 134
+  },
+  {
+    "name": "Bharat",
+    "kind": "tourism=hotel",
+    "metres": 170,
+    "east": -155,
+    "north": -71
+  },
+  {
+    "name": "Shri Krishna Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 172,
+    "east": -172,
+    "north": 12
+  },
+  {
+    "name": "Dev Mahal",
+    "kind": "tourism=hotel",
+    "metres": 186,
+    "east": 69,
+    "north": 173
+  },
+  {
+    "name": "The Mama Bhanja's",
+    "kind": "amenity=fast_food",
+    "metres": 188,
+    "east": 122,
+    "north": 143
+  },
+  {
+    "name": "Fresh Bites",
+    "kind": "amenity=restaurant",
+    "metres": 189,
+    "east": 102,
+    "north": 159
+  },
+  {
+    "name": "Unique Palace",
+    "kind": "tourism=hotel",
+    "metres": 197,
+    "east": 99,
+    "north": -170
+  },
+  {
+    "name": "Bani Park Hospital",
+    "kind": "amenity=hospital",
+    "metres": 201,
+    "east": -197,
+    "north": 39
+  },
+  {
+    "name": "Joey's Hostel",
+    "kind": "tourism=hostel",
+    "metres": 207,
+    "east": 182,
+    "north": -99
+  },
+  {
+    "name": "Ld Prime",
+    "kind": "tourism=hotel",
+    "metres": 211,
+    "east": 88,
+    "north": -192
+  },
+  {
+    "name": "District and Sessions Court Jaipur Metro",
+    "kind": "amenity=courthouse",
+    "metres": 213,
+    "east": 200,
+    "north": 73
+  },
+  {
+    "name": "Jaipur",
+    "kind": "tourism=hotel",
+    "metres": 217,
+    "east": -174,
+    "north": -129
+  },
+  {
+    "name": "Miraya",
+    "kind": "tourism=hotel",
+    "metres": 224,
+    "east": 10,
+    "north": 224
+  },
+  {
+    "name": "Morgan",
+    "kind": "tourism=hotel",
+    "metres": 225,
+    "east": -179,
+    "north": -137
+  },
+  {
+    "name": "Fly",
+    "kind": "tourism=hotel",
+    "metres": 230,
+    "east": 88,
+    "north": -212
+  },
+  {
+    "name": "Shama Bhojnyala",
+    "kind": "amenity=restaurant",
+    "metres": 231,
+    "east": -229,
+    "north": 31
+  },
+  {
+    "name": "Classic Inn",
+    "kind": "tourism=hotel",
+    "metres": 234,
+    "east": 99,
+    "north": -212
+  },
+  {
+    "name": "J. K",
+    "kind": "amenity=restaurant",
+    "metres": 238,
+    "east": -191,
+    "north": -142
+  },
+  {
+    "name": "Panchayati Dharamshala",
+    "kind": "tourism=hotel",
+    "metres": 282,
+    "east": 46,
+    "north": -278
+  },
+  {
+    "name": "The Forresta Kitchen and  Bar",
+    "kind": "amenity=bar",
+    "metres": 295,
+    "east": 228,
+    "north": -187
+  },
+  {
+    "name": "Scharma Inn",
+    "kind": "tourism=hotel",
+    "metres": 299,
+    "east": -220,
+    "north": -203
+  },
+  {
+    "name": "Swagatam RTDC Hotel",
+    "kind": "tourism=hotel",
+    "metres": 338,
+    "east": -69,
+    "north": -331
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 351,
+    "east": 341,
+    "north": 83
+  },
+  {
+    "name": "Collectorate Circle Park",
+    "kind": "leisure=park",
+    "metres": 356,
+    "east": 281,
+    "north": 218
+  },
+  {
+    "name": "Collectorate Circle",
+    "kind": "amenity=fountain",
+    "metres": 356,
+    "east": 282,
+    "north": 218
+  },
+  {
+    "name": "Rajastani Thali Dal Baati Churma",
+    "kind": "amenity=restaurant",
+    "metres": 371,
+    "east": 82,
+    "north": 362
+  },
+  {
+    "name": "Raya Inn",
+    "kind": "amenity=hotel",
+    "metres": 394,
+    "east": -223,
+    "north": -325
+  },
+  {
+    "name": "Devraj Niwas - Boutique Hotel",
+    "kind": "tourism=hotel",
+    "metres": 406,
+    "east": 322,
+    "north": -247
+  },
+  {
+    "name": "Khandelwal",
+    "kind": "amenity=restaurant",
+    "metres": 415,
+    "east": -119,
+    "north": -398
+  },
+  {
+    "name": "Roop Basant Pavitra Bhojanalaya",
+    "kind": "amenity=restaurant",
+    "metres": 416,
+    "east": -117,
+    "north": -399
+  },
+  {
+    "name": "Khasa Kothi Flyover",
+    "kind": "bridge=yes",
+    "metres": 418,
+    "east": 79,
+    "north": -410
+  },
+  {
+    "name": "Barodia Scheme , Jaipur",
+    "kind": "place=neighbourhood",
+    "metres": 420,
+    "east": 270,
+    "north": -322
+  },
+  {
+    "name": "Umaid Mahal",
+    "kind": "tourism=hotel",
+    "metres": 431,
+    "east": -91,
+    "north": 421
+  },
+  {
+    "name": "Hotel Jaipur",
+    "kind": "tourism=hotel",
+    "metres": 447,
+    "east": 404,
+    "north": 192
+  },
+  {
+    "name": "Autorickshaw stand",
+    "kind": "amenity=taxi",
+    "metres": 447,
+    "east": -223,
+    "north": -387
+  },
+  {
+    "name": "Destiny Hostel",
+    "kind": "tourism=hostel",
+    "metres": 458,
+    "east": -119,
+    "north": 442
+  },
+  {
+    "name": "Shahpura House",
+    "kind": "tourism=hotel",
+    "metres": 466,
+    "east": -224,
+    "north": 409
+  },
+  {
+    "name": "street food street",
+    "kind": "amenity=fast_food",
+    "metres": 481,
+    "east": -57,
+    "north": -478
+  },
+  {
+    "name": "Biryani",
+    "kind": "amenity=fast_food",
+    "metres": 494,
+    "east": -32,
+    "north": -493
+  },
+  {
+    "name": "Alternatr Disputes Resolution Centre",
+    "kind": "amenity=public_building",
+    "metres": 500,
+    "east": 349,
+    "north": 358
+  },
+  {
+    "name": "Jaipur Junction",
+    "kind": "railway=station",
+    "metres": 505,
+    "east": -336,
+    "north": -377
+  },
+  {
+    "name": "Bigg Daddy",
+    "kind": "amenity=bar",
+    "metres": 507,
+    "east": -81,
+    "north": 500
+  },
+  {
+    "name": "Kebabs and Curries Company",
+    "kind": "amenity=restaurant",
+    "metres": 510,
+    "east": -86,
+    "north": 503
+  },
+  {
+    "name": "ITC Rajputana",
+    "kind": "tourism=hotel",
+    "metres": 514,
+    "east": 123,
+    "north": -499
+  },
+  {
+    "name": "Umaid Bhawan",
+    "kind": "tourism=hotel",
+    "metres": 518,
+    "east": 217,
+    "north": 470
+  },
+  {
+    "name": "IRCTC Travelers’ Executive Lounge",
+    "kind": "amenity=lounger",
+    "metres": 518,
+    "east": -294,
+    "north": -427
+  },
+  {
+    "name": "Golden Manor",
+    "kind": "tourism=hotel",
+    "metres": 520,
+    "east": 435,
+    "north": 285
+  },
+  {
+    "name": "Dawa Dost",
+    "kind": "amenity=pharmacy",
+    "metres": 521,
+    "east": -142,
+    "north": -501
+  },
+  {
+    "name": "Nibana Palace - A Heritage Hotel",
+    "kind": "tourism=hotel",
+    "metres": 527,
+    "east": 453,
+    "north": -269
+  },
+  {
+    "name": "Krishna Palace Hotel",
+    "kind": "tourism=hotel",
+    "metres": 531,
+    "east": -363,
+    "north": 388
+  },
+  {
+    "name": "Daffodil Academy of Dance",
+    "kind": "leisure=dance",
+    "metres": 552,
+    "east": -341,
+    "north": 434
+  },
+  {
+    "name": "Tara Niwas",
+    "kind": "tourism=hotel",
+    "metres": 576,
+    "east": 480,
+    "north": 318
+  },
+  {
+    "name": "Jaipur Adda",
+    "kind": "amenity=restaurant",
+    "metres": 582,
+    "east": 477,
+    "north": -333
+  },
+  {
+    "name": "SBI",
+    "kind": "amenity=bank",
+    "metres": 584,
+    "east": 405,
+    "north": 421
+  },
+  {
+    "name": "Empire Regency",
+    "kind": "tourism=hotel",
+    "metres": 585,
+    "east": 330,
+    "north": 483
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 591,
+    "east": 494,
+    "north": 324
+  },
+  {
+    "name": "Pink Line (Jaipur Metro)",
+    "kind": "bridge=yes",
+    "metres": 636,
+    "east": 471,
+    "north": -427
+  },
+  {
+    "name": "Veda",
+    "kind": "amenity=school",
+    "metres": 641,
+    "east": 312,
+    "north": 560
+  },
+  {
+    "name": "Rukmani Garden",
+    "kind": "tourism=hotel",
+    "metres": 644,
+    "east": 524,
+    "north": 374
+  },
+  {
+    "name": "Jasvilas",
+    "kind": "tourism=hotel",
+    "metres": 671,
+    "east": -210,
+    "north": 637
+  },
+  {
+    "name": "Tony Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 671,
+    "east": 599,
+    "north": -302
+  },
+  {
+    "name": "גייפור",
+    "kind": "tourism=apartment",
+    "metres": 673,
+    "east": 354,
+    "north": 572
+  },
+  {
+    "name": "Railway Station",
+    "kind": "railway=station",
+    "metres": 675,
+    "east": 9,
+    "north": -675
+  },
+  {
+    "name": "Indoor park",
+    "kind": "leisure=park",
+    "metres": 677,
+    "east": 225,
+    "north": 639
+  },
+  {
+    "name": "Hasanpura Road",
+    "kind": "bridge=yes",
+    "metres": 678,
+    "east": -72,
+    "north": -674
+  },
+  {
+    "name": "Punjab & Sind Bank",
+    "kind": "amenity=bank",
+    "metres": 687,
+    "east": 587,
+    "north": -356
+  },
+  {
+    "name": "Blue King",
+    "kind": "tourism=guest_house",
+    "metres": 687,
+    "east": 343,
+    "north": 595
+  },
+  {
+    "name": "Radisson City Center",
+    "kind": "tourism=hotel",
+    "metres": 687,
+    "east": 463,
+    "north": -508
+  },
+  {
+    "name": "Krishna Bhojnalya",
+    "kind": "amenity=restaurant",
+    "metres": 696,
+    "east": 30,
+    "north": -695
+  },
+  {
+    "name": "Hotel Lavanya Heritage Jaipur",
+    "kind": "tourism=hotel",
+    "metres": 701,
+    "east": 592,
+    "north": -376
+  },
+  {
+    "name": "Sureli Haveli",
+    "kind": "tourism=guest_house",
+    "metres": 701,
+    "east": 346,
+    "north": 610
+  },
+  {
+    "name": "Kanji Palace",
+    "kind": "tourism=hotel",
+    "metres": 706,
+    "east": 653,
+    "north": -269
+  },
+  {
+    "name": "Atithi",
+    "kind": "amenity=restaurant",
+    "metres": 711,
+    "east": 38,
+    "north": -710
+  },
+  {
+    "name": "Mahendra",
+    "kind": "tourism=hotel",
+    "metres": 724,
+    "east": 709,
+    "north": -146
+  }
+]

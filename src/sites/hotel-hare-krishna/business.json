@@ -1,0 +1,59 @@
+{
+  "osm": "node/5431059822",
+  "name": "Hotel Hare Krishna",
+  "country": "IN",
+  "kind": "tourism=hotel",
+  "phone": "9893447392",
+  "street": "Syam Colony, Laxmi Tempel Road, Orachha, Madhya Pradesh 472246, India",
+  "city": "Orchha",
+  "state": "Madhya Pradesh",
+  "postcode": "472246",
+  "lat": 25.3518985,
+  "lon": 78.6357571,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ]
+  ]
+}

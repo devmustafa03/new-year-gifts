@@ -1,0 +1,59 @@
+{
+  "osm": "node/11280279918",
+  "name": "Spring Street Sandwich Company",
+  "country": "US",
+  "kind": "amenity=fast_food",
+  "phone": "+1-423-262-8335",
+  "street": "100 Spring Street",
+  "city": "Johnson City",
+  "state": "TN",
+  "postcode": "37604",
+  "lat": 36.3162413,
+  "lon": -82.3524084,
+  "social": "https://www.facebook.com/springstreetsandwichco/",
+  "timeZone": "America/New_York",
+  "week": [
+    [
+      [
+        "11:00",
+        "01:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "01:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "01:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "01:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "01:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "01:00"
+      ]
+    ],
+    [
+      [
+        "11:00",
+        "01:00"
+      ]
+    ]
+  ]
+}

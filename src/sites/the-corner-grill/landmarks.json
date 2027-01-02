@@ -1,0 +1,289 @@
+[
+  {
+    "name": "The Corner Grill",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Holy Pie! Pizzeria",
+    "kind": "amenity=restaurant",
+    "metres": 5,
+    "east": 2,
+    "north": -5
+  },
+  {
+    "name": "Savannah Schools Federal Credit Union",
+    "kind": "amenity=bank",
+    "metres": 91,
+    "east": -85,
+    "north": 33
+  },
+  {
+    "name": "Savannah Ballet School of Dance",
+    "kind": "amenity=dancing_school",
+    "metres": 96,
+    "east": 20,
+    "north": -94
+  },
+  {
+    "name": "Super Tastes",
+    "kind": "amenity=restaurant",
+    "metres": 101,
+    "east": 50,
+    "north": -88
+  },
+  {
+    "name": "Dunkin'",
+    "kind": "amenity=fast_food",
+    "metres": 101,
+    "east": 59,
+    "north": 82
+  },
+  {
+    "name": "Jalapeños Mexican Grill",
+    "kind": "amenity=restaurant",
+    "metres": 102,
+    "east": -10,
+    "north": -102
+  },
+  {
+    "name": "Anytime Fitness",
+    "kind": "leisure=fitness_centre",
+    "metres": 115,
+    "east": 77,
+    "north": -85
+  },
+  {
+    "name": "Leopold’s Ice Cream",
+    "kind": "amenity=ice_cream",
+    "metres": 127,
+    "east": -63,
+    "north": -110
+  },
+  {
+    "name": "Papa's BBQ & Seafood",
+    "kind": "amenity=restaurant",
+    "metres": 128,
+    "east": 97,
+    "north": -84
+  },
+  {
+    "name": "Jersey Mike's Subs",
+    "kind": "amenity=fast_food",
+    "metres": 133,
+    "east": 93,
+    "north": 95
+  },
+  {
+    "name": "Ultimate Martial Arts Studio",
+    "kind": "amenity=dojo",
+    "metres": 134,
+    "east": -66,
+    "north": -117
+  },
+  {
+    "name": "Islands Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 160,
+    "east": -159,
+    "north": 15
+  },
+  {
+    "name": "Publix",
+    "kind": "amenity=pharmacy",
+    "metres": 193,
+    "east": 176,
+    "north": -78
+  },
+  {
+    "name": "AmeriGas",
+    "kind": "amenity=vending_machine",
+    "metres": 195,
+    "east": 190,
+    "north": -46
+  },
+  {
+    "name": "swale",
+    "kind": "waterway=drain",
+    "metres": 198,
+    "east": -181,
+    "north": 80
+  },
+  {
+    "name": "CVS Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 218,
+    "east": 213,
+    "north": -47
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 283,
+    "east": 262,
+    "north": 107
+  },
+  {
+    "name": "Marshpoint Elementary School",
+    "kind": "amenity=school",
+    "metres": 285,
+    "east": -145,
+    "north": -245
+  },
+  {
+    "name": "The Steakhouse on Whitemarsh Island",
+    "kind": "amenity=restaurant",
+    "metres": 318,
+    "east": 215,
+    "north": 234
+  },
+  {
+    "name": "SouthState Bank",
+    "kind": "amenity=bank",
+    "metres": 327,
+    "east": 310,
+    "north": 103
+  },
+  {
+    "name": "Wileys Championship BBQ",
+    "kind": "amenity=restaurant",
+    "metres": 332,
+    "east": 232,
+    "north": 237
+  },
+  {
+    "name": "Islands Christian Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 353,
+    "east": -353,
+    "north": 16
+  },
+  {
+    "name": "KAKKI Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 354,
+    "east": 259,
+    "north": 242
+  },
+  {
+    "name": "Goodwill Donation Center",
+    "kind": "amenity=recycling",
+    "metres": 358,
+    "east": 344,
+    "north": -98
+  },
+  {
+    "name": "Lulu's Chocolate Bar Whitemarsh",
+    "kind": "amenity=cafe",
+    "metres": 374,
+    "east": 279,
+    "north": 249
+  },
+  {
+    "name": "Coastal Middle School",
+    "kind": "amenity=school",
+    "metres": 390,
+    "east": -368,
+    "north": -129
+  },
+  {
+    "name": "Riverside",
+    "kind": "place=hamlet",
+    "metres": 411,
+    "east": -199,
+    "north": 360
+  },
+  {
+    "name": "Grays Subdivision",
+    "kind": "place=hamlet",
+    "metres": 426,
+    "east": -303,
+    "north": 299
+  },
+  {
+    "name": "Whitemarsh Island",
+    "kind": "place=island",
+    "metres": 455,
+    "east": -354,
+    "north": -286
+  },
+  {
+    "name": "Mercer Place Canal",
+    "kind": "waterway=canal",
+    "metres": 492,
+    "east": -334,
+    "north": -361
+  },
+  {
+    "name": "Islands Expressway",
+    "kind": "bridge=yes",
+    "metres": 497,
+    "east": 457,
+    "north": 195
+  },
+  {
+    "name": "Gray's Community Park - Neighborhood Park 12",
+    "kind": "leisure=park",
+    "metres": 499,
+    "east": -425,
+    "north": 262
+  },
+  {
+    "name": "Islands High School",
+    "kind": "amenity=school",
+    "metres": 565,
+    "east": 134,
+    "north": -549
+  },
+  {
+    "name": "Whitemarsh Island (village)",
+    "kind": "place=village",
+    "metres": 654,
+    "east": -113,
+    "north": -644
+  },
+  {
+    "name": "Concrete Swale",
+    "kind": "waterway=ditch",
+    "metres": 661,
+    "east": -429,
+    "north": -503
+  },
+  {
+    "name": "Islands Library",
+    "kind": "amenity=library",
+    "metres": 692,
+    "east": 58,
+    "north": -690
+  },
+  {
+    "name": "concrete swale",
+    "kind": "waterway=ditch",
+    "metres": 714,
+    "east": -511,
+    "north": -499
+  },
+  {
+    "name": "Seagate Canal",
+    "kind": "waterway=canal",
+    "metres": 731,
+    "east": -629,
+    "north": -372
+  },
+  {
+    "name": "Chatham County Islands Precinct",
+    "kind": "amenity=police",
+    "metres": 760,
+    "east": 127,
+    "north": -749
+  },
+  {
+    "name": "Whitemarsh Island Baptist Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 887,
+    "east": 60,
+    "north": -885
+  }
+]

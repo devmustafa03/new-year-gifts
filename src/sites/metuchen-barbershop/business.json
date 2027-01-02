@@ -1,0 +1,49 @@
+{
+  "osm": "way/1408278078",
+  "name": "Metuchen Barbershop",
+  "country": "US",
+  "kind": "shop=hairdresser",
+  "phone": "+1-732-515-9390",
+  "street": "254 Main Street",
+  "city": "Metuchen",
+  "state": "NJ",
+  "postcode": "08840",
+  "lat": 40.5363719,
+  "lon": -74.3599313,
+  "social": "https://www.facebook.com/p/Metuchen-Barbershop-100057289576333/",
+  "timeZone": "America/New_York",
+  "week": [
+    [],
+    [
+      [
+        "08:00",
+        "14:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "14:00"
+      ]
+    ],
+    [],
+    [
+      [
+        "08:00",
+        "14:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "14:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "13:00"
+      ]
+    ]
+  ]
+}

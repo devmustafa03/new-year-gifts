@@ -1,0 +1,29 @@
+{
+  "falls": {
+    "title": "Patalpani Waterfall",
+    "creator": "Vivek Shrivastava",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Patalpani_Waterfall.jpg",
+    "width": 1600,
+    "height": 949
+  },
+  "falls-tall": {
+    "title": "Pataal pani waterfall",
+    "creator": "Nakuul09",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pataal_pani_waterfall.jpg",
+    "width": 1600,
+    "height": 1958
+  },
+  "mg-train": {
+    "title": "INDM - KNW MG Pass. (16492445715)",
+    "creator": "Belur Ashok from Secunderabad, India",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:INDM_-_KNW_MG_Pass._(16492445715).jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

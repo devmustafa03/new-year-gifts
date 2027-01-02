@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Bhavyam Heritage Guest House",
+    "kind": "tourism=hotel",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Moon night Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 19,
+    "east": -11,
+    "north": 15
+  },
+  {
+    "name": "MH Guest House",
+    "kind": "tourism=hotel",
+    "metres": 47,
+    "east": 9,
+    "north": 46
+  },
+  {
+    "name": "Kesar Heritage Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 53,
+    "east": 15,
+    "north": -51
+  },
+  {
+    "name": "Kesar Heritage Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 55,
+    "east": 15,
+    "north": -53
+  },
+  {
+    "name": "अचार्या",
+    "kind": "amenity=restaurant",
+    "metres": 56,
+    "east": 31,
+    "north": 47
+  },
+  {
+    "name": "KP's Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 57,
+    "east": 41,
+    "north": -40
+  },
+  {
+    "name": "Hill View Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 63,
+    "east": -8,
+    "north": 62
+  },
+  {
+    "name": "Street Food Café",
+    "kind": "amenity=fast_food",
+    "metres": 65,
+    "east": -5,
+    "north": 65
+  },
+  {
+    "name": "Hill View",
+    "kind": "tourism=guest_house",
+    "metres": 77,
+    "east": 3,
+    "north": 77
+  },
+  {
+    "name": "Krishna Prakesh Heritage Haveli",
+    "kind": "tourism=hotel",
+    "metres": 80,
+    "east": 64,
+    "north": -48
+  },
+  {
+    "name": "Dagley",
+    "kind": "amenity=restaurant",
+    "metres": 87,
+    "east": 77,
+    "north": -40
+  },
+  {
+    "name": "Geel Heritage",
+    "kind": "tourism=guest_house",
+    "metres": 88,
+    "east": 53,
+    "north": -70
+  },
+  {
+    "name": "Kings Retreat Haveli",
+    "kind": "tourism=hotel",
+    "metres": 89,
+    "east": 79,
+    "north": -42
+  },
+  {
+    "name": "विश्वेश्वरमहादेव कामन्दिर",
+    "kind": "amenity=place_of_worship",
+    "metres": 91,
+    "east": -22,
+    "north": 88
+  },
+  {
+    "name": "The Kutumb Villa",
+    "kind": "tourism=guest_house",
+    "metres": 96,
+    "east": 66,
+    "north": -70
+  },
+  {
+    "name": "Indigo",
+    "kind": "amenity=restaurant",
+    "metres": 97,
+    "east": 97,
+    "north": 1
+  },
+  {
+    "name": "Madhur Villa Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 97,
+    "east": 84,
+    "north": -49
+  },
+  {
+    "name": "Blue Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 98,
+    "east": 91,
+    "north": -37
+  },
+  {
+    "name": "Gouri Heritage Haveli Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 100,
+    "east": 100,
+    "north": -7
+  },
+  {
+    "name": "Kim Mohan's Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 101,
+    "east": -48,
+    "north": -89
+  },
+  {
+    "name": "LG Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 102,
+    "east": -59,
+    "north": -83
+  },
+  {
+    "name": "Sunshine Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 103,
+    "east": -50,
+    "north": -90
+  },
+  {
+    "name": "Tanus guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 114,
+    "east": 21,
+    "north": -112
+  },
+  {
+    "name": "Blueberrys Cafe at Yogis",
+    "kind": "amenity=cafe",
+    "metres": 117,
+    "east": 30,
+    "north": -113
+  },
+  {
+    "name": "Yogis Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 118,
+    "east": 30,
+    "north": -114
+  },
+  {
+    "name": "The Coffee Shop",
+    "kind": "amenity=cafe",
+    "metres": 124,
+    "east": 108,
+    "north": -60
+  },
+  {
+    "name": "Blue Bird Café & Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 125,
+    "east": 110,
+    "north": -60
+  },
+  {
+    "name": "Hostel La Vie",
+    "kind": "tourism=hotel",
+    "metres": 129,
+    "east": 114,
+    "north": -61
+  },
+  {
+    "name": "Turban Gallery",
+    "kind": "tourism=museum",
+    "metres": 149,
+    "east": -131,
+    "north": 71
+  },
+  {
+    "name": "The Men Cave",
+    "kind": "amenity=restaurant",
+    "metres": 156,
+    "east": 132,
+    "north": -83
+  },
+  {
+    "name": "Namaste Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 156,
+    "east": 125,
+    "north": -93
+  },
+  {
+    "name": "Blue Stay",
+    "kind": "tourism=hotel",
+    "metres": 170,
+    "east": 129,
+    "north": -110
+  },
+  {
+    "name": "Suraj Pol",
+    "kind": "tourism=museum",
+    "metres": 179,
+    "east": -127,
+    "north": 126
+  },
+  {
+    "name": "Ghomakkad Homestay",
+    "kind": "tourism=guest_house",
+    "metres": 184,
+    "east": 129,
+    "north": -131
+  },
+  {
+    "name": "Café Mehran",
+    "kind": "amenity=cafe",
+    "metres": 185,
+    "east": -127,
+    "north": 135
+  },
+  {
+    "name": "Gopal Roof Top Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 193,
+    "east": 142,
+    "north": -131
+  },
+  {
+    "name": "Gopal",
+    "kind": "tourism=guest_house",
+    "metres": 194,
+    "east": 156,
+    "north": -115
+  },
+  {
+    "name": "RAAS",
+    "kind": "tourism=hotel",
+    "metres": 195,
+    "east": 195,
+    "north": -6
+  },
+  {
+    "name": "Gopal Guesthouse and Restaurant",
+    "kind": "tourism=guest_house",
+    "metres": 200,
+    "east": 154,
+    "north": -128
+  },
+  {
+    "name": "Sunrise",
+    "kind": "tourism=guest_house",
+    "metres": 202,
+    "east": 174,
+    "north": -102
+  },
+  {
+    "name": "Suraj Havely Homestay",
+    "kind": "tourism=guest_house",
+    "metres": 203,
+    "east": 30,
+    "north": -201
+  },
+  {
+    "name": "Stepwell Café",
+    "kind": "amenity=cafe",
+    "metres": 204,
+    "east": 199,
+    "north": -43
+  },
+  {
+    "name": "Open House",
+    "kind": "amenity=restaurant",
+    "metres": 206,
+    "east": 198,
+    "north": -58
+  },
+  {
+    "name": "Jhankar",
+    "kind": "amenity=restaurant",
+    "metres": 207,
+    "east": 171,
+    "north": -116
+  },
+  {
+    "name": "Zostel Jodhpur",
+    "kind": "tourism=hostel",
+    "metres": 211,
+    "east": 197,
+    "north": -75
+  },
+  {
+    "name": "Sam’s Art Café",
+    "kind": "amenity=cafe",
+    "metres": 213,
+    "east": 198,
+    "north": -79
+  },
+  {
+    "name": "Dargah Hazrat Jeevan Shah Baba",
+    "kind": "historic=wayside_shrine",
+    "metres": 216,
+    "east": 214,
+    "north": -30
+  },
+  {
+    "name": "Hotel Sarvar",
+    "kind": "tourism=guest_house",
+    "metres": 218,
+    "east": 51,
+    "north": -212
+  },
+  {
+    "name": "Cold Love",
+    "kind": "amenity=ice_cream",
+    "metres": 220,
+    "east": 200,
+    "north": -91
+  },
+  {
+    "name": "Golden dreams Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 224,
+    "east": 63,
+    "north": -215
+  },
+  {
+    "name": "Toorji Ka Jhalra",
+    "kind": "man_made=water_well",
+    "metres": 230,
+    "east": 223,
+    "north": -56
+  },
+  {
+    "name": "Rooftop Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 231,
+    "east": 216,
+    "north": -83
+  },
+  {
+    "name": "Stepwell Square",
+    "kind": "place=square",
+    "metres": 232,
+    "east": 226,
+    "north": -54
+  },
+  {
+    "name": "Moti Mahal",
+    "kind": "tourism=attraction",
+    "metres": 235,
+    "east": -164,
+    "north": 169
+  },
+  {
+    "name": "Stepwell Hotel",
+    "kind": "tourism=hotel",
+    "metres": 235,
+    "east": 218,
+    "north": -87
+  },
+  {
+    "name": "City View",
+    "kind": "tourism=viewpoint",
+    "metres": 245,
+    "east": -26,
+    "north": 244
+  },
+  {
+    "name": "Hotel Shivam",
+    "kind": "tourism=hotel",
+    "metres": 246,
+    "east": 193,
+    "north": -153
+  },
+  {
+    "name": "Heaven Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 252,
+    "east": 64,
+    "north": -244
+  },
+  {
+    "name": "The Toothbrush Tree",
+    "kind": "natural=tree",
+    "metres": 261,
+    "east": -175,
+    "north": 194
+  },
+  {
+    "name": "Palki",
+    "kind": "amenity=cafe",
+    "metres": 273,
+    "east": -185,
+    "north": 201
+  },
+  {
+    "name": "Shaheed Bhure San",
+    "kind": "historic=wayside_shrine",
+    "metres": 277,
+    "east": -174,
+    "north": 215
+  },
+  {
+    "name": "Mehrangarh",
+    "kind": "historic=castle",
+    "metres": 279,
+    "east": -276,
+    "north": 43
+  },
+  {
+    "name": "Cafe rooftop",
+    "kind": "amenity=restaurant",
+    "metres": 286,
+    "east": 211,
+    "north": 193
+  },
+  {
+    "name": "Sambhali Cafe & Boutique",
+    "kind": "amenity=cafe",
+    "metres": 297,
+    "east": -128,
+    "north": -268
+  },
+  {
+    "name": "Ummed Kanya Senior Secondry School",
+    "kind": "amenity=school",
+    "metres": 299,
+    "east": 293,
+    "north": -60
+  },
+  {
+    "name": "Lakhara Bazaar",
+    "kind": "amenity=marketplace",
+    "metres": 315,
+    "east": -64,
+    "north": -308
+  },
+  {
+    "name": "Umaid Heritage Art School",
+    "kind": "tourism=artwork",
+    "metres": 333,
+    "east": 153,
+    "north": -296
+  },
+  {
+    "name": "Lakshay Medical and General Store",
+    "kind": "amenity=pharmacy",
+    "metres": 334,
+    "east": 326,
+    "north": 73
+  },
+  {
+    "name": "Umaid Chowk",
+    "kind": "place=square",
+    "metres": 335,
+    "east": 322,
+    "north": 94
+  },
+  {
+    "name": "गुलाब सागर यहाँ से देखें",
+    "kind": "tourism=viewpoint",
+    "metres": 337,
+    "east": 326,
+    "north": -86
+  },
+  {
+    "name": "Haveli Inn Pal",
+    "kind": "tourism=hotel",
+    "metres": 339,
+    "east": 316,
+    "north": -122
+  },
+  {
+    "name": "Cafe Frespresso Coffee and Food",
+    "kind": "amenity=restaurant",
+    "metres": 343,
+    "east": 298,
+    "north": -170
+  },
+  {
+    "name": "King of Omelettes",
+    "kind": "amenity=fast_food",
+    "metres": 344,
+    "east": 281,
+    "north": -199
+  },
+  {
+    "name": "Katla Bazar",
+    "kind": "amenity=marketplace",
+    "metres": 347,
+    "east": -64,
+    "north": -341
+  },
+  {
+    "name": "Indique",
+    "kind": "amenity=restaurant",
+    "metres": 348,
+    "east": 321,
+    "north": -134
+  },
+  {
+    "name": "Sumer Market",
+    "kind": "historic=city_gate",
+    "metres": 348,
+    "east": 87,
+    "north": -337
+  },
+  {
+    "name": "Batman shooting Location",
+    "kind": "tourism=viewpoint",
+    "metres": 350,
+    "east": -229,
+    "north": 265
+  },
+  {
+    "name": "Alibaba",
+    "kind": "amenity=fast_food",
+    "metres": 355,
+    "east": 280,
+    "north": -218
+  },
+  {
+    "name": "Sardar Mahal",
+    "kind": "historic=monument",
+    "metres": 357,
+    "east": 134,
+    "north": -331
+  },
+  {
+    "name": "Mahadev Khana Khajana",
+    "kind": "amenity=fast_food",
+    "metres": 361,
+    "east": 284,
+    "north": -223
+  },
+  {
+    "name": "Sheesh Mahal",
+    "kind": "amenity=cafe",
+    "metres": 364,
+    "east": 328,
+    "north": -157
+  },
+  {
+    "name": "Mohanlal Verhomal (MV) Spices",
+    "kind": "amenity=marketplace",
+    "metres": 364,
+    "east": 248,
+    "north": -266
+  },
+  {
+    "name": "House of Raghuvansh Homestay",
+    "kind": "tourism=guest_house",
+    "metres": 368,
+    "east": -155,
+    "north": -334
+  },
+  {
+    "name": "Om Juice Corner",
+    "kind": "amenity=restaurant",
+    "metres": 371,
+    "east": 293,
+    "north": -227
+  },
+  {
+    "name": "Baba Haveli Guesthouse",
+    "kind": "tourism=hostel",
+    "metres": 379,
+    "east": 361,
+    "north": 114
+  },
+  {
+    "name": "Chokelao Garden",
+    "kind": "leisure=park",
+    "metres": 388,
+    "east": -372,
+    "north": 111
+  },
+  {
+    "name": "Chamuda DeviTemple",
+    "kind": "amenity=place_of_worship",
+    "metres": 406,
+    "east": -374,
+    "north": -158
+  },
+  {
+    "name": "Hathai",
+    "kind": "tourism=hostel",
+    "metres": 406,
+    "east": 380,
+    "north": 143
+  },
+  {
+    "name": "Café Royale",
+    "kind": "amenity=cafe",
+    "metres": 410,
+    "east": 324,
+    "north": -251
+  }
+]

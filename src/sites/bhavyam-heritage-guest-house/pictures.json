@@ -1,0 +1,56 @@
+{
+  "blue-lane": {
+    "title": "Tom Maisey - Jodhpur Street (by)",
+    "creator": "Tom Maisey from UK",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tom_Maisey_-_Jodhpur_Street_(by).jpg",
+    "width": 960,
+    "height": 720
+  },
+  "rooftops": {
+    "title": "Mehrangarh over the rooftops of Jodhpur",
+    "creator": "Janos Vasko",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mehrangarh_over_the_rooftops_of_Jodhpur.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "gulab-sagar": {
+    "title": "Gulab Sagar Talab, Jodhpur, 20191210 1429 8027",
+    "creator": "Jakub Hałun",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gulab_Sagar_Talab,_Jodhpur,_20191210_1429_8027.jpg",
+    "width": 1600,
+    "height": 1064
+  },
+  "stepwell": {
+    "title": "Toorji Ka Jhalra Toorji's Step Well Jodhpur DSCN0671 (1) 09",
+    "creator": "Dr. Raju Kasambe",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Toorji_Ka_Jhalra_Toorji%27s_Step_Well_Jodhpur_DSCN0671_(1)_09.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "fort-night": {
+    "title": "Mehrangarh Fort at night over the Blue City, Jodhpur",
+    "creator": "Reema Jalihal",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mehrangarh_Fort_at_night_over_the_Blue_City,_Jodhpur.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "blue-city": {
+    "title": "Jodhpur, Rajasthan - India (16171385024)",
+    "creator": "A Vahanvati",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jodhpur,_Rajasthan_-_India_(16171385024).jpg",
+    "width": 1600,
+    "height": 1068
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "two-of-spades": {
+    "title": "French Portrait card deck - 1850 - 2 of Spades",
+    "creator": "Nicolas-Marie Gatteaux",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:French_Portrait_card_deck_-_1850_-_2_of_Spades.jpg",
+    "width": 1280,
+    "height": 1968
+  },
+  "deuce-coupe": {
+    "title": "Ford 'Deuce' Coupe 1932 - Flickr - exfordy",
+    "creator": "Brian Snelson from Hockley, Essex, England",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ford_%27Deuce%27_Coupe_1932_-_Flickr_-_exfordy.jpg",
+    "width": 1600,
+    "height": 1340
+  },
+  "lighthouse": {
+    "title": "Atlantic City NJ Light House",
+    "creator": "Ron Miguel",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Atlantic_City_NJ_Light_House.jpg",
+    "width": 1600,
+    "height": 2400
+  },
+  "greetings": {
+    "title": "Greetings from Atlantic City, New Jersey - Large Letter Postcard (27792068813)",
+    "creator": "Steve Shook from Moscow, Idaho, USA",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Greetings_from_Atlantic_City,_New_Jersey_-_Large_Letter_Postcard_(27792068813).jpg",
+    "width": 960,
+    "height": 616
+  }
+}

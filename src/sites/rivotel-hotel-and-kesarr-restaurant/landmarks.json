@@ -1,0 +1,331 @@
+[
+  {
+    "name": "Rivotel Hotel and Kesarr Restaurant",
+    "kind": "tourism=hotel",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Argade Hospital and Maternity Home",
+    "kind": "amenity=hospital",
+    "metres": 67,
+    "east": -48,
+    "north": 47
+  },
+  {
+    "name": "Amul",
+    "kind": "amenity=ice_cream",
+    "metres": 67,
+    "east": -65,
+    "north": 15
+  },
+  {
+    "name": "Baramati Bank",
+    "kind": "amenity=bank",
+    "metres": 76,
+    "east": -72,
+    "north": 23
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 77,
+    "east": -74,
+    "north": 20
+  },
+  {
+    "name": "Fitness First",
+    "kind": "leisure=fitness_centre",
+    "metres": 77,
+    "east": -59,
+    "north": 50
+  },
+  {
+    "name": "Rajgurunagar Bank",
+    "kind": "amenity=bank",
+    "metres": 78,
+    "east": -76,
+    "north": 18
+  },
+  {
+    "name": "HealthCity",
+    "kind": "amenity=hospital",
+    "metres": 149,
+    "east": -44,
+    "north": 142
+  },
+  {
+    "name": "Chakan",
+    "kind": "place=town",
+    "metres": 169,
+    "east": 54,
+    "north": -160
+  },
+  {
+    "name": "The Orange Cafe",
+    "kind": "amenity=cafe",
+    "metres": 249,
+    "east": 4,
+    "north": -249
+  },
+  {
+    "name": "Anand Hospital, Chakan",
+    "kind": "amenity=hospital",
+    "metres": 265,
+    "east": 18,
+    "north": -264
+  },
+  {
+    "name": "Saiseva Hospital",
+    "kind": "amenity=hospital",
+    "metres": 270,
+    "east": 71,
+    "north": -261
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 366,
+    "east": -178,
+    "north": -320
+  },
+  {
+    "name": "Jain Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 435,
+    "east": 186,
+    "north": -393
+  },
+  {
+    "name": "Chakan Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 436,
+    "east": -367,
+    "north": 235
+  },
+  {
+    "name": "GoodLuck",
+    "kind": "tourism=hotel",
+    "metres": 447,
+    "east": -315,
+    "north": -317
+  },
+  {
+    "name": "Chakan Market Yard",
+    "kind": "amenity=marketplace",
+    "metres": 477,
+    "east": 433,
+    "north": 200
+  },
+  {
+    "name": "Chakan Post Office",
+    "kind": "amenity=post_office",
+    "metres": 480,
+    "east": 46,
+    "north": -478
+  },
+  {
+    "name": "Chakan Police Station",
+    "kind": "amenity=police",
+    "metres": 497,
+    "east": 135,
+    "north": -478
+  },
+  {
+    "name": "Gold's Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 504,
+    "east": -271,
+    "north": -425
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 510,
+    "east": -275,
+    "north": -429
+  },
+  {
+    "name": "Buldana Urban Cooperative Credit Society",
+    "kind": "amenity=bank",
+    "metres": 541,
+    "east": -47,
+    "north": -539
+  },
+  {
+    "name": "Bank of India",
+    "kind": "amenity=bank",
+    "metres": 569,
+    "east": -73,
+    "north": -564
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 584,
+    "east": -386,
+    "north": -438
+  },
+  {
+    "name": "Satsang Vihar Chakan",
+    "kind": "amenity=place_of_worship",
+    "metres": 599,
+    "east": -208,
+    "north": -562
+  },
+  {
+    "name": "DAR-E-ARKAM masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 615,
+    "east": -289,
+    "north": -543
+  },
+  {
+    "name": "Freshly Italy Pizza",
+    "kind": "amenity=restaurant",
+    "metres": 657,
+    "east": -444,
+    "north": -484
+  },
+  {
+    "name": "Shree Someshwar Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 664,
+    "east": -97,
+    "north": -657
+  },
+  {
+    "name": "Divya Jyoti Jagrati Sansthan",
+    "kind": "amenity=place_of_worship",
+    "metres": 711,
+    "east": -12,
+    "north": -711
+  },
+  {
+    "name": "Hotel Janjira",
+    "kind": "tourism=hotel",
+    "metres": 732,
+    "east": -39,
+    "north": -731
+  },
+  {
+    "name": "Pangat Biryani Point",
+    "kind": "amenity=restaurant",
+    "metres": 741,
+    "east": -665,
+    "north": 328
+  },
+  {
+    "name": "Vaishali Dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 746,
+    "east": -395,
+    "north": -633
+  },
+  {
+    "name": "Sangramdurga Fort",
+    "kind": "historic=fort",
+    "metres": 750,
+    "east": 60,
+    "north": -748
+  },
+  {
+    "name": "Central Bank of India",
+    "kind": "amenity=bank",
+    "metres": 785,
+    "east": -290,
+    "north": -729
+  },
+  {
+    "name": "Lokamanya Multipurpose Co-operative Society Limited",
+    "kind": "amenity=bank",
+    "metres": 793,
+    "east": -398,
+    "north": -686
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "kind": "amenity=bank",
+    "metres": 793,
+    "east": -312,
+    "north": -729
+  },
+  {
+    "name": "Aavati Hospital",
+    "kind": "amenity=hospital",
+    "metres": 798,
+    "east": -132,
+    "north": -787
+  },
+  {
+    "name": "Chakreshwar Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 802,
+    "east": 643,
+    "north": -479
+  },
+  {
+    "name": "LIC Housing Finance Ltd Chakan LIC HFL",
+    "kind": "amenity=bank",
+    "metres": 809,
+    "east": -299,
+    "north": -752
+  },
+  {
+    "name": "Oriental Bank of Commerce",
+    "kind": "amenity=bank",
+    "metres": 811,
+    "east": -308,
+    "north": -750
+  },
+  {
+    "name": "Core Hospital",
+    "kind": "amenity=hospital",
+    "metres": 815,
+    "east": -287,
+    "north": -763
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 825,
+    "east": -303,
+    "north": -767
+  },
+  {
+    "name": "Shree Swami Samarth Hospital",
+    "kind": "amenity=hospital",
+    "metres": 832,
+    "east": -147,
+    "north": -819
+  },
+  {
+    "name": "Bolhai mata mandir, chakan",
+    "kind": "amenity=place_of_worship",
+    "metres": 833,
+    "east": 351,
+    "north": -755
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 835,
+    "east": -305,
+    "north": -777
+  },
+  {
+    "name": "Chakan (bus_station)",
+    "kind": "amenity=bus_station",
+    "metres": 860,
+    "east": -325,
+    "north": -796
+  },
+  {
+    "name": "SHIVSHAKTI nagari Sahakari Patasanstha Marya..Junnar",
+    "kind": "amenity=bank",
+    "metres": 862,
+    "east": -111,
+    "north": -855
+  }
+]

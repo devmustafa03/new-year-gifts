@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Opal Center for Arts & Education",
+    "kind": "amenity=arts_centre",
+    "metres": 19,
+    "east": 16,
+    "north": 10
+  },
+  {
+    "name": "The Grove",
+    "kind": "amenity=restaurant",
+    "metres": 32,
+    "east": 30,
+    "north": 10
+  },
+  {
+    "name": "Quarter Drop Arcade",
+    "kind": "leisure=amusement_arcade",
+    "metres": 45,
+    "east": 44,
+    "north": 10
+  },
+  {
+    "name": "Cottage Grove Downtown Commercial Historic District",
+    "kind": "historic=district",
+    "metres": 56,
+    "east": 54,
+    "north": 16
+  },
+  {
+    "name": "Slabtown Coffee",
+    "kind": "amenity=cafe",
+    "metres": 57,
+    "east": 26,
+    "north": 51
+  },
+  {
+    "name": "Jack Sprats",
+    "kind": "amenity=restaurant",
+    "metres": 61,
+    "east": 15,
+    "north": 59
+  },
+  {
+    "name": "Thai on Main Bistro",
+    "kind": "amenity=restaurant",
+    "metres": 80,
+    "east": 78,
+    "north": 16
+  },
+  {
+    "name": "Old City Hall",
+    "kind": "historic=building",
+    "metres": 90,
+    "east": 88,
+    "north": -20
+  },
+  {
+    "name": "Old Time Gospel Fellowship",
+    "kind": "amenity=place_of_worship",
+    "metres": 93,
+    "east": -30,
+    "north": -88
+  },
+  {
+    "name": "Cottage Grove Police Department",
+    "kind": "amenity=police",
+    "metres": 97,
+    "east": -71,
+    "north": 66
+  },
+  {
+    "name": "Cottage Grove City Hall",
+    "kind": "amenity=townhall",
+    "metres": 108,
+    "east": -86,
+    "north": 66
+  },
+  {
+    "name": "Cottage Grove Armory",
+    "kind": "amenity=events_venue",
+    "metres": 124,
+    "east": 119,
+    "north": -34
+  },
+  {
+    "name": "Coast Fork Brewing's Brewstation",
+    "kind": "amenity=pub",
+    "metres": 124,
+    "east": 86,
+    "north": -90
+  },
+  {
+    "name": "Axe and Fiddle",
+    "kind": "amenity=pub",
+    "metres": 131,
+    "east": 131,
+    "north": 10
+  },
+  {
+    "name": "City Hall Park",
+    "kind": "leisure=park",
+    "metres": 131,
+    "east": -115,
+    "north": 63
+  },
+  {
+    "name": "United Methodist Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 138,
+    "east": -134,
+    "north": -34
+  },
+  {
+    "name": "Congregación La senda de la Vida",
+    "kind": "amenity=place_of_worship",
+    "metres": 141,
+    "east": 44,
+    "north": 134
+  },
+  {
+    "name": "U.S. Bank",
+    "kind": "amenity=bank",
+    "metres": 142,
+    "east": 112,
+    "north": 87
+  },
+  {
+    "name": "South Valley Farmers Market",
+    "kind": "amenity=marketplace",
+    "metres": 147,
+    "east": 146,
+    "north": 13
+  },
+  {
+    "name": "Centennial Covered Bridge",
+    "kind": "bridge=yes",
+    "metres": 154,
+    "east": -144,
+    "north": 54
+  },
+  {
+    "name": "Little Library #31719",
+    "kind": "amenity=public_bookcase",
+    "metres": 156,
+    "east": 155,
+    "north": 19
+  },
+  {
+    "name": "West Main Street",
+    "kind": "bridge=yes",
+    "metres": 158,
+    "east": -153,
+    "north": 41
+  },
+  {
+    "name": "All America City Square",
+    "kind": "leisure=park",
+    "metres": 158,
+    "east": 158,
+    "north": 9
+  },
+  {
+    "name": "Pioneer Bridge",
+    "kind": "man_made=bridge",
+    "metres": 158,
+    "east": -153,
+    "north": 41
+  },
+  {
+    "name": "The Changing Trail to Oregon",
+    "kind": "tourism=information",
+    "metres": 163,
+    "east": -148,
+    "north": 69
+  },
+  {
+    "name": "Opal Whitely",
+    "kind": "tourism=artwork",
+    "metres": 165,
+    "east": 165,
+    "north": 9
+  },
+  {
+    "name": "Crossing the Calapooya Mountains",
+    "kind": "tourism=information",
+    "metres": 167,
+    "east": -151,
+    "north": 71
+  },
+  {
+    "name": "A Trail by Any Other Name",
+    "kind": "tourism=information",
+    "metres": 170,
+    "east": -154,
+    "north": 72
+  },
+  {
+    "name": "Circle of Friends School",
+    "kind": "amenity=school",
+    "metres": 170,
+    "east": 89,
+    "north": 145
+  },
+  {
+    "name": "River Road: Historic Trail to Modern Highway",
+    "kind": "tourism=information",
+    "metres": 172,
+    "east": -157,
+    "north": 70
+  },
+  {
+    "name": "The Applegate Trail: Southern Route to Oregon",
+    "kind": "tourism=information",
+    "metres": 173,
+    "east": -159,
+    "north": 68
+  },
+  {
+    "name": "Veterans Memorial",
+    "kind": "historic=monument",
+    "metres": 174,
+    "east": -163,
+    "north": 60
+  },
+  {
+    "name": "Radio KNND AM 1400",
+    "kind": "amenity=studio",
+    "metres": 179,
+    "east": 179,
+    "north": 9
+  },
+  {
+    "name": "6th and Gibbs Church of Christ",
+    "kind": "amenity=place_of_worship",
+    "metres": 189,
+    "east": 46,
+    "north": 183
+  },
+  {
+    "name": "South Lane Television",
+    "kind": "amenity=studio",
+    "metres": 194,
+    "east": 14,
+    "north": -193
+  },
+  {
+    "name": "Umpqua Bank",
+    "kind": "amenity=bank",
+    "metres": 196,
+    "east": 93,
+    "north": 172
+  },
+  {
+    "name": "Stewart and Hinds Building",
+    "kind": "historic=building",
+    "metres": 204,
+    "east": 204,
+    "north": 10
+  },
+  {
+    "name": "Coca-Cola",
+    "kind": "tourism=artwork",
+    "metres": 213,
+    "east": 213,
+    "north": 13
+  },
+  {
+    "name": "The Ina Daughtery Garden",
+    "kind": "leisure=garden",
+    "metres": 227,
+    "east": -116,
+    "north": -195
+  },
+  {
+    "name": "Food Smiths",
+    "kind": "amenity=restaurant",
+    "metres": 230,
+    "east": 229,
+    "north": 21
+  },
+  {
+    "name": "Rogers Family ATA Martial Arts",
+    "kind": "amenity=dojo",
+    "metres": 236,
+    "east": 231,
+    "north": 50
+  },
+  {
+    "name": "Peak Credit Union",
+    "kind": "amenity=bank",
+    "metres": 236,
+    "east": 103,
+    "north": -212
+  },
+  {
+    "name": "Oba Boba",
+    "kind": "amenity=cafe",
+    "metres": 240,
+    "east": 239,
+    "north": 16
+  },
+  {
+    "name": "El Tapatio",
+    "kind": "amenity=restaurant",
+    "metres": 247,
+    "east": 174,
+    "north": 175
+  },
+  {
+    "name": "Oba Ramen",
+    "kind": "amenity=restaurant",
+    "metres": 248,
+    "east": 247,
+    "north": 18
+  },
+  {
+    "name": "First Presbyterian Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 250,
+    "east": -157,
+    "north": -195
+  },
+  {
+    "name": "Jefferson Park Office & Community Building",
+    "kind": "amenity=community_centre",
+    "metres": 251,
+    "east": -110,
+    "north": -226
+  },
+  {
+    "name": "Riverside Park",
+    "kind": "leisure=park",
+    "metres": 252,
+    "east": -249,
+    "north": -38
+  },
+  {
+    "name": "Pour 818",
+    "kind": "amenity=cafe",
+    "metres": 255,
+    "east": 249,
+    "north": 57
+  },
+  {
+    "name": "The General",
+    "kind": "tourism=artwork",
+    "metres": 260,
+    "east": 259,
+    "north": 17
+  },
+  {
+    "name": "Rosita's Taqueria",
+    "kind": "amenity=fast_food",
+    "metres": 260,
+    "east": 260,
+    "north": 6
+  },
+  {
+    "name": "Great Western Pub - Sports Bar & Grill",
+    "kind": "amenity=bar",
+    "metres": 271,
+    "east": 235,
+    "north": 134
+  },
+  {
+    "name": "First Baptist Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 271,
+    "east": 25,
+    "north": -270
+  },
+  {
+    "name": "Cottage Grove Library",
+    "kind": "amenity=library",
+    "metres": 277,
+    "east": 162,
+    "north": 225
+  },
+  {
+    "name": "Cottage Grove Chamber of Commerce",
+    "kind": "tourism=information",
+    "metres": 280,
+    "east": 274,
+    "north": 57
+  },
+  {
+    "name": "Ring Doorbell",
+    "kind": "man_made=surveillance",
+    "metres": 283,
+    "east": 190,
+    "north": -210
+  },
+  {
+    "name": "Cottage Grove Community Center",
+    "kind": "amenity=community_centre",
+    "metres": 285,
+    "east": 153,
+    "north": 241
+  },
+  {
+    "name": "Our Lady of Perpetual Help Roman Catholic Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 298,
+    "east": -181,
+    "north": 237
+  },
+  {
+    "name": "Bittle Brew Coffee Company",
+    "kind": "amenity=cafe",
+    "metres": 301,
+    "east": 285,
+    "north": 96
+  },
+  {
+    "name": "Siskiyou Subdivision",
+    "kind": "railway=rail",
+    "metres": 302,
+    "east": 288,
+    "north": -92
+  },
+  {
+    "name": "Cottage Grove",
+    "kind": "place=town",
+    "metres": 317,
+    "east": 312,
+    "north": 55
+  },
+  {
+    "name": "Bohemia Park",
+    "kind": "leisure=park",
+    "metres": 327,
+    "east": 247,
+    "north": -214
+  },
+  {
+    "name": "Little Caesars",
+    "kind": "amenity=fast_food",
+    "metres": 331,
+    "east": 322,
+    "north": 78
+  },
+  {
+    "name": "Bohemian Tavern",
+    "kind": "amenity=bar",
+    "metres": 339,
+    "east": 320,
+    "north": 113
+  },
+  {
+    "name": "Calaverita Coffee",
+    "kind": "amenity=cafe",
+    "metres": 341,
+    "east": 336,
+    "north": 61
+  },
+  {
+    "name": "Cone Heads",
+    "kind": "amenity=ice_cream",
+    "metres": 343,
+    "east": 336,
+    "north": 71
+  },
+  {
+    "name": "Jackson's Pub",
+    "kind": "amenity=bar",
+    "metres": 343,
+    "east": 338,
+    "north": 60
+  },
+  {
+    "name": "Helios Farms",
+    "kind": "amenity=parcel_locker",
+    "metres": 354,
+    "east": 347,
+    "north": 72
+  },
+  {
+    "name": "Food Trucks",
+    "kind": "amenity=fast_food",
+    "metres": 364,
+    "east": 352,
+    "north": 94
+  },
+  {
+    "name": "Billowing Steam to Bicycles",
+    "kind": "tourism=information",
+    "metres": 402,
+    "east": 400,
+    "north": 43
+  },
+  {
+    "name": "Row River Trail",
+    "kind": "tourism=information",
+    "metres": 407,
+    "east": 405,
+    "north": 43
+  },
+  {
+    "name": "Church of Christ",
+    "kind": "amenity=place_of_worship",
+    "metres": 417,
+    "east": -61,
+    "north": -413
+  },
+  {
+    "name": "Trailhead Park",
+    "kind": "leisure=park",
+    "metres": 449,
+    "east": 439,
+    "north": 93
+  },
+  {
+    "name": "Bonanza Drive-In",
+    "kind": "amenity=restaurant",
+    "metres": 457,
+    "east": 12,
+    "north": -457
+  },
+  {
+    "name": "Bohemia Gold Mining Museum",
+    "kind": "tourism=museum",
+    "metres": 474,
+    "east": 396,
+    "north": -261
+  },
+  {
+    "name": "Great Days Early Education Center",
+    "kind": "amenity=school",
+    "metres": 493,
+    "east": 79,
+    "north": 487
+  },
+  {
+    "name": "South River Road",
+    "kind": "bridge=yes",
+    "metres": 494,
+    "east": -464,
+    "north": -170
+  },
+  {
+    "name": "Gray Bull Gear",
+    "kind": "man_made=works",
+    "metres": 499,
+    "east": 405,
+    "north": -292
+  },
+  {
+    "name": "Silk Creek Park",
+    "kind": "leisure=park",
+    "metres": 511,
+    "east": -500,
+    "north": -104
+  },
+  {
+    "name": "Urban Kitchen",
+    "kind": "amenity=fast_food",
+    "metres": 518,
+    "east": 518,
+    "north": 1
+  },
+  {
+    "name": "Dr. Snapp House",
+    "kind": "historic=building",
+    "metres": 520,
+    "east": -475,
+    "north": -212
+  },
+  {
+    "name": "Lulu's Dog Park",
+    "kind": "leisure=dog_park",
+    "metres": 538,
+    "east": 530,
+    "north": 92
+  },
+  {
+    "name": "Living Faith Assembly",
+    "kind": "amenity=place_of_worship",
+    "metres": 545,
+    "east": 336,
+    "north": -429
+  },
+  {
+    "name": "Prospector Park",
+    "kind": "leisure=park",
+    "metres": 567,
+    "east": -503,
+    "north": -262
+  },
+  {
+    "name": "Oak Park Christian School",
+    "kind": "amenity=school",
+    "metres": 592,
+    "east": -571,
+    "north": -158
+  },
+  {
+    "name": "Trinity Lutheran Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 610,
+    "east": 118,
+    "north": -598
+  },
+  {
+    "name": "South M Street",
+    "kind": "bridge=yes",
+    "metres": 612,
+    "east": -612,
+    "north": -24
+  },
+  {
+    "name": "Trinity Lutheran Preschool",
+    "kind": "amenity=school",
+    "metres": 626,
+    "east": 121,
+    "north": -614
+  },
+  {
+    "name": "DQ Grill & Chill",
+    "kind": "amenity=fast_food",
+    "metres": 627,
+    "east": -33,
+    "north": -626
+  },
+  {
+    "name": "St. Andrews Episcopal Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 629,
+    "east": -627,
+    "north": 46
+  }
+]

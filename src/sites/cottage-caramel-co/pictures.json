@@ -1,0 +1,56 @@
+{
+  "thermometer": {
+    "title": "Candy thermometer 003",
+    "creator": "Steven Jackson from USA",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Candy_thermometer_003.jpg",
+    "width": 1600,
+    "height": 1021
+  },
+  "sugar-cube": {
+    "title": "Teilweise karamellisierter Würfelzucker",
+    "creator": "Robin Müller",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Teilweise_karamellisierter_W%C3%BCrfelzucker.png",
+    "width": 1280,
+    "height": 1120
+  },
+  "sugar": {
+    "title": "Sugar 2xmacro",
+    "creator": "Lauri Andler (Phantom)",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Sugar_2xmacro.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "keaton": {
+    "title": "Buster Keaton on the cow-catcher in The General",
+    "creator": "Buster Keaton Productions",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Buster_Keaton_on_the_cow-catcher_in_The_General.jpg",
+    "width": 1280,
+    "height": 950
+  },
+  "house": {
+    "title": "Cottage Grove House",
+    "creator": "Dorothea Lange",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Cottage_Grove_House.jpg",
+    "width": 1600,
+    "height": 1174
+  },
+  "chambers-bridge": {
+    "title": "Chambers Covered Bridge - Cottage Grove OR 2006",
+    "creator": "Chris Phan from Glasgow, United Kingdom",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chambers_Covered_Bridge_-_Cottage_Grove_OR_2006.jpg",
+    "width": 1280,
+    "height": 960
+  }
+}

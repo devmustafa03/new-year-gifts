@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Church Street Inn, Ascend Hotel Collection",
+    "kind": "historic=yes",
+    "metres": 16,
+    "east": -4,
+    "north": -15
+  },
+  {
+    "name": "Studio 151 Fine Arts",
+    "kind": "tourism=gallery",
+    "metres": 31,
+    "east": 23,
+    "north": -21
+  },
+  {
+    "name": "The Epic Game Show Experience",
+    "kind": "leisure=amusement_arcade",
+    "metres": 35,
+    "east": -35,
+    "north": -4
+  },
+  {
+    "name": "Kaminsky's Dessert Café",
+    "kind": "amenity=cafe",
+    "metres": 41,
+    "east": -6,
+    "north": 41
+  },
+  {
+    "name": "Market Street Deli & Salads",
+    "kind": "amenity=restaurant",
+    "metres": 42,
+    "east": 1,
+    "north": 42
+  },
+  {
+    "name": "TBonz Gill & Grill",
+    "kind": "amenity=restaurant",
+    "metres": 43,
+    "east": -12,
+    "north": 41
+  },
+  {
+    "name": "Tourist Information",
+    "kind": "tourism=information",
+    "metres": 44,
+    "east": 8,
+    "north": 43
+  },
+  {
+    "name": "Great Hall",
+    "kind": "historic=yes",
+    "metres": 47,
+    "east": -44,
+    "north": 16
+  },
+  {
+    "name": "Haberdash Event Venue & Groom's Lounge",
+    "kind": "amenity=events_venue",
+    "metres": 48,
+    "east": -48,
+    "north": -5
+  },
+  {
+    "name": "Franke Building",
+    "kind": "historic=yes",
+    "metres": 51,
+    "east": -14,
+    "north": -49
+  },
+  {
+    "name": "The Black Fedora",
+    "kind": "amenity=theatre",
+    "metres": 54,
+    "east": 43,
+    "north": -33
+  },
+  {
+    "name": "The Pineapple Hut",
+    "kind": "amenity=ice_cream",
+    "metres": 56,
+    "east": -55,
+    "north": -10
+  },
+  {
+    "name": "The Shops at Market Square",
+    "kind": "historic=no",
+    "metres": 61,
+    "east": 61,
+    "north": 3
+  },
+  {
+    "name": "Charleston City Market",
+    "kind": "tourism=attraction",
+    "metres": 62,
+    "east": 57,
+    "north": 25
+  },
+  {
+    "name": "Market Shed A",
+    "kind": "historic=yes",
+    "metres": 66,
+    "east": 60,
+    "north": 27
+  },
+  {
+    "name": "Clerks Coffee Company",
+    "kind": "amenity=cafe",
+    "metres": 67,
+    "east": 16,
+    "north": 65
+  },
+  {
+    "name": "J.S. Weeks and Co. Range",
+    "kind": "historic=yes",
+    "metres": 69,
+    "east": -50,
+    "north": 48
+  },
+  {
+    "name": "USPS",
+    "kind": "amenity=post_box",
+    "metres": 73,
+    "east": 28,
+    "north": -67
+  },
+  {
+    "name": "French Quarter Inn",
+    "kind": "historic=no",
+    "metres": 74,
+    "east": 72,
+    "north": -18
+  },
+  {
+    "name": "Emeline",
+    "kind": "tourism=hotel",
+    "metres": 75,
+    "east": 15,
+    "north": 73
+  },
+  {
+    "name": "Williams Building",
+    "kind": "historic=yes",
+    "metres": 77,
+    "east": -27,
+    "north": 72
+  },
+  {
+    "name": "Tommy Condon's",
+    "kind": "amenity=pub",
+    "metres": 78,
+    "east": 44,
+    "north": -65
+  },
+  {
+    "name": "Frannie & The Fox",
+    "kind": "amenity=restaurant",
+    "metres": 83,
+    "east": 14,
+    "north": 82
+  },
+  {
+    "name": "Emeline Courtyard & Greenhouse",
+    "kind": "man_made=courtyard",
+    "metres": 85,
+    "east": -36,
+    "north": 77
+  },
+  {
+    "name": "Bitty & Beau's Coffee",
+    "kind": "amenity=cafe",
+    "metres": 88,
+    "east": 30,
+    "north": -83
+  },
+  {
+    "name": "Molony Building",
+    "kind": "historic=yes",
+    "metres": 104,
+    "east": 52,
+    "north": -90
+  },
+  {
+    "name": "Well Hung Vineyard & Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 106,
+    "east": 105,
+    "north": 16
+  },
+  {
+    "name": "Bellerose Hotel Bar",
+    "kind": "amenity=restaurant",
+    "metres": 106,
+    "east": 48,
+    "north": -94
+  },
+  {
+    "name": "First Citizens Bank Building",
+    "kind": "historic=yes",
+    "metres": 106,
+    "east": -98,
+    "north": -40
+  },
+  {
+    "name": "William Aiken Tenement",
+    "kind": "historic=yes",
+    "metres": 107,
+    "east": 107,
+    "north": 3
+  },
+  {
+    "name": "Cumberland Street Garage",
+    "kind": "historic=no",
+    "metres": 109,
+    "east": -43,
+    "north": -100
+  },
+  {
+    "name": "The Molony Building Marker",
+    "kind": "historic=memorial",
+    "metres": 110,
+    "east": 47,
+    "north": -100
+  },
+  {
+    "name": "Sushi | Bar Charleston",
+    "kind": "amenity=restaurant",
+    "metres": 110,
+    "east": 48,
+    "north": -99
+  },
+  {
+    "name": "Henry’s on the Market Marker",
+    "kind": "historic=memorial",
+    "metres": 112,
+    "east": 91,
+    "north": 65
+  },
+  {
+    "name": "Site of the First Methodist Church in Charleston Marker",
+    "kind": "historic=memorial",
+    "metres": 113,
+    "east": -13,
+    "north": -112
+  },
+  {
+    "name": "Benne’s by Peninsula Grill",
+    "kind": "amenity=cafe",
+    "metres": 116,
+    "east": -112,
+    "north": 30
+  },
+  {
+    "name": "Hank's Social Hall",
+    "kind": "amenity=events_venue",
+    "metres": 116,
+    "east": -10,
+    "north": 116
+  },
+  {
+    "name": "Henry's on the Market",
+    "kind": "amenity=restaurant",
+    "metres": 117,
+    "east": 104,
+    "north": 54
+  },
+  {
+    "name": "Hank's Seafood Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 117,
+    "east": 5,
+    "north": 117
+  },
+  {
+    "name": "Market Shed B",
+    "kind": "historic=yes",
+    "metres": 119,
+    "east": 114,
+    "north": 33
+  },
+  {
+    "name": "The Spectator Hotel",
+    "kind": "historic=no",
+    "metres": 122,
+    "east": 121,
+    "north": -15
+  },
+  {
+    "name": "Martschink Building",
+    "kind": "historic=yes",
+    "metres": 122,
+    "east": 97,
+    "north": -74
+  },
+  {
+    "name": "The Loutrel",
+    "kind": "historic=no",
+    "metres": 123,
+    "east": 113,
+    "north": -49
+  },
+  {
+    "name": "Hank's Loft",
+    "kind": "tourism=apartment",
+    "metres": 124,
+    "east": 10,
+    "north": 124
+  },
+  {
+    "name": "Henry's Building",
+    "kind": "historic=yes",
+    "metres": 124,
+    "east": 105,
+    "north": 66
+  },
+  {
+    "name": "Escape In 60",
+    "kind": "leisure=escape_game",
+    "metres": 125,
+    "east": 124,
+    "north": 18
+  },
+  {
+    "name": "Market Hall",
+    "kind": "historic=yes",
+    "metres": 126,
+    "east": -126,
+    "north": 7
+  },
+  {
+    "name": "Young America Steam Fire Engine House",
+    "kind": "historic=yes",
+    "metres": 127,
+    "east": -22,
+    "north": 125
+  },
+  {
+    "name": "Powder Magazine Flags",
+    "kind": "historic=memorial",
+    "metres": 128,
+    "east": -11,
+    "north": -128
+  },
+  {
+    "name": "The Powder Magazine",
+    "kind": "historic=memorial",
+    "metres": 128,
+    "east": -20,
+    "north": -126
+  },
+  {
+    "name": "Aiken-Wyatt Building",
+    "kind": "historic=yes",
+    "metres": 128,
+    "east": 128,
+    "north": 10
+  },
+  {
+    "name": "Revolutionary Artillery",
+    "kind": "historic=memorial",
+    "metres": 130,
+    "east": -11,
+    "north": -130
+  },
+  {
+    "name": "Waflin Coffee & Dessert",
+    "kind": "amenity=cafe",
+    "metres": 131,
+    "east": 118,
+    "north": 56
+  },
+  {
+    "name": "The Nicholas Trott House",
+    "kind": "historic=memorial",
+    "metres": 131,
+    "east": -28,
+    "north": -128
+  },
+  {
+    "name": "The Museum at Market Hall",
+    "kind": "tourism=museum",
+    "metres": 131,
+    "east": -131,
+    "north": 6
+  },
+  {
+    "name": "Peninsula Grill",
+    "kind": "amenity=restaurant",
+    "metres": 135,
+    "east": -122,
+    "north": 57
+  },
+  {
+    "name": "Charleston City Market Marker",
+    "kind": "historic=memorial",
+    "metres": 136,
+    "east": -136,
+    "north": 7
+  },
+  {
+    "name": "St. Philip's Parish House",
+    "kind": "historic=yes",
+    "metres": 136,
+    "east": 71,
+    "north": -116
+  },
+  {
+    "name": "Planters Inn",
+    "kind": "tourism=hotel",
+    "metres": 138,
+    "east": -136,
+    "north": 26
+  },
+  {
+    "name": "City Market Marker",
+    "kind": "historic=memorial",
+    "metres": 139,
+    "east": -139,
+    "north": 7
+  },
+  {
+    "name": "Market Hall and Sheds NRHP Marker",
+    "kind": "historic=memorial",
+    "metres": 139,
+    "east": -139,
+    "north": 3
+  },
+  {
+    "name": "C.D. Franke Building",
+    "kind": "historic=yes",
+    "metres": 139,
+    "east": -112,
+    "north": -82
+  },
+  {
+    "name": "Bank of America Place Parking Garage",
+    "kind": "historic=no",
+    "metres": 142,
+    "east": -51,
+    "north": 133
+  },
+  {
+    "name": "Pizzeria Di Giovanni",
+    "kind": "amenity=restaurant",
+    "metres": 143,
+    "east": 131,
+    "north": 57
+  },
+  {
+    "name": "Anson Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 144,
+    "east": 85,
+    "north": 116
+  },
+  {
+    "name": "First Citizens Bank",
+    "kind": "amenity=bank",
+    "metres": 144,
+    "east": -138,
+    "north": -42
+  },
+  {
+    "name": "Arnold-Hornik Building",
+    "kind": "historic=yes",
+    "metres": 145,
+    "east": -134,
+    "north": 56
+  },
+  {
+    "name": "Truist",
+    "kind": "amenity=bank",
+    "metres": 151,
+    "east": -136,
+    "north": -66
+  },
+  {
+    "name": "Andrew Pinckney Inn, Church Street Building",
+    "kind": "historic=yes",
+    "metres": 151,
+    "east": -5,
+    "north": 151
+  },
+  {
+    "name": "King of the Creek",
+    "kind": "tourism=artwork",
+    "metres": 152,
+    "east": 152,
+    "north": -3
+  },
+  {
+    "name": "Stifel",
+    "kind": "amenity=bank",
+    "metres": 153,
+    "east": -135,
+    "north": -72
+  },
+  {
+    "name": "Charleston Crab House",
+    "kind": "amenity=restaurant",
+    "metres": 153,
+    "east": 152,
+    "north": 18
+  },
+  {
+    "name": "O-Bar",
+    "kind": "amenity=bar",
+    "metres": 156,
+    "east": 155,
+    "north": -20
+  },
+  {
+    "name": "The Porch At Oyster House",
+    "kind": "amenity=events_venue",
+    "metres": 158,
+    "east": 155,
+    "north": -30
+  },
+  {
+    "name": "The Rainbow Market Building",
+    "kind": "historic=yes",
+    "metres": 158,
+    "east": 138,
+    "north": 77
+  },
+  {
+    "name": "Andrew Pinckney Inn",
+    "kind": "tourism=hotel",
+    "metres": 162,
+    "east": 6,
+    "north": 162
+  },
+  {
+    "name": "Chase",
+    "kind": "amenity=bank",
+    "metres": 163,
+    "east": -163,
+    "north": -11
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 165,
+    "east": -161,
+    "north": -36
+  },
+  {
+    "name": "Meeting at Market",
+    "kind": "amenity=pub",
+    "metres": 167,
+    "east": -166,
+    "north": 19
+  },
+  {
+    "name": "Oyster House",
+    "kind": "amenity=restaurant",
+    "metres": 169,
+    "east": 169,
+    "north": 9
+  },
+  {
+    "name": "The Meeting Street Inn",
+    "kind": "tourism=hotel",
+    "metres": 170,
+    "east": -159,
+    "north": -61
+  },
+  {
+    "name": "Bank of America Place",
+    "kind": "historic=no",
+    "metres": 171,
+    "east": -115,
+    "north": 126
+  },
+  {
+    "name": "Regions Bank",
+    "kind": "amenity=bank",
+    "metres": 173,
+    "east": -130,
+    "north": -114
+  },
+  {
+    "name": "The Jacob Rabb House -Steps to the Historic Market",
+    "kind": "tourism=guest_house",
+    "metres": 175,
+    "east": -12,
+    "north": 175
+  },
+  {
+    "name": "Gallery by SEWE",
+    "kind": "tourism=gallery",
+    "metres": 180,
+    "east": -180,
+    "north": 8
+  },
+  {
+    "name": "DE LA Gallery",
+    "kind": "tourism=gallery",
+    "metres": 182,
+    "east": 171,
+    "north": 62
+  },
+  {
+    "name": "Pavilion Bar",
+    "kind": "amenity=bar",
+    "metres": 183,
+    "east": 182,
+    "north": 21
+  },
+  {
+    "name": "Chapel of the Good Shepherd",
+    "kind": "historic=yes",
+    "metres": 187,
+    "east": 98,
+    "north": -159
+  },
+  {
+    "name": "J.C.H. Claussen Range",
+    "kind": "historic=yes",
+    "metres": 187,
+    "east": 173,
+    "north": 70
+  },
+  {
+    "name": "Colonel William Rhett",
+    "kind": "historic=memorial",
+    "metres": 188,
+    "east": 30,
+    "north": -186
+  }
+]

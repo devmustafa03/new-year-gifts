@@ -1,0 +1,54 @@
+{
+  "osm": "node/10977887186",
+  "name": "Kalikō Salon",
+  "country": "US",
+  "kind": "shop=hairdresser",
+  "phone": "+1 803 799 6699",
+  "street": "1500 Woodrow Street",
+  "city": "Columbia",
+  "state": "SC",
+  "postcode": "29205",
+  "lat": 34.0098797,
+  "lon": -81.0040729,
+  "social": "kalikosalon",
+  "timeZone": "America/New_York",
+  "week": [
+    [],
+    [
+      [
+        "10:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "19:00"
+      ]
+    ]
+  ]
+}

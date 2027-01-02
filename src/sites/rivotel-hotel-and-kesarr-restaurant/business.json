@@ -1,0 +1,59 @@
+{
+  "osm": "node/14080646501",
+  "name": "Rivotel Hotel and Kesarr Restaurant",
+  "country": "IN",
+  "kind": "tourism=hotel",
+  "phone": "",
+  "street": "1 Pune Nashik Road",
+  "city": "Chakan",
+  "state": "Maharashtra",
+  "postcode": "410501",
+  "lat": 18.7637502,
+  "lon": 73.8620313,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ]
+  ]
+}

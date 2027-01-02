@@ -1,0 +1,29 @@
+{
+  "main-street": {
+    "title": "Johnsoncitydowntown",
+    "creator": "Ajohns90",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Johnsoncitydowntown.jpg",
+    "width": 960,
+    "height": 720
+  },
+  "panorama": {
+    "title": "Panoramic view of Johnson City, Tenn LCCN2007662803",
+    "creator": "",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Johnson_City,_Tenn_LCCN2007662803.tif",
+    "width": 1600,
+    "height": 378
+  },
+  "greetings": {
+    "title": "Greetings from Johnson City, Tennessee - Large Letter Postcard (6382575367)",
+    "creator": "Steve Shook from Moscow, Idaho, USA",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Greetings_from_Johnson_City,_Tennessee_-_Large_Letter_Postcard_(6382575367).jpg",
+    "width": 960,
+    "height": 610
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "train": {
+    "title": "Pune Aqua line running pic 1",
+    "creator": "Hexatron93",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pune_Aqua_line_running_pic_1.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "baner": {
+    "title": "Baner from Baner Pashan Biodiversity Park",
+    "creator": "Rishabh Tatiraju",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Baner_from_Baner_Pashan_Biodiversity_Park.JPG",
+    "width": 960,
+    "height": 547
+  },
+  "hockey": {
+    "title": "Hockey turf in Balewadi sports complex, Pune",
+    "creator": "DesiBoy101",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hockey_turf_in_Balewadi_sports_complex,_Pune.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "peacock": {
+    "title": "James Pollard - North Country Mails at the Peacock, Islington - Google Art Project",
+    "creator": "James Pollard (1792 - 1867) – Artist (British) Born in Islington",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:James_Pollard_-_North_Country_Mails_at_the_Peacock,_Islington_-_Google_Art_Project.jpg",
+    "width": 1600,
+    "height": 1114
+  }
+}

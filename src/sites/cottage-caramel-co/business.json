@@ -1,0 +1,39 @@
+{
+  "osm": "node/12486071107",
+  "name": "Cottage Caramel Co.",
+  "country": "US",
+  "kind": "shop=confectionery",
+  "phone": "+1 541 653 5553",
+  "street": "16 South 5th Street",
+  "city": "Cottage Grove",
+  "state": "OR",
+  "postcode": "97424",
+  "lat": 43.7969771,
+  "lon": -123.0627821,
+  "social": "https://www.facebook.com/profile.php?id=61558924120549",
+  "timeZone": "America/Los_Angeles",
+  "week": [
+    [
+      [
+        "12:00",
+        "16:00"
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        "12:00",
+        "17:00"
+      ]
+    ],
+    [
+      [
+        "12:00",
+        "17:00"
+      ]
+    ]
+  ]
+}

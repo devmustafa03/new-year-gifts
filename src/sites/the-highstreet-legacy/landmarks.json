@@ -1,0 +1,632 @@
+[
+  {
+    "name": "The Highstreet Legacy",
+    "kind": "tourism=hotel",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "FabHotels FabExpress The Corporate Hub",
+    "kind": "tourism=hotel",
+    "metres": 5,
+    "east": -3,
+    "north": 4
+  },
+  {
+    "name": "IDFC First Bank",
+    "kind": "amenity=bank",
+    "metres": 37,
+    "east": 35,
+    "north": 11
+  },
+  {
+    "name": "Mavala Darbar",
+    "kind": "amenity=restaurant",
+    "metres": 38,
+    "east": 29,
+    "north": 25
+  },
+  {
+    "name": "Effingut",
+    "kind": "amenity=pub",
+    "metres": 39,
+    "east": 33,
+    "north": 21
+  },
+  {
+    "name": "Omega Residency Lane",
+    "kind": "bridge=yes",
+    "metres": 50,
+    "east": -49,
+    "north": -12
+  },
+  {
+    "name": "Balmoral Fitness Center",
+    "kind": "leisure=fitness_centre",
+    "metres": 51,
+    "east": 28,
+    "north": -43
+  },
+  {
+    "name": "Lokmanya Multipurpose Co-op Bank",
+    "kind": "amenity=bank",
+    "metres": 83,
+    "east": 81,
+    "north": 19
+  },
+  {
+    "name": "Oh So Stoned",
+    "kind": "amenity=ice_cream",
+    "metres": 87,
+    "east": 86,
+    "north": 11
+  },
+  {
+    "name": "The 3 Musketeers Pub",
+    "kind": "amenity=bar",
+    "metres": 99,
+    "east": 98,
+    "north": 16
+  },
+  {
+    "name": "Hotel Chul Mutton",
+    "kind": "amenity=restaurant",
+    "metres": 114,
+    "east": 108,
+    "north": -36
+  },
+  {
+    "name": "Baner Police Station",
+    "kind": "amenity=police",
+    "metres": 154,
+    "east": -43,
+    "north": 148
+  },
+  {
+    "name": "The Belgian Waffle Company",
+    "kind": "amenity=cafe",
+    "metres": 158,
+    "east": -3,
+    "north": 158
+  },
+  {
+    "name": "H.B.P. Sopanrao Saykar Garden",
+    "kind": "leisure=park",
+    "metres": 171,
+    "east": 168,
+    "north": 33
+  },
+  {
+    "name": "Pune Metro Line 3 (Pink Line)",
+    "kind": "bridge=viaduct",
+    "metres": 179,
+    "east": 176,
+    "north": -31
+  },
+  {
+    "name": "Pune Metro Line 3 (Shivajinagar-Hinjawadi Phase 3)",
+    "kind": "bridge=viaduct",
+    "metres": 181,
+    "east": 179,
+    "north": -29
+  },
+  {
+    "name": "The Old Mansion",
+    "kind": "amenity=restaurant",
+    "metres": 188,
+    "east": 104,
+    "north": -157
+  },
+  {
+    "name": "Jumpstart International Preschool and Learning Center",
+    "kind": "amenity=kindergarten",
+    "metres": 191,
+    "east": 82,
+    "north": 173
+  },
+  {
+    "name": "Tender's",
+    "kind": "amenity=fast_food",
+    "metres": 196,
+    "east": -14,
+    "north": 195
+  },
+  {
+    "name": "Savitri Working Women's Hostel",
+    "kind": "tourism=hostel",
+    "metres": 198,
+    "east": -115,
+    "north": -161
+  },
+  {
+    "name": "The Kuti Project",
+    "kind": "amenity=cafe",
+    "metres": 203,
+    "east": 203,
+    "north": -5
+  },
+  {
+    "name": "pablo's pizza",
+    "kind": "amenity=cafe",
+    "metres": 207,
+    "east": 98,
+    "north": -182
+  },
+  {
+    "name": "The Urban Foundry",
+    "kind": "amenity=restaurant",
+    "metres": 230,
+    "east": -83,
+    "north": 215
+  },
+  {
+    "name": "Terttulia Bistro",
+    "kind": "amenity=restaurant",
+    "metres": 240,
+    "east": -84,
+    "north": 225
+  },
+  {
+    "name": "Colours",
+    "kind": "amenity=kindergarten",
+    "metres": 243,
+    "east": 228,
+    "north": 85
+  },
+  {
+    "name": "Apache Highstreet",
+    "kind": "amenity=restaurant",
+    "metres": 247,
+    "east": -84,
+    "north": 232
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 251,
+    "east": -92,
+    "north": 234
+  },
+  {
+    "name": "SWIG Bar & Eatery",
+    "kind": "amenity=restaurant",
+    "metres": 255,
+    "east": -84,
+    "north": 241
+  },
+  {
+    "name": "Nawab Asia",
+    "kind": "amenity=restaurant",
+    "metres": 264,
+    "east": -84,
+    "north": 250
+  },
+  {
+    "name": "IndusInd Bank",
+    "kind": "amenity=bank",
+    "metres": 264,
+    "east": -115,
+    "north": -238
+  },
+  {
+    "name": "SBI InTouch",
+    "kind": "amenity=bank",
+    "metres": 271,
+    "east": -132,
+    "north": -237
+  },
+  {
+    "name": "Ram Indu Park",
+    "kind": "place=neighbourhood",
+    "metres": 272,
+    "east": 266,
+    "north": 55
+  },
+  {
+    "name": "FabHotels Imperio",
+    "kind": "tourism=hotel",
+    "metres": 272,
+    "east": -189,
+    "north": -196
+  },
+  {
+    "name": "Taste of Indore",
+    "kind": "amenity=restaurant",
+    "metres": 294,
+    "east": -192,
+    "north": -222
+  },
+  {
+    "name": "Orion",
+    "kind": "amenity=restaurant",
+    "metres": 299,
+    "east": -258,
+    "north": -152
+  },
+  {
+    "name": "Baner Pharma",
+    "kind": "amenity=pharmacy",
+    "metres": 303,
+    "east": -213,
+    "north": -215
+  },
+  {
+    "name": "MVPM Baner Boys Hostel",
+    "kind": "tourism=hostel",
+    "metres": 306,
+    "east": 297,
+    "north": 75
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 314,
+    "east": -96,
+    "north": -299
+  },
+  {
+    "name": "Pizza Hut",
+    "kind": "amenity=restaurant",
+    "metres": 314,
+    "east": -89,
+    "north": -301
+  },
+  {
+    "name": "Balewadi High Street",
+    "kind": "railway=stop",
+    "metres": 316,
+    "east": -46,
+    "north": 313
+  },
+  {
+    "name": "Sai Garuda PG",
+    "kind": "tourism=hostel",
+    "metres": 317,
+    "east": 244,
+    "north": 202
+  },
+  {
+    "name": "Goan Canteen",
+    "kind": "amenity=restaurant",
+    "metres": 319,
+    "east": -55,
+    "north": -314
+  },
+  {
+    "name": "Hotel Sasarwadi Mutton Khanawal",
+    "kind": "amenity=restaurant",
+    "metres": 321,
+    "east": -185,
+    "north": -262
+  },
+  {
+    "name": "Apollo Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 323,
+    "east": -28,
+    "north": -322
+  },
+  {
+    "name": "Shree Sagar",
+    "kind": "amenity=pharmacy",
+    "metres": 325,
+    "east": -22,
+    "north": -324
+  },
+  {
+    "name": "Nisarg Misal",
+    "kind": "amenity=fast_food",
+    "metres": 328,
+    "east": -202,
+    "north": -258
+  },
+  {
+    "name": "Treebo Sumati Baner",
+    "kind": "tourism=hotel",
+    "metres": 333,
+    "east": -318,
+    "north": -99
+  },
+  {
+    "name": "Starbucks",
+    "kind": "amenity=cafe",
+    "metres": 335,
+    "east": -87,
+    "north": 323
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 345,
+    "east": -87,
+    "north": 334
+  },
+  {
+    "name": "The Fish Thali",
+    "kind": "amenity=restaurant",
+    "metres": 349,
+    "east": 218,
+    "north": -272
+  },
+  {
+    "name": "Tim Hortons",
+    "kind": "amenity=cafe",
+    "metres": 354,
+    "east": -101,
+    "north": 339
+  },
+  {
+    "name": "Gong",
+    "kind": "amenity=restaurant",
+    "metres": 358,
+    "east": -117,
+    "north": 338
+  },
+  {
+    "name": "Incognito",
+    "kind": "amenity=restaurant",
+    "metres": 366,
+    "east": -141,
+    "north": 338
+  },
+  {
+    "name": "Iron Bar & Grill",
+    "kind": "amenity=restaurant",
+    "metres": 371,
+    "east": -156,
+    "north": 337
+  },
+  {
+    "name": "Seva Vikas Co-operative bank",
+    "kind": "amenity=bank",
+    "metres": 379,
+    "east": 166,
+    "north": -341
+  },
+  {
+    "name": "Prince Medico",
+    "kind": "amenity=pharmacy",
+    "metres": 386,
+    "east": -34,
+    "north": -384
+  },
+  {
+    "name": "Santé Spa Cuisine",
+    "kind": "amenity=restaurant",
+    "metres": 389,
+    "east": -66,
+    "north": -383
+  },
+  {
+    "name": "Harita Comfort Inn PG",
+    "kind": "tourism=hostel",
+    "metres": 391,
+    "east": 332,
+    "north": 206
+  },
+  {
+    "name": "The Poona Canteen",
+    "kind": "amenity=restaurant",
+    "metres": 401,
+    "east": -401,
+    "north": 11
+  },
+  {
+    "name": "Elora Artisan Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 402,
+    "east": -401,
+    "north": 24
+  },
+  {
+    "name": "1BHK Superbar",
+    "kind": "amenity=restaurant",
+    "metres": 402,
+    "east": -401,
+    "north": 34
+  },
+  {
+    "name": "Maratha Samrat",
+    "kind": "amenity=restaurant",
+    "metres": 406,
+    "east": -373,
+    "north": 160
+  },
+  {
+    "name": "No Strings Attached",
+    "kind": "amenity=restaurant",
+    "metres": 407,
+    "east": -407,
+    "north": 17
+  },
+  {
+    "name": "CSB Bank",
+    "kind": "amenity=bank",
+    "metres": 411,
+    "east": -404,
+    "north": -76
+  },
+  {
+    "name": "Benecare Superspeciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 415,
+    "east": 181,
+    "north": -374
+  },
+  {
+    "name": "PizzaExpress",
+    "kind": "amenity=restaurant",
+    "metres": 416,
+    "east": -96,
+    "north": 405
+  },
+  {
+    "name": "Independence Brewing Co.",
+    "kind": "amenity=restaurant",
+    "metres": 424,
+    "east": -32,
+    "north": 423
+  },
+  {
+    "name": "Mitra The Quarter Bar",
+    "kind": "amenity=pub",
+    "metres": 426,
+    "east": -385,
+    "north": -183
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 427,
+    "east": -397,
+    "north": -158
+  },
+  {
+    "name": "Taco Bell",
+    "kind": "amenity=fast_food",
+    "metres": 429,
+    "east": -148,
+    "north": 403
+  },
+  {
+    "name": "Mindseed Preschool & Daycare",
+    "kind": "amenity=kindergarten",
+    "metres": 430,
+    "east": -430,
+    "north": -14
+  },
+  {
+    "name": "2.0 Culture",
+    "kind": "amenity=restaurant",
+    "metres": 437,
+    "east": -115,
+    "north": 422
+  },
+  {
+    "name": "L'Apicio",
+    "kind": "amenity=restaurant",
+    "metres": 438,
+    "east": -168,
+    "north": 404
+  },
+  {
+    "name": "Equitas Small Finance Bank",
+    "kind": "amenity=bank",
+    "metres": 440,
+    "east": -423,
+    "north": -122
+  },
+  {
+    "name": "Chahachi Tallaf",
+    "kind": "amenity=fast_food",
+    "metres": 445,
+    "east": 236,
+    "north": -377
+  },
+  {
+    "name": "Burger King",
+    "kind": "amenity=fast_food",
+    "metres": 445,
+    "east": -181,
+    "north": 406
+  },
+  {
+    "name": "Hotel Amrita Executive",
+    "kind": "tourism=hotel",
+    "metres": 445,
+    "east": 303,
+    "north": -326
+  },
+  {
+    "name": "Spice Factory",
+    "kind": "amenity=restaurant",
+    "metres": 447,
+    "east": -436,
+    "north": -97
+  },
+  {
+    "name": "Agastya Pavbhaji Misal Pav",
+    "kind": "amenity=fast_food",
+    "metres": 448,
+    "east": 291,
+    "north": -340
+  },
+  {
+    "name": "Bharat Bhavan",
+    "kind": "amenity=restaurant",
+    "metres": 452,
+    "east": -115,
+    "north": 437
+  },
+  {
+    "name": "Amrita Pure Veg",
+    "kind": "amenity=restaurant",
+    "metres": 453,
+    "east": 306,
+    "north": -334
+  },
+  {
+    "name": "Mr.Vandal",
+    "kind": "amenity=restaurant",
+    "metres": 465,
+    "east": -34,
+    "north": 464
+  },
+  {
+    "name": "MultiFit",
+    "kind": "leisure=fitness_centre",
+    "metres": 473,
+    "east": -434,
+    "north": -189
+  },
+  {
+    "name": "Subway",
+    "kind": "amenity=fast_food",
+    "metres": 485,
+    "east": -34,
+    "north": 484
+  },
+  {
+    "name": "Sunshine Paradise PG",
+    "kind": "tourism=hostel",
+    "metres": 485,
+    "east": 428,
+    "north": 228
+  },
+  {
+    "name": "Indian Darbaar Pure Veg",
+    "kind": "amenity=restaurant",
+    "metres": 485,
+    "east": 352,
+    "north": -334
+  },
+  {
+    "name": "Grove Pizzeria",
+    "kind": "amenity=restaurant",
+    "metres": 489,
+    "east": 171,
+    "north": -458
+  },
+  {
+    "name": "Way Down South",
+    "kind": "amenity=restaurant",
+    "metres": 494,
+    "east": -485,
+    "north": -94
+  },
+  {
+    "name": "Rihla",
+    "kind": "amenity=cafe",
+    "metres": 495,
+    "east": 171,
+    "north": -465
+  },
+  {
+    "name": "Tales and Spirits",
+    "kind": "amenity=restaurant",
+    "metres": 502,
+    "east": -35,
+    "north": 501
+  }
+]

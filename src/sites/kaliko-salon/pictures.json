@@ -1,0 +1,29 @@
+{
+  "compost": {
+    "title": "Compost of wood",
+    "creator": "Lamiot",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Compost-of-wood.jpg",
+    "width": 1280,
+    "height": 1246
+  },
+  "aluminum": {
+    "title": "Aluminium for recycling",
+    "creator": "Mauro Cateb",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aluminium_for_recycling.jpg",
+    "width": 1600,
+    "height": 1182
+  },
+  "bridge": {
+    "title": "Cayce-West Columbia Riverwalk; November 25, 2012",
+    "creator": "Stephen Matthew Milligan",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cayce-West_Columbia_Riverwalk;_November_25,_2012.JPG",
+    "width": 1600,
+    "height": 1067
+  }
+}

@@ -1,0 +1,282 @@
+[
+  {
+    "name": "Belamour Retreat",
+    "kind": "leisure=resort",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Patal Pani",
+    "kind": "railway=station",
+    "metres": 710,
+    "east": 544,
+    "north": 457
+  },
+  {
+    "name": "Shaheed Tantiya Bhil",
+    "kind": "tourism=artwork",
+    "metres": 879,
+    "east": 617,
+    "north": -626
+  },
+  {
+    "name": "Patalpani Falls",
+    "kind": "waterway=waterfall",
+    "metres": 1025,
+    "east": 737,
+    "north": -713
+  },
+  {
+    "name": "Dr. Ambedkar Nagar",
+    "kind": "railway=station",
+    "metres": 5475,
+    "east": -2121,
+    "north": 5047
+  },
+  {
+    "name": "Dr. Ambedkar Nagar (town)",
+    "kind": "place=town",
+    "metres": 5881,
+    "east": -2354,
+    "north": 5389
+  },
+  {
+    "name": "Kalakund",
+    "kind": "railway=station",
+    "metres": 7905,
+    "east": 7023,
+    "north": -3628
+  },
+  {
+    "name": "Radiance Residency",
+    "kind": "tourism=hostel",
+    "metres": 12644,
+    "east": 961,
+    "north": 12607
+  },
+  {
+    "name": "Indian Institute of Management Indore",
+    "kind": "amenity=university",
+    "metres": 13016,
+    "east": -82,
+    "north": 13016
+  },
+  {
+    "name": "Tihi",
+    "kind": "railway=station",
+    "metres": 13476,
+    "east": -5925,
+    "north": 12104
+  },
+  {
+    "name": "Rau",
+    "kind": "railway=station",
+    "metres": 13806,
+    "east": 1395,
+    "north": 13735
+  },
+  {
+    "name": "Indian Institute Of Technology Indore",
+    "kind": "amenity=university",
+    "metres": 14037,
+    "east": 13913,
+    "north": 1860
+  },
+  {
+    "name": "Pithampur",
+    "kind": "place=city",
+    "metres": 16079,
+    "east": -11571,
+    "north": 11165
+  },
+  {
+    "name": "Choral",
+    "kind": "railway=station",
+    "metres": 17227,
+    "east": 15850,
+    "north": -6749
+  },
+  {
+    "name": "Jam Gate",
+    "kind": "historic=city_gate",
+    "metres": 17993,
+    "east": -5772,
+    "north": -17042
+  },
+  {
+    "name": "Rajendra Nagar",
+    "kind": "railway=station",
+    "metres": 18201,
+    "east": 3875,
+    "north": 17784
+  },
+  {
+    "name": "JNV Manpur",
+    "kind": "amenity=school",
+    "metres": 19577,
+    "east": -17282,
+    "north": -9198
+  },
+  {
+    "name": "Manpur",
+    "kind": "place=village",
+    "metres": 19612,
+    "east": -17581,
+    "north": -8691
+  },
+  {
+    "name": "Atal Bihari Vajpayee Regional Park",
+    "kind": "leisure=park",
+    "metres": 19843,
+    "east": 6756,
+    "north": 18657
+  },
+  {
+    "name": "Choithram Hospital and Research Centre",
+    "kind": "amenity=hospital",
+    "metres": 20861,
+    "east": 6275,
+    "north": 19895
+  },
+  {
+    "name": "Backstage, IET DAVV",
+    "kind": "amenity=college",
+    "metres": 21001,
+    "east": 9098,
+    "north": 18928
+  },
+  {
+    "name": "A Boys Hostel - IET DAVV",
+    "kind": "tourism=hostel",
+    "metres": 21043,
+    "east": 9286,
+    "north": 18883
+  },
+  {
+    "name": "Babool Ka Ped",
+    "kind": "leisure=park",
+    "metres": 21082,
+    "east": 9143,
+    "north": 18996
+  },
+  {
+    "name": "C Boys Hostel - IET DAVV",
+    "kind": "tourism=hostel",
+    "metres": 21097,
+    "east": 9340,
+    "north": 18917
+  },
+  {
+    "name": "RNT Boys' Hostel, DAVV",
+    "kind": "tourism=hostel",
+    "metres": 21224,
+    "east": 8723,
+    "north": 19349
+  },
+  {
+    "name": "Bhanwarkuan Square",
+    "kind": "place=square",
+    "metres": 21761,
+    "east": 7828,
+    "north": 20304
+  },
+  {
+    "name": "Navlakha Bus stand",
+    "kind": "amenity=bus_station",
+    "metres": 22939,
+    "east": 8754,
+    "north": 21203
+  },
+  {
+    "name": "Kamla Nehru Prani Sangrahalaya",
+    "kind": "tourism=zoo",
+    "metres": 23105,
+    "east": 9103,
+    "north": 21236
+  },
+  {
+    "name": "Mukhtiara Balwada",
+    "kind": "railway=station",
+    "metres": 23684,
+    "east": 19173,
+    "north": -13905
+  },
+  {
+    "name": "Jawaharlal Nehru Stadium",
+    "kind": "leisure=stadium",
+    "metres": 23970,
+    "east": 9229,
+    "north": 22122
+  },
+  {
+    "name": "Rajwada Palace",
+    "kind": "historic=monument",
+    "metres": 24023,
+    "east": 6501,
+    "north": 23127
+  },
+  {
+    "name": "Indore Junction",
+    "kind": "railway=station",
+    "metres": 24337,
+    "east": 7911,
+    "north": 23015
+  },
+  {
+    "name": "Ralamandal Wildlife Sanctuary",
+    "kind": "leisure=nature_reserve",
+    "metres": 24397,
+    "east": 18813,
+    "north": 15534
+  },
+  {
+    "name": "Rani Lakshmi Bai Statue",
+    "kind": "tourism=artwork",
+    "metres": 24629,
+    "east": 5581,
+    "north": 23988
+  },
+  {
+    "name": "Indore",
+    "kind": "place=city",
+    "metres": 24681,
+    "east": 7883,
+    "north": 23388
+  },
+  {
+    "name": "Gita bhawan",
+    "kind": "amenity=place_of_worship",
+    "metres": 25174,
+    "east": 9892,
+    "north": 23149
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 26581,
+    "east": 10034,
+    "north": 24614
+  },
+  {
+    "name": "Betma",
+    "kind": "place=town",
+    "metres": 27046,
+    "east": -18498,
+    "north": 19731
+  },
+  {
+    "name": "Lakshmibai Nagar",
+    "kind": "railway=station",
+    "metres": 27126,
+    "east": 6593,
+    "north": 26313
+  },
+  {
+    "name": "Chambal",
+    "kind": "waterway=river",
+    "metres": 284842,
+    "east": 150806,
+    "north": 241646
+  }
+]

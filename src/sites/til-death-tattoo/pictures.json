@@ -1,0 +1,38 @@
+{
+  "prayer-book": {
+    "title": "Baskerville Common Prayer",
+    "creator": "John Baskerville",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Baskerville_Common_Prayer.jpg",
+    "width": 1280,
+    "height": 2052
+  },
+  "ring": {
+    "title": "Cluny - Mero - Bague de Mariage franque - Or",
+    "creator": "Cangadoba",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cluny_-_Mero_-_Bague_de_Mariage_franque_-_Or.jpg",
+    "width": 1600,
+    "height": 962
+  },
+  "market": {
+    "title": "Market from Buffalo, Johnson City",
+    "creator": "Nyttend",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Market_from_Buffalo,_Johnson_City.jpg",
+    "width": 1600,
+    "height": 1064
+  },
+  "eagle": {
+    "title": "Golden Eagle on Seedskadee NWR (23661983405)",
+    "creator": "USFWS Mountain-Prairie",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Golden_Eagle_on_Seedskadee_NWR_(23661983405).jpg",
+    "width": 1600,
+    "height": 1178
+  }
+}

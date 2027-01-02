@@ -1,0 +1,47 @@
+{
+  "novelist": {
+    "title": "Mary E. Wilkins cph.3b16502",
+    "creator": "",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Mary_E._Wilkins_cph.3b16502.jpg",
+    "width": 960,
+    "height": 1196
+  },
+  "canary": {
+    "title": "Serinus canaria 1869",
+    "creator": "John Gerrard Keulemans",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Serinus_canaria_1869.jpg",
+    "width": 1600,
+    "height": 1155
+  },
+  "literary-four": {
+    "title": "Four Distinguished Literary Americans; W. D. Howells, Mark Twain, Henry M. Alden, Mayo W. Hazeltine",
+    "creator": "Unknown photographer",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Four_Distinguished_Literary_Americans;_W._D._Howells,_Mark_Twain,_Henry_M._Alden,_Mayo_W._Hazeltine.jpg",
+    "width": 1600,
+    "height": 941
+  },
+  "bridge": {
+    "title": "CR 531 sb at Metuchen, NJ station, Dec. 2026",
+    "creator": "Mr",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CR_531_sb_at_Metuchen,_NJ_station,_Dec._2026.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "forum": {
+    "title": "Forum Theater, Metuchen, NJ (1), Dec. 2026",
+    "creator": "Mr",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Forum_Theater,_Metuchen,_NJ_(1),_Dec._2026.jpg",
+    "width": 1600,
+    "height": 1205
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "osm": "node/12861335430",
+  "name": "The Highstreet Legacy",
+  "country": "IN",
+  "kind": "tourism=hotel",
+  "phone": "+91 90901 68989;+91 90907 68989",
+  "street": "Balewadi High Street",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "postcode": "411001",
+  "lat": 18.5673278,
+  "lon": 73.7753078,
+  "social": "the_highstreet_legacy",
+  "timeZone": "Asia/Kolkata",
+  "week": null
+}

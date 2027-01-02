@@ -1,0 +1,16 @@
+{
+  "osm": "node/11417053905",
+  "name": "The Corner Grill",
+  "country": "US",
+  "kind": "amenity=restaurant",
+  "phone": "+1-912-335-1905",
+  "street": "111 Jazie Drive",
+  "city": "Savannah",
+  "state": "GA",
+  "postcode": "31410",
+  "lat": 32.0422513,
+  "lon": -81.0088403,
+  "social": "https://www.facebook.com/pagescornergrill/",
+  "timeZone": "America/New_York",
+  "week": null
+}

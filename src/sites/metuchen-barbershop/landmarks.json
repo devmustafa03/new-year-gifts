@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Main Street",
+    "kind": "bridge=yes",
+    "metres": 50,
+    "east": -19,
+    "north": 46
+  },
+  {
+    "name": "Kahn's Crossing",
+    "kind": "bridge=yes",
+    "metres": 158,
+    "east": -135,
+    "north": 82
+  },
+  {
+    "name": "Forum Theater",
+    "kind": "amenity=theatre",
+    "metres": 216,
+    "east": -4,
+    "north": 216
+  },
+  {
+    "name": "BASeCAMP Studio & Gallery",
+    "kind": "tourism=gallery",
+    "metres": 221,
+    "east": -49,
+    "north": 216
+  },
+  {
+    "name": "Little Fish Art Studio",
+    "kind": "amenity=art_school",
+    "metres": 223,
+    "east": -53,
+    "north": 217
+  },
+  {
+    "name": "Virtuoso Music Academy of Metuchen",
+    "kind": "amenity=music_school",
+    "metres": 256,
+    "east": -136,
+    "north": 217
+  },
+  {
+    "name": "Metuchen Martial Arts Center",
+    "kind": "amenity=dojo",
+    "metres": 257,
+    "east": -50,
+    "north": 252
+  },
+  {
+    "name": "Autoteam Metuchen",
+    "kind": "amenity=car_rental",
+    "metres": 264,
+    "east": -216,
+    "north": 152
+  },
+  {
+    "name": "Isolation Fitness LLC",
+    "kind": "leisure=fitness_centre",
+    "metres": 267,
+    "east": -51,
+    "north": 262
+  },
+  {
+    "name": "Bowery Art Collective",
+    "kind": "tourism=gallery",
+    "metres": 277,
+    "east": -54,
+    "north": 272
+  },
+  {
+    "name": "Tommy's Pond",
+    "kind": "natural=water",
+    "metres": 300,
+    "east": -290,
+    "north": -77
+  },
+  {
+    "name": "Thomas Park",
+    "kind": "leisure=park",
+    "metres": 302,
+    "east": -285,
+    "north": -99
+  },
+  {
+    "name": "Shree Ram Mandir, Inc.",
+    "kind": "amenity=place_of_worship",
+    "metres": 349,
+    "east": 73,
+    "north": 341
+  },
+  {
+    "name": "Reformed Church of Metuchen",
+    "kind": "amenity=place_of_worship",
+    "metres": 357,
+    "east": -304,
+    "north": -188
+  },
+  {
+    "name": "GreenDrop",
+    "kind": "amenity=recycling",
+    "metres": 367,
+    "east": -328,
+    "north": 165
+  },
+  {
+    "name": "Civile Cucina Italiana",
+    "kind": "amenity=restaurant",
+    "metres": 369,
+    "east": 98,
+    "north": -356
+  },
+  {
+    "name": "Little Free Library",
+    "kind": "amenity=public_bookcase",
+    "metres": 382,
+    "east": 368,
+    "north": 103
+  },
+  {
+    "name": "Lake Avenue",
+    "kind": "bridge=yes",
+    "metres": 382,
+    "east": -350,
+    "north": 152
+  },
+  {
+    "name": "Metuchen Post Office",
+    "kind": "amenity=post_office",
+    "metres": 383,
+    "east": -21,
+    "north": 382
+  },
+  {
+    "name": "YMCA",
+    "kind": "leisure=sports_centre",
+    "metres": 395,
+    "east": -266,
+    "north": -292
+  },
+  {
+    "name": "Westerhoff School",
+    "kind": "amenity=music_school",
+    "metres": 418,
+    "east": -141,
+    "north": 393
+  },
+  {
+    "name": "Galerie Westerhoff",
+    "kind": "tourism=gallery",
+    "metres": 419,
+    "east": -144,
+    "north": 394
+  },
+  {
+    "name": "Freedom Plaza",
+    "kind": "historic=memorial",
+    "metres": 425,
+    "east": -44,
+    "north": 423
+  },
+  {
+    "name": "mignolo arts center",
+    "kind": "leisure=dance",
+    "metres": 427,
+    "east": -310,
+    "north": 294
+  },
+  {
+    "name": "Memorial Park",
+    "kind": "leisure=park",
+    "metres": 441,
+    "east": -422,
+    "north": 129
+  },
+  {
+    "name": "Wood Stack Pizza + Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 451,
+    "east": -390,
+    "north": 226
+  },
+  {
+    "name": "LINCOLN",
+    "kind": "railway=signal_box",
+    "metres": 453,
+    "east": -199,
+    "north": 407
+  },
+  {
+    "name": "Jump Immersion School",
+    "kind": "amenity=school",
+    "metres": 461,
+    "east": 29,
+    "north": 460
+  },
+  {
+    "name": "Mildred B. Moss Elementary School",
+    "kind": "amenity=school",
+    "metres": 464,
+    "east": 371,
+    "north": 278
+  },
+  {
+    "name": "Northeast Corridor",
+    "kind": "railway=rail",
+    "metres": 467,
+    "east": -228,
+    "north": 408
+  },
+  {
+    "name": "First Presbyterian Church of Metuchen",
+    "kind": "amenity=place_of_worship",
+    "metres": 475,
+    "east": 44,
+    "north": 473
+  },
+  {
+    "name": "Lincoln",
+    "kind": "railway=junction",
+    "metres": 478,
+    "east": -308,
+    "north": 365
+  },
+  {
+    "name": "The Brainy Boro Honor Library",
+    "kind": "amenity=public_bookcase",
+    "metres": 484,
+    "east": -26,
+    "north": 483
+  },
+  {
+    "name": "Bridge 25.84",
+    "kind": "man_made=bridge",
+    "metres": 485,
+    "east": -80,
+    "north": 478
+  },
+  {
+    "name": "Metuchen",
+    "kind": "railway=stop",
+    "metres": 493,
+    "east": -74,
+    "north": 487
+  },
+  {
+    "name": "Creative Twist Events",
+    "kind": "amenity=events_venue",
+    "metres": 504,
+    "east": -167,
+    "north": 475
+  },
+  {
+    "name": "Music of Metuchen",
+    "kind": "tourism=artwork",
+    "metres": 508,
+    "east": -108,
+    "north": 496
+  },
+  {
+    "name": "Bonney's BBQ",
+    "kind": "amenity=restaurant",
+    "metres": 512,
+    "east": -104,
+    "north": 501
+  },
+  {
+    "name": "The Book Nook",
+    "kind": "amenity=public_bookcase",
+    "metres": 512,
+    "east": 192,
+    "north": 475
+  },
+  {
+    "name": "Music Academy Metuchen",
+    "kind": "amenity=music_school",
+    "metres": 521,
+    "east": -114,
+    "north": 508
+  },
+  {
+    "name": "Bridge 26.05",
+    "kind": "man_made=bridge",
+    "metres": 521,
+    "east": -388,
+    "north": 348
+  },
+  {
+    "name": "Metuchen Dance Centre",
+    "kind": "amenity=dancing_school",
+    "metres": 530,
+    "east": -112,
+    "north": 518
+  },
+  {
+    "name": "Theatre Arts Conservatory",
+    "kind": "amenity=arts_centre",
+    "metres": 537,
+    "east": -120,
+    "north": 523
+  },
+  {
+    "name": "Menya Ramen House",
+    "kind": "amenity=restaurant",
+    "metres": 545,
+    "east": -119,
+    "north": 532
+  },
+  {
+    "name": "Metuchen Taxi",
+    "kind": "amenity=taxi",
+    "metres": 546,
+    "east": -75,
+    "north": 541
+  },
+  {
+    "name": "Tribos peri peri",
+    "kind": "amenity=restaurant",
+    "metres": 556,
+    "east": -124,
+    "north": 542
+  },
+  {
+    "name": "Meximodo",
+    "kind": "amenity=restaurant",
+    "metres": 558,
+    "east": -241,
+    "north": 503
+  },
+  {
+    "name": "Hailey's Harp & Pub",
+    "kind": "amenity=pub",
+    "metres": 561,
+    "east": -99,
+    "north": 552
+  },
+  {
+    "name": "AKIHI",
+    "kind": "amenity=cafe",
+    "metres": 563,
+    "east": -127,
+    "north": 549
+  },
+  {
+    "name": "The UPS Store",
+    "kind": "amenity=post_office",
+    "metres": 568,
+    "east": -102,
+    "north": 559
+  },
+  {
+    "name": "Hot Yoga Revolution - Metuchen",
+    "kind": "leisure=fitness_centre",
+    "metres": 571,
+    "east": -273,
+    "north": 501
+  },
+  {
+    "name": "Wells Fargo",
+    "kind": "amenity=bank",
+    "metres": 578,
+    "east": -133,
+    "north": 563
+  },
+  {
+    "name": "Che Pizza",
+    "kind": "amenity=restaurant",
+    "metres": 579,
+    "east": -277,
+    "north": 508
+  },
+  {
+    "name": "Suite Metuchen",
+    "kind": "amenity=events_venue",
+    "metres": 583,
+    "east": -108,
+    "north": 573
+  },
+  {
+    "name": "The Parlor at Hailey's",
+    "kind": "amenity=bar",
+    "metres": 584,
+    "east": -52,
+    "north": 582
+  },
+  {
+    "name": "Metuchen Town Plaza",
+    "kind": "place=square",
+    "metres": 586,
+    "east": -257,
+    "north": 527
+  },
+  {
+    "name": "Namkeen",
+    "kind": "amenity=restaurant",
+    "metres": 590,
+    "east": -112,
+    "north": 579
+  },
+  {
+    "name": "Boyt Drug Store",
+    "kind": "amenity=pharmacy",
+    "metres": 593,
+    "east": -139,
+    "north": 576
+  },
+  {
+    "name": "Duke's Steakhouse",
+    "kind": "amenity=restaurant",
+    "metres": 599,
+    "east": -143,
+    "north": 582
+  },
+  {
+    "name": "Hatch 44 Café",
+    "kind": "amenity=restaurant",
+    "metres": 605,
+    "east": -223,
+    "north": 562
+  },
+  {
+    "name": "Black Belt Institute",
+    "kind": "amenity=dojo",
+    "metres": 609,
+    "east": -203,
+    "north": 574
+  },
+  {
+    "name": "Brewed Awakening",
+    "kind": "amenity=cafe",
+    "metres": 611,
+    "east": -148,
+    "north": 593
+  },
+  {
+    "name": "Sushi Suzuki",
+    "kind": "amenity=restaurant",
+    "metres": 614,
+    "east": -190,
+    "north": 584
+  },
+  {
+    "name": "Nauti Crab",
+    "kind": "amenity=restaurant",
+    "metres": 615,
+    "east": -173,
+    "north": 590
+  },
+  {
+    "name": "The Greek on Main",
+    "kind": "amenity=restaurant",
+    "metres": 618,
+    "east": -151,
+    "north": 599
+  },
+  {
+    "name": "Acting Out Metuchen",
+    "kind": "amenity=theatre",
+    "metres": 621,
+    "east": -125,
+    "north": 608
+  },
+  {
+    "name": "Cai's Cafe",
+    "kind": "amenity=cafe",
+    "metres": 629,
+    "east": -130,
+    "north": 615
+  },
+  {
+    "name": "A B Z Academy School",
+    "kind": "amenity=school",
+    "metres": 632,
+    "east": -42,
+    "north": 631
+  },
+  {
+    "name": "DiCosmo's Italian Ice",
+    "kind": "amenity=ice_cream",
+    "metres": 634,
+    "east": -234,
+    "north": 589
+  },
+  {
+    "name": "Terzo",
+    "kind": "amenity=restaurant",
+    "metres": 636,
+    "east": -217,
+    "north": 598
+  },
+  {
+    "name": "Edgar Middle School",
+    "kind": "amenity=school",
+    "metres": 639,
+    "east": -214,
+    "north": -602
+  },
+  {
+    "name": "Edgar Park",
+    "kind": "leisure=pitch",
+    "metres": 643,
+    "east": -255,
+    "north": -590
+  },
+  {
+    "name": "Manasquan Bank",
+    "kind": "amenity=bank",
+    "metres": 644,
+    "east": -163,
+    "north": 623
+  },
+  {
+    "name": "Sumiyaki Japan",
+    "kind": "amenity=restaurant",
+    "metres": 652,
+    "east": -450,
+    "north": 472
+  },
+  {
+    "name": "Mangia Toscano",
+    "kind": "amenity=restaurant",
+    "metres": 654,
+    "east": -141,
+    "north": 639
+  },
+  {
+    "name": "Soul Bowls",
+    "kind": "amenity=fast_food",
+    "metres": 661,
+    "east": -262,
+    "north": 607
+  },
+  {
+    "name": "Latin Port",
+    "kind": "amenity=restaurant",
+    "metres": 663,
+    "east": -456,
+    "north": 481
+  },
+  {
+    "name": "​AwesomeYo's Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 666,
+    "east": -265,
+    "north": 611
+  },
+  {
+    "name": "La Rosa Pizza",
+    "kind": "amenity=restaurant",
+    "metres": 670,
+    "east": -464,
+    "north": 483
+  },
+  {
+    "name": "Phattra Thai",
+    "kind": "amenity=restaurant",
+    "metres": 670,
+    "east": -148,
+    "north": 653
+  },
+  {
+    "name": "Metuchen Senior Citizens Center",
+    "kind": "amenity=community_centre",
+    "metres": 674,
+    "east": -399,
+    "north": 543
+  },
+  {
+    "name": "Myrtle-Charles Park",
+    "kind": "leisure=park",
+    "metres": 676,
+    "east": 551,
+    "north": -391
+  },
+  {
+    "name": "MOAAZ Mediterranean Grill",
+    "kind": "amenity=restaurant",
+    "metres": 680,
+    "east": -153,
+    "north": 663
+  },
+  {
+    "name": "Boba Tea Time",
+    "kind": "amenity=cafe",
+    "metres": 683,
+    "east": -180,
+    "north": 659
+  },
+  {
+    "name": "Pink Lotus",
+    "kind": "amenity=restaurant",
+    "metres": 688,
+    "east": -182,
+    "north": 664
+  },
+  {
+    "name": "Fresh Twist",
+    "kind": "amenity=fast_food",
+    "metres": 692,
+    "east": -158,
+    "north": 674
+  },
+  {
+    "name": "Metuchen Diner",
+    "kind": "amenity=restaurant",
+    "metres": 692,
+    "east": -445,
+    "north": 530
+  },
+  {
+    "name": "Cafe Paris",
+    "kind": "amenity=restaurant",
+    "metres": 696,
+    "east": -186,
+    "north": 671
+  },
+  {
+    "name": "OM Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 699,
+    "east": -308,
+    "north": 628
+  },
+  {
+    "name": "KING Strength",
+    "kind": "leisure=fitness_centre",
+    "metres": 708,
+    "east": -313,
+    "north": 635
+  }
+]

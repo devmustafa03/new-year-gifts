@@ -1,0 +1,422 @@
+[
+  {
+    "name": "Kelsey & Kim's Southern Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 22,
+    "east": 18,
+    "north": 12
+  },
+  {
+    "name": "Northeast Inlet",
+    "kind": "place=neighbourhood",
+    "metres": 42,
+    "east": 41,
+    "north": 10
+  },
+  {
+    "name": "Ocean Terrace",
+    "kind": "tourism=apartment",
+    "metres": 162,
+    "east": 58,
+    "north": 151
+  },
+  {
+    "name": "Ocsar E. McClinton Jr. Waterfront Park",
+    "kind": "leisure=park",
+    "metres": 166,
+    "east": 159,
+    "north": -46
+  },
+  {
+    "name": "Uptown School Complex",
+    "kind": "amenity=school",
+    "metres": 226,
+    "east": -137,
+    "north": -180
+  },
+  {
+    "name": "Maine Avenue",
+    "kind": "railway=abandoned",
+    "metres": 233,
+    "east": 84,
+    "north": 217
+  },
+  {
+    "name": "Fisherman's Park",
+    "kind": "leisure=park",
+    "metres": 280,
+    "east": -257,
+    "north": -111
+  },
+  {
+    "name": "Uptown Park",
+    "kind": "leisure=park",
+    "metres": 282,
+    "east": -191,
+    "north": -208
+  },
+  {
+    "name": "Shiloh Temple Apostolic Cathedral",
+    "kind": "amenity=place_of_worship",
+    "metres": 401,
+    "east": -262,
+    "north": -303
+  },
+  {
+    "name": "Flagship Resort",
+    "kind": "tourism=hotel",
+    "metres": 407,
+    "east": 300,
+    "north": -275
+  },
+  {
+    "name": "Barney's Dock",
+    "kind": "waterway=dock",
+    "metres": 428,
+    "east": -368,
+    "north": 219
+  },
+  {
+    "name": "Inlet",
+    "kind": "place=suburb",
+    "metres": 435,
+    "east": 63,
+    "north": -430
+  },
+  {
+    "name": "Gardners Basin",
+    "kind": "natural=bay",
+    "metres": 441,
+    "east": -411,
+    "north": 159
+  },
+  {
+    "name": "Uptown",
+    "kind": "place=neighbourhood",
+    "metres": 469,
+    "east": -133,
+    "north": -450
+  },
+  {
+    "name": "Grace Assembly of God Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 504,
+    "east": 247,
+    "north": -439
+  },
+  {
+    "name": "AC Sweets and Treats",
+    "kind": "amenity=cafe",
+    "metres": 523,
+    "east": -389,
+    "north": 350
+  },
+  {
+    "name": "Gilchrist Atlantic City Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 528,
+    "east": -412,
+    "north": 331
+  },
+  {
+    "name": "Gardners Point",
+    "kind": "tourism=attraction",
+    "metres": 532,
+    "east": -288,
+    "north": 447
+  },
+  {
+    "name": "Back Bay Ale House",
+    "kind": "amenity=bar",
+    "metres": 532,
+    "east": -368,
+    "north": 384
+  },
+  {
+    "name": "Atlantic City Tuna Club",
+    "kind": "amenity=community_centre",
+    "metres": 578,
+    "east": -519,
+    "north": 255
+  },
+  {
+    "name": "Hamilton Memorial United Methodist Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 586,
+    "east": -296,
+    "north": -506
+  },
+  {
+    "name": "Bungalow Park",
+    "kind": "place=neighbourhood",
+    "metres": 588,
+    "east": -588,
+    "north": -3
+  },
+  {
+    "name": "Community Baptist Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 598,
+    "east": -494,
+    "north": -337
+  },
+  {
+    "name": "Atlantic City Aquarium",
+    "kind": "tourism=aquarium",
+    "metres": 611,
+    "east": -331,
+    "north": 514
+  },
+  {
+    "name": "Edith Donaldson Playground",
+    "kind": "leisure=park",
+    "metres": 625,
+    "east": -618,
+    "north": -90
+  },
+  {
+    "name": "Uptown Check Cashing",
+    "kind": "amenity=money_transfer",
+    "metres": 625,
+    "east": -84,
+    "north": -619
+  },
+  {
+    "name": "Al Morris Community Resource Center",
+    "kind": "amenity=community_centre",
+    "metres": 626,
+    "east": -520,
+    "north": -349
+  },
+  {
+    "name": "New Hope Baptist Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 634,
+    "east": -485,
+    "north": -409
+  },
+  {
+    "name": "Price Memorial AME Zion Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 643,
+    "east": -131,
+    "north": -630
+  },
+  {
+    "name": "Atlantic Avenue",
+    "kind": "railway=abandoned",
+    "metres": 656,
+    "east": -89,
+    "north": -650
+  },
+  {
+    "name": "North Beach Mini Golf",
+    "kind": "leisure=miniature_golf",
+    "metres": 666,
+    "east": 430,
+    "north": -509
+  },
+  {
+    "name": "Altman Playground",
+    "kind": "leisure=park",
+    "metres": 690,
+    "east": 407,
+    "north": -557
+  },
+  {
+    "name": "Absecon Lighthouse Park",
+    "kind": "leisure=park",
+    "metres": 690,
+    "east": 185,
+    "north": -665
+  },
+  {
+    "name": "Absecon Lighthouse",
+    "kind": "man_made=lighthouse",
+    "metres": 691,
+    "east": 181,
+    "north": -667
+  },
+  {
+    "name": "House of God",
+    "kind": "amenity=place_of_worship",
+    "metres": 697,
+    "east": -402,
+    "north": -570
+  },
+  {
+    "name": "Visitor’s Center",
+    "kind": "tourism=information",
+    "metres": 698,
+    "east": 163,
+    "north": -679
+  },
+  {
+    "name": "Southeast Inlet",
+    "kind": "place=neighbourhood",
+    "metres": 725,
+    "east": 310,
+    "north": -655
+  },
+  {
+    "name": "Siren’s Bar and Grill",
+    "kind": "amenity=bar",
+    "metres": 746,
+    "east": -605,
+    "north": 436
+  },
+  {
+    "name": "Snug Harbor",
+    "kind": "natural=bay",
+    "metres": 747,
+    "east": -702,
+    "north": 254
+  },
+  {
+    "name": "Hot Bagels & More",
+    "kind": "amenity=restaurant;cafe",
+    "metres": 747,
+    "east": 331,
+    "north": -670
+  },
+  {
+    "name": "Westecunk Axe Throwing",
+    "kind": "leisure=axe_throwing",
+    "metres": 750,
+    "east": -580,
+    "north": -476
+  },
+  {
+    "name": "Clam Creek",
+    "kind": "waterway=tidal_channel",
+    "metres": 755,
+    "east": -560,
+    "north": 507
+  },
+  {
+    "name": "Roth-Goldstein's Memorial Chapel",
+    "kind": "amenity=funeral_hall;place_of_mourning",
+    "metres": 757,
+    "east": 398,
+    "north": -644
+  },
+  {
+    "name": "Bungalow Park Civic Association",
+    "kind": "amenity=community_centre",
+    "metres": 765,
+    "east": -748,
+    "north": 161
+  },
+  {
+    "name": "Delaware Avenue Park",
+    "kind": "leisure=park",
+    "metres": 773,
+    "east": -691,
+    "north": -346
+  },
+  {
+    "name": "Optimistic Boat Charters",
+    "kind": "amenity=boat_rental",
+    "metres": 782,
+    "east": -743,
+    "north": 244
+  },
+  {
+    "name": "Shiloh Baptist Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 807,
+    "east": -337,
+    "north": -733
+  },
+  {
+    "name": "Atlantic City Boardwalk",
+    "kind": "bridge=boardwalk",
+    "metres": 872,
+    "east": 123,
+    "north": -863
+  },
+  {
+    "name": "Atlantic City USGS Weather Station",
+    "kind": "man_made=monitoring_station",
+    "metres": 873,
+    "east": -631,
+    "north": 604
+  },
+  {
+    "name": "Absecon Channel at Atlantic City",
+    "kind": "man_made=monitoring_station",
+    "metres": 874,
+    "east": -632,
+    "north": 604
+  },
+  {
+    "name": "Tony Boloney’s",
+    "kind": "amenity=restaurant",
+    "metres": 886,
+    "east": 315,
+    "north": -828
+  },
+  {
+    "name": "Drexel Avenue Park / Clock Tower Park",
+    "kind": "leisure=park",
+    "metres": 889,
+    "east": -819,
+    "north": -346
+  },
+  {
+    "name": "Delta Basin",
+    "kind": "natural=bay",
+    "metres": 896,
+    "east": -894,
+    "north": 62
+  },
+  {
+    "name": "47 MLB",
+    "kind": "man_made=pier",
+    "metres": 898,
+    "east": -656,
+    "north": 613
+  },
+  {
+    "name": "St. Andrew By the Sea Lutheran Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 922,
+    "east": -699,
+    "north": -602
+  },
+  {
+    "name": "Number One Branch",
+    "kind": "railway=abandoned",
+    "metres": 938,
+    "east": -824,
+    "north": -448
+  },
+  {
+    "name": "Baltic Avenue Branch",
+    "kind": "railway=abandoned",
+    "metres": 1304,
+    "east": -1063,
+    "north": -756
+  },
+  {
+    "name": "Brigantine Island",
+    "kind": "place=island",
+    "metres": 5646,
+    "east": 3677,
+    "north": 4284
+  },
+  {
+    "name": "Absecon Island",
+    "kind": "place=island",
+    "metres": 5766,
+    "east": -4873,
+    "north": -3083
+  },
+  {
+    "name": "Brigantine Beach",
+    "kind": "natural=beach",
+    "metres": 6056,
+    "east": 4227,
+    "north": 4337
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "name": "Aayam Art Residency & Studio",
+    "kind": "tourism=guest_house",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Kalaneri Art Gallery",
+    "kind": "tourism=gallery",
+    "metres": 19,
+    "east": 18,
+    "north": 5
+  },
+  {
+    "name": "Kalaneri Academy of Fine Arts",
+    "kind": "amenity=arts_centre",
+    "metres": 23,
+    "east": 16,
+    "north": 17
+  },
+  {
+    "name": "Aangan Life",
+    "kind": "amenity=events_venue",
+    "metres": 27,
+    "east": -15,
+    "north": -22
+  },
+  {
+    "name": "Jal Dhara",
+    "kind": "tourism=picnic_site",
+    "metres": 38,
+    "east": -9,
+    "north": 37
+  },
+  {
+    "name": "JDA Jaldhara",
+    "kind": "leisure=garden",
+    "metres": 48,
+    "east": -31,
+    "north": 36
+  },
+  {
+    "name": "Bharatiya Vidya Bhavan's Vidyashram",
+    "kind": "amenity=school",
+    "metres": 181,
+    "east": -171,
+    "north": -60
+  },
+  {
+    "name": "JLN Marg",
+    "kind": "bridge=yes",
+    "metres": 194,
+    "east": 96,
+    "north": 169
+  },
+  {
+    "name": "My FM 94.3 Jaipur",
+    "kind": "amenity=studio",
+    "metres": 374,
+    "east": -304,
+    "north": -218
+  },
+  {
+    "name": "ALLEN Career Institute, JLN Marg",
+    "kind": "amenity=school",
+    "metres": 409,
+    "east": -339,
+    "north": -228
+  },
+  {
+    "name": "Advanced Heart Care Center",
+    "kind": "amenity=hospital",
+    "metres": 483,
+    "east": -443,
+    "north": -192
+  },
+  {
+    "name": "Hotel Red Fox Jaipur",
+    "kind": "tourism=hotel",
+    "metres": 505,
+    "east": -117,
+    "north": -491
+  },
+  {
+    "name": "Annapurna Canteen",
+    "kind": "amenity=restaurant",
+    "metres": 732,
+    "east": 269,
+    "north": -681
+  },
+  {
+    "name": "Bhagwan Mahaveer Cancer Hospital & Research Centre Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 733,
+    "east": -245,
+    "north": -691
+  },
+  {
+    "name": "Bhagwan Mahaveer Cancer Hospital and Research Center",
+    "kind": "amenity=hospital",
+    "metres": 739,
+    "east": -237,
+    "north": -700
+  },
+  {
+    "name": "Saras Dairy Jaipur",
+    "kind": "man_made=works",
+    "metres": 745,
+    "east": -473,
+    "north": -575
+  },
+  {
+    "name": "Krishna Ram Hospital and Research Centre",
+    "kind": "amenity=hospital",
+    "metres": 776,
+    "east": -752,
+    "north": 193
+  },
+  {
+    "name": "Saras Parlour",
+    "kind": "amenity=restaurant",
+    "metres": 782,
+    "east": -152,
+    "north": -767
+  },
+  {
+    "name": "Jawahar kala Kendra",
+    "kind": "amenity=arts_centre",
+    "metres": 794,
+    "east": 128,
+    "north": 784
+  },
+  {
+    "name": "Vardhman Mahaveer Open University",
+    "kind": "amenity=university",
+    "metres": 818,
+    "east": 325,
+    "north": 751
+  },
+  {
+    "name": "Bhaskar Flyover",
+    "kind": "bridge=yes",
+    "metres": 825,
+    "east": -674,
+    "north": -476
+  },
+  {
+    "name": "Yadav Homeopathic Hospital",
+    "kind": "amenity=hospital",
+    "metres": 829,
+    "east": -770,
+    "north": 306
+  },
+  {
+    "name": "Saras Parlur",
+    "kind": "amenity=food_court",
+    "metres": 836,
+    "east": -138,
+    "north": -825
+  },
+  {
+    "name": "Nalini Hospital",
+    "kind": "amenity=hospital",
+    "metres": 854,
+    "east": -710,
+    "north": -474
+  }
+]

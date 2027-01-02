@@ -1,0 +1,38 @@
+{
+  "poinsettia": {
+    "title": "Euphorbia pulcherrima Blanco1.167-cropped",
+    "creator": "Francisco Manuel Blanco (O.S.A.)",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Euphorbia_pulcherrima_Blanco1.167-cropped.jpg",
+    "width": 1280,
+    "height": 803
+  },
+  "poinsett": {
+    "title": "J.R. Poinsett, Secretary of War LCCN2003656274",
+    "creator": "Popular Graphic Arts",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:J.R._Poinsett,_Secretary_of_War_LCCN2003656274.jpg",
+    "width": 960,
+    "height": 1237
+  },
+  "south-market": {
+    "title": "73-79 South Market",
+    "creator": "ProfReader",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:73-79_South_Market.jpg",
+    "width": 1600,
+    "height": 1279
+  },
+  "market": {
+    "title": "Charleston City Market, Charleston, SC (49330103168)",
+    "creator": "Warren LeMay from Covington, KY, United States",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Charleston_City_Market,_Charleston,_SC_(49330103168).jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

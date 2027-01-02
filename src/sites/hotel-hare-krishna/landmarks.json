@@ -1,0 +1,324 @@
+[
+  {
+    "name": "Hotel Hare Krishna",
+    "kind": "tourism=hotel",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Hotel Sunset Orchha",
+    "kind": "tourism=hotel",
+    "metres": 44,
+    "east": 41,
+    "north": -17
+  },
+  {
+    "name": "All orchha view",
+    "kind": "tourism=hotel",
+    "metres": 123,
+    "east": -24,
+    "north": 121
+  },
+  {
+    "name": "Pharmacy/Doctor",
+    "kind": "amenity=pharmacy",
+    "metres": 187,
+    "east": 171,
+    "north": -76
+  },
+  {
+    "name": "Orchha hut Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 215,
+    "east": 200,
+    "north": -78
+  },
+  {
+    "name": "Orchha view g h",
+    "kind": "tourism=hostel",
+    "metres": 318,
+    "east": 304,
+    "north": -95
+  },
+  {
+    "name": "Temple View Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 319,
+    "east": 317,
+    "north": -32
+  },
+  {
+    "name": "Rimjhim Raj Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 340,
+    "east": 338,
+    "north": -33
+  },
+  {
+    "name": "Ram Mandir",
+    "kind": "historic=yes",
+    "metres": 374,
+    "east": 354,
+    "north": -120
+  },
+  {
+    "name": "Ram-Raja",
+    "kind": "historic=monument",
+    "metres": 423,
+    "east": 406,
+    "north": -118
+  },
+  {
+    "name": "Sawan Bhado",
+    "kind": "historic=yes",
+    "metres": 439,
+    "east": 435,
+    "north": -60
+  },
+  {
+    "name": "Chatturbhuja Mandir",
+    "kind": "historic=monument",
+    "metres": 456,
+    "east": 411,
+    "north": -197
+  },
+  {
+    "name": "Orchha",
+    "kind": "place=town",
+    "metres": 465,
+    "east": 452,
+    "north": 108
+  },
+  {
+    "name": "Shri Mahant Guesthouse",
+    "kind": "tourism=hotel",
+    "metres": 478,
+    "east": 466,
+    "north": -105
+  },
+  {
+    "name": "Lakshmi-Narayan Temple",
+    "kind": "historic=monument",
+    "metres": 508,
+    "east": -498,
+    "north": 100
+  },
+  {
+    "name": "Maa Annapurna Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 508,
+    "east": 497,
+    "north": -103
+  },
+  {
+    "name": "Open Sky Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 508,
+    "east": 507,
+    "north": -28
+  },
+  {
+    "name": "Moon Light Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 514,
+    "east": 514,
+    "north": -8
+  },
+  {
+    "name": "Bhola Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 545,
+    "east": 530,
+    "north": -125
+  },
+  {
+    "name": "Sharma Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 551,
+    "east": 512,
+    "north": -203
+  },
+  {
+    "name": "Laxmi Betwa Tarang Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 560,
+    "east": 544,
+    "north": -133
+  },
+  {
+    "name": "Monarch Rama Hotel",
+    "kind": "tourism=hotel",
+    "metres": 563,
+    "east": 541,
+    "north": 156
+  },
+  {
+    "name": "Millan",
+    "kind": "amenity=restaurant",
+    "metres": 565,
+    "east": 551,
+    "north": -125
+  },
+  {
+    "name": "Bundeli Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 571,
+    "east": 525,
+    "north": -225
+  },
+  {
+    "name": "Mediterraneo",
+    "kind": "amenity=restaurant",
+    "metres": 576,
+    "east": 522,
+    "north": -243
+  },
+  {
+    "name": "Fort View GuestHouse",
+    "kind": "tourism=hotel",
+    "metres": 577,
+    "east": 561,
+    "north": 133
+  },
+  {
+    "name": "Hotel Ganpati Palace",
+    "kind": "tourism=guest_house",
+    "metres": 578,
+    "east": 569,
+    "north": 100
+  },
+  {
+    "name": "Indiana Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 585,
+    "east": 525,
+    "north": -259
+  },
+  {
+    "name": "Ram Raja Restaurant & Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 589,
+    "east": 575,
+    "north": -129
+  },
+  {
+    "name": "Water Viewpoint",
+    "kind": "tourism=viewpoint",
+    "metres": 637,
+    "east": 397,
+    "north": -498
+  },
+  {
+    "name": "Amar Mahal",
+    "kind": "tourism=hotel",
+    "metres": 695,
+    "east": 292,
+    "north": -631
+  },
+  {
+    "name": "रेस्टॉरेन्ट नोमाड्स",
+    "kind": "amenity=restaurant",
+    "metres": 720,
+    "east": 537,
+    "north": -479
+  },
+  {
+    "name": "Hotel Shree Ram Baghwan",
+    "kind": "tourism=hotel",
+    "metres": 749,
+    "east": -738,
+    "north": -126
+  },
+  {
+    "name": "Rasalda ki kothi",
+    "kind": "tourism=attraction",
+    "metres": 757,
+    "east": 757,
+    "north": -23
+  },
+  {
+    "name": "Sunrise",
+    "kind": "tourism=hotel",
+    "metres": 769,
+    "east": 550,
+    "north": -537
+  },
+  {
+    "name": "Raj Mahal",
+    "kind": "historic=palace",
+    "metres": 779,
+    "east": 755,
+    "north": -190
+  },
+  {
+    "name": "Yuvraj",
+    "kind": "tourism=hotel",
+    "metres": 781,
+    "east": 545,
+    "north": -560
+  },
+  {
+    "name": "Shish Mahal",
+    "kind": "historic=yes",
+    "metres": 804,
+    "east": 795,
+    "north": -123
+  },
+  {
+    "name": "Janki Villas",
+    "kind": "tourism=hotel",
+    "metres": 815,
+    "east": 469,
+    "north": -666
+  },
+  {
+    "name": "Sheesh Mahal Hotel",
+    "kind": "tourism=hotel",
+    "metres": 816,
+    "east": 807,
+    "north": -121
+  },
+  {
+    "name": "Betwa Retreat",
+    "kind": "tourism=hotel",
+    "metres": 833,
+    "east": 425,
+    "north": -716
+  },
+  {
+    "name": "Chaï stand",
+    "kind": "amenity=cafe",
+    "metres": 861,
+    "east": 512,
+    "north": -692
+  },
+  {
+    "name": "Jahangiri Mahal",
+    "kind": "historic=palace",
+    "metres": 864,
+    "east": 853,
+    "north": -140
+  },
+  {
+    "name": "Orchha Resort",
+    "kind": "tourism=hotel",
+    "metres": 873,
+    "east": 380,
+    "north": -786
+  },
+  {
+    "name": "Orchha Fort",
+    "kind": "historic=fort",
+    "metres": 894,
+    "east": 869,
+    "north": -208
+  },
+  {
+    "name": "Pravin Raj Mahal",
+    "kind": "historic=palace",
+    "metres": 895,
+    "east": 895,
+    "north": -21
+  }
+]

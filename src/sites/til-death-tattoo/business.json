@@ -1,0 +1,54 @@
+{
+  "osm": "node/11445317851",
+  "name": "Til Death Tattoo",
+  "country": "US",
+  "kind": "shop=tattoo",
+  "phone": "+1-423-900-7523",
+  "street": "116 East Market Street",
+  "city": "Johnson City",
+  "state": "TN",
+  "postcode": "37604",
+  "lat": 36.3171352,
+  "lon": -82.3521489,
+  "social": "https://www.facebook.com/p/Til-Death-Tattoo-61559482175835/",
+  "timeZone": "America/New_York",
+  "week": [
+    [],
+    [
+      [
+        "12:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "12:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "12:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "12:00",
+        "20:00"
+      ]
+    ],
+    [
+      [
+        "12:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "12:00",
+        "22:00"
+      ]
+    ]
+  ]
+}

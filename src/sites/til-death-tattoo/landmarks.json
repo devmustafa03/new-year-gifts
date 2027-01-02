@@ -1,0 +1,611 @@
+[
+  {
+    "name": "Numan's Cafe & Sports Bar",
+    "kind": "amenity=bar",
+    "metres": 29,
+    "east": 25,
+    "north": -14
+  },
+  {
+    "name": "Wallace Theatre",
+    "kind": "amenity=theatre",
+    "metres": 32,
+    "east": -6,
+    "north": -31
+  },
+  {
+    "name": "Capone's",
+    "kind": "amenity=restaurant",
+    "metres": 39,
+    "east": 38,
+    "north": -7
+  },
+  {
+    "name": "Holy Taco Cantina",
+    "kind": "amenity=restaurant",
+    "metres": 41,
+    "east": -17,
+    "north": -37
+  },
+  {
+    "name": "The HideAway",
+    "kind": "amenity=nightclub",
+    "metres": 64,
+    "east": 64,
+    "north": -4
+  },
+  {
+    "name": "Majestic Park",
+    "kind": "leisure=park",
+    "metres": 71,
+    "east": 70,
+    "north": 9
+  },
+  {
+    "name": "The Black Olive",
+    "kind": "amenity=restaurant",
+    "metres": 76,
+    "east": 1,
+    "north": -76
+  },
+  {
+    "name": "Johnson City",
+    "kind": "place=city",
+    "metres": 79,
+    "east": -68,
+    "north": -41
+  },
+  {
+    "name": "Freiberg's",
+    "kind": "amenity=restaurant",
+    "metres": 81,
+    "east": -38,
+    "north": -71
+  },
+  {
+    "name": "Diablo's Mexican Bar & Grill",
+    "kind": "amenity=restaurant",
+    "metres": 82,
+    "east": 45,
+    "north": -68
+  },
+  {
+    "name": "Fischman Gallery",
+    "kind": "tourism=gallery",
+    "metres": 85,
+    "east": -84,
+    "north": 15
+  },
+  {
+    "name": "Downtown Square Breezeway",
+    "kind": "tourism=attraction",
+    "metres": 91,
+    "east": 58,
+    "north": -70
+  },
+  {
+    "name": "Lady of the Fountain",
+    "kind": "amenity=fountain",
+    "metres": 97,
+    "east": -55,
+    "north": -80
+  },
+  {
+    "name": "Voodoo Chicken",
+    "kind": "amenity=restaurant",
+    "metres": 99,
+    "east": -95,
+    "north": 28
+  },
+  {
+    "name": "Spring Street Sandwich Company",
+    "kind": "amenity=fast_food",
+    "metres": 103,
+    "east": -23,
+    "north": -100
+  },
+  {
+    "name": "VCV Studio",
+    "kind": "amenity=studio",
+    "metres": 103,
+    "east": 94,
+    "north": -42
+  },
+  {
+    "name": "Taste Budz",
+    "kind": "amenity=restaurant",
+    "metres": 111,
+    "east": 101,
+    "north": 47
+  },
+  {
+    "name": "Dos Gatos Coffee Bar",
+    "kind": "amenity=cafe",
+    "metres": 117,
+    "east": 113,
+    "north": -31
+  },
+  {
+    "name": "Smokey Mountain Grub",
+    "kind": "amenity=restaurant",
+    "metres": 132,
+    "east": -62,
+    "north": -117
+  },
+  {
+    "name": "The Generalist",
+    "kind": "historic=building",
+    "metres": 135,
+    "east": 134,
+    "north": -20
+  },
+  {
+    "name": "Wonderland Lounge & Grill",
+    "kind": "amenity=bar",
+    "metres": 140,
+    "east": 36,
+    "north": -135
+  },
+  {
+    "name": "Johnson City Sign",
+    "kind": "tourism=attraction",
+    "metres": 146,
+    "east": -126,
+    "north": 73
+  },
+  {
+    "name": "Twisted Fork",
+    "kind": "amenity=restaurant",
+    "metres": 147,
+    "east": 147,
+    "north": 2
+  },
+  {
+    "name": "Red Meze",
+    "kind": "amenity=restaurant",
+    "metres": 147,
+    "east": -55,
+    "north": -136
+  },
+  {
+    "name": "Brush Creek",
+    "kind": "man_made=pipeline",
+    "metres": 149,
+    "east": -34,
+    "north": 145
+  },
+  {
+    "name": "Spring Street Park",
+    "kind": "leisure=park",
+    "metres": 154,
+    "east": -49,
+    "north": -146
+  },
+  {
+    "name": "Downtown Yoga Center",
+    "kind": "leisure=fitness_centre",
+    "metres": 159,
+    "east": 20,
+    "north": -158
+  },
+  {
+    "name": "Appalachian Hookah Lounge and Bar",
+    "kind": "amenity=hookah_lounge",
+    "metres": 161,
+    "east": 4,
+    "north": -161
+  },
+  {
+    "name": "Tipton Gallery",
+    "kind": "tourism=gallery",
+    "metres": 173,
+    "east": 13,
+    "north": -173
+  },
+  {
+    "name": "The Moon Coffee and Tea House",
+    "kind": "amenity=cafe",
+    "metres": 174,
+    "east": 168,
+    "north": 47
+  },
+  {
+    "name": "Munsey Memorial United Methodist Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 187,
+    "east": 126,
+    "north": 138
+  },
+  {
+    "name": "Mulligan's Irish Pub",
+    "kind": "amenity=pub",
+    "metres": 188,
+    "east": 188,
+    "north": 2
+  },
+  {
+    "name": "Label",
+    "kind": "amenity=restaurant",
+    "metres": 192,
+    "east": -13,
+    "north": -192
+  },
+  {
+    "name": "Tipton Street Pub",
+    "kind": "amenity=pub",
+    "metres": 193,
+    "east": -36,
+    "north": -190
+  },
+  {
+    "name": "Vino Noir Wine & Tapas",
+    "kind": "amenity=bar",
+    "metres": 204,
+    "east": 202,
+    "north": 29
+  },
+  {
+    "name": "King Commons Park",
+    "kind": "leisure=park",
+    "metres": 204,
+    "east": -179,
+    "north": 97
+  },
+  {
+    "name": "Atlantic Ale House",
+    "kind": "amenity=bar",
+    "metres": 209,
+    "east": -206,
+    "north": 37
+  },
+  {
+    "name": "Soluna Sage",
+    "kind": "leisure=fitness_centre",
+    "metres": 217,
+    "east": 191,
+    "north": 102
+  },
+  {
+    "name": "Juan Siao",
+    "kind": "amenity=restaurant",
+    "metres": 217,
+    "east": -38,
+    "north": -214
+  },
+  {
+    "name": "Mid City Grill",
+    "kind": "amenity=restaurant",
+    "metres": 235,
+    "east": -197,
+    "north": -129
+  },
+  {
+    "name": "324east",
+    "kind": "amenity=events_venue",
+    "metres": 245,
+    "east": 243,
+    "north": 34
+  },
+  {
+    "name": "Johnson City Transit Center",
+    "kind": "amenity=bus_station",
+    "metres": 256,
+    "east": -253,
+    "north": -37
+  },
+  {
+    "name": "The Gallery",
+    "kind": "amenity=events_venue",
+    "metres": 257,
+    "east": 111,
+    "north": -232
+  },
+  {
+    "name": "Blue's Brews Co. Brew Garden",
+    "kind": "amenity=cafe",
+    "metres": 257,
+    "east": 176,
+    "north": -187
+  },
+  {
+    "name": "The Feisty Pigeon",
+    "kind": "amenity=bar",
+    "metres": 258,
+    "east": 189,
+    "north": -176
+  },
+  {
+    "name": "NS Knoxville District Bristol Line",
+    "kind": "railway=rail",
+    "metres": 258,
+    "east": 78,
+    "north": 246
+  },
+  {
+    "name": "Southern Craft BBQ",
+    "kind": "amenity=restaurant",
+    "metres": 259,
+    "east": 105,
+    "north": -237
+  },
+  {
+    "name": "White Duck Taco Shop",
+    "kind": "amenity=restaurant",
+    "metres": 279,
+    "east": -111,
+    "north": -256
+  },
+  {
+    "name": "Downtown Christian Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 284,
+    "east": 263,
+    "north": 107
+  },
+  {
+    "name": "First Presbyterian Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 294,
+    "east": -278,
+    "north": -97
+  },
+  {
+    "name": "WJHL-TV News Channel 11/ABC Tri-Cities",
+    "kind": "amenity=studio",
+    "metres": 294,
+    "east": 289,
+    "north": 53
+  },
+  {
+    "name": "Yee-Haw Brewing Company",
+    "kind": "amenity=bar",
+    "metres": 324,
+    "east": -134,
+    "north": -295
+  },
+  {
+    "name": "BURG’r & BARREL",
+    "kind": "amenity=restaurant",
+    "metres": 334,
+    "east": -78,
+    "north": -325
+  },
+  {
+    "name": "Magic Wok Chinese Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 343,
+    "east": 297,
+    "north": -172
+  },
+  {
+    "name": "Central Baptist Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 352,
+    "east": -119,
+    "north": 331
+  },
+  {
+    "name": "Johnson City Public Library",
+    "kind": "amenity=library",
+    "metres": 361,
+    "east": -210,
+    "north": 294
+  },
+  {
+    "name": "Saint Marys Catholic Church (Historic)",
+    "kind": "amenity=place_of_worship",
+    "metres": 364,
+    "east": 298,
+    "north": 209
+  },
+  {
+    "name": "El Ranchito Authentic Mexican Food",
+    "kind": "amenity=restaurant",
+    "metres": 367,
+    "east": 312,
+    "north": -193
+  },
+  {
+    "name": "Saint Marys School",
+    "kind": "amenity=school",
+    "metres": 394,
+    "east": 255,
+    "north": 300
+  },
+  {
+    "name": "James H. Quillen Parkway",
+    "kind": "bridge=yes",
+    "metres": 415,
+    "east": 414,
+    "north": -22
+  },
+  {
+    "name": "Philosopher's House",
+    "kind": "amenity=cafe",
+    "metres": 428,
+    "east": -363,
+    "north": 226
+  },
+  {
+    "name": "Founders Park",
+    "kind": "leisure=park",
+    "metres": 431,
+    "east": -248,
+    "north": -352
+  },
+  {
+    "name": "Saint John's Episcopal Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 463,
+    "east": -236,
+    "north": 398
+  },
+  {
+    "name": "First United Methodist Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 526,
+    "east": 230,
+    "north": -473
+  },
+  {
+    "name": "Columbus Powell Central Office",
+    "kind": "amenity=school",
+    "metres": 538,
+    "east": 426,
+    "north": -328
+  },
+  {
+    "name": "Elm Street",
+    "kind": "bridge=yes",
+    "metres": 547,
+    "east": 252,
+    "north": 486
+  },
+  {
+    "name": "East Tennessee Railway",
+    "kind": "railway=rail",
+    "metres": 566,
+    "east": 565,
+    "north": -41
+  },
+  {
+    "name": "Knoxville District Bristol Line",
+    "kind": "railway=rail",
+    "metres": 595,
+    "east": -421,
+    "north": -421
+  },
+  {
+    "name": "Groovy Grover's",
+    "kind": "amenity=restaurant",
+    "metres": 613,
+    "east": -229,
+    "north": -569
+  },
+  {
+    "name": "787 Bar & Grill",
+    "kind": "amenity=restaurant",
+    "metres": 615,
+    "east": 430,
+    "north": -440
+  },
+  {
+    "name": "Timber!",
+    "kind": "amenity=restaurant",
+    "metres": 618,
+    "east": -165,
+    "north": -596
+  },
+  {
+    "name": "McDonald's",
+    "kind": "amenity=fast_food",
+    "metres": 653,
+    "east": 590,
+    "north": 280
+  },
+  {
+    "name": "Locust Street Church of Christ",
+    "kind": "amenity=place_of_worship",
+    "metres": 656,
+    "east": 380,
+    "north": -535
+  },
+  {
+    "name": "Knoxville District Bristol Line (yes)",
+    "kind": "bridge=yes",
+    "metres": 666,
+    "east": 257,
+    "north": 614
+  },
+  {
+    "name": "Tennessee Hills Brewstillery",
+    "kind": "amenity=pub",
+    "metres": 678,
+    "east": -293,
+    "north": -611
+  },
+  {
+    "name": "Scratch Pizza",
+    "kind": "amenity=restaurant",
+    "metres": 702,
+    "east": -444,
+    "north": 544
+  },
+  {
+    "name": "Fearless Coffee & Kitchen",
+    "kind": "amenity=cafe",
+    "metres": 716,
+    "east": -324,
+    "north": -639
+  },
+  {
+    "name": "Bethlehem Lutheran Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 728,
+    "east": -263,
+    "north": 679
+  },
+  {
+    "name": "N C Love Addition",
+    "kind": "place=hamlet",
+    "metres": 739,
+    "east": -667,
+    "north": -319
+  },
+  {
+    "name": "Johnson City Brewing Company Production Facility",
+    "kind": "man_made=works",
+    "metres": 756,
+    "east": 755,
+    "north": 29
+  },
+  {
+    "name": "Carver Park",
+    "kind": "leisure=park",
+    "metres": 770,
+    "east": -765,
+    "north": 84
+  },
+  {
+    "name": "DQ Grill & Chill",
+    "kind": "amenity=fast_food",
+    "metres": 772,
+    "east": 692,
+    "north": 343
+  },
+  {
+    "name": "Johnson City Fire Station 3",
+    "kind": "amenity=fire_station",
+    "metres": 812,
+    "east": 732,
+    "north": 352
+  },
+  {
+    "name": "Powell Square Park",
+    "kind": "leisure=park",
+    "metres": 861,
+    "east": 416,
+    "north": -754
+  },
+  {
+    "name": "Legion Street Rec Center & Pool",
+    "kind": "leisure=park",
+    "metres": 888,
+    "east": 851,
+    "north": 255
+  },
+  {
+    "name": "East Park",
+    "kind": "place=hamlet",
+    "metres": 891,
+    "east": 853,
+    "north": -257
+  },
+  {
+    "name": "United States Post Office",
+    "kind": "amenity=post_office",
+    "metres": 935,
+    "east": 881,
+    "north": 313
+  }
+]
