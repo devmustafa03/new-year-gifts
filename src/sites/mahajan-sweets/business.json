@@ -1,0 +1,59 @@
+{
+  "osm": "way/1524311602",
+  "name": "Mahajan Sweets & Namkeen Shop",
+  "country": "IN",
+  "kind": "shop=bakery",
+  "phone": "+91 9888462051",
+  "street": "Civil Line Road",
+  "city": "Gurdaspur",
+  "state": "Punjab",
+  "postcode": "143521",
+  "lat": 32.0428564,
+  "lon": 75.407942,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "08:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "19:00"
+      ]
+    ]
+  ]
+}

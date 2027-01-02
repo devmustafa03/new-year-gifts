@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Natural View Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 10,
+    "east": -2,
+    "north": 10
+  },
+  {
+    "name": "Rainbow Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 14,
+    "east": -2,
+    "north": -14
+  },
+  {
+    "name": "Lal Ghat",
+    "kind": "tourism=attraction",
+    "metres": 20,
+    "east": -18,
+    "north": -9
+  },
+  {
+    "name": "Jaiwana Haveli",
+    "kind": "tourism=hotel",
+    "metres": 27,
+    "east": 12,
+    "north": 24
+  },
+  {
+    "name": "Devraj Niwas",
+    "kind": "tourism=hotel",
+    "metres": 27,
+    "east": 2,
+    "north": 27
+  },
+  {
+    "name": "Flavours - Roof Top Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 32,
+    "east": 10,
+    "north": -30
+  },
+  {
+    "name": "Kankarwar Haweli",
+    "kind": "tourism=hotel",
+    "metres": 38,
+    "east": -3,
+    "north": -38
+  },
+  {
+    "name": "Lal Ghat Guest house",
+    "kind": "tourism=guest_house",
+    "metres": 41,
+    "east": 11,
+    "north": 40
+  },
+  {
+    "name": "Hotel Udaigarh",
+    "kind": "tourism=hotel",
+    "metres": 53,
+    "east": 52,
+    "north": -9
+  },
+  {
+    "name": "Mewar Haveli & Restaurant",
+    "kind": "tourism=guest_house",
+    "metres": 54,
+    "east": 15,
+    "north": 52
+  },
+  {
+    "name": "Bunkyard",
+    "kind": "tourism=hostel",
+    "metres": 57,
+    "east": 39,
+    "north": 42
+  },
+  {
+    "name": "Dreamyard Backpackers",
+    "kind": "tourism=hostel",
+    "metres": 61,
+    "east": 42,
+    "north": 44
+  },
+  {
+    "name": "Jagat Niwas Palace",
+    "kind": "tourism=hotel",
+    "metres": 67,
+    "east": 8,
+    "north": -67
+  },
+  {
+    "name": "Doctor Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 74,
+    "east": 41,
+    "north": 62
+  },
+  {
+    "name": "Krishna Niwas",
+    "kind": "tourism=guest_house",
+    "metres": 81,
+    "east": 32,
+    "north": 74
+  },
+  {
+    "name": "Bagore-ki-Haveli",
+    "kind": "historic=castle",
+    "metres": 81,
+    "east": -4,
+    "north": 81
+  },
+  {
+    "name": "Shiva Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 86,
+    "east": 61,
+    "north": -61
+  },
+  {
+    "name": "Jagat Shiromani",
+    "kind": "amenity=place_of_worship",
+    "metres": 106,
+    "east": 102,
+    "north": -29
+  },
+  {
+    "name": "Nav Ghat",
+    "kind": "tourism=attraction",
+    "metres": 108,
+    "east": -4,
+    "north": -108
+  },
+  {
+    "name": "The Tiger",
+    "kind": "tourism=hotel",
+    "metres": 113,
+    "east": -7,
+    "north": 113
+  },
+  {
+    "name": "The Mama",
+    "kind": "tourism=hotel",
+    "metres": 117,
+    "east": -5,
+    "north": 117
+  },
+  {
+    "name": "Mohan Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 118,
+    "east": -118,
+    "north": 10
+  },
+  {
+    "name": "Boho",
+    "kind": "amenity=cafe",
+    "metres": 120,
+    "east": -9,
+    "north": 120
+  },
+  {
+    "name": "Gangaur Ghat",
+    "kind": "tourism=attraction",
+    "metres": 121,
+    "east": -50,
+    "north": 110
+  },
+  {
+    "name": "Poonam Haveli",
+    "kind": "tourism=hotel",
+    "metres": 121,
+    "east": 48,
+    "north": 111
+  },
+  {
+    "name": "Brew Villa",
+    "kind": "amenity=cafe",
+    "metres": 126,
+    "east": 14,
+    "north": 125
+  },
+  {
+    "name": "Lake View",
+    "kind": "tourism=guest_house",
+    "metres": 129,
+    "east": 66,
+    "north": 111
+  },
+  {
+    "name": "Gateway",
+    "kind": "amenity=restaurant",
+    "metres": 130,
+    "east": 129,
+    "north": -13
+  },
+  {
+    "name": "Nagar Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 132,
+    "east": 18,
+    "north": 131
+  },
+  {
+    "name": "Govindam art gallery & handicraft",
+    "kind": "tourism=gallery",
+    "metres": 134,
+    "east": -24,
+    "north": 132
+  },
+  {
+    "name": "Gangaur Palace",
+    "kind": "tourism=hotel",
+    "metres": 134,
+    "east": 13,
+    "north": 133
+  },
+  {
+    "name": "Cafe Edelweiss",
+    "kind": "amenity=cafe",
+    "metres": 135,
+    "east": -8,
+    "north": 135
+  },
+  {
+    "name": "Neelam",
+    "kind": "amenity=restaurant",
+    "metres": 138,
+    "east": 64,
+    "north": 122
+  },
+  {
+    "name": "Wind View",
+    "kind": "amenity=cafe",
+    "metres": 138,
+    "east": 62,
+    "north": 123
+  },
+  {
+    "name": "Green Grotto",
+    "kind": "amenity=cafe",
+    "metres": 139,
+    "east": -39,
+    "north": 133
+  },
+  {
+    "name": "Jag niwas",
+    "kind": "tourism=guest_house",
+    "metres": 140,
+    "east": 43,
+    "north": 133
+  },
+  {
+    "name": "Vicky's Office",
+    "kind": "amenity=bureau_de_change",
+    "metres": 140,
+    "east": 65,
+    "north": 124
+  },
+  {
+    "name": "Café Namaste & Natural City View",
+    "kind": "amenity=cafe",
+    "metres": 143,
+    "east": 12,
+    "north": 142
+  },
+  {
+    "name": "Govinda's cafeteria",
+    "kind": "amenity=cafe",
+    "metres": 143,
+    "east": 142,
+    "north": -18
+  },
+  {
+    "name": "Natural Lake View",
+    "kind": "amenity=restaurant",
+    "metres": 143,
+    "east": 36,
+    "north": 138
+  },
+  {
+    "name": "Govindam Palace",
+    "kind": "tourism=hotel",
+    "metres": 144,
+    "east": 143,
+    "north": -15
+  },
+  {
+    "name": "Millets of Mewar",
+    "kind": "amenity=restaurant",
+    "metres": 144,
+    "east": 140,
+    "north": 35
+  },
+  {
+    "name": "Jagdish Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 145,
+    "east": 128,
+    "north": 68
+  },
+  {
+    "name": "café la comida",
+    "kind": "amenity=cafe",
+    "metres": 146,
+    "east": 69,
+    "north": 129
+  },
+  {
+    "name": "Pichola Haveli",
+    "kind": "tourism=hotel",
+    "metres": 146,
+    "east": -36,
+    "north": 141
+  },
+  {
+    "name": "Vyom Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 148,
+    "east": 95,
+    "north": 113
+  },
+  {
+    "name": "Sun N Moon",
+    "kind": "amenity=restaurant",
+    "metres": 150,
+    "east": 59,
+    "north": 138
+  },
+  {
+    "name": "Barefoot Boutique",
+    "kind": "tourism=hotel",
+    "metres": 150,
+    "east": -39,
+    "north": 145
+  },
+  {
+    "name": "City Lights",
+    "kind": "tourism=hostel",
+    "metres": 154,
+    "east": 49,
+    "north": 146
+  },
+  {
+    "name": "Marwadi Bhojnalya",
+    "kind": "amenity=restaurant",
+    "metres": 158,
+    "east": 121,
+    "north": 101
+  },
+  {
+    "name": "Patwa Haveli",
+    "kind": "tourism=guest_house",
+    "metres": 159,
+    "east": 117,
+    "north": 107
+  },
+  {
+    "name": "Radha Krishna",
+    "kind": "amenity=restaurant",
+    "metres": 161,
+    "east": 152,
+    "north": 54
+  },
+  {
+    "name": "Namaste",
+    "kind": "amenity=restaurant",
+    "metres": 161,
+    "east": 15,
+    "north": 160
+  },
+  {
+    "name": "cafe RA",
+    "kind": "amenity=restaurant",
+    "metres": 161,
+    "east": 125,
+    "north": 101
+  },
+  {
+    "name": "Marwadi Bhojnalaya",
+    "kind": "amenity=restaurant",
+    "metres": 164,
+    "east": 134,
+    "north": 94
+  },
+  {
+    "name": "109 Cafe",
+    "kind": "amenity=cafe",
+    "metres": 165,
+    "east": 28,
+    "north": 163
+  },
+  {
+    "name": "Pipli Ghat",
+    "kind": "tourism=attraction",
+    "metres": 167,
+    "east": -6,
+    "north": -167
+  },
+  {
+    "name": "Old Legacy",
+    "kind": "amenity=restaurant",
+    "metres": 167,
+    "east": 142,
+    "north": 88
+  },
+  {
+    "name": "Jheel Kinara",
+    "kind": "tourism=hotel",
+    "metres": 168,
+    "east": -50,
+    "north": 160
+  },
+  {
+    "name": "Ashoka arts",
+    "kind": "tourism=artwork",
+    "metres": 172,
+    "east": 3,
+    "north": 172
+  },
+  {
+    "name": "Ishwar Palace",
+    "kind": "tourism=guest_house",
+    "metres": 177,
+    "east": -4,
+    "north": 177
+  },
+  {
+    "name": "कुल कैफे",
+    "kind": "amenity=cafe",
+    "metres": 177,
+    "east": 12,
+    "north": 177
+  },
+  {
+    "name": "The Village",
+    "kind": "amenity=restaurant",
+    "metres": 180,
+    "east": 1,
+    "north": 180
+  },
+  {
+    "name": "Puskar Café",
+    "kind": "amenity=cafe",
+    "metres": 181,
+    "east": 7,
+    "north": 181
+  },
+  {
+    "name": "Black Pepper",
+    "kind": "amenity=restaurant",
+    "metres": 190,
+    "east": 20,
+    "north": 189
+  },
+  {
+    "name": "Shalom Backpackers",
+    "kind": "tourism=hostel",
+    "metres": 193,
+    "east": -20,
+    "north": 192
+  },
+  {
+    "name": "Gokul Roof Top",
+    "kind": "amenity=restaurant",
+    "metres": 195,
+    "east": -25,
+    "north": 193
+  },
+  {
+    "name": "Sunset View",
+    "kind": "tourism=hotel",
+    "metres": 195,
+    "east": -46,
+    "north": 190
+  },
+  {
+    "name": "ghat",
+    "kind": "tourism=attraction",
+    "metres": 195,
+    "east": -62,
+    "north": 185
+  },
+  {
+    "name": "Minerwa",
+    "kind": "tourism=guest_house",
+    "metres": 196,
+    "east": -25,
+    "north": 194
+  },
+  {
+    "name": "Mayur Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 197,
+    "east": 185,
+    "north": 68
+  },
+  {
+    "name": "omelette",
+    "kind": "amenity=fast_food",
+    "metres": 197,
+    "east": -18,
+    "north": 196
+  },
+  {
+    "name": "Roop Ghat",
+    "kind": "tourism=attraction",
+    "metres": 198,
+    "east": -5,
+    "north": -198
+  },
+  {
+    "name": "Lago",
+    "kind": "amenity=restaurant",
+    "metres": 198,
+    "east": -53,
+    "north": 191
+  },
+  {
+    "name": "Mavi",
+    "kind": "amenity=cafe",
+    "metres": 200,
+    "east": -18,
+    "north": 199
+  },
+  {
+    "name": "Hosteller",
+    "kind": "tourism=hostel",
+    "metres": 205,
+    "east": -10,
+    "north": 205
+  },
+  {
+    "name": "Cafe Satori",
+    "kind": "amenity=cafe",
+    "metres": 207,
+    "east": -20,
+    "north": 206
+  },
+  {
+    "name": "Jheel's Ginger Coffee Bar & Bakery",
+    "kind": "amenity=cafe",
+    "metres": 208,
+    "east": -60,
+    "north": 199
+  },
+  {
+    "name": "Athenas",
+    "kind": "tourism=hotel",
+    "metres": 211,
+    "east": -15,
+    "north": 210
+  },
+  {
+    "name": "Old Jheel´s Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 212,
+    "east": -62,
+    "north": 203
+  },
+  {
+    "name": "Baba Palace",
+    "kind": "tourism=hotel",
+    "metres": 216,
+    "east": 199,
+    "north": 84
+  },
+  {
+    "name": "Satori",
+    "kind": "amenity=cafe",
+    "metres": 219,
+    "east": -29,
+    "north": 217
+  },
+  {
+    "name": "Shree Vinayak",
+    "kind": "amenity=restaurant",
+    "metres": 219,
+    "east": 190,
+    "north": 108
+  },
+  {
+    "name": "Kesar Palace",
+    "kind": "tourism=apartment",
+    "metres": 221,
+    "east": -41,
+    "north": 217
+  },
+  {
+    "name": "Anna",
+    "kind": "amenity=restaurant",
+    "metres": 223,
+    "east": 192,
+    "north": 113
+  },
+  {
+    "name": "Lake Pichola",
+    "kind": "tourism=hotel",
+    "metres": 226,
+    "east": -216,
+    "north": 66
+  },
+  {
+    "name": "Hotel Amet Haveli",
+    "kind": "tourism=hotel",
+    "metres": 227,
+    "east": -216,
+    "north": -70
+  },
+  {
+    "name": "Hari Garh Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 227,
+    "east": -215,
+    "north": 74
+  },
+  {
+    "name": "Blue Moon",
+    "kind": "amenity=restaurant",
+    "metres": 227,
+    "east": -226,
+    "north": 16
+  },
+  {
+    "name": "Corner Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 236,
+    "east": -51,
+    "north": 230
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "tumbi": {
+    "title": "Thumbi 2",
+    "creator": "Emma dusepo",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thumbi_2.jpg",
+    "width": 1280,
+    "height": 265
+  },
+  "console": {
+    "title": "Console photo at Off the wall studio",
+    "creator": "Jessejameskid",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Console_photo_at_Off_the_wall_studio.jpg",
+    "width": 1600,
+    "height": 1071
+  },
+  "wheat": {
+    "title": "Wheat Field - panoramio (3)",
+    "creator": "vikas bishnoi",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wheat_Field_-_panoramio_(3).jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "microphone": {
+    "title": "AKG C12VR, C414B-XLS",
+    "creator": "Hens Zimmerman from Zeist, The Netherlands",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AKG_C12VR,_C414B-XLS.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

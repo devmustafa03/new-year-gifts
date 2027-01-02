@@ -1,0 +1,247 @@
+[
+  {
+    "name": "Super Bodies Fitness Center",
+    "kind": "leisure=fitness_centre",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Shastri Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 133,
+    "east": -127,
+    "north": -40
+  },
+  {
+    "name": "Krishna temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 161,
+    "east": 69,
+    "north": -146
+  },
+  {
+    "name": "Jodhpur Medical College Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 301,
+    "east": 224,
+    "north": 201
+  },
+  {
+    "name": "Shastri Nagar (suburb)",
+    "kind": "place=suburb",
+    "metres": 385,
+    "east": -342,
+    "north": 177
+  },
+  {
+    "name": "Dr Sampurnanand Medical College",
+    "kind": "amenity=college",
+    "metres": 388,
+    "east": 286,
+    "north": 262
+  },
+  {
+    "name": "Mahadev medical and general store",
+    "kind": "amenity=pharmacy",
+    "metres": 393,
+    "east": 25,
+    "north": -392
+  },
+  {
+    "name": "Dr. S.N.Medical College Hospital, Jodhpur",
+    "kind": "amenity=hospital",
+    "metres": 396,
+    "east": 280,
+    "north": 280
+  },
+  {
+    "name": "Mathura Das Mathur Government Hospital Blood Bank",
+    "kind": "amenity=hospital",
+    "metres": 434,
+    "east": 409,
+    "north": -144
+  },
+  {
+    "name": "Mathuradas Mathur Hospital",
+    "kind": "amenity=hospital",
+    "metres": 456,
+    "east": 300,
+    "north": -343
+  },
+  {
+    "name": "Aunty's Pizza",
+    "kind": "amenity=restaurant",
+    "metres": 476,
+    "east": -115,
+    "north": -462
+  },
+  {
+    "name": "Tarabai Desai Eye Hospital and Research Center",
+    "kind": "amenity=hospital",
+    "metres": 490,
+    "east": -144,
+    "north": 468
+  },
+  {
+    "name": "Lachoo Memorial College Of Science And Technology",
+    "kind": "amenity=college",
+    "metres": 531,
+    "east": -526,
+    "north": 70
+  },
+  {
+    "name": "Lachoo Memorial College Cricket Ground",
+    "kind": "leisure=pitch",
+    "metres": 537,
+    "east": -536,
+    "north": 35
+  },
+  {
+    "name": "Bioscope",
+    "kind": "amenity=cinema",
+    "metres": 575,
+    "east": -170,
+    "north": 549
+  },
+  {
+    "name": "Jodhpur Medical and Research Centre",
+    "kind": "amenity=hospital",
+    "metres": 576,
+    "east": -76,
+    "north": 571
+  },
+  {
+    "name": "Amritsari Naan Junction",
+    "kind": "amenity=restaurant",
+    "metres": 578,
+    "east": -133,
+    "north": -562
+  },
+  {
+    "name": "St. Paul's School",
+    "kind": "amenity=school",
+    "metres": 586,
+    "east": -176,
+    "north": -559
+  },
+  {
+    "name": "Krishna Softee & Softee",
+    "kind": "amenity=restaurant",
+    "metres": 591,
+    "east": -120,
+    "north": -579
+  },
+  {
+    "name": "Shastri Nagar Fire Station",
+    "kind": "amenity=fire_station",
+    "metres": 612,
+    "east": -249,
+    "north": 559
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 626,
+    "east": 84,
+    "north": 620
+  },
+  {
+    "name": "The Recipe",
+    "kind": "amenity=restaurant",
+    "metres": 643,
+    "east": 377,
+    "north": 521
+  },
+  {
+    "name": "Goyal Hospital and Research Centre",
+    "kind": "amenity=hospital",
+    "metres": 646,
+    "east": 313,
+    "north": 565
+  },
+  {
+    "name": "Kabuleewala",
+    "kind": "amenity=restaurant",
+    "metres": 650,
+    "east": -529,
+    "north": 378
+  },
+  {
+    "name": "Anytime Fitness",
+    "kind": "leisure=fitness_centre",
+    "metres": 701,
+    "east": -96,
+    "north": -694
+  },
+  {
+    "name": "balaji",
+    "kind": "amenity=cafe",
+    "metres": 727,
+    "east": -712,
+    "north": 145
+  },
+  {
+    "name": "Novotel Hotel",
+    "kind": "tourism=hotel",
+    "metres": 765,
+    "east": -403,
+    "north": -650
+  },
+  {
+    "name": "Barkatullah\nKhan\nStadium",
+    "kind": "leisure=stadium",
+    "metres": 809,
+    "east": -350,
+    "north": 729
+  },
+  {
+    "name": "Sri Vishwakarma Public School",
+    "kind": "amenity=school",
+    "metres": 834,
+    "east": -832,
+    "north": 64
+  },
+  {
+    "name": "Mango Hotel",
+    "kind": "tourism=hotel",
+    "metres": 856,
+    "east": -177,
+    "north": -837
+  },
+  {
+    "name": "ITI",
+    "kind": "amenity=college",
+    "metres": 899,
+    "east": -332,
+    "north": -835
+  },
+  {
+    "name": "Veer Durga Das Rathore Flyover",
+    "kind": "bridge=yes",
+    "metres": 1043,
+    "east": 1009,
+    "north": 263
+  },
+  {
+    "name": "Jodhpur - Fedusar MG Line",
+    "kind": "railway=abandoned",
+    "metres": 1204,
+    "east": -341,
+    "north": 1155
+  },
+  {
+    "name": "सरदारपुरा",
+    "kind": "place=locality",
+    "metres": 1224,
+    "east": 542,
+    "north": 1097
+  },
+  {
+    "name": "ICAR - Central Arid Zone Research Institute",
+    "kind": "amenity=research_institute",
+    "metres": 1824,
+    "east": -652,
+    "north": -1704
+  }
+]

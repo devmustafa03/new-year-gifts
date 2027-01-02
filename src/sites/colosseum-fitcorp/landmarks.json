@@ -1,0 +1,156 @@
+[
+  {
+    "name": "Colosseum Fitcorp",
+    "kind": "leisure=fitness_centre",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "La Mafiya",
+    "kind": "amenity=restaurant",
+    "metres": 7,
+    "east": 2,
+    "north": 7
+  },
+  {
+    "name": "Jai Villa",
+    "kind": "tourism=guest_house",
+    "metres": 12,
+    "east": 12,
+    "north": -1
+  },
+  {
+    "name": "Nand Mahal",
+    "kind": "tourism=hotel",
+    "metres": 21,
+    "east": 13,
+    "north": 17
+  },
+  {
+    "name": "Hill Inn",
+    "kind": "tourism=hotel",
+    "metres": 45,
+    "east": 45,
+    "north": -6
+  },
+  {
+    "name": "Bnant",
+    "kind": "tourism=hotel",
+    "metres": 69,
+    "east": -19,
+    "north": 66
+  },
+  {
+    "name": "Valley View Vatika",
+    "kind": "amenity=events_venue",
+    "metres": 87,
+    "east": -81,
+    "north": 31
+  },
+  {
+    "name": "Ashish Vatika",
+    "kind": "amenity=events_venue",
+    "metres": 93,
+    "east": -56,
+    "north": 74
+  },
+  {
+    "name": "Maan Bagh Vatika",
+    "kind": "amenity=events_venue",
+    "metres": 125,
+    "east": 25,
+    "north": -122
+  },
+  {
+    "name": "Maanvad Garh",
+    "kind": "tourism=hotel",
+    "metres": 248,
+    "east": -23,
+    "north": -247
+  },
+  {
+    "name": "Royal Icon",
+    "kind": "tourism=hotel",
+    "metres": 274,
+    "east": -3,
+    "north": 274
+  },
+  {
+    "name": "Rasoi",
+    "kind": "amenity=restaurant",
+    "metres": 280,
+    "east": -1,
+    "north": 280
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 302,
+    "east": -56,
+    "north": 297
+  },
+  {
+    "name": "IDFC First Bank",
+    "kind": "amenity=bank",
+    "metres": 311,
+    "east": -73,
+    "north": 302
+  },
+  {
+    "name": "Shantiraj Hospital Pvt Ltd",
+    "kind": "amenity=hospital",
+    "metres": 348,
+    "east": 189,
+    "north": 292
+  },
+  {
+    "name": "Apollo Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 367,
+    "east": -99,
+    "north": 353
+  },
+  {
+    "name": "Union Bank of India",
+    "kind": "amenity=bank",
+    "metres": 370,
+    "east": -105,
+    "north": 355
+  },
+  {
+    "name": "World Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 464,
+    "east": -267,
+    "north": 379
+  },
+  {
+    "name": "Alok School",
+    "kind": "amenity=school",
+    "metres": 517,
+    "east": 51,
+    "north": 514
+  },
+  {
+    "name": "Ram Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 582,
+    "east": 58,
+    "north": 579
+  },
+  {
+    "name": "Sewa Charitable Hospital",
+    "kind": "amenity=hospital",
+    "metres": 706,
+    "east": -193,
+    "north": 679
+  },
+  {
+    "name": "Balkacharya Park",
+    "kind": "leisure=park",
+    "metres": 768,
+    "east": -200,
+    "north": 742
+  }
+]

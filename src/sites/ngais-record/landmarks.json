@@ -1,0 +1,135 @@
+[
+  {
+    "name": "Ngai's Record",
+    "kind": "amenity=studio",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "E.F.C.I Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 68,
+    "east": 53,
+    "north": 43
+  },
+  {
+    "name": "I.C.I Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 79,
+    "east": 57,
+    "north": -55
+  },
+  {
+    "name": "Hmarveng Football field",
+    "kind": "leisure=playground",
+    "metres": 147,
+    "east": 134,
+    "north": 61
+  },
+  {
+    "name": "Sielmat river",
+    "kind": "waterway=stream",
+    "metres": 204,
+    "east": -169,
+    "north": -114
+  },
+  {
+    "name": "Sielmat River",
+    "kind": "waterway=stream",
+    "metres": 231,
+    "east": 145,
+    "north": -180
+  },
+  {
+    "name": "Apphia Digital Home",
+    "kind": "amenity=shelter",
+    "metres": 355,
+    "east": 148,
+    "north": 323
+  },
+  {
+    "name": "Chiengkawn Lui",
+    "kind": "waterway=stream",
+    "metres": 392,
+    "east": -69,
+    "north": -386
+  },
+  {
+    "name": "Sielmat Christian Hospital and Research Center",
+    "kind": "amenity=hospital",
+    "metres": 418,
+    "east": -295,
+    "north": -296
+  },
+  {
+    "name": "Chengkon Lui",
+    "kind": "waterway=stream",
+    "metres": 532,
+    "east": -366,
+    "north": -386
+  },
+  {
+    "name": "Zoumunnuam",
+    "kind": "place=village",
+    "metres": 613,
+    "east": 475,
+    "north": -387
+  },
+  {
+    "name": "Zenhang Lamka",
+    "kind": "place=town",
+    "metres": 641,
+    "east": -149,
+    "north": -623
+  },
+  {
+    "name": "Sielmat",
+    "kind": "place=village",
+    "metres": 761,
+    "east": -750,
+    "north": -127
+  },
+  {
+    "name": "Churachandpur",
+    "kind": "place=town",
+    "metres": 764,
+    "east": -498,
+    "north": -579
+  },
+  {
+    "name": "Lamka Police Station",
+    "kind": "amenity=police",
+    "metres": 785,
+    "east": -454,
+    "north": -641
+  },
+  {
+    "name": "Sehken",
+    "kind": "place=neighbourhood",
+    "metres": 823,
+    "east": -683,
+    "north": 459
+  },
+  {
+    "name": "Selmat rver",
+    "kind": "waterway=stream",
+    "metres": 1746,
+    "east": -1475,
+    "north": 935
+  },
+  {
+    "name": "Sielmat Lui",
+    "kind": "waterway=stream",
+    "metres": 2044,
+    "east": -1789,
+    "north": 989
+  },
+  {
+    "name": "Khuga River",
+    "kind": "waterway=river",
+    "metres": 2947,
+    "east": 70,
+    "north": -2946
+  }
+]

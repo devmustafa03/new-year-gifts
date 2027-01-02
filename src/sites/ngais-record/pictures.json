@@ -1,0 +1,47 @@
+{
+  "booth": {
+    "title": "Wissenswert Tonstudio für Freies Wissen Köln 1 kleiner",
+    "creator": "Elya",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wissenswert_Tonstudio_f%C3%BCr_Freies_Wissen_K%C3%B6ln_1_kleiner.jpg",
+    "width": 1600,
+    "height": 1166
+  },
+  "edison": {
+    "title": "Edison and phonograph edit2",
+    "creator": "Levin C. Handy (per http://hdl.loc.gov/loc.pnp/cwpbh.04326 )",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit2.jpg",
+    "width": 1600,
+    "height": 2017
+  },
+  "console": {
+    "title": "Mixing console setup in a modern studio showcasing professional sound equipment and controls undefined",
+    "creator": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mixing_console_setup_in_a_modern_studio_showcasing_professional_sound_equipment_and_controls_undefined.jpg",
+    "width": 1600,
+    "height": 1064
+  },
+  "dam": {
+    "title": "Ccpur dam",
+    "creator": "Min gangte",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ccpur_dam.jpg",
+    "width": 1600,
+    "height": 1171
+  },
+  "waterfall": {
+    "title": "Ngaloi Waterfall",
+    "creator": "Songangte",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ngaloi_Waterfall.jpg",
+    "width": 1600,
+    "height": 948
+  }
+}

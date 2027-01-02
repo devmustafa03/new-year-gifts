@@ -1,0 +1,47 @@
+{
+  "buttons": {
+    "title": "Arcade (8409657650)",
+    "creator": "Faruk Ateş from Vancouver & SF",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arcade_(8409657650).jpg",
+    "width": 1600,
+    "height": 1600
+  },
+  "invaders": {
+    "title": "WP 20130628 021 (15677526537)",
+    "creator": "Pete Brown from Gambrills, MD, USA",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:WP_20130628_021_(15677526537).jpg",
+    "width": 1280,
+    "height": 2276
+  },
+  "panel": {
+    "title": "Defender control panel arcade",
+    "creator": "MattGrommes",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Defender_control_panel_arcade.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "skyline": {
+    "title": "Bassi skyline",
+    "creator": "Salh13791",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bassi_skyline.jpg",
+    "width": 960,
+    "height": 678
+  },
+  "haveli": {
+    "title": "Saleem Haweli",
+    "creator": "Satdeep gill",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saleem_Haweli.JPG",
+    "width": 1600,
+    "height": 1200
+  }
+}

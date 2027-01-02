@@ -1,0 +1,408 @@
+[
+  {
+    "name": "Mixoccasion Studios",
+    "kind": "amenity=studio",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Kailash Hospital",
+    "kind": "amenity=hospital",
+    "metres": 665,
+    "east": -493,
+    "north": 447
+  },
+  {
+    "name": "Amarjit Singh Hospital",
+    "kind": "amenity=hospital",
+    "metres": 709,
+    "east": -515,
+    "north": 487
+  },
+  {
+    "name": "Dashmesh Hospital",
+    "kind": "amenity=hospital",
+    "metres": 729,
+    "east": -579,
+    "north": 443
+  },
+  {
+    "name": "Sehaj Hospital",
+    "kind": "amenity=hospital",
+    "metres": 835,
+    "east": -720,
+    "north": 423
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 871,
+    "east": -856,
+    "north": -163
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 874,
+    "east": -855,
+    "north": -180
+  },
+  {
+    "name": "Arora Child Hospital and Maternity Home",
+    "kind": "amenity=hospital",
+    "metres": 885,
+    "east": -692,
+    "north": 551
+  },
+  {
+    "name": "JD Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 901,
+    "east": -895,
+    "north": 105
+  },
+  {
+    "name": "Bhogpur Sirwal",
+    "kind": "railway=station",
+    "metres": 952,
+    "east": -431,
+    "north": 849
+  },
+  {
+    "name": "Bhogpur",
+    "kind": "place=town",
+    "metres": 998,
+    "east": -709,
+    "north": 702
+  },
+  {
+    "name": "Sanaura",
+    "kind": "railway=station",
+    "metres": 3843,
+    "east": -818,
+    "north": 3755
+  },
+  {
+    "name": "Cholang",
+    "kind": "railway=station",
+    "metres": 7799,
+    "east": -837,
+    "north": 7754
+  },
+  {
+    "name": "Kala Bakra",
+    "kind": "railway=station",
+    "metres": 8146,
+    "east": -1804,
+    "north": -7944
+  },
+  {
+    "name": "Duhra ਦੂਹੜਾ",
+    "kind": "place=village",
+    "metres": 9614,
+    "east": 2307,
+    "north": -9333
+  },
+  {
+    "name": "Biaspind",
+    "kind": "railway=station",
+    "metres": 10634,
+    "east": -1277,
+    "north": -10557
+  },
+  {
+    "name": "Bholath",
+    "kind": "place=town",
+    "metres": 13462,
+    "east": -13450,
+    "north": -564
+  },
+  {
+    "name": "Alawalpur",
+    "kind": "railway=station",
+    "metres": 13577,
+    "east": -620,
+    "north": -13563
+  },
+  {
+    "name": "Tanda Urmar",
+    "kind": "railway=station",
+    "metres": 14008,
+    "east": -1117,
+    "north": 13963
+  },
+  {
+    "name": "Begowal",
+    "kind": "place=town",
+    "metres": 14098,
+    "east": -12188,
+    "north": 7086
+  },
+  {
+    "name": "DAV University",
+    "kind": "amenity=college",
+    "metres": 14273,
+    "east": -2740,
+    "north": -14008
+  },
+  {
+    "name": "Sham Chaurasi",
+    "kind": "railway=station",
+    "metres": 14851,
+    "east": 11063,
+    "north": -9908
+  },
+  {
+    "name": "Urmar Tanda",
+    "kind": "place=town",
+    "metres": 14954,
+    "east": -1615,
+    "north": 14867
+  },
+  {
+    "name": "Khurdpur",
+    "kind": "railway=station",
+    "metres": 15269,
+    "east": 7048,
+    "north": -13545
+  },
+  {
+    "name": "Dhogri",
+    "kind": "railway=station",
+    "metres": 17153,
+    "east": -1542,
+    "north": -17084
+  },
+  {
+    "name": "Manko",
+    "kind": "place=village",
+    "metres": 17216,
+    "east": 12337,
+    "north": -12008
+  },
+  {
+    "name": "Miani Bhagupurian",
+    "kind": "place=village",
+    "metres": 17256,
+    "east": -15376,
+    "north": 7832
+  },
+  {
+    "name": "Nangal Labana",
+    "kind": "place=village",
+    "metres": 18450,
+    "east": -16979,
+    "north": 7219
+  },
+  {
+    "name": "Mand Kulla",
+    "kind": "place=village",
+    "metres": 18531,
+    "east": -16603,
+    "north": 8230
+  },
+  {
+    "name": "Nasrala",
+    "kind": "railway=station",
+    "metres": 18742,
+    "east": 17782,
+    "north": -5922
+  },
+  {
+    "name": "Kartarpur",
+    "kind": "railway=station",
+    "metres": 19640,
+    "east": -14947,
+    "north": -12740
+  },
+  {
+    "name": "Dr. B. R. Ambedkar National Institute of Technology, Jalandhar",
+    "kind": "amenity=university",
+    "metres": 20049,
+    "east": -10825,
+    "north": -16875
+  },
+  {
+    "name": "Nadala",
+    "kind": "place=village",
+    "metres": 20858,
+    "east": -20858,
+    "north": 97
+  },
+  {
+    "name": "Suranussi",
+    "kind": "railway=station",
+    "metres": 21150,
+    "east": -10128,
+    "north": -18567
+  },
+  {
+    "name": "Khuda Kurala",
+    "kind": "railway=station",
+    "metres": 21874,
+    "east": -52,
+    "north": 21874
+  },
+  {
+    "name": "Mand Sardar Sahibwala",
+    "kind": "place=hamlet",
+    "metres": 22429,
+    "east": -20965,
+    "north": 7970
+  },
+  {
+    "name": "Mand Miani",
+    "kind": "place=hamlet",
+    "metres": 22484,
+    "east": -20817,
+    "north": 8496
+  },
+  {
+    "name": "Mand Dograwala",
+    "kind": "place=hamlet",
+    "metres": 22610,
+    "east": -21441,
+    "north": 7177
+  },
+  {
+    "name": "Bolinna Doaba",
+    "kind": "railway=station",
+    "metres": 22855,
+    "east": 655,
+    "north": -22846
+  },
+  {
+    "name": "Hamira",
+    "kind": "railway=station",
+    "metres": 22891,
+    "east": -20506,
+    "north": -10173
+  },
+  {
+    "name": "Mand Allahabad",
+    "kind": "place=hamlet",
+    "metres": 23096,
+    "east": -21680,
+    "north": 7964
+  },
+  {
+    "name": "Baba Sodhal Nagar",
+    "kind": "railway=station",
+    "metres": 23184,
+    "east": -7842,
+    "north": -21817
+  },
+  {
+    "name": "Suchipind",
+    "kind": "railway=station",
+    "metres": 23835,
+    "east": -3015,
+    "north": -23644
+  },
+  {
+    "name": "Hoshiarpur",
+    "kind": "place=city",
+    "metres": 24070,
+    "east": 24016,
+    "north": -1616
+  },
+  {
+    "name": "Hoshiarpur (station)",
+    "kind": "railway=station",
+    "metres": 24478,
+    "east": 24343,
+    "north": -2564
+  },
+  {
+    "name": "Jalandhar City Junction",
+    "kind": "railway=station",
+    "metres": 24696,
+    "east": -5566,
+    "north": -24061
+  },
+  {
+    "name": "Jalandhar",
+    "kind": "place=city",
+    "metres": 24902,
+    "east": -6878,
+    "north": -23933
+  },
+  {
+    "name": "Garna Sahib",
+    "kind": "railway=station",
+    "metres": 25895,
+    "east": 386,
+    "north": 25892
+  },
+  {
+    "name": "Jalandhar Cantonment Junction",
+    "kind": "railway=station",
+    "metres": 26777,
+    "east": -1726,
+    "north": -26721
+  },
+  {
+    "name": "Guru Gobind Singh Stadium",
+    "kind": "leisure=stadium",
+    "metres": 26870,
+    "east": -6440,
+    "north": -26087
+  },
+  {
+    "name": "Khojewala",
+    "kind": "railway=station",
+    "metres": 27016,
+    "east": -17098,
+    "north": -20917
+  },
+  {
+    "name": "Wadala Khurd",
+    "kind": "place=village",
+    "metres": 27395,
+    "east": -18954,
+    "north": -19779
+  },
+  {
+    "name": "I. K. Gujral Punjab Technical University",
+    "kind": "amenity=university",
+    "metres": 28282,
+    "east": -18211,
+    "north": -21638
+  },
+  {
+    "name": "Wadala Kalan",
+    "kind": "place=village",
+    "metres": 28499,
+    "east": -19714,
+    "north": -20580
+  },
+  {
+    "name": "Sardar Swaran Singh National Institute of Bio-Energy",
+    "kind": "amenity=research_institute",
+    "metres": 28747,
+    "east": -19294,
+    "north": -21310
+  },
+  {
+    "name": "Dasuya",
+    "kind": "railway=station",
+    "metres": 29076,
+    "east": 817,
+    "north": 29065
+  },
+  {
+    "name": "Pushpa Gujral Science City",
+    "kind": "tourism=theme_park",
+    "metres": 29106,
+    "east": -19890,
+    "north": -21250
+  },
+  {
+    "name": "Dasuya (town)",
+    "kind": "place=town",
+    "metres": 29726,
+    "east": 750,
+    "north": 29717
+  }
+]

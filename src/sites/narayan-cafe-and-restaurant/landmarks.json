@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Nayaran Café & Restaurant",
+    "kind": "amenity=cafe",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "महादेव मंदिर",
+    "kind": "amenity=place_of_worship",
+    "metres": 19,
+    "east": 19,
+    "north": 2
+  },
+  {
+    "name": "Shri Maheshwari",
+    "kind": "amenity=restaurant",
+    "metres": 20,
+    "east": 9,
+    "north": -18
+  },
+  {
+    "name": "DHL",
+    "kind": "amenity=post_office",
+    "metres": 20,
+    "east": -19,
+    "north": -5
+  },
+  {
+    "name": "shree krishna restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 21,
+    "east": 15,
+    "north": -15
+  },
+  {
+    "name": "Funky Monkey",
+    "kind": "amenity=cafe",
+    "metres": 37,
+    "east": 37,
+    "north": 3
+  },
+  {
+    "name": "टिबेटन रसोई",
+    "kind": "amenity=restaurant",
+    "metres": 55,
+    "east": 38,
+    "north": -40
+  },
+  {
+    "name": "Pushkar Bazar Post Office",
+    "kind": "amenity=post_office",
+    "metres": 57,
+    "east": -57,
+    "north": -1
+  },
+  {
+    "name": "Shiva Cafe",
+    "kind": "amenity=cafe",
+    "metres": 68,
+    "east": -29,
+    "north": 62
+  },
+  {
+    "name": "Shiva Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 70,
+    "east": -23,
+    "north": 66
+  },
+  {
+    "name": "Pawan's guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 74,
+    "east": -50,
+    "north": 55
+  },
+  {
+    "name": "साई बाबा हावेली",
+    "kind": "tourism=guest_house",
+    "metres": 78,
+    "east": -34,
+    "north": 70
+  },
+  {
+    "name": "Nirvana rooftop and hotel",
+    "kind": "amenity=restaurant",
+    "metres": 80,
+    "east": -65,
+    "north": 46
+  },
+  {
+    "name": "Buddha Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 80,
+    "east": -4,
+    "north": 80
+  },
+  {
+    "name": "Murkh Vanar",
+    "kind": "amenity=cafe",
+    "metres": 85,
+    "east": 17,
+    "north": 83
+  },
+  {
+    "name": "Coffee Temple",
+    "kind": "amenity=cafe",
+    "metres": 89,
+    "east": -88,
+    "north": -10
+  },
+  {
+    "name": "Radhey JI restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 93,
+    "east": -79,
+    "north": 50
+  },
+  {
+    "name": "Nest & Rest",
+    "kind": "tourism=guest_house",
+    "metres": 93,
+    "east": 64,
+    "north": 67
+  },
+  {
+    "name": "Lovely Cafe",
+    "kind": "amenity=cafe",
+    "metres": 105,
+    "east": 60,
+    "north": 86
+  },
+  {
+    "name": "Energy Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 106,
+    "east": -100,
+    "north": 36
+  },
+  {
+    "name": "Hotel 1947",
+    "kind": "tourism=guest_house",
+    "metres": 107,
+    "east": -89,
+    "north": 60
+  },
+  {
+    "name": "Varaha Ghat",
+    "kind": "leisure=swimming_pool",
+    "metres": 111,
+    "east": -111,
+    "north": -7
+  },
+  {
+    "name": "The Dollars Café rooftop",
+    "kind": "amenity=restaurant",
+    "metres": 112,
+    "east": -102,
+    "north": 46
+  },
+  {
+    "name": "Pink Floyds",
+    "kind": "tourism=hotel",
+    "metres": 115,
+    "east": 84,
+    "north": 79
+  },
+  {
+    "name": "Hotel Natraj",
+    "kind": "tourism=guest_house",
+    "metres": 117,
+    "east": -103,
+    "north": 55
+  },
+  {
+    "name": "Pink Floyd Cafe",
+    "kind": "amenity=cafe",
+    "metres": 118,
+    "east": 75,
+    "north": 91
+  },
+  {
+    "name": "J.P. Music School",
+    "kind": "amenity=music_school",
+    "metres": 123,
+    "east": 46,
+    "north": 114
+  },
+  {
+    "name": "AmigoMango",
+    "kind": "amenity=food_court",
+    "metres": 128,
+    "east": 17,
+    "north": -127
+  },
+  {
+    "name": "Heart Rock Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 143,
+    "east": 110,
+    "north": -92
+  },
+  {
+    "name": "Shyam Krishna Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 149,
+    "east": 129,
+    "north": -75
+  },
+  {
+    "name": "Mama Restaurant rooftop",
+    "kind": "amenity=restaurant",
+    "metres": 150,
+    "east": -150,
+    "north": 0
+  },
+  {
+    "name": "Om Shiva Garden Resaurant",
+    "kind": "amenity=restaurant",
+    "metres": 153,
+    "east": 31,
+    "north": -150
+  },
+  {
+    "name": "Shiva Buffet",
+    "kind": "amenity=restaurant",
+    "metres": 153,
+    "east": 71,
+    "north": -135
+  },
+  {
+    "name": "Vidhya Homestay",
+    "kind": "tourism=guest_house",
+    "metres": 156,
+    "east": -113,
+    "north": 107
+  },
+  {
+    "name": "Varaha Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 160,
+    "east": 96,
+    "north": 128
+  },
+  {
+    "name": "Narayan palace",
+    "kind": "tourism=hotel",
+    "metres": 161,
+    "east": 126,
+    "north": 101
+  },
+  {
+    "name": "Tyagi's Roof top",
+    "kind": "amenity=restaurant",
+    "metres": 164,
+    "east": -131,
+    "north": 98
+  },
+  {
+    "name": "Falafel Wrap Stalls",
+    "kind": "amenity=fast_food",
+    "metres": 164,
+    "east": -163,
+    "north": 20
+  },
+  {
+    "name": "Pawan Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 169,
+    "east": -168,
+    "north": 19
+  },
+  {
+    "name": "Alpine Pizzeria",
+    "kind": "amenity=restaurant",
+    "metres": 170,
+    "east": -20,
+    "north": -169
+  },
+  {
+    "name": "Ganga Restaurant (Laffa & Falafel)",
+    "kind": "amenity=fast_food",
+    "metres": 177,
+    "east": -176,
+    "north": 15
+  },
+  {
+    "name": "Pushkar Palace",
+    "kind": "tourism=guest_house",
+    "metres": 188,
+    "east": -38,
+    "north": -184
+  },
+  {
+    "name": "Honey & Spice",
+    "kind": "amenity=restaurant",
+    "metres": 190,
+    "east": -186,
+    "north": 38
+  },
+  {
+    "name": "Inn Seventh Heaven",
+    "kind": "tourism=hotel",
+    "metres": 191,
+    "east": -103,
+    "north": 161
+  },
+  {
+    "name": "Indian Post Office",
+    "kind": "amenity=post_office",
+    "metres": 195,
+    "east": -129,
+    "north": 146
+  },
+  {
+    "name": "Old Rangji Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 203,
+    "east": -183,
+    "north": 87
+  },
+  {
+    "name": "Pushkar Inns",
+    "kind": "tourism=guest_house",
+    "metres": 225,
+    "east": -26,
+    "north": -223
+  },
+  {
+    "name": "Pushkar",
+    "kind": "place=town",
+    "metres": 228,
+    "east": 109,
+    "north": -200
+  },
+  {
+    "name": "Moon Dance",
+    "kind": "tourism=guest_house",
+    "metres": 240,
+    "east": 128,
+    "north": -203
+  },
+  {
+    "name": "Sunset Café",
+    "kind": "amenity=restaurant",
+    "metres": 242,
+    "east": -23,
+    "north": -241
+  },
+  {
+    "name": "Naya Rangji Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 242,
+    "east": 197,
+    "north": -141
+  },
+  {
+    "name": "Hotel Sarovar",
+    "kind": "tourism=guest_house",
+    "metres": 251,
+    "east": 128,
+    "north": -216
+  },
+  {
+    "name": "Hotel OM",
+    "kind": "tourism=hotel",
+    "metres": 260,
+    "east": 147,
+    "north": -214
+  },
+  {
+    "name": "The Sixth Sense;Hotel Amar",
+    "kind": "tourism=guest_house",
+    "metres": 261,
+    "east": -258,
+    "north": 37
+  },
+  {
+    "name": "Jaipur Ghat",
+    "kind": "leisure=swimming_pool",
+    "metres": 267,
+    "east": -80,
+    "north": -255
+  },
+  {
+    "name": "Sanskar restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 269,
+    "east": 161,
+    "north": -216
+  },
+  {
+    "name": "Lake View",
+    "kind": "tourism=guest_house",
+    "metres": 270,
+    "east": -270,
+    "north": -14
+  },
+  {
+    "name": "Sarovar",
+    "kind": "tourism=hotel",
+    "metres": 280,
+    "east": -26,
+    "north": -279
+  },
+  {
+    "name": "Hotel Ambey palace",
+    "kind": "tourism=guest_house",
+    "metres": 290,
+    "east": -250,
+    "north": 147
+  },
+  {
+    "name": "Sunset Cafe",
+    "kind": "amenity=cafe",
+    "metres": 295,
+    "east": -54,
+    "north": -290
+  },
+  {
+    "name": "Hotel GP Palace",
+    "kind": "tourism=guest_house",
+    "metres": 314,
+    "east": -266,
+    "north": 166
+  },
+  {
+    "name": "Shubham restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 315,
+    "east": 217,
+    "north": -229
+  },
+  {
+    "name": "Raju Terrace Garden",
+    "kind": "amenity=restaurant",
+    "metres": 326,
+    "east": -324,
+    "north": -35
+  },
+  {
+    "name": "Rajguru¸Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 336,
+    "east": -297,
+    "north": 158
+  },
+  {
+    "name": "Pushkar Lake",
+    "kind": "natural=water",
+    "metres": 336,
+    "east": -268,
+    "north": -202
+  },
+  {
+    "name": "Raghav Resort",
+    "kind": "tourism=guest_house",
+    "metres": 339,
+    "east": -61,
+    "north": 333
+  },
+  {
+    "name": "Red Rose",
+    "kind": "tourism=guest_house",
+    "metres": 346,
+    "east": -270,
+    "north": 216
+  },
+  {
+    "name": "La Manjaare Café",
+    "kind": "amenity=cafe",
+    "metres": 347,
+    "east": -342,
+    "north": -56
+  },
+  {
+    "name": "Mayur",
+    "kind": "tourism=guest_house",
+    "metres": 348,
+    "east": -322,
+    "north": 132
+  },
+  {
+    "name": "Milkman",
+    "kind": "tourism=guest_house",
+    "metres": 358,
+    "east": -202,
+    "north": 295
+  },
+  {
+    "name": "Hotel Relax",
+    "kind": "tourism=guest_house",
+    "metres": 367,
+    "east": -268,
+    "north": 250
+  },
+  {
+    "name": "Keshav Palace",
+    "kind": "tourism=hotel",
+    "metres": 373,
+    "east": -16,
+    "north": 373
+  },
+  {
+    "name": "Moon lake",
+    "kind": "tourism=guest_house",
+    "metres": 375,
+    "east": -7,
+    "north": -375
+  },
+  {
+    "name": "Hotel Komal Inn",
+    "kind": "tourism=guest_house",
+    "metres": 375,
+    "east": -286,
+    "north": 242
+  },
+  {
+    "name": "White House",
+    "kind": "tourism=guest_house",
+    "metres": 378,
+    "east": -204,
+    "north": 318
+  },
+  {
+    "name": "Hari Om",
+    "kind": "tourism=guest_house",
+    "metres": 383,
+    "east": -272,
+    "north": 270
+  },
+  {
+    "name": "Nanak Dev Ji Gurudwara",
+    "kind": "amenity=place_of_worship",
+    "metres": 384,
+    "east": 269,
+    "north": -274
+  },
+  {
+    "name": "Rising Star",
+    "kind": "tourism=guest_house",
+    "metres": 386,
+    "east": -210,
+    "north": 324
+  },
+  {
+    "name": "Maharaja",
+    "kind": "tourism=guest_house",
+    "metres": 389,
+    "east": -202,
+    "north": 333
+  },
+  {
+    "name": "Old moon",
+    "kind": "tourism=hostel",
+    "metres": 390,
+    "east": 1,
+    "north": -390
+  },
+  {
+    "name": "Maharaja Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 404,
+    "east": -206,
+    "north": 347
+  },
+  {
+    "name": "Bataphur Palace",
+    "kind": "tourism=hostel",
+    "metres": 420,
+    "east": -409,
+    "north": -97
+  },
+  {
+    "name": "श्री विनायक रेस्टोरेन्ट",
+    "kind": "amenity=restaurant",
+    "metres": 420,
+    "east": 334,
+    "north": -255
+  },
+  {
+    "name": "Raj Moon café guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 421,
+    "east": 22,
+    "north": -420
+  },
+  {
+    "name": "Hotel Shivam",
+    "kind": "tourism=hotel",
+    "metres": 421,
+    "east": -246,
+    "north": 342
+  },
+  {
+    "name": "श्री राम रेस्टेरोन्ट",
+    "kind": "amenity=restaurant",
+    "metres": 424,
+    "east": 338,
+    "north": -256
+  },
+  {
+    "name": "Radhika",
+    "kind": "tourism=guest_house",
+    "metres": 427,
+    "east": -159,
+    "north": -396
+  },
+  {
+    "name": "Ras Brahma",
+    "kind": "amenity=cafe",
+    "metres": 432,
+    "east": -183,
+    "north": -391
+  },
+  {
+    "name": "Hari Om Yoga Center",
+    "kind": "amenity=arts_centre",
+    "metres": 435,
+    "east": -196,
+    "north": -388
+  },
+  {
+    "name": "Day & Night Rooftop",
+    "kind": "amenity=restaurant",
+    "metres": 435,
+    "east": -424,
+    "north": -97
+  }
+]

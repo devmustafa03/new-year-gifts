@@ -1,0 +1,59 @@
+{
+  "osm": "node/11502594745",
+  "name": "Money Gaming Corner",
+  "country": "IN",
+  "kind": "shop=video_games",
+  "phone": "9914696715",
+  "street": "Ward Number 6 Mohalla Hakima",
+  "city": "Bassi Pathana",
+  "state": "Punjab",
+  "postcode": "140412",
+  "lat": 30.6891652,
+  "lon": 76.3994473,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "08:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "22:00"
+      ]
+    ]
+  ]
+}

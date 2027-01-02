@@ -1,0 +1,191 @@
+[
+  {
+    "name": "Cherayakkattu House",
+    "kind": "amenity=fast_food",
+    "metres": 41,
+    "east": 18,
+    "north": -37
+  },
+  {
+    "name": "Panchayath Stadium",
+    "kind": "leisure=stadium",
+    "metres": 99,
+    "east": 46,
+    "north": 88
+  },
+  {
+    "name": "Alps Olavanna",
+    "kind": "amenity=school",
+    "metres": 181,
+    "east": -6,
+    "north": 181
+  },
+  {
+    "name": "MOTHERS CLINIC OLAVANA",
+    "kind": "amenity=hospital",
+    "metres": 191,
+    "east": -89,
+    "north": -169
+  },
+  {
+    "name": "Olavanna Alp School",
+    "kind": "amenity=school",
+    "metres": 195,
+    "east": -6,
+    "north": 195
+  },
+  {
+    "name": "Mankavu-Pantheerankave Road",
+    "kind": "bridge=yes",
+    "metres": 291,
+    "east": -131,
+    "north": 260
+  },
+  {
+    "name": "Olavana Service Saharana Bank",
+    "kind": "amenity=bank",
+    "metres": 295,
+    "east": 55,
+    "north": 290
+  },
+  {
+    "name": "Government Lower Primary School Olavanna",
+    "kind": "amenity=school",
+    "metres": 333,
+    "east": -217,
+    "north": -253
+  },
+  {
+    "name": "kunnathpalam",
+    "kind": "amenity=bus_station",
+    "metres": 347,
+    "east": -170,
+    "north": 302
+  },
+  {
+    "name": "Olavanna",
+    "kind": "place=village",
+    "metres": 367,
+    "east": -137,
+    "north": 340
+  },
+  {
+    "name": "National Ems Kodinattumukku",
+    "kind": "amenity=school",
+    "metres": 499,
+    "east": 65,
+    "north": -495
+  },
+  {
+    "name": "Kodinattumukku Salafi Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 507,
+    "east": -274,
+    "north": -426
+  },
+  {
+    "name": "Thumpayil A M Lower Primary School",
+    "kind": "amenity=school",
+    "metres": 511,
+    "east": 66,
+    "north": -507
+  },
+  {
+    "name": "Cherippadam Prathiba Vayanashala",
+    "kind": "amenity=library",
+    "metres": 550,
+    "east": 290,
+    "north": -467
+  },
+  {
+    "name": "global english medium school",
+    "kind": "amenity=school",
+    "metres": 564,
+    "east": 409,
+    "north": 389
+  },
+  {
+    "name": "Masjid Thouheed",
+    "kind": "amenity=place_of_worship",
+    "metres": 581,
+    "east": -577,
+    "north": 64
+  },
+  {
+    "name": "Olavanna Panchayath Alps",
+    "kind": "amenity=school",
+    "metres": 590,
+    "east": -276,
+    "north": 521
+  },
+  {
+    "name": "Akshaya Centre,Mathara Olavanna Panchayath",
+    "kind": "amenity=internet_cafe",
+    "metres": 614,
+    "east": -325,
+    "north": 521
+  },
+  {
+    "name": "E M S Hall",
+    "kind": "amenity=community_centre",
+    "metres": 625,
+    "east": -296,
+    "north": 551
+  },
+  {
+    "name": "Samskarika Nilayam",
+    "kind": "amenity=community_centre",
+    "metres": 681,
+    "east": -330,
+    "north": -596
+  },
+  {
+    "name": "Kodinattimukku",
+    "kind": "place=village",
+    "metres": 707,
+    "east": -492,
+    "north": -508
+  },
+  {
+    "name": "Kodinattumukku Government Lower Primary School Olavanna",
+    "kind": "amenity=school",
+    "metres": 707,
+    "east": -454,
+    "north": -542
+  },
+  {
+    "name": "KK Garden",
+    "kind": "leisure=park",
+    "metres": 727,
+    "east": -725,
+    "north": 58
+  },
+  {
+    "name": "Mamiyil Pond",
+    "kind": "natural=water",
+    "metres": 848,
+    "east": -807,
+    "north": 260
+  },
+  {
+    "name": "AISWARYA AUDITORIUM",
+    "kind": "amenity=conference_centre",
+    "metres": 855,
+    "east": -685,
+    "north": -511
+  },
+  {
+    "name": "Co-operative Bank",
+    "kind": "amenity=bank",
+    "metres": 900,
+    "east": -606,
+    "north": -666
+  },
+  {
+    "name": "Mampuzha  River",
+    "kind": "waterway=river",
+    "metres": 1804,
+    "east": -727,
+    "north": 1651
+  }
+]

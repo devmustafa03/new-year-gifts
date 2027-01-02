@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Bhatia Hospital, Gurdaspur",
+    "kind": "amenity=hospital",
+    "metres": 212,
+    "east": 209,
+    "north": 38
+  },
+  {
+    "name": "Columbia Child Care Hospital",
+    "kind": "amenity=hospital",
+    "metres": 252,
+    "east": -212,
+    "north": -136
+  },
+  {
+    "name": "Kaushal Hospital, Gurdaspur",
+    "kind": "amenity=hospital",
+    "metres": 284,
+    "east": 241,
+    "north": -151
+  },
+  {
+    "name": "Deep Hospital",
+    "kind": "amenity=hospital",
+    "metres": 325,
+    "east": -314,
+    "north": 82
+  },
+  {
+    "name": "City Hospital",
+    "kind": "amenity=hospital",
+    "metres": 344,
+    "east": -282,
+    "north": -197
+  },
+  {
+    "name": "Shri Sathya Sai Hospital",
+    "kind": "amenity=hospital",
+    "metres": 502,
+    "east": -345,
+    "north": -365
+  },
+  {
+    "name": "SKR Pysiotherapy",
+    "kind": "amenity=hospital",
+    "metres": 529,
+    "east": 332,
+    "north": -412
+  },
+  {
+    "name": "Babbar Multi Speciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 577,
+    "east": -491,
+    "north": -304
+  },
+  {
+    "name": "Bedi Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 600,
+    "east": -291,
+    "north": -525
+  },
+  {
+    "name": "Fish Park",
+    "kind": "leisure=park",
+    "metres": 614,
+    "east": 454,
+    "north": 414
+  },
+  {
+    "name": "Gurdaspur",
+    "kind": "place=town",
+    "metres": 741,
+    "east": -734,
+    "north": -105
+  },
+  {
+    "name": "J.K. Multi Speciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 773,
+    "east": 490,
+    "north": -598
+  },
+  {
+    "name": "RP Arora Hospital Medicity",
+    "kind": "amenity=hospital",
+    "metres": 870,
+    "east": 869,
+    "north": 46
+  },
+  {
+    "name": "Patanjali Chikitsalaya",
+    "kind": "amenity=hospital",
+    "metres": 874,
+    "east": -805,
+    "north": 340
+  },
+  {
+    "name": "Mehak Hospital",
+    "kind": "amenity=hospital",
+    "metres": 894,
+    "east": -765,
+    "north": 462
+  }
+]

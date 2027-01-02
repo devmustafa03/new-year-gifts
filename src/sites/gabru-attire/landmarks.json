@@ -1,0 +1,156 @@
+[
+  {
+    "name": "Vaid Karamchand Dawakhana",
+    "kind": "amenity=hospital",
+    "metres": 30,
+    "east": 2,
+    "north": 30
+  },
+  {
+    "name": "Sandhu Hospital and Diabetes Care Centre",
+    "kind": "amenity=hospital",
+    "metres": 99,
+    "east": -16,
+    "north": 98
+  },
+  {
+    "name": "Mahant Seetal Das Hospital",
+    "kind": "amenity=hospital",
+    "metres": 139,
+    "east": -25,
+    "north": 137
+  },
+  {
+    "name": "Parminder Hospital",
+    "kind": "amenity=hospital",
+    "metres": 203,
+    "east": 171,
+    "north": 109
+  },
+  {
+    "name": "Ravinder Hospital",
+    "kind": "amenity=hospital",
+    "metres": 211,
+    "east": 185,
+    "north": 102
+  },
+  {
+    "name": "Narang Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 237,
+    "east": -31,
+    "north": -235
+  },
+  {
+    "name": "Neurotherapy Wellness Centre",
+    "kind": "amenity=hospital",
+    "metres": 247,
+    "east": 234,
+    "north": 78
+  },
+  {
+    "name": "Shri Bawa Lal Ji Charitable Hospital",
+    "kind": "amenity=hospital",
+    "metres": 343,
+    "east": -256,
+    "north": -229
+  },
+  {
+    "name": "Renew Coder PVT LTD",
+    "kind": "natural=tree_row",
+    "metres": 348,
+    "east": 345,
+    "north": 44
+  },
+  {
+    "name": "K.D. Sanan Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 353,
+    "east": 323,
+    "north": -143
+  },
+  {
+    "name": "Kaushalya Devi Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 370,
+    "east": 356,
+    "north": -102
+  },
+  {
+    "name": "Dhariwal Hospital",
+    "kind": "amenity=hospital",
+    "metres": 391,
+    "east": 373,
+    "north": 117
+  },
+  {
+    "name": "Batala",
+    "kind": "place=city",
+    "metres": 519,
+    "east": -183,
+    "north": 486
+  },
+  {
+    "name": "Jyoti Prakash Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 533,
+    "east": 502,
+    "north": 178
+  },
+  {
+    "name": "Dr. Ramesh Memorial ENT Hospital",
+    "kind": "amenity=hospital",
+    "metres": 593,
+    "east": 6,
+    "north": 593
+  },
+  {
+    "name": "Johal Hospital",
+    "kind": "amenity=hospital",
+    "metres": 610,
+    "east": 341,
+    "north": 506
+  },
+  {
+    "name": "Mahajan Hospital",
+    "kind": "amenity=hospital",
+    "metres": 692,
+    "east": 692,
+    "north": -10
+  },
+  {
+    "name": "Bhandari Hospital",
+    "kind": "amenity=hospital",
+    "metres": 707,
+    "east": 13,
+    "north": 707
+  },
+  {
+    "name": "Gosain Hospital",
+    "kind": "amenity=hospital",
+    "metres": 723,
+    "east": -497,
+    "north": -525
+  },
+  {
+    "name": "Dera Baba Nanak Road",
+    "kind": "bridge=yes",
+    "metres": 732,
+    "east": -295,
+    "north": 670
+  },
+  {
+    "name": "Akash Hospital",
+    "kind": "amenity=hospital",
+    "metres": 810,
+    "east": 356,
+    "north": 728
+  },
+  {
+    "name": "Baba Jodh Singh Bal Memorial Hospital",
+    "kind": "amenity=hospital",
+    "metres": 876,
+    "east": 488,
+    "north": 728
+  }
+]

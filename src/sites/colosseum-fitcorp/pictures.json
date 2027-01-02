@@ -1,0 +1,38 @@
+{
+  "etching": {
+    "title": "Giovanni Battista Piranesi, Colosseum, 1760, KKSgb9862, Statens Museum for Kunst",
+    "creator": "Giovanni Battista Piranesi",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Piranesi,_Colosseum,_1760,_KKSgb9862,_Statens_Museum_for_Kunst.jpg",
+    "width": 1600,
+    "height": 1080
+  },
+  "arena": {
+    "title": "Colosseo Rome 2",
+    "creator": "Jebulon",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Colosseo_Rome_2.jpg",
+    "width": 1600,
+    "height": 968
+  },
+  "top-walls": {
+    "title": "Colosseum superstructures Rome Italy",
+    "creator": "Jebulon",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Colosseum_superstructures_Rome_Italy.jpg",
+    "width": 1600,
+    "height": 1070
+  },
+  "barley-ear": {
+    "title": "Barley in Slovenia",
+    "creator": "Lucash",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Barley_in_Slovenia.jpg",
+    "width": 1280,
+    "height": 1859
+  }
+}

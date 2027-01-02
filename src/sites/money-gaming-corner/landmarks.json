@@ -1,0 +1,373 @@
+[
+  {
+    "name": "Bassi Pathana",
+    "kind": "place=town",
+    "metres": 462,
+    "east": 459,
+    "north": 53
+  },
+  {
+    "name": "Civil Hospital",
+    "kind": "amenity=hospital",
+    "metres": 525,
+    "east": 101,
+    "north": -515
+  },
+  {
+    "name": "Aman Hospital",
+    "kind": "amenity=hospital",
+    "metres": 807,
+    "east": 402,
+    "north": -700
+  },
+  {
+    "name": "Krishna Hospital",
+    "kind": "amenity=hospital",
+    "metres": 828,
+    "east": 467,
+    "north": -684
+  },
+  {
+    "name": "Sanjeevani Hospital",
+    "kind": "amenity=hospital",
+    "metres": 835,
+    "east": 834,
+    "north": -43
+  },
+  {
+    "name": "Kuldeep Hospital",
+    "kind": "amenity=hospital",
+    "metres": 841,
+    "east": 813,
+    "north": -217
+  },
+  {
+    "name": "Gol Kothi",
+    "kind": "historic=manor",
+    "metres": 915,
+    "east": 289,
+    "north": -868
+  },
+  {
+    "name": "Bassi Pathanam",
+    "kind": "railway=station",
+    "metres": 1044,
+    "east": 1043,
+    "north": 51
+  },
+  {
+    "name": "Fatehgarh Sahib",
+    "kind": "railway=station",
+    "metres": 4356,
+    "east": -1029,
+    "north": -4233
+  },
+  {
+    "name": "Baba Banda Singh Bahadur Engineering College",
+    "kind": "amenity=college",
+    "metres": 4791,
+    "east": -42,
+    "north": -4791
+  },
+  {
+    "name": "Fatehgarh Sahib (town)",
+    "kind": "place=town",
+    "metres": 4839,
+    "east": -1023,
+    "north": -4730
+  },
+  {
+    "name": "Sirhind",
+    "kind": "place=town",
+    "metres": 7267,
+    "east": -1345,
+    "north": -7141
+  },
+  {
+    "name": "Noganwan",
+    "kind": "railway=station",
+    "metres": 7301,
+    "east": 4353,
+    "north": 5862
+  },
+  {
+    "name": "Dholewal",
+    "kind": "place=village",
+    "metres": 7435,
+    "east": -5015,
+    "north": 5489
+  },
+  {
+    "name": "Sirhind Juntion",
+    "kind": "railway=station",
+    "metres": 7456,
+    "east": -1635,
+    "north": -7275
+  },
+  {
+    "name": "Mohan Majra",
+    "kind": "place=village",
+    "metres": 9055,
+    "east": -2793,
+    "north": 8614
+  },
+  {
+    "name": "Bathan Khurd",
+    "kind": "place=village",
+    "metres": 9973,
+    "east": -3019,
+    "north": 9505
+  },
+  {
+    "name": "Mandi Gobindgarh",
+    "kind": "railway=station",
+    "metres": 10008,
+    "east": -9762,
+    "north": -2207
+  },
+  {
+    "name": "Mandi Gobindgarh (town)",
+    "kind": "place=town",
+    "metres": 10399,
+    "east": -9532,
+    "north": -4156
+  },
+  {
+    "name": "Ucha Pind",
+    "kind": "place=village",
+    "metres": 10638,
+    "east": -1005,
+    "north": 10590
+  },
+  {
+    "name": "Sadhoogarh",
+    "kind": "railway=station",
+    "metres": 12734,
+    "east": 4670,
+    "north": -11847
+  },
+  {
+    "name": "New Morinda Junction",
+    "kind": "railway=station",
+    "metres": 12892,
+    "east": 8529,
+    "north": 9668
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 14728,
+    "east": -5039,
+    "north": 13839
+  },
+  {
+    "name": "Morinda",
+    "kind": "place=town",
+    "metres": 14763,
+    "east": 9478,
+    "north": 11319
+  },
+  {
+    "name": "Khamanon",
+    "kind": "railway=station",
+    "metres": 15028,
+    "east": -7146,
+    "north": 13220
+  },
+  {
+    "name": "Khamanon (town)",
+    "kind": "place=town",
+    "metres": 15309,
+    "east": -5824,
+    "north": 14158
+  },
+  {
+    "name": "Morinda Junction",
+    "kind": "railway=station",
+    "metres": 15528,
+    "east": 10074,
+    "north": 11817
+  },
+  {
+    "name": "Khanna",
+    "kind": "railway=station",
+    "metres": 16986,
+    "east": -16845,
+    "north": 2183
+  },
+  {
+    "name": "Khanna (city)",
+    "kind": "place=city",
+    "metres": 17028,
+    "east": -16980,
+    "north": 1276
+  },
+  {
+    "name": "Chandigarh University",
+    "kind": "amenity=university",
+    "metres": 18900,
+    "east": 16705,
+    "north": 8840
+  },
+  {
+    "name": "CGC University, Mohali",
+    "kind": "amenity=university",
+    "metres": 19778,
+    "east": 19758,
+    "north": -893
+  },
+  {
+    "name": "Sarai Banjara",
+    "kind": "railway=station",
+    "metres": 20199,
+    "east": 11105,
+    "north": -16873
+  },
+  {
+    "name": "Gharkhana",
+    "kind": "place=village",
+    "metres": 20745,
+    "east": -16273,
+    "north": 12866
+  },
+  {
+    "name": "Bondal",
+    "kind": "place=village",
+    "metres": 22530,
+    "east": -17250,
+    "north": 14493
+  },
+  {
+    "name": "Kharar",
+    "kind": "railway=station",
+    "metres": 23047,
+    "east": 22666,
+    "north": 4175
+  },
+  {
+    "name": "Kurali",
+    "kind": "railway=station",
+    "metres": 23159,
+    "east": 16528,
+    "north": 16223
+  },
+  {
+    "name": "Kurali (town)",
+    "kind": "place=town",
+    "metres": 23337,
+    "east": 17138,
+    "north": 15840
+  },
+  {
+    "name": "Rajewal",
+    "kind": "place=village",
+    "metres": 23691,
+    "east": -20031,
+    "north": 12650
+  },
+  {
+    "name": "Kharar (town)",
+    "kind": "place=town",
+    "metres": 24234,
+    "east": 23306,
+    "north": 6643
+  },
+  {
+    "name": "Bhadson",
+    "kind": "place=village",
+    "metres": 25135,
+    "east": -14771,
+    "north": -20337
+  },
+  {
+    "name": "Samrala",
+    "kind": "place=town",
+    "metres": 25829,
+    "east": -19919,
+    "north": 16443
+  },
+  {
+    "name": "Chatouli",
+    "kind": "railway=station",
+    "metres": 26044,
+    "east": 17334,
+    "north": 19438
+  },
+  {
+    "name": "Samrala (station)",
+    "kind": "railway=station",
+    "metres": 26091,
+    "east": -21242,
+    "north": 15149
+  },
+  {
+    "name": "Chawapail",
+    "kind": "railway=station",
+    "metres": 27197,
+    "east": -26041,
+    "north": 7845
+  },
+  {
+    "name": "Bhagwanpura",
+    "kind": "place=village",
+    "metres": 27445,
+    "east": -22950,
+    "north": 15050
+  },
+  {
+    "name": "Ishanpur",
+    "kind": "place=village",
+    "metres": 27635,
+    "east": -27082,
+    "north": -5502
+  },
+  {
+    "name": "Isru",
+    "kind": "place=village",
+    "metres": 27914,
+    "east": -27835,
+    "north": -2095
+  },
+  {
+    "name": "Rajpura Junction",
+    "kind": "railway=station",
+    "metres": 29251,
+    "east": 18588,
+    "north": -22586
+  },
+  {
+    "name": "Mianpur",
+    "kind": "railway=station",
+    "metres": 29542,
+    "east": 15992,
+    "north": 24839
+  },
+  {
+    "name": "Mohali",
+    "kind": "place=city",
+    "metres": 29872,
+    "east": 29871,
+    "north": 191
+  },
+  {
+    "name": "Rajpura",
+    "kind": "place=town",
+    "metres": 30004,
+    "east": 18602,
+    "north": -23542
+  },
+  {
+    "name": "ਸਤਲੁਜ ਦਰਿਆ / دریاۓ ستلج",
+    "kind": "waterway=river",
+    "metres": 32853,
+    "east": -31243,
+    "north": -10157
+  },
+  {
+    "name": "Chandigarh",
+    "kind": "place=state",
+    "metres": 36428,
+    "east": 36144,
+    "north": 4542
+  }
+]
