@@ -8,12 +8,13 @@
  * The optional crop is in percent of the picture. Only crop pictures whose licence allows changes
  * without sharing alike: public domain, CC0 and CC BY.
  */
-import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
+import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import sharp from "sharp";
 import { mapPool } from "../shops/map-pool.ts";
 import { avifWithin } from "./avif.ts";
 import { atWidth, creditFor, download, picturesById, type SavedPicture } from "./commons.ts";
+import { takenElsewhere } from "./taken.ts";
 
 const DOWNLOAD_WIDTH = 1920;
 /** Each saved width, and the most bytes it may take. */
@@ -62,10 +63,13 @@ await mkdir(folder, { recursive: true });
 
 const wanted = choices.map(readChoice);
 const found = await picturesById(wanted.map(({ id }) => id));
+const taken = await takenElsewhere(slug);
 
 async function save({ id, file, crop }: Choice): Promise<readonly [string, SavedPicture]> {
   const picture = found.find((candidate) => candidate.id === id);
   if (!picture) throw new Error(`Picture ${id} is missing, too small or not free to use`);
+  const other = taken.get(picture.page);
+  if (other) throw new Error(`Picture ${id} is already on ${other}: pick another`);
   if (crop && SHARE_ALIKE.test(picture.licence)) {
     throw new Error(`Picture ${id} is ${picture.licence}: use it whole, or pick another`);
   }
@@ -100,18 +104,5 @@ await Promise.all(
 const credits = Object.fromEntries(saved.filter((entry) => entry !== null));
 const kept = Object.entries({ ...earlier, ...credits }).filter(([file]) => !removed.includes(file));
 await writeFile(creditsFile, `${JSON.stringify(Object.fromEntries(kept), null, 2)}\n`);
-// Every shop gets pictures of its own.
-const others = (await readdir("src/sites")).filter((site) => site !== slug);
-const theirs = await Promise.all(
-  others.map((site) => readFile(join("src/sites", site, "pictures.json"), "utf8").catch(() => "")),
-);
-for (const [file, { page }] of Object.entries(credits)) {
-  const sites = others.filter((_, index) => theirs[index]?.includes(`"${page}"`));
-  if (sites.length > 0) {
-    process.stdout.write(
-      `${file} is already on ${sites.join(", ")}: take another picture and --remove this one\n`,
-    );
-  }
-}
 // After the credits of the others are written, so that one bad picture doesn't cost the rest.
 if (faults.length > 0) throw new Error(faults.join("\n"));

@@ -4,7 +4,8 @@
  *   node scripts/pictures/find.ts <folder name> "category:Juneau, Alaska" "near:Ocqueoc Falls" "<words>"
  *
  * "near:" takes a name from the shop's landmarks.json. Searching by words is the least reliable of the
- * three. Prints each picture's id for save.ts. The sheet is data/private/work/<folder name>/found.jpg.
+ * three. Pictures that another shop shows are left out. Prints each picture's id for save.ts. The sheet
+ * is data/private/work/<folder name>/found.jpg.
  */
 import { mkdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
@@ -13,6 +14,7 @@ import type { Landmark } from "../place/street-map.ts";
 import { mapPool } from "../shops/map-pool.ts";
 import { picturesInCategories, picturesMatching, picturesNear, type Picture } from "./commons.ts";
 import { listPictures, saveContactSheet } from "./contact-sheet.ts";
+import { takenElsewhere } from "./taken.ts";
 
 const MOST = 48;
 /** Results get less and less to do with the search, so only the first few are worth a look. */
@@ -38,6 +40,9 @@ async function picturesNearLandmark(folder: string, name: string): Promise<Pictu
   return picturesNear(placeAt(shop, [landmark.east, landmark.north]), NEAR_METRES);
 }
 
+const taken = await takenElsewhere(slug);
+const isFree = ({ page }: Picture) => !taken.has(page);
+
 const CATEGORY = /^category:\s*/;
 const categories = searches
   .filter((words) => CATEGORY.test(words))
@@ -50,7 +55,7 @@ const inThrees = Array.from(
 const questions = [
   ...inThrees.map((names) => ({
     words: names.join(", "),
-    ask: () => picturesInCategories(names, PER_SEARCH),
+    ask: () => picturesInCategories(names, PER_SEARCH, isFree),
   })),
   ...searches
     .filter((words) => !CATEGORY.test(words))
@@ -59,7 +64,7 @@ const questions = [
       ask: async () => {
         const near = /^near:\s*(.+)$/.exec(words)?.[1];
         const found = near ? picturesNearLandmark(slug, near) : picturesMatching(words);
-        return (await found).slice(0, PER_SEARCH);
+        return (await found).filter(isFree).slice(0, PER_SEARCH);
       },
     })),
 ];

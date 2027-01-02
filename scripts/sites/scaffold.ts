@@ -12,8 +12,9 @@ import { join } from "node:path";
 import timeZoneAt from "@photostructure/tz-lookup";
 import { parseOpeningHours } from "../../src/lib/opening-hours.ts";
 import type { Country, Shop } from "../shops/shop.ts";
-import { picturesInCategories, picturesNear } from "../pictures/commons.ts";
+import { picturesInCategories, picturesNear, type Picture } from "../pictures/commons.ts";
 import { listPictures, saveContactSheet } from "../pictures/contact-sheet.ts";
+import { takenElsewhere } from "../pictures/taken.ts";
 import { fetchAddress } from "../place/address.ts";
 import { saveAerials } from "../place/aerials.ts";
 import { saveDrawnAerials } from "../place/drawn-aerials.ts";
@@ -81,14 +82,16 @@ const business = {
 };
 
 const picturesOfTown = async () => {
+  const taken = await takenElsewhere(slug);
+  const isFree = ({ page }: Picture) => !taken.has(page);
   // Commons names American towns with their state, and Indian ones without.
   const category = country === "US" ? `${city}, ${US_STATES[state] ?? state}` : city;
   const candidates = await Promise.all([
     picturesNear(shop, PICTURES_WITHIN_METRES),
-    city ? picturesInCategories([category], MOST_PICTURES) : [],
+    city ? picturesInCategories([category], MOST_PICTURES, isFree) : [],
   ]);
   const pictures = [...new Map(candidates.flat().map((picture) => [picture.id, picture])).values()];
-  const shown = pictures.slice(0, MOST_PICTURES);
+  const shown = pictures.filter(isFree).slice(0, MOST_PICTURES);
   if (shown.length > 0) await saveContactSheet(shown, join(work, "pictures.jpg"));
   return shown;
 };

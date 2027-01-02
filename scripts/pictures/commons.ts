@@ -248,17 +248,19 @@ export function fairShare<Found extends Pick<Picture, "categories">>(
  * Names are Commons categories such as "Elizabethton, Tennessee". Most towns have one. All of them
  * are asked for in one question, because Commons answers only a few a minute.
  */
-export const picturesInCategories = async (names: readonly string[], each: number) =>
-  fairShare(
-    await query({
-      generator: "search",
-      gsrnamespace: "6",
-      gsrsearch: `filetype:bitmap incategory:"${names.join("|").replaceAll('"', "")}"`,
-      gsrlimit: "50",
-    }),
-    names,
-    each,
-  );
+export async function picturesInCategories(
+  names: readonly string[],
+  each: number,
+  isWanted: (picture: Picture) => boolean,
+): Promise<Picture[]> {
+  const found = await query({
+    generator: "search",
+    gsrnamespace: "6",
+    gsrsearch: `filetype:bitmap incategory:"${names.join("|").replaceAll('"', "")}"`,
+    gsrlimit: "50",
+  });
+  return fairShare(found.filter(isWanted), names, each);
+}
 
 export const picturesMatching = (words: string) =>
   query({
