@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Shiva Ganga Comforts",
+    "kind": "tourism=hotel",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Balepet",
+    "kind": "place=neighbourhood",
+    "metres": 68,
+    "east": -24,
+    "north": -64
+  },
+  {
+    "name": "Sapna Theater",
+    "kind": "amenity=cinema",
+    "metres": 70,
+    "east": 7,
+    "north": 70
+  },
+  {
+    "name": "Gokul Majestic Lodging",
+    "kind": "tourism=hotel",
+    "metres": 79,
+    "east": -63,
+    "north": 47
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "kind": "amenity=bank",
+    "metres": 80,
+    "east": -70,
+    "north": 38
+  },
+  {
+    "name": "Sukh Sagar",
+    "kind": "amenity=restaurant",
+    "metres": 101,
+    "east": -85,
+    "north": 54
+  },
+  {
+    "name": "Adyar Ananda Bhavan",
+    "kind": "amenity=restaurant",
+    "metres": 110,
+    "east": -89,
+    "north": 64
+  },
+  {
+    "name": "Hotel Mahalakshmi",
+    "kind": "tourism=hotel",
+    "metres": 115,
+    "east": -98,
+    "north": 61
+  },
+  {
+    "name": "Fresh Cane",
+    "kind": "amenity=cafe",
+    "metres": 116,
+    "east": -113,
+    "north": -27
+  },
+  {
+    "name": "Santosh Theater",
+    "kind": "amenity=cinema",
+    "metres": 120,
+    "east": 15,
+    "north": 119
+  },
+  {
+    "name": "Mantap Ice Cream",
+    "kind": "amenity=ice_cream",
+    "metres": 134,
+    "east": -52,
+    "north": 123
+  },
+  {
+    "name": "Majestic Bar & Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 144,
+    "east": -135,
+    "north": 51
+  },
+  {
+    "name": "Kalpana Cinema",
+    "kind": "amenity=cinema",
+    "metres": 144,
+    "east": 114,
+    "north": 88
+  },
+  {
+    "name": "Patasi Bai Nursery School",
+    "kind": "amenity=kindergarten",
+    "metres": 150,
+    "east": -19,
+    "north": -149
+  },
+  {
+    "name": "Sri Adinatha Digambar Jain Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 150,
+    "east": -105,
+    "north": -107
+  },
+  {
+    "name": "Central Bank of India",
+    "kind": "amenity=bank",
+    "metres": 151,
+    "east": -1,
+    "north": 151
+  },
+  {
+    "name": "Abhinaya Theater",
+    "kind": "amenity=cinema",
+    "metres": 153,
+    "east": 153,
+    "north": -10
+  },
+  {
+    "name": "Upparpet Traffic Police Station",
+    "kind": "amenity=police",
+    "metres": 162,
+    "east": -133,
+    "north": 92
+  },
+  {
+    "name": "Dr. Rajkumar",
+    "kind": "tourism=artwork",
+    "metres": 173,
+    "east": 1,
+    "north": 173
+  },
+  {
+    "name": "Ganesha Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 179,
+    "east": -26,
+    "north": 177
+  },
+  {
+    "name": "Sri Vinayaka Juice & Chats Center",
+    "kind": "amenity=cafe",
+    "metres": 199,
+    "east": 188,
+    "north": 66
+  },
+  {
+    "name": "Janata Bazaar",
+    "kind": "amenity=marketplace",
+    "metres": 212,
+    "east": 147,
+    "north": 153
+  },
+  {
+    "name": "Bhagvan Sri Arka Mahaganapathi Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 214,
+    "east": 178,
+    "north": 118
+  },
+  {
+    "name": "South Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 230,
+    "east": 226,
+    "north": 44
+  },
+  {
+    "name": "Hotel Sharada",
+    "kind": "amenity=hotel",
+    "metres": 230,
+    "east": -87,
+    "north": 213
+  },
+  {
+    "name": "Karnataka Chat",
+    "kind": "amenity=fast_food",
+    "metres": 237,
+    "east": 95,
+    "north": -217
+  },
+  {
+    "name": "Shree Lodge",
+    "kind": "tourism=hotel",
+    "metres": 238,
+    "east": -107,
+    "north": 213
+  },
+  {
+    "name": "Ashok Ahaar",
+    "kind": "amenity=restaurant",
+    "metres": 240,
+    "east": -43,
+    "north": 236
+  },
+  {
+    "name": "Shanti Sagar",
+    "kind": "amenity=restaurant",
+    "metres": 243,
+    "east": 243,
+    "north": -12
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 248,
+    "east": -10,
+    "north": 248
+  },
+  {
+    "name": "Chicken County",
+    "kind": "amenity=fast_food",
+    "metres": 255,
+    "east": -129,
+    "north": 220
+  },
+  {
+    "name": "Anand Sagar Punjabi Dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 259,
+    "east": 22,
+    "north": 258
+  },
+  {
+    "name": "Triveni Theatre",
+    "kind": "amenity=theatre",
+    "metres": 259,
+    "east": -93,
+    "north": 242
+  },
+  {
+    "name": "Bank of India",
+    "kind": "amenity=bank",
+    "metres": 264,
+    "east": 263,
+    "north": 17
+  },
+  {
+    "name": "Jodhpur Sweets",
+    "kind": "amenity=fast_food",
+    "metres": 265,
+    "east": 120,
+    "north": -236
+  },
+  {
+    "name": "Namma Metro - Underground UG1",
+    "kind": "railway=subway",
+    "metres": 265,
+    "east": 256,
+    "north": 70
+  },
+  {
+    "name": "Hotel Prashanah",
+    "kind": "amenity=Hotel",
+    "metres": 270,
+    "east": -124,
+    "north": 240
+  },
+  {
+    "name": "Tushar Bar",
+    "kind": "amenity=bar",
+    "metres": 271,
+    "east": -28,
+    "north": 270
+  },
+  {
+    "name": "R. P. Kamat's",
+    "kind": "amenity=restaurant",
+    "metres": 278,
+    "east": -126,
+    "north": 248
+  },
+  {
+    "name": "Madhu Lodge",
+    "kind": "tourism=hotel",
+    "metres": 280,
+    "east": 25,
+    "north": -279
+  },
+  {
+    "name": "Anupama Theatre",
+    "kind": "amenity=cinema",
+    "metres": 288,
+    "east": -88,
+    "north": 274
+  },
+  {
+    "name": "Hotel Hindustan",
+    "kind": "tourism=hotel",
+    "metres": 293,
+    "east": 60,
+    "north": 287
+  },
+  {
+    "name": "Hotel Mayura",
+    "kind": "amenity=hotel",
+    "metres": 300,
+    "east": -120,
+    "north": 275
+  },
+  {
+    "name": "Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 304,
+    "east": 304,
+    "north": 4
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 305,
+    "east": 300,
+    "north": -55
+  },
+  {
+    "name": "Hazrat Sued Adam Shah Qadri",
+    "kind": "amenity=place_of_worship",
+    "metres": 306,
+    "east": -29,
+    "north": 305
+  },
+  {
+    "name": "Sowrashtrapet",
+    "kind": "place=locality",
+    "metres": 312,
+    "east": -286,
+    "north": -124
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 314,
+    "east": -19,
+    "north": 313
+  },
+  {
+    "name": "Udupi Sri Krishna Bhavan",
+    "kind": "amenity=restaurant",
+    "metres": 320,
+    "east": -223,
+    "north": -229
+  },
+  {
+    "name": "Shree Kodahda Ramanjaneya Swamy Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 321,
+    "east": 1,
+    "north": -321
+  },
+  {
+    "name": "Sri Annammadevi Mahasamsthana",
+    "kind": "amenity=place_of_worship",
+    "metres": 323,
+    "east": -82,
+    "north": 312
+  },
+  {
+    "name": "Coins Gallery",
+    "kind": "tourism=artwork",
+    "metres": 327,
+    "east": -130,
+    "north": 300
+  },
+  {
+    "name": "South Canara Coffeehouse",
+    "kind": "amenity=cafe",
+    "metres": 329,
+    "east": 286,
+    "north": -163
+  },
+  {
+    "name": "Amulya Veg Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 332,
+    "east": -1,
+    "north": 332
+  },
+  {
+    "name": "Gubbi Veerana Nataka",
+    "kind": "amenity=theatre",
+    "metres": 337,
+    "east": 57,
+    "north": 332
+  },
+  {
+    "name": "Sri Lodge",
+    "kind": "tourism=hotel",
+    "metres": 342,
+    "east": 27,
+    "north": 341
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 343,
+    "east": 340,
+    "north": 42
+  },
+  {
+    "name": "B: Chikka Lalbagh",
+    "kind": "railway=subway_entrance",
+    "metres": 343,
+    "east": -339,
+    "north": 55
+  },
+  {
+    "name": "Syndicate Bank",
+    "kind": "amenity=bank",
+    "metres": 351,
+    "east": 346,
+    "north": 58
+  },
+  {
+    "name": "ESI Hospital",
+    "kind": "amenity=hospital",
+    "metres": 351,
+    "east": -304,
+    "north": -175
+  },
+  {
+    "name": "Amar Hospital",
+    "kind": "amenity=hospital",
+    "metres": 352,
+    "east": 213,
+    "north": -280
+  },
+  {
+    "name": "Hotel Anand Regency",
+    "kind": "tourism=hotel",
+    "metres": 358,
+    "east": 21,
+    "north": 357
+  },
+  {
+    "name": "CSB Bank",
+    "kind": "amenity=bank",
+    "metres": 360,
+    "east": 358,
+    "north": 35
+  },
+  {
+    "name": "Hotel Bangalore Gate",
+    "kind": "tourism=hotel",
+    "metres": 361,
+    "east": 361,
+    "north": -13
+  },
+  {
+    "name": "Namma Metro - Underground UG2",
+    "kind": "railway=subway",
+    "metres": 363,
+    "east": -262,
+    "north": -251
+  },
+  {
+    "name": "Kamat Yatrinivas",
+    "kind": "amenity=restaurant",
+    "metres": 364,
+    "east": 270,
+    "north": 244
+  },
+  {
+    "name": "C: Upparpete Police Station",
+    "kind": "railway=subway_entrance",
+    "metres": 367,
+    "east": -352,
+    "north": 104
+  },
+  {
+    "name": "Nadaprabhu Kempegowda Station, Majestic (Green Line)",
+    "kind": "railway=stop",
+    "metres": 371,
+    "east": -338,
+    "north": 153
+  },
+  {
+    "name": "Haldiram's",
+    "kind": "amenity=fast_food",
+    "metres": 371,
+    "east": 210,
+    "north": -306
+  },
+  {
+    "name": "TAP Paradise Hotel",
+    "kind": "tourism=hotel",
+    "metres": 373,
+    "east": 353,
+    "north": -122
+  },
+  {
+    "name": "Kachori house",
+    "kind": "amenity=fast_food",
+    "metres": 375,
+    "east": -13,
+    "north": -375
+  },
+  {
+    "name": "Sri Maruthi Gowdas Military Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 381,
+    "east": -1,
+    "north": 381
+  },
+  {
+    "name": "Brindavana Grand Hotel",
+    "kind": "tourism=hotel",
+    "metres": 381,
+    "east": 27,
+    "north": 380
+  },
+  {
+    "name": "Bhoomika Theatre",
+    "kind": "amenity=cinema",
+    "metres": 391,
+    "east": 390,
+    "north": 32
+  },
+  {
+    "name": "Sajjan Lodge",
+    "kind": "tourism=hotel",
+    "metres": 395,
+    "east": 51,
+    "north": 392
+  },
+  {
+    "name": "Towards Silk Institute",
+    "kind": "railway=platform",
+    "metres": 395,
+    "east": -343,
+    "north": 196
+  },
+  {
+    "name": "Sreeniwasa Hospital",
+    "kind": "amenity=hospital",
+    "metres": 396,
+    "east": -393,
+    "north": -47
+  },
+  {
+    "name": "Talk of The Town",
+    "kind": "amenity=bar",
+    "metres": 398,
+    "east": 107,
+    "north": 383
+  },
+  {
+    "name": "Chin Lung",
+    "kind": "amenity=restaurant",
+    "metres": 398,
+    "east": 279,
+    "north": 284
+  },
+  {
+    "name": "Nadaprabhu Kempegowda Station, Majestic (Purple Line)",
+    "kind": "railway=stop",
+    "metres": 404,
+    "east": -333,
+    "north": 229
+  },
+  {
+    "name": "Towards Nagasandra",
+    "kind": "railway=platform",
+    "metres": 404,
+    "east": -353,
+    "north": 196
+  },
+  {
+    "name": "Ramakrishna Lodge",
+    "kind": "tourism=hotel",
+    "metres": 407,
+    "east": -346,
+    "north": -214
+  },
+  {
+    "name": "Vijaya Laxmi Theatre",
+    "kind": "amenity=cinema",
+    "metres": 410,
+    "east": -181,
+    "north": -368
+  },
+  {
+    "name": "Allahabad Bank",
+    "kind": "amenity=bank",
+    "metres": 412,
+    "east": 410,
+    "north": -40
+  },
+  {
+    "name": "Hotel Pawansree",
+    "kind": "tourism=hotel",
+    "metres": 414,
+    "east": -82,
+    "north": 406
+  },
+  {
+    "name": "MRP Kick Tonic",
+    "kind": "amenity=bar",
+    "metres": 416,
+    "east": -75,
+    "north": 409
+  },
+  {
+    "name": "Sri Kailaseshwara Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 417,
+    "east": -284,
+    "north": -306
+  },
+  {
+    "name": "KSRTC Bus Terminal 1",
+    "kind": "amenity=bus_station",
+    "metres": 418,
+    "east": -242,
+    "north": 341
+  },
+  {
+    "name": "Grand Suites",
+    "kind": "tourism=hotel",
+    "metres": 419,
+    "east": -119,
+    "north": 402
+  },
+  {
+    "name": "Lokmanya Tilak Park",
+    "kind": "leisure=park",
+    "metres": 419,
+    "east": -419,
+    "north": 4
+  }
+]

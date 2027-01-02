@@ -1,0 +1,632 @@
+[
+  {
+    "name": "New Sea Palace Houseboats",
+    "kind": "tourism=hotel",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Miss America House Boat",
+    "kind": "tourism=guest_house",
+    "metres": 44,
+    "east": -43,
+    "north": -9
+  },
+  {
+    "name": "Chicago group of houseboats",
+    "kind": "tourism=hotel",
+    "metres": 126,
+    "east": -62,
+    "north": -110
+  },
+  {
+    "name": "Lake Victoria Houseboats",
+    "kind": "tourism=hotel",
+    "metres": 224,
+    "east": -203,
+    "north": -94
+  },
+  {
+    "name": "Quebec Houseboat",
+    "kind": "tourism=hotel",
+    "metres": 268,
+    "east": -207,
+    "north": -170
+  },
+  {
+    "name": "Ghat No. 11  Directorate of Tourism",
+    "kind": "amenity=boat_rental",
+    "metres": 292,
+    "east": 148,
+    "north": -252
+  },
+  {
+    "name": "Ghat No. 12 Directorate of Tourism",
+    "kind": "amenity=boat_rental",
+    "metres": 300,
+    "east": 246,
+    "north": -171
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 314,
+    "east": 154,
+    "north": -274
+  },
+  {
+    "name": "Boat Tour",
+    "kind": "tourism=attraction",
+    "metres": 323,
+    "east": 75,
+    "north": -314
+  },
+  {
+    "name": "Kareems Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 323,
+    "east": 209,
+    "north": -246
+  },
+  {
+    "name": "Fitness Studio 360",
+    "kind": "leisure=fitness_centre",
+    "metres": 332,
+    "east": 212,
+    "north": -255
+  },
+  {
+    "name": "Nathu's Sweets and Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 334,
+    "east": 146,
+    "north": -300
+  },
+  {
+    "name": "Hotel The Chocolate Box",
+    "kind": "tourism=hotel",
+    "metres": 343,
+    "east": 283,
+    "north": -194
+  },
+  {
+    "name": "Best View Resort",
+    "kind": "tourism=guest_house",
+    "metres": 344,
+    "east": -321,
+    "north": -124
+  },
+  {
+    "name": "Ghat No. 13 Directorate of Tourism",
+    "kind": "amenity=boat_rental",
+    "metres": 353,
+    "east": 339,
+    "north": -97
+  },
+  {
+    "name": "Ghat No. 10 Directorate of Tourism",
+    "kind": "amenity=boat_rental",
+    "metres": 363,
+    "east": 13,
+    "north": -363
+  },
+  {
+    "name": "Cottage Arts Emporium",
+    "kind": "amenity=arts_centre",
+    "metres": 392,
+    "east": 383,
+    "north": -83
+  },
+  {
+    "name": "Hotel Shah Abas",
+    "kind": "tourism=hotel",
+    "metres": 412,
+    "east": 44,
+    "north": -410
+  },
+  {
+    "name": "Ghat No. 9 Directorate of Tourism",
+    "kind": "amenity=boat_rental",
+    "metres": 417,
+    "east": -46,
+    "north": -414
+  },
+  {
+    "name": "Ertugul Restaurant By Shah Abas",
+    "kind": "amenity=restaurant",
+    "metres": 418,
+    "east": 42,
+    "north": -416
+  },
+  {
+    "name": "Lhasa Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 423,
+    "east": -3,
+    "north": -423
+  },
+  {
+    "name": "French bakery",
+    "kind": "amenity=cafe",
+    "metres": 446,
+    "east": -71,
+    "north": -440
+  },
+  {
+    "name": "Hotel Dawar Heevon",
+    "kind": "tourism=hotel",
+    "metres": 450,
+    "east": 446,
+    "north": -59
+  },
+  {
+    "name": "Houseboat Young Life",
+    "kind": "tourism=hotel",
+    "metres": 450,
+    "east": -261,
+    "north": -367
+  },
+  {
+    "name": "Bistro Boulevard Le-Deliche",
+    "kind": "amenity=restaurant",
+    "metres": 456,
+    "east": -69,
+    "north": -451
+  },
+  {
+    "name": "Lazeez",
+    "kind": "amenity=restaurant",
+    "metres": 480,
+    "east": 476,
+    "north": -63
+  },
+  {
+    "name": "Victoria Palace",
+    "kind": "tourism=hotel",
+    "metres": 481,
+    "east": 409,
+    "north": -253
+  },
+  {
+    "name": "Lhasa",
+    "kind": "amenity=restaurant",
+    "metres": 482,
+    "east": 23,
+    "north": -481
+  },
+  {
+    "name": "Hill Site",
+    "kind": "tourism=hotel",
+    "metres": 490,
+    "east": 57,
+    "north": -487
+  },
+  {
+    "name": "Humza",
+    "kind": "tourism=hotel",
+    "metres": 490,
+    "east": 53,
+    "north": -487
+  },
+  {
+    "name": "Garden",
+    "kind": "tourism=apartment",
+    "metres": 492,
+    "east": -428,
+    "north": -242
+  },
+  {
+    "name": "Royal Comfort Regency",
+    "kind": "tourism=hotel",
+    "metres": 493,
+    "east": 486,
+    "north": -83
+  },
+  {
+    "name": "Hotel New Park",
+    "kind": "tourism=hotel",
+    "metres": 496,
+    "east": -71,
+    "north": -491
+  },
+  {
+    "name": "Meena Bazar (Floating Market)",
+    "kind": "amenity=marketplace",
+    "metres": 496,
+    "east": 117,
+    "north": 482
+  },
+  {
+    "name": "Hotel Mount Inn",
+    "kind": "tourism=hotel",
+    "metres": 501,
+    "east": 53,
+    "north": -498
+  },
+  {
+    "name": "Lake Victoria houseboats",
+    "kind": "tourism=hotel",
+    "metres": 501,
+    "east": -376,
+    "north": -331
+  },
+  {
+    "name": "Government Health Centre",
+    "kind": "amenity=hospital",
+    "metres": 507,
+    "east": 117,
+    "north": -493
+  },
+  {
+    "name": "Manora Palace",
+    "kind": "tourism=hotel",
+    "metres": 508,
+    "east": 426,
+    "north": -277
+  },
+  {
+    "name": "Diplomat",
+    "kind": "tourism=hotel",
+    "metres": 510,
+    "east": 437,
+    "north": -263
+  },
+  {
+    "name": "Ghat No. 14 Directorate of Tourism",
+    "kind": "amenity=boat_rental",
+    "metres": 529,
+    "east": 529,
+    "north": 22
+  },
+  {
+    "name": "Ghat No. 8 Directorate of Tourism",
+    "kind": "amenity=boat_rental",
+    "metres": 534,
+    "east": -163,
+    "north": -509
+  },
+  {
+    "name": "Hotel Season Palace",
+    "kind": "tourism=hotel",
+    "metres": 539,
+    "east": 448,
+    "north": -299
+  },
+  {
+    "name": "Convoy Boat House",
+    "kind": "tourism=hostel",
+    "metres": 546,
+    "east": 508,
+    "north": 199
+  },
+  {
+    "name": "Green Hill",
+    "kind": "tourism=hotel",
+    "metres": 560,
+    "east": 6,
+    "north": -560
+  },
+  {
+    "name": "Dal Lake",
+    "kind": "natural=water",
+    "metres": 573,
+    "east": 262,
+    "north": 510
+  },
+  {
+    "name": "Indian Post Payments Bank",
+    "kind": "amenity=bank",
+    "metres": 578,
+    "east": 577,
+    "north": 41
+  },
+  {
+    "name": "Nehru Park Floating Poat Office",
+    "kind": "amenity=post_office",
+    "metres": 582,
+    "east": 580,
+    "north": 42
+  },
+  {
+    "name": "King's Palace",
+    "kind": "tourism=hotel",
+    "metres": 593,
+    "east": 549,
+    "north": -225
+  },
+  {
+    "name": "Madhuban",
+    "kind": "tourism=hotel",
+    "metres": 594,
+    "east": 574,
+    "north": -153
+  },
+  {
+    "name": "Rachna",
+    "kind": "tourism=hotel",
+    "metres": 594,
+    "east": 571,
+    "north": -162
+  },
+  {
+    "name": "Drivers Union Tourist Taxi Stand No.20",
+    "kind": "amenity=taxi",
+    "metres": 614,
+    "east": -205,
+    "north": -579
+  },
+  {
+    "name": "Kabir",
+    "kind": "tourism=hotel",
+    "metres": 615,
+    "east": 579,
+    "north": -207
+  },
+  {
+    "name": "Houseboat Movieland",
+    "kind": "tourism=guest_house",
+    "metres": 617,
+    "east": -547,
+    "north": -285
+  },
+  {
+    "name": "Swiss Hotel",
+    "kind": "tourism=hotel",
+    "metres": 620,
+    "east": 575,
+    "north": -233
+  },
+  {
+    "name": "Houseboat Mavis",
+    "kind": "tourism=guest_house",
+    "metres": 621,
+    "east": -554,
+    "north": -281
+  },
+  {
+    "name": "Monson",
+    "kind": "tourism=hotel",
+    "metres": 627,
+    "east": -618,
+    "north": -105
+  },
+  {
+    "name": "Ghat No. 15 Directorate of Tourism",
+    "kind": "amenity=boat_rental",
+    "metres": 634,
+    "east": 631,
+    "north": 63
+  },
+  {
+    "name": "Ghat 15",
+    "kind": "man_made=pier",
+    "metres": 635,
+    "east": 632,
+    "north": 63
+  },
+  {
+    "name": "Nasir Ahmad Car Rental",
+    "kind": "amenity=car_rental",
+    "metres": 638,
+    "east": -625,
+    "north": -130
+  },
+  {
+    "name": "Tourist Taxi Stand No. 3",
+    "kind": "amenity=taxi",
+    "metres": 647,
+    "east": 645,
+    "north": 45
+  },
+  {
+    "name": "Shah Cafe and Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 656,
+    "east": 654,
+    "north": 49
+  },
+  {
+    "name": "Ghat No. 7 Directorate of Tourism",
+    "kind": "amenity=boat_rental",
+    "metres": 665,
+    "east": -279,
+    "north": -604
+  },
+  {
+    "name": "Royal Boulevard",
+    "kind": "tourism=hotel",
+    "metres": 667,
+    "east": -70,
+    "north": -663
+  },
+  {
+    "name": "Shagoo house",
+    "kind": "tourism=guest_house",
+    "metres": 667,
+    "east": 444,
+    "north": 498
+  },
+  {
+    "name": "Chinar Cafe",
+    "kind": "amenity=cafe",
+    "metres": 669,
+    "east": 667,
+    "north": 54
+  },
+  {
+    "name": "Welcome Hotel",
+    "kind": "tourism=hotel",
+    "metres": 672,
+    "east": -271,
+    "north": -615
+  },
+  {
+    "name": "Holiday Inn",
+    "kind": "tourism=hotel",
+    "metres": 673,
+    "east": -275,
+    "north": -614
+  },
+  {
+    "name": "New Kashmir Houseboat",
+    "kind": "tourism=guest_house",
+    "metres": 674,
+    "east": -585,
+    "north": -334
+  },
+  {
+    "name": "Hotel Zamarud",
+    "kind": "tourism=hotel",
+    "metres": 676,
+    "east": -274,
+    "north": -618
+  },
+  {
+    "name": "Sun n Sun",
+    "kind": "tourism=hotel",
+    "metres": 678,
+    "east": -278,
+    "north": -618
+  },
+  {
+    "name": "Shagoo",
+    "kind": "tourism=guest_house",
+    "metres": 679,
+    "east": 450,
+    "north": 509
+  },
+  {
+    "name": "Ghat No. 16 Directorate of Tourism",
+    "kind": "amenity=boat_rental",
+    "metres": 690,
+    "east": 687,
+    "north": 67
+  },
+  {
+    "name": "Delhi Di Rasoi",
+    "kind": "amenity=restaurant",
+    "metres": 696,
+    "east": -275,
+    "north": -639
+  },
+  {
+    "name": "Gulshan Bookstore",
+    "kind": "amenity=cafe",
+    "metres": 702,
+    "east": 674,
+    "north": 197
+  },
+  {
+    "name": "Nehru Park",
+    "kind": "leisure=park",
+    "metres": 711,
+    "east": 695,
+    "north": 149
+  },
+  {
+    "name": "Police Station Nehru Park Boulevard",
+    "kind": "amenity=police",
+    "metres": 712,
+    "east": 711,
+    "north": 36
+  },
+  {
+    "name": "J&K Bank and Atm",
+    "kind": "amenity=bank",
+    "metres": 739,
+    "east": -332,
+    "north": -660
+  },
+  {
+    "name": "Hotel Sun Shine",
+    "kind": "tourism=hotel",
+    "metres": 752,
+    "east": -343,
+    "north": -669
+  },
+  {
+    "name": "Punjabi Darbar",
+    "kind": "amenity=restaurant",
+    "metres": 757,
+    "east": -349,
+    "north": -672
+  },
+  {
+    "name": "Ghat No. 17 Directorate of Tourism",
+    "kind": "amenity=boat_rental",
+    "metres": 769,
+    "east": 769,
+    "north": 13
+  },
+  {
+    "name": "Ghat No. 6 Directorate of Tourism",
+    "kind": "amenity=boat_rental",
+    "metres": 776,
+    "east": -388,
+    "north": -672
+  },
+  {
+    "name": "Boulevard Avenue",
+    "kind": "amenity=restaurant",
+    "metres": 785,
+    "east": -379,
+    "north": -687
+  },
+  {
+    "name": "Hotel Malik",
+    "kind": "tourism=hotel",
+    "metres": 789,
+    "east": -382,
+    "north": -690
+  },
+  {
+    "name": "Dulce Domum Houseboat",
+    "kind": "tourism=apartment",
+    "metres": 806,
+    "east": -504,
+    "north": -629
+  },
+  {
+    "name": "New Princess",
+    "kind": "tourism=guest_house",
+    "metres": 814,
+    "east": -757,
+    "north": -298
+  },
+  {
+    "name": "Ajaz",
+    "kind": "tourism=guest_house",
+    "metres": 835,
+    "east": -810,
+    "north": -201
+  },
+  {
+    "name": "Ghat No. 5 Directorate of Tourism",
+    "kind": "amenity=boat_rental",
+    "metres": 842,
+    "east": -451,
+    "north": -711
+  },
+  {
+    "name": "Hotel Paradise",
+    "kind": "tourism=hotel",
+    "metres": 848,
+    "east": -440,
+    "north": -725
+  },
+  {
+    "name": "Fouzia",
+    "kind": "tourism=guest_house",
+    "metres": 849,
+    "east": -793,
+    "north": -302
+  },
+  {
+    "name": "Winterfell Cafe",
+    "kind": "amenity=cafe",
+    "metres": 851,
+    "east": -429,
+    "north": -735
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "osm": "node/4605237089",
+  "name": "Madonna Holidays Guest House",
+  "country": "IN",
+  "kind": "tourism=guest_house",
+  "phone": "+91-8805531042",
+  "street": "Sernabatim Rd, near Royal Palms Hotel",
+  "city": "Benaulim",
+  "state": "Goa",
+  "postcode": "403716",
+  "lat": 15.2562272,
+  "lon": 73.9281495,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Madonna Holidays Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Seancy Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 15,
+    "east": 4,
+    "north": -14
+  },
+  {
+    "name": "Aryaas pure veg",
+    "kind": "amenity=restaurant",
+    "metres": 17,
+    "east": -7,
+    "north": 15
+  },
+  {
+    "name": "Libra Cottages",
+    "kind": "tourism=hotel",
+    "metres": 20,
+    "east": 14,
+    "north": 14
+  },
+  {
+    "name": "Supriya Fastfood",
+    "kind": "amenity=fast_food",
+    "metres": 36,
+    "east": 8,
+    "north": -35
+  },
+  {
+    "name": "Hotel Priti",
+    "kind": "tourism=hotel",
+    "metres": 53,
+    "east": 11,
+    "north": -52
+  },
+  {
+    "name": "Ellora mansion",
+    "kind": "tourism=hotel",
+    "metres": 60,
+    "east": 9,
+    "north": 59
+  },
+  {
+    "name": "Savio's guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 72,
+    "east": -10,
+    "north": 71
+  },
+  {
+    "name": "Micon Coastal Paradise",
+    "kind": "tourism=hotel",
+    "metres": 106,
+    "east": 27,
+    "north": -102
+  },
+  {
+    "name": "Malibu",
+    "kind": "amenity=restaurant",
+    "metres": 121,
+    "east": -24,
+    "north": -119
+  },
+  {
+    "name": "Dominick's GH",
+    "kind": "tourism=guest_house",
+    "metres": 135,
+    "east": -70,
+    "north": -116
+  },
+  {
+    "name": "Emmanuel Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 148,
+    "east": -16,
+    "north": 147
+  },
+  {
+    "name": "Rina's",
+    "kind": "tourism=hotel",
+    "metres": 149,
+    "east": 2,
+    "north": 149
+  },
+  {
+    "name": "La Trattoria",
+    "kind": "amenity=restaurant",
+    "metres": 160,
+    "east": -21,
+    "north": 159
+  },
+  {
+    "name": "Crastob mansion",
+    "kind": "tourism=guest_house",
+    "metres": 160,
+    "east": -35,
+    "north": -156
+  },
+  {
+    "name": "Bab's Hideout Bar",
+    "kind": "amenity=restaurant",
+    "metres": 160,
+    "east": 2,
+    "north": 160
+  },
+  {
+    "name": "Brillant",
+    "kind": "amenity=restaurant",
+    "metres": 176,
+    "east": 0,
+    "north": 176
+  },
+  {
+    "name": "Sky Roof Top",
+    "kind": "amenity=restaurant",
+    "metres": 188,
+    "east": -2,
+    "north": 188
+  },
+  {
+    "name": "Palms Resort",
+    "kind": "tourism=hotel",
+    "metres": 211,
+    "east": -21,
+    "north": 210
+  },
+  {
+    "name": "Jaju Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 213,
+    "east": 14,
+    "north": -213
+  },
+  {
+    "name": "Palm Grove Cottages",
+    "kind": "tourism=hotel",
+    "metres": 217,
+    "east": -8,
+    "north": -217
+  },
+  {
+    "name": "Peter's Paradise",
+    "kind": "tourism=guest_house",
+    "metres": 237,
+    "east": 25,
+    "north": -236
+  },
+  {
+    "name": "Shelly's ",
+    "kind": "amenity=restaurant",
+    "metres": 245,
+    "east": -10,
+    "north": 245
+  },
+  {
+    "name": "Mario's Inn Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 301,
+    "east": -127,
+    "north": 273
+  },
+  {
+    "name": "Mario's Inn Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 305,
+    "east": -150,
+    "north": 266
+  },
+  {
+    "name": "24° Lounge",
+    "kind": "amenity=restaurant",
+    "metres": 345,
+    "east": 84,
+    "north": -335
+  },
+  {
+    "name": "Hide Away",
+    "kind": "amenity=restaurant",
+    "metres": 345,
+    "east": -58,
+    "north": 340
+  },
+  {
+    "name": "Carina Beach Resort",
+    "kind": "tourism=hotel",
+    "metres": 360,
+    "east": 59,
+    "north": -355
+  },
+  {
+    "name": "Star of the Sea Resort",
+    "kind": "tourism=hotel",
+    "metres": 372,
+    "east": -79,
+    "north": 364
+  },
+  {
+    "name": "Casa Goes Homestay",
+    "kind": "tourism=guest_house",
+    "metres": 374,
+    "east": -311,
+    "north": 207
+  },
+  {
+    "name": "4BR Luxury Villa Benaulim with private pool",
+    "kind": "tourism=guest_house",
+    "metres": 379,
+    "east": -272,
+    "north": 264
+  },
+  {
+    "name": "3BR Luxury Villa Benaulim with private pool",
+    "kind": "tourism=guest_house",
+    "metres": 389,
+    "east": -283,
+    "north": 267
+  },
+  {
+    "name": "Villa Martha Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 396,
+    "east": -348,
+    "north": 189
+  },
+  {
+    "name": "Mango Grove Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 399,
+    "east": 56,
+    "north": -395
+  },
+  {
+    "name": "Letta",
+    "kind": "amenity=restaurant",
+    "metres": 406,
+    "east": -200,
+    "north": 353
+  },
+  {
+    "name": "Ferns Paeadiseqki’",
+    "kind": "amenity=motorcycle_rental",
+    "metres": 406,
+    "east": -61,
+    "north": 401
+  },
+  {
+    "name": "Castello's Tourist Nest",
+    "kind": "tourism=information",
+    "metres": 414,
+    "east": 347,
+    "north": 226
+  },
+  {
+    "name": "Once upon a time",
+    "kind": "amenity=restaurant",
+    "metres": 417,
+    "east": -67,
+    "north": 412
+  },
+  {
+    "name": "Egee Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 426,
+    "east": 104,
+    "north": -413
+  },
+  {
+    "name": "Post office Benaulim",
+    "kind": "amenity=post_office",
+    "metres": 428,
+    "east": 317,
+    "north": 287
+  },
+  {
+    "name": "Aroma cafe & bar",
+    "kind": "amenity=bar",
+    "metres": 429,
+    "east": 349,
+    "north": 250
+  },
+  {
+    "name": "Cedrus",
+    "kind": "amenity=restaurant",
+    "metres": 430,
+    "east": 37,
+    "north": -428
+  },
+  {
+    "name": "Cinnamon",
+    "kind": "amenity=restaurant",
+    "metres": 431,
+    "east": -182,
+    "north": 391
+  },
+  {
+    "name": "The Gift emporium",
+    "kind": "tourism=artwork",
+    "metres": 432,
+    "east": -175,
+    "north": 395
+  },
+  {
+    "name": "goodfellas",
+    "kind": "amenity=fast_food",
+    "metres": 432,
+    "east": -117,
+    "north": 416
+  },
+  {
+    "name": "Mandvi Yoga",
+    "kind": "leisure=fitness_centre",
+    "metres": 436,
+    "east": -95,
+    "north": 426
+  },
+  {
+    "name": "Benaulim",
+    "kind": "place=village",
+    "metres": 440,
+    "east": -63,
+    "north": 435
+  },
+  {
+    "name": "Handicraft shop",
+    "kind": "tourism=artwork",
+    "metres": 441,
+    "east": -171,
+    "north": 407
+  },
+  {
+    "name": "Dinha's Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 444,
+    "east": -142,
+    "north": 421
+  },
+  {
+    "name": "Venzy's",
+    "kind": "amenity=restaurant",
+    "metres": 445,
+    "east": 64,
+    "north": -440
+  },
+  {
+    "name": "Tansy",
+    "kind": "amenity=restaurant",
+    "metres": 446,
+    "east": -208,
+    "north": 395
+  },
+  {
+    "name": "Menino",
+    "kind": "amenity=restaurant",
+    "metres": 453,
+    "east": 322,
+    "north": 318
+  },
+  {
+    "name": "Global tourist center",
+    "kind": "amenity=bureau_de_change",
+    "metres": 454,
+    "east": -104,
+    "north": 442
+  },
+  {
+    "name": "La Grace Resort",
+    "kind": "tourism=hotel",
+    "metres": 455,
+    "east": -30,
+    "north": -454
+  },
+  {
+    "name": "The Pavillion",
+    "kind": "amenity=restaurant",
+    "metres": 455,
+    "east": -251,
+    "north": 380
+  },
+  {
+    "name": "Blych by the sea",
+    "kind": "tourism=apartment",
+    "metres": 455,
+    "east": -444,
+    "north": -100
+  },
+  {
+    "name": "Arias",
+    "kind": "amenity=restaurant",
+    "metres": 460,
+    "east": -245,
+    "north": 389
+  },
+  {
+    "name": "Cesear Restaurant",
+    "kind": "amenity=fast_food",
+    "metres": 462,
+    "east": -74,
+    "north": 456
+  },
+  {
+    "name": "Srusthi's canteen",
+    "kind": "amenity=restaurant",
+    "metres": 476,
+    "east": -96,
+    "north": 466
+  },
+  {
+    "name": "Oalankari",
+    "kind": "amenity=restaurant",
+    "metres": 477,
+    "east": 9,
+    "north": 477
+  },
+  {
+    "name": "Artisanale Benaulim Holiday…",
+    "kind": "tourism=hotel",
+    "metres": 484,
+    "east": 289,
+    "north": 388
+  },
+  {
+    "name": "Palmira's Homestay",
+    "kind": "tourism=guest_house",
+    "metres": 485,
+    "east": -345,
+    "north": 341
+  },
+  {
+    "name": "Health and Happyness",
+    "kind": "amenity=pharmacy",
+    "metres": 488,
+    "east": 75,
+    "north": 482
+  },
+  {
+    "name": "Janelle",
+    "kind": "amenity=fast_food",
+    "metres": 492,
+    "east": 45,
+    "north": 490
+  },
+  {
+    "name": "Kastache Cafe",
+    "kind": "amenity=cafe",
+    "metres": 500,
+    "east": -292,
+    "north": 406
+  },
+  {
+    "name": "AMUL ICE CREAM PARLOR",
+    "kind": "amenity=ice_cream",
+    "metres": 507,
+    "east": 51,
+    "north": 504
+  },
+  {
+    "name": "Eat Repeat",
+    "kind": "amenity=restaurant",
+    "metres": 508,
+    "east": 259,
+    "north": 437
+  },
+  {
+    "name": "Caphina",
+    "kind": "tourism=guest_house",
+    "metres": 512,
+    "east": -294,
+    "north": 419
+  },
+  {
+    "name": "By the beach Goa",
+    "kind": "tourism=apartment",
+    "metres": 513,
+    "east": -506,
+    "north": -83
+  },
+  {
+    "name": "Riolinda",
+    "kind": "tourism=guest_house",
+    "metres": 514,
+    "east": 240,
+    "north": 455
+  },
+  {
+    "name": "Greenland Kitchen",
+    "kind": "amenity=fast_food",
+    "metres": 514,
+    "east": 70,
+    "north": 509
+  },
+  {
+    "name": "Caciano House",
+    "kind": "tourism=guest_house",
+    "metres": 521,
+    "east": 121,
+    "north": 507
+  },
+  {
+    "name": "Lotus Beach Resort",
+    "kind": "tourism=hotel",
+    "metres": 523,
+    "east": -509,
+    "north": -120
+  },
+  {
+    "name": "Cajie",
+    "kind": "amenity=restaurant",
+    "metres": 523,
+    "east": 90,
+    "north": 515
+  },
+  {
+    "name": "Dona Helena Holiday Home",
+    "kind": "tourism=guest_house",
+    "metres": 525,
+    "east": -452,
+    "north": 267
+  },
+  {
+    "name": "Baskins & Robbins",
+    "kind": "amenity=ice_cream",
+    "metres": 528,
+    "east": 116,
+    "north": 515
+  },
+  {
+    "name": "Seshaa's",
+    "kind": "amenity=restaurant",
+    "metres": 535,
+    "east": 173,
+    "north": 506
+  },
+  {
+    "name": "Valonias Wheels",
+    "kind": "amenity=restaurant",
+    "metres": 541,
+    "east": -472,
+    "north": 264
+  },
+  {
+    "name": "Fairfield by Marriott Goa Benaulim",
+    "kind": "tourism=hotel",
+    "metres": 543,
+    "east": -542,
+    "north": -34
+  },
+  {
+    "name": "Lloyd's tourist rooms",
+    "kind": "tourism=guest_house",
+    "metres": 554,
+    "east": -388,
+    "north": 395
+  },
+  {
+    "name": "St. Antonio Cafe (Bab's Bakery)",
+    "kind": "amenity=fast_food",
+    "metres": 567,
+    "east": 189,
+    "north": 535
+  },
+  {
+    "name": "St. Anthonys Chapel",
+    "kind": "amenity=place_of_worship",
+    "metres": 574,
+    "east": 245,
+    "north": 519
+  },
+  {
+    "name": "Maria Hall",
+    "kind": "amenity=community_centre",
+    "metres": 578,
+    "east": 194,
+    "north": 544
+  },
+  {
+    "name": "Jorina Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 580,
+    "east": -79,
+    "north": -575
+  },
+  {
+    "name": "Hotel Satkar",
+    "kind": "amenity=restaurant",
+    "metres": 586,
+    "east": 233,
+    "north": 538
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 590,
+    "east": 230,
+    "north": 543
+  },
+  {
+    "name": "Benaulim Medial Stores",
+    "kind": "amenity=pharmacy",
+    "metres": 595,
+    "east": 228,
+    "north": 550
+  },
+  {
+    "name": "Zoya",
+    "kind": "amenity=nightclub",
+    "metres": 632,
+    "east": 220,
+    "north": 593
+  },
+  {
+    "name": "Jack's Corner",
+    "kind": "amenity=pub",
+    "metres": 648,
+    "east": -90,
+    "north": -642
+  },
+  {
+    "name": "Camilo Guesthouse",
+    "kind": "tourism=guest_house",
+    "metres": 651,
+    "east": -165,
+    "north": -630
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "name": "Snow Peak Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Pahalgam",
+    "kind": "place=town",
+    "metres": 537,
+    "east": 118,
+    "north": 524
+  },
+  {
+    "name": "Pahalgam Club & Convention Centre",
+    "kind": "amenity=conference_centre",
+    "metres": 544,
+    "east": -187,
+    "north": -511
+  },
+  {
+    "name": "Gaurishankar Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 957,
+    "east": -280,
+    "north": -915
+  },
+  {
+    "name": "East Lidder River",
+    "kind": "waterway=river",
+    "metres": 6676,
+    "east": 6273,
+    "north": 2285
+  },
+  {
+    "name": "Östlicher Lidder",
+    "kind": "waterway=stream",
+    "metres": 7992,
+    "east": 7561,
+    "north": 2589
+  },
+  {
+    "name": "Lidder Valley",
+    "kind": "tourism=attraction",
+    "metres": 1317,
+    "east": -392,
+    "north": -1257
+  },
+  {
+    "name": "Aru",
+    "kind": "place=village",
+    "metres": 8855,
+    "east": -5436,
+    "north": 6990
+  },
+  {
+    "name": "Lidder",
+    "kind": "waterway=stream",
+    "metres": 9559,
+    "east": -8058,
+    "north": -5142
+  },
+  {
+    "name": "Overa-Aru Wildlife Sanctuary",
+    "kind": "leisure=nature_reserve",
+    "metres": 10410,
+    "east": -7480,
+    "north": 7240
+  },
+  {
+    "name": "Kolahoi Peak",
+    "kind": "natural=peak",
+    "metres": 15270,
+    "east": 515,
+    "north": 15261
+  },
+  {
+    "name": "Kolahoi Glacier",
+    "kind": "natural=glacier",
+    "metres": 16093,
+    "east": 503,
+    "north": 16085
+  },
+  {
+    "name": "Sheshnag Lake",
+    "kind": "natural=water",
+    "metres": 17774,
+    "east": 16194,
+    "north": 7325
+  },
+  {
+    "name": "Aishmuquam",
+    "kind": "place=town",
+    "metres": 18641,
+    "east": -3637,
+    "north": -18283
+  },
+  {
+    "name": "Tar Sar",
+    "kind": "natural=water",
+    "metres": 20223,
+    "east": -15915,
+    "north": 12477
+  },
+  {
+    "name": "Thajwas - Baltal Wildlife Sanctuary",
+    "kind": "leisure=nature_reserve",
+    "metres": 21410,
+    "east": 5147,
+    "north": 20782
+  },
+  {
+    "name": "Tral",
+    "kind": "place=town",
+    "metres": 21539,
+    "east": -18687,
+    "north": -10710
+  },
+  {
+    "name": "Aripal",
+    "kind": "place=village",
+    "metres": 22956,
+    "east": -22933,
+    "north": -1034
+  },
+  {
+    "name": "Mar Sar",
+    "kind": "natural=water",
+    "metres": 23364,
+    "east": -19417,
+    "north": 12995
+  },
+  {
+    "name": "Panchtarni",
+    "kind": "tourism=camp_site",
+    "metres": 24429,
+    "east": 16447,
+    "north": 18063
+  },
+  {
+    "name": "Amarnath Cave Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 26870,
+    "east": 16834,
+    "north": 20943
+  },
+  {
+    "name": "Baltal",
+    "kind": "place=locality",
+    "metres": 26985,
+    "east": 8832,
+    "north": 25499
+  },
+  {
+    "name": "Amarnath Peak",
+    "kind": "natural=peak",
+    "metres": 27048,
+    "east": 15740,
+    "north": 21997
+  },
+  {
+    "name": "All India Institute of Medical Sciences Awantipora",
+    "kind": "amenity=hospital",
+    "metres": 29210,
+    "east": -27624,
+    "north": -9494
+  },
+  {
+    "name": "Sind River",
+    "kind": "waterway=river",
+    "metres": 29529,
+    "east": -18201,
+    "north": 23253
+  },
+  {
+    "name": "Khrew",
+    "kind": "place=town",
+    "metres": 29703,
+    "east": -29691,
+    "north": -851
+  },
+  {
+    "name": "Dachigam National Park",
+    "kind": "leisure=nature_reserve",
+    "metres": 29855,
+    "east": -27447,
+    "north": 11746
+  },
+  {
+    "name": "Islamic University Of Science & Technology (IUST)",
+    "kind": "amenity=university",
+    "metres": 30167,
+    "east": -27951,
+    "north": -11348
+  },
+  {
+    "name": "Marusudar River",
+    "kind": "waterway=stream",
+    "metres": 48680,
+    "east": 33739,
+    "north": -35091
+  },
+  {
+    "name": "हिमालय / 喜马拉雅山脉 / Himalayas",
+    "kind": "natural=mountain_range",
+    "metres": 949951,
+    "east": 883926,
+    "north": -347969
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "church": {
+    "title": "St John the Baptist Church Benaulim",
+    "creator": "Rejoy2003",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_John_the_Baptist_Church_Benaulim.jpg",
+    "width": 1600,
+    "height": 1793
+  },
+  "fields": {
+    "title": "Fields of Benaulim 2",
+    "creator": "JosephAssisFernandes",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fields_of_Benaulim_2.jpg",
+    "width": 1600,
+    "height": 758
+  },
+  "vaz": {
+    "title": "Padre Juze Vazachi murti",
+    "creator": "Frenia pamela barretto",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Padre_Juze_Vazachi_murti.JPG",
+    "width": 1600,
+    "height": 2133
+  },
+  "colva": {
+    "title": "The Colva Church",
+    "creator": "Sharvarism",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Colva_Church.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "margao": {
+    "title": "Holy Spirit Church, Margao",
+    "creator": "iMahesh",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Holy_Spirit_Church,_Margao.jpg",
+    "width": 1600,
+    "height": 1067
+  }
+}

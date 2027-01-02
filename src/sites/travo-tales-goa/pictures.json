@@ -1,0 +1,65 @@
+{
+  "ship": {
+    "title": "Maqamat 5847, f.119v- maqama 39 Abu Zayd and al-Harith sailing",
+    "creator": "13th century artist",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Maqamat_5847,_f.119v-_maqama_39_Abu_Zayd_and_al-Harith_sailing.jpg",
+    "width": 1280,
+    "height": 1506
+  },
+  "auction": {
+    "title": "Rua Direita na Cidade de Goa",
+    "creator": "Jan Huygen van Linschoten",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Rua_Direita_na_Cidade_de_Goa.jpg",
+    "width": 1600,
+    "height": 626
+  },
+  "linschoten": {
+    "title": "Portret van Jan Huygen van Linschoten, RP-P-OB-7671",
+    "creator": "Rijksmuseum",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Portret_van_Jan_Huygen_van_Linschoten,_RP-P-OB-7671.jpg",
+    "width": 1600,
+    "height": 1833
+  },
+  "della-valle": {
+    "title": "Portret van Pietro della Valla, RP-P-1909-4464",
+    "creator": "Rijksmuseum",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Portret_van_Pietro_della_Valla,_RP-P-1909-4464.jpg",
+    "width": 1600,
+    "height": 2295
+  },
+  "goa-view": {
+    "title": "AMH-6577-KB Bird's eye view of the city of Goa",
+    "creator": "Jan Huyghen van Linschoten / Cornelis Claesz",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:AMH-6577-KB_Bird%27s_eye_view_of_the_city_of_Goa.jpg",
+    "width": 1600,
+    "height": 1121
+  },
+  "cat": {
+    "title": "A feral cat sleeping on a roof in Arambol",
+    "creator": "Alexey Komarov",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_feral_cat_sleeping_on_a_roof_in_Arambol.jpg",
+    "width": 1600,
+    "height": 1068
+  },
+  "sea": {
+    "title": "Arabian sea, Goa, Arambol, 2015-03-19",
+    "creator": "Alexey Komarov",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arabian_sea,_Goa,_Arambol,_2015-03-19.jpg",
+    "width": 1600,
+    "height": 1068
+  }
+}

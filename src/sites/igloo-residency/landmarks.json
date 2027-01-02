@@ -1,0 +1,268 @@
+[
+  {
+    "name": "Igloo Residency",
+    "kind": "tourism=hotel",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Rest n Dine",
+    "kind": "amenity=restaurant",
+    "metres": 7,
+    "east": 7,
+    "north": 2
+  },
+  {
+    "name": "The Walnut Cakes",
+    "kind": "amenity=cafe",
+    "metres": 9,
+    "east": -9,
+    "north": 1
+  },
+  {
+    "name": "Vanitha Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 14,
+    "east": 14,
+    "north": 3
+  },
+  {
+    "name": "Wayanad Road",
+    "kind": "bridge=yes",
+    "metres": 105,
+    "east": 104,
+    "north": 16
+  },
+  {
+    "name": "Mangosteen Holidays OYO",
+    "kind": "leisure=resort",
+    "metres": 141,
+    "east": 81,
+    "north": -115
+  },
+  {
+    "name": "thalimala thodu",
+    "kind": "waterway=stream",
+    "metres": 157,
+    "east": -119,
+    "north": 102
+  },
+  {
+    "name": "Pookode Holidays",
+    "kind": "leisure=resort",
+    "metres": 166,
+    "east": 137,
+    "north": -94
+  },
+  {
+    "name": "Pookode Post Office, Pookode",
+    "kind": "amenity=post_office",
+    "metres": 282,
+    "east": -226,
+    "north": -169
+  },
+  {
+    "name": "K.K Restraunt",
+    "kind": "amenity=restaurant",
+    "metres": 288,
+    "east": 287,
+    "north": -26
+  },
+  {
+    "name": "Way 'n' Way Residency",
+    "kind": "tourism=apartment",
+    "metres": 291,
+    "east": 289,
+    "north": -36
+  },
+  {
+    "name": "Glass Bridge",
+    "kind": "tourism=viewpoint",
+    "metres": 303,
+    "east": 49,
+    "north": 299
+  },
+  {
+    "name": "pookodu kaithodu",
+    "kind": "waterway=stream",
+    "metres": 305,
+    "east": 15,
+    "north": 305
+  },
+  {
+    "name": "Pookode",
+    "kind": "place=village",
+    "metres": 367,
+    "east": 367,
+    "north": 15
+  },
+  {
+    "name": "Enna Ooru Tribal Heritage Village",
+    "kind": "tourism=attraction",
+    "metres": 383,
+    "east": -237,
+    "north": -301
+  },
+  {
+    "name": "Pookode Diary Anganawadi, Pookode",
+    "kind": "amenity=kindergarten",
+    "metres": 397,
+    "east": -279,
+    "north": -283
+  },
+  {
+    "name": "Diary Thodu",
+    "kind": "waterway=stream",
+    "metres": 452,
+    "east": -353,
+    "north": -282
+  },
+  {
+    "name": "Pokkode Diary Colony",
+    "kind": "place=neighbourhood",
+    "metres": 500,
+    "east": -409,
+    "north": -288
+  },
+  {
+    "name": "Government Upper Primary School, Sugadigiri",
+    "kind": "amenity=school",
+    "metres": 500,
+    "east": 391,
+    "north": 312
+  },
+  {
+    "name": "Pookode Lake",
+    "kind": "tourism=attraction",
+    "metres": 526,
+    "east": -5,
+    "north": 526
+  },
+  {
+    "name": "Jawahar Navodaya Vidyalaya, Lakkidi",
+    "kind": "amenity=school",
+    "metres": 704,
+    "east": -704,
+    "north": -24
+  },
+  {
+    "name": "Chai Chai",
+    "kind": "amenity=cafe",
+    "metres": 706,
+    "east": 700,
+    "north": -93
+  },
+  {
+    "name": "Anamala Thodu",
+    "kind": "waterway=stream",
+    "metres": 707,
+    "east": -701,
+    "north": -88
+  },
+  {
+    "name": "Jawahar Navodaya Vidyalaya Boys Hostel, Lakkidi",
+    "kind": "tourism=hostel",
+    "metres": 729,
+    "east": -722,
+    "north": -99
+  },
+  {
+    "name": "Riding School, Instructional Livestock Farm Complex, College of Veterinary and Animal Sciences",
+    "kind": "leisure=pitch",
+    "metres": 748,
+    "east": -614,
+    "north": 428
+  },
+  {
+    "name": "Jawahar Navodaya Vidyalaya Girls Hostel, Lakkidi",
+    "kind": "tourism=hostel",
+    "metres": 752,
+    "east": -747,
+    "north": -87
+  },
+  {
+    "name": "Men's Hostel, College of Veterinary and Animal Sciences, Lakkidi",
+    "kind": "tourism=hostel",
+    "metres": 768,
+    "east": -600,
+    "north": 479
+  },
+  {
+    "name": "Punathil Heights",
+    "kind": "tourism=hotel",
+    "metres": 797,
+    "east": -307,
+    "north": -735
+  },
+  {
+    "name": "Veg Bhavan Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 798,
+    "east": -317,
+    "north": -732
+  },
+  {
+    "name": "Hotel Veg Bhavan",
+    "kind": "amenity=restaurant",
+    "metres": 799,
+    "east": -316,
+    "north": -734
+  },
+  {
+    "name": "Priyadarshini Thodu",
+    "kind": "waterway=stream",
+    "metres": 823,
+    "east": -544,
+    "north": -617
+  },
+  {
+    "name": "Vanitha Mess",
+    "kind": "tourism=hotel",
+    "metres": 870,
+    "east": 296,
+    "north": 818
+  },
+  {
+    "name": "Kabani Auditorium",
+    "kind": "amenity=conference_centre",
+    "metres": 891,
+    "east": -791,
+    "north": 411
+  },
+  {
+    "name": "Chandragiri Auditorium",
+    "kind": "amenity=conference_centre",
+    "metres": 895,
+    "east": -705,
+    "north": 552
+  },
+  {
+    "name": "University Garden",
+    "kind": "leisure=garden",
+    "metres": 900,
+    "east": -763,
+    "north": 477
+  },
+  {
+    "name": "Kerala Veterinary and Animal Sciences University, Lakkidi",
+    "kind": "amenity=university",
+    "metres": 909,
+    "east": -626,
+    "north": 659
+  },
+  {
+    "name": "vayal thodu-nelolian para",
+    "kind": "waterway=stream",
+    "metres": 1064,
+    "east": 774,
+    "north": 730
+  },
+  {
+    "name": "Vythiri River",
+    "kind": "waterway=river",
+    "metres": 1683,
+    "east": 1281,
+    "north": 1092
+  }
+]

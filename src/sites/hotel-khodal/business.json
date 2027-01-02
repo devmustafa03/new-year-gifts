@@ -1,0 +1,59 @@
+{
+  "osm": "node/5259189322",
+  "name": "Hotel khodal",
+  "country": "IN",
+  "kind": "tourism=hotel",
+  "phone": "02823227373",
+  "street": "junagadh road ,opp.police line,raj nandani complex,tin batti chowk",
+  "city": "Jetpur",
+  "state": "Gujarat",
+  "postcode": "360370",
+  "lat": 21.7532049,
+  "lon": 70.6175871,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ]
+  ]
+}

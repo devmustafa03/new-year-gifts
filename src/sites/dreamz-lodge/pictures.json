@@ -1,0 +1,38 @@
+{
+  "sleeping-cat": {
+    "title": "Pierre-Auguste Renoir - Sleeping Cat",
+    "creator": "Pierre-Auguste Renoir",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Sleeping_Cat.jpg",
+    "width": 960,
+    "height": 664
+  },
+  "moon": {
+    "title": "John Atkinson Grimshaw - A Wet Moon, Putney Road (1886)",
+    "creator": "John Atkinson Grimshaw",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_A_Wet_Moon,_Putney_Road_(1886).jpg",
+    "width": 1600,
+    "height": 913
+  },
+  "bus-station": {
+    "title": "Shantinagar bus station, Bengaluru (2026) 01",
+    "creator": "Gpkp",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shantinagar_bus_station,_Bengaluru_(2026)_01.jpg",
+    "width": 1600,
+    "height": 1205
+  },
+  "lake-dusk": {
+    "title": "Dusk at the banks of Lalbagh lake, Bangalore",
+    "creator": "Ramyajagadish",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dusk_at_the_banks_of_Lalbagh_lake,_Bangalore.jpg",
+    "width": 1600,
+    "height": 900
+  }
+}

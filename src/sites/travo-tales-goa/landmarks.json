@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Travo Tales Goa",
+    "kind": "leisure=resort",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Матрёшка",
+    "kind": "amenity=cafe",
+    "metres": 33,
+    "east": 33,
+    "north": 5
+  },
+  {
+    "name": "SpiritHouse",
+    "kind": "tourism=hostel",
+    "metres": 52,
+    "east": 38,
+    "north": -35
+  },
+  {
+    "name": "Goana",
+    "kind": "amenity=events_venue",
+    "metres": 145,
+    "east": -123,
+    "north": -76
+  },
+  {
+    "name": "Camillo's Inn",
+    "kind": "tourism=guest_house",
+    "metres": 162,
+    "east": -146,
+    "north": -71
+  },
+  {
+    "name": "Sunshine",
+    "kind": "tourism=guest_house",
+    "metres": 171,
+    "east": -165,
+    "north": -46
+  },
+  {
+    "name": "St.Francis Xavier",
+    "kind": "tourism=guest_house",
+    "metres": 227,
+    "east": -196,
+    "north": 115
+  },
+  {
+    "name": "Early Bird's",
+    "kind": "amenity=cafe",
+    "metres": 228,
+    "east": -170,
+    "north": 152
+  },
+  {
+    "name": "Nanu Resort",
+    "kind": "tourism=hotel",
+    "metres": 235,
+    "east": 186,
+    "north": -143
+  },
+  {
+    "name": "Potala",
+    "kind": "amenity=restaurant",
+    "metres": 250,
+    "east": -179,
+    "north": 174
+  },
+  {
+    "name": "Flora And Fauna",
+    "kind": "amenity=restaurant",
+    "metres": 266,
+    "east": 226,
+    "north": 141
+  },
+  {
+    "name": "Tanzi Bar and restaurant",
+    "kind": "amenity=cafe",
+    "metres": 269,
+    "east": -154,
+    "north": 220
+  },
+  {
+    "name": "Villa Vitorino Palace",
+    "kind": "tourism=guest_house",
+    "metres": 278,
+    "east": -207,
+    "north": 185
+  },
+  {
+    "name": "Ivon's",
+    "kind": "amenity=restaurant",
+    "metres": 279,
+    "east": -251,
+    "north": 121
+  },
+  {
+    "name": "Harmony cafe",
+    "kind": "amenity=cafe",
+    "metres": 280,
+    "east": -156,
+    "north": 233
+  },
+  {
+    "name": "Roseby (ex. Titus Place)",
+    "kind": "amenity=restaurant",
+    "metres": 281,
+    "east": -257,
+    "north": 113
+  },
+  {
+    "name": "the SOURCE",
+    "kind": "amenity=community_centre",
+    "metres": 282,
+    "east": -254,
+    "north": -123
+  },
+  {
+    "name": "Simpson's",
+    "kind": "amenity=cafe",
+    "metres": 284,
+    "east": -159,
+    "north": 235
+  },
+  {
+    "name": "Mountain miles cafe",
+    "kind": "amenity=cafe",
+    "metres": 285,
+    "east": -153,
+    "north": 240
+  },
+  {
+    "name": "God's Gift",
+    "kind": "tourism=guest_house",
+    "metres": 294,
+    "east": -286,
+    "north": 68
+  },
+  {
+    "name": "Simpson's cafe",
+    "kind": "amenity=cafe",
+    "metres": 294,
+    "east": -160,
+    "north": 247
+  },
+  {
+    "name": "Himalayan cafe",
+    "kind": "amenity=cafe",
+    "metres": 295,
+    "east": -150,
+    "north": 254
+  },
+  {
+    "name": "Rocky’s Place Art Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 295,
+    "east": -255,
+    "north": 149
+  },
+  {
+    "name": "Holy Cross Chapel",
+    "kind": "amenity=place_of_worship",
+    "metres": 295,
+    "east": -289,
+    "north": -58
+  },
+  {
+    "name": "Vegan Veda",
+    "kind": "amenity=restaurant",
+    "metres": 301,
+    "east": -159,
+    "north": 255
+  },
+  {
+    "name": "Silver Star Family Restaurant & Bar",
+    "kind": "amenity=bar",
+    "metres": 312,
+    "east": 230,
+    "north": -211
+  },
+  {
+    "name": "Anant",
+    "kind": "tourism=guest_house",
+    "metres": 313,
+    "east": -160,
+    "north": 269
+  },
+  {
+    "name": "Tibetian Momo Cafe",
+    "kind": "amenity=cafe",
+    "metres": 317,
+    "east": -155,
+    "north": 276
+  },
+  {
+    "name": "Cafe Red Cabinn",
+    "kind": "amenity=cafe",
+    "metres": 322,
+    "east": -172,
+    "north": 272
+  },
+  {
+    "name": "Dali bar",
+    "kind": "amenity=cafe",
+    "metres": 327,
+    "east": -87,
+    "north": 315
+  },
+  {
+    "name": "Buddha",
+    "kind": "amenity=cafe",
+    "metres": 333,
+    "east": -145,
+    "north": 300
+  },
+  {
+    "name": "9",
+    "kind": "amenity=restaurant",
+    "metres": 340,
+    "east": -141,
+    "north": 309
+  },
+  {
+    "name": "Dacha",
+    "kind": "amenity=restaurant",
+    "metres": 340,
+    "east": 299,
+    "north": 162
+  },
+  {
+    "name": "Totem",
+    "kind": "amenity=restaurant",
+    "metres": 340,
+    "east": -288,
+    "north": 180
+  },
+  {
+    "name": "Ресторан Узбекской кухни \"SWEET CHILLOUT CAFE\"",
+    "kind": "amenity=restaurant",
+    "metres": 340,
+    "east": -129,
+    "north": 315
+  },
+  {
+    "name": "Why Not?",
+    "kind": "amenity=cafe",
+    "metres": 344,
+    "east": -97,
+    "north": 330
+  },
+  {
+    "name": "Lavish",
+    "kind": "amenity=restaurant",
+    "metres": 347,
+    "east": 212,
+    "north": 275
+  },
+  {
+    "name": "Alladin",
+    "kind": "amenity=cafe",
+    "metres": 347,
+    "east": -288,
+    "north": 193
+  },
+  {
+    "name": "Mahi Yoga",
+    "kind": "leisure=fitness_centre",
+    "metres": 351,
+    "east": 58,
+    "north": -346
+  },
+  {
+    "name": "Krishna",
+    "kind": "amenity=cafe",
+    "metres": 371,
+    "east": 249,
+    "north": 275
+  },
+  {
+    "name": "Chika Palace",
+    "kind": "tourism=guest_house",
+    "metres": 389,
+    "east": -379,
+    "north": -89
+  },
+  {
+    "name": "Sydney X",
+    "kind": "tourism=guest_house",
+    "metres": 389,
+    "east": -386,
+    "north": -51
+  },
+  {
+    "name": "The Peace Hostel",
+    "kind": "tourism=hostel",
+    "metres": 390,
+    "east": -34,
+    "north": 389
+  },
+  {
+    "name": "Sunset",
+    "kind": "tourism=guest_house",
+    "metres": 390,
+    "east": -373,
+    "north": -115
+  },
+  {
+    "name": "Ash",
+    "kind": "tourism=attraction",
+    "metres": 398,
+    "east": -253,
+    "north": -307
+  },
+  {
+    "name": "Harmal Beach",
+    "kind": "natural=beach",
+    "metres": 399,
+    "east": -321,
+    "north": -237
+  },
+  {
+    "name": "Veda5 Wellness Retreat & Spa",
+    "kind": "leisure=resort",
+    "metres": 419,
+    "east": -106,
+    "north": -405
+  },
+  {
+    "name": "Maya",
+    "kind": "amenity=nightclub",
+    "metres": 420,
+    "east": -382,
+    "north": -175
+  },
+  {
+    "name": "Roots Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 424,
+    "east": -398,
+    "north": -146
+  },
+  {
+    "name": "Sunjay's",
+    "kind": "amenity=restaurant",
+    "metres": 427,
+    "east": -389,
+    "north": -177
+  },
+  {
+    "name": "KRISH Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 438,
+    "east": -437,
+    "north": 34
+  },
+  {
+    "name": "U Me & Handi Cafe",
+    "kind": "amenity=cafe",
+    "metres": 441,
+    "east": 42,
+    "north": 439
+  },
+  {
+    "name": "Yoga Teacher Training - Diya Yoga",
+    "kind": "leisure=fitness_centre",
+    "metres": 442,
+    "east": -355,
+    "north": -264
+  },
+  {
+    "name": "shiva garden",
+    "kind": "amenity=restaurant",
+    "metres": 443,
+    "east": -443,
+    "north": 2
+  },
+  {
+    "name": "Naman Place",
+    "kind": "amenity=restaurant",
+    "metres": 446,
+    "east": -386,
+    "north": -224
+  },
+  {
+    "name": "Namaste",
+    "kind": "amenity=restaurant",
+    "metres": 447,
+    "east": -443,
+    "north": 58
+  },
+  {
+    "name": "Shanti Cafe",
+    "kind": "amenity=cafe",
+    "metres": 447,
+    "east": -242,
+    "north": 376
+  },
+  {
+    "name": "Hadimba",
+    "kind": "amenity=restaurant",
+    "metres": 452,
+    "east": -378,
+    "north": -247
+  },
+  {
+    "name": "420 Burgers",
+    "kind": "amenity=restaurant",
+    "metres": 455,
+    "east": -453,
+    "north": 43
+  },
+  {
+    "name": "Green Garden",
+    "kind": "amenity=restaurant",
+    "metres": 456,
+    "east": -450,
+    "north": 75
+  },
+  {
+    "name": "Lost Monk",
+    "kind": "tourism=guest_house",
+    "metres": 456,
+    "east": -312,
+    "north": -332
+  },
+  {
+    "name": "Ocean World",
+    "kind": "amenity=restaurant",
+    "metres": 467,
+    "east": -457,
+    "north": 96
+  },
+  {
+    "name": "Samantha",
+    "kind": "amenity=restaurant",
+    "metres": 471,
+    "east": -458,
+    "north": 112
+  },
+  {
+    "name": "Veda5 Saatvic cafe",
+    "kind": "amenity=restaurant",
+    "metres": 482,
+    "east": -48,
+    "north": -480
+  },
+  {
+    "name": "Food Planet 2.0",
+    "kind": "amenity=cafe",
+    "metres": 485,
+    "east": 269,
+    "north": -403
+  },
+  {
+    "name": "Zeitgeist",
+    "kind": "amenity=cafe",
+    "metres": 489,
+    "east": -246,
+    "north": 423
+  },
+  {
+    "name": "Jamaican New World",
+    "kind": "tourism=guest_house",
+    "metres": 494,
+    "east": -333,
+    "north": -365
+  },
+  {
+    "name": "Marcello",
+    "kind": "amenity=fast_food",
+    "metres": 504,
+    "east": -289,
+    "north": -413
+  },
+  {
+    "name": "SkaSka",
+    "kind": "tourism=guest_house",
+    "metres": 505,
+    "east": -252,
+    "north": -438
+  },
+  {
+    "name": "Yoga training center",
+    "kind": "tourism=guest_house",
+    "metres": 517,
+    "east": -26,
+    "north": -516
+  },
+  {
+    "name": "A1 Food And Beverages",
+    "kind": "amenity=cafe",
+    "metres": 523,
+    "east": 269,
+    "north": -449
+  },
+  {
+    "name": "Hangout",
+    "kind": "amenity=restaurant",
+    "metres": 523,
+    "east": -487,
+    "north": 192
+  },
+  {
+    "name": "Surf & Kite Goa",
+    "kind": "amenity=school",
+    "metres": 525,
+    "east": -356,
+    "north": -386
+  },
+  {
+    "name": "Music Is Religion",
+    "kind": "leisure=dance",
+    "metres": 525,
+    "east": -298,
+    "north": -432
+  },
+  {
+    "name": "Go-Ym Resort",
+    "kind": "tourism=hotel",
+    "metres": 526,
+    "east": -214,
+    "north": -480
+  },
+  {
+    "name": "Sonu Niwas",
+    "kind": "tourism=hostel",
+    "metres": 528,
+    "east": 92,
+    "north": 520
+  },
+  {
+    "name": "Kepe-Dando Bridge",
+    "kind": "bridge=yes",
+    "metres": 528,
+    "east": 17,
+    "north": -528
+  },
+  {
+    "name": "La Gardin",
+    "kind": "amenity=restaurant",
+    "metres": 530,
+    "east": -246,
+    "north": 469
+  },
+  {
+    "name": "MIR",
+    "kind": "amenity=bar",
+    "metres": 530,
+    "east": -297,
+    "north": -439
+  },
+  {
+    "name": "Blue Pyramids Skaska",
+    "kind": "tourism=guest_house",
+    "metres": 531,
+    "east": -478,
+    "north": 232
+  },
+  {
+    "name": "пирожки",
+    "kind": "amenity=cafe",
+    "metres": 531,
+    "east": 246,
+    "north": -471
+  },
+  {
+    "name": "Girkar Wada",
+    "kind": "place=neighbourhood",
+    "metres": 545,
+    "east": 157,
+    "north": -522
+  },
+  {
+    "name": "Samarat",
+    "kind": "amenity=restaurant",
+    "metres": 546,
+    "east": 248,
+    "north": 486
+  },
+  {
+    "name": "Samarat Mo-Mo Place",
+    "kind": "amenity=cafe",
+    "metres": 548,
+    "east": 254,
+    "north": 486
+  },
+  {
+    "name": "Madhlawada",
+    "kind": "place=neighbourhood",
+    "metres": 559,
+    "east": 211,
+    "north": 518
+  },
+  {
+    "name": "BELLA CIAO",
+    "kind": "amenity=restaurant",
+    "metres": 559,
+    "east": -499,
+    "north": 252
+  },
+  {
+    "name": "Happy Panda",
+    "kind": "tourism=hostel",
+    "metres": 565,
+    "east": 269,
+    "north": 497
+  },
+  {
+    "name": "Atman",
+    "kind": "tourism=guest_house",
+    "metres": 574,
+    "east": -218,
+    "north": -531
+  },
+  {
+    "name": "Wave de Goa",
+    "kind": "amenity=restaurant",
+    "metres": 574,
+    "east": -289,
+    "north": -496
+  },
+  {
+    "name": "Love Temple",
+    "kind": "tourism=guest_house",
+    "metres": 575,
+    "east": -494,
+    "north": 295
+  }
+]

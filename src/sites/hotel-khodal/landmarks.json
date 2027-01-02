@@ -1,0 +1,135 @@
+[
+  {
+    "name": "Hotel khodal",
+    "kind": "tourism=hotel",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Dr. Bhuva Hospital",
+    "kind": "amenity=hospital",
+    "metres": 125,
+    "east": -21,
+    "north": -123
+  },
+  {
+    "name": "Jetpur",
+    "kind": "place=city",
+    "metres": 191,
+    "east": 140,
+    "north": 130
+  },
+  {
+    "name": "Sojitra Hospital",
+    "kind": "amenity=hospital",
+    "metres": 203,
+    "east": -152,
+    "north": 135
+  },
+  {
+    "name": "Government Hospital",
+    "kind": "amenity=hospital",
+    "metres": 265,
+    "east": 219,
+    "north": 150
+  },
+  {
+    "name": "Dr. Sakhiya Hospital",
+    "kind": "amenity=hospital",
+    "metres": 474,
+    "east": 355,
+    "north": 314
+  },
+  {
+    "name": "Dr. Sojitra Hospital",
+    "kind": "amenity=hospital",
+    "metres": 564,
+    "east": 278,
+    "north": 491
+  },
+  {
+    "name": "Choksi Hospital",
+    "kind": "amenity=hospital",
+    "metres": 583,
+    "east": 333,
+    "north": 478
+  },
+  {
+    "name": "Sanjeevani Multispeciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 589,
+    "east": 441,
+    "north": 390
+  },
+  {
+    "name": "Waghwani Hospital",
+    "kind": "amenity=hospital",
+    "metres": 592,
+    "east": 303,
+    "north": 508
+  },
+  {
+    "name": "Nirali Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 605,
+    "east": 472,
+    "north": 378
+  },
+  {
+    "name": "Sidapara Orthopaedic Hospital",
+    "kind": "amenity=hospital",
+    "metres": 607,
+    "east": 254,
+    "north": 551
+  },
+  {
+    "name": "Dr. Anilkumar P. Undhad Hospital",
+    "kind": "amenity=hospital",
+    "metres": 620,
+    "east": 302,
+    "north": 541
+  },
+  {
+    "name": "Panchmiya Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 620,
+    "east": -578,
+    "north": 225
+  },
+  {
+    "name": "Dr. Kotadia Hospital",
+    "kind": "amenity=hospital",
+    "metres": 622,
+    "east": 442,
+    "north": 438
+  },
+  {
+    "name": "Dr. Gedia ENT Hospital",
+    "kind": "amenity=hospital",
+    "metres": 634,
+    "east": 438,
+    "north": 458
+  },
+  {
+    "name": "Sakar Orthopeadic Hospital",
+    "kind": "amenity=hospital",
+    "metres": 645,
+    "east": 420,
+    "north": 490
+  },
+  {
+    "name": "Shreeji Maternity Hospital",
+    "kind": "amenity=hospital",
+    "metres": 667,
+    "east": 522,
+    "north": 416
+  },
+  {
+    "name": "Nanavati Hospital, Rajkot",
+    "kind": "amenity=hospital",
+    "metres": 770,
+    "east": 651,
+    "north": 412
+  }
+]

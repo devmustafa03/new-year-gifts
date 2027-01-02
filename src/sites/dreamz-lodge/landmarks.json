@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Dreamz Lodge",
+    "kind": "tourism=hotel",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Maari Amma Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 64,
+    "east": 59,
+    "north": -24
+  },
+  {
+    "name": "Ambur Dum Biryani",
+    "kind": "amenity=restaurant",
+    "metres": 87,
+    "east": 87,
+    "north": -6
+  },
+  {
+    "name": "Hotel Revoli",
+    "kind": "amenity=restaurant",
+    "metres": 90,
+    "east": 75,
+    "north": -50
+  },
+  {
+    "name": "Hotel Sarbhawal Residency",
+    "kind": "tourism=hotel",
+    "metres": 93,
+    "east": 92,
+    "north": 14
+  },
+  {
+    "name": "Kengal Hanumanthaiah Road",
+    "kind": "bridge=yes",
+    "metres": 94,
+    "east": 85,
+    "north": -41
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 97,
+    "east": 95,
+    "north": 21
+  },
+  {
+    "name": "Wow! China",
+    "kind": "amenity=fast_food",
+    "metres": 97,
+    "east": 62,
+    "north": -74
+  },
+  {
+    "name": "Wow! Momo",
+    "kind": "amenity=fast_food",
+    "metres": 98,
+    "east": 61,
+    "north": -77
+  },
+  {
+    "name": "K100",
+    "kind": "waterway=drain",
+    "metres": 104,
+    "east": 93,
+    "north": -46
+  },
+  {
+    "name": "Respigen healthcare",
+    "kind": "amenity=hospital",
+    "metres": 112,
+    "east": 48,
+    "north": -101
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "kind": "amenity=bank",
+    "metres": 133,
+    "east": 113,
+    "north": 70
+  },
+  {
+    "name": "Shanti Nagar",
+    "kind": "place=suburb",
+    "metres": 151,
+    "east": 112,
+    "north": -101
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 167,
+    "east": 129,
+    "north": 106
+  },
+  {
+    "name": "Ishwara Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 168,
+    "east": 163,
+    "north": -39
+  },
+  {
+    "name": "Bacardi",
+    "kind": "amenity=restaurant",
+    "metres": 169,
+    "east": 19,
+    "north": -168
+  },
+  {
+    "name": "Bharat Bank",
+    "kind": "amenity=bank",
+    "metres": 179,
+    "east": 135,
+    "north": 118
+  },
+  {
+    "name": "Sri Vishnu Bhavan",
+    "kind": "amenity=restaurant",
+    "metres": 202,
+    "east": 124,
+    "north": -160
+  },
+  {
+    "name": "Karnataka State Legal Services Authority",
+    "kind": "amenity=courthouse",
+    "metres": 205,
+    "east": -86,
+    "north": -186
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 211,
+    "east": 141,
+    "north": 157
+  },
+  {
+    "name": "Family & Labour Courts",
+    "kind": "amenity=courthouse",
+    "metres": 223,
+    "east": -92,
+    "north": -203
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 230,
+    "east": 4,
+    "north": -230
+  },
+  {
+    "name": "Health Care Global",
+    "kind": "amenity=hospital",
+    "metres": 233,
+    "east": 58,
+    "north": 226
+  },
+  {
+    "name": "Brindavana Lodge",
+    "kind": "tourism=motel",
+    "metres": 235,
+    "east": 105,
+    "north": -210
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 236,
+    "east": 180,
+    "north": 152
+  },
+  {
+    "name": "Shantinagar BMTC Map",
+    "kind": "tourism=information",
+    "metres": 237,
+    "east": 120,
+    "north": -204
+  },
+  {
+    "name": "Bangalore Mediation Centre",
+    "kind": "amenity=courthouse",
+    "metres": 251,
+    "east": -97,
+    "north": -231
+  },
+  {
+    "name": "Foody's",
+    "kind": "amenity=restaurant",
+    "metres": 253,
+    "east": 197,
+    "north": 158
+  },
+  {
+    "name": "Murugan Cafe",
+    "kind": "amenity=cafe",
+    "metres": 262,
+    "east": -9,
+    "north": -262
+  },
+  {
+    "name": "Shantinagara Bus Station",
+    "kind": "amenity=transportation",
+    "metres": 262,
+    "east": 135,
+    "north": -225
+  },
+  {
+    "name": "Swathi Deluxe",
+    "kind": "amenity=restaurant",
+    "metres": 265,
+    "east": 66,
+    "north": -257
+  },
+  {
+    "name": "Take a Break",
+    "kind": "amenity=fast_food",
+    "metres": 269,
+    "east": -15,
+    "north": -269
+  },
+  {
+    "name": "Ajji House by Subko",
+    "kind": "amenity=cafe",
+    "metres": 271,
+    "east": 147,
+    "north": 228
+  },
+  {
+    "name": "Naru Noodle Bar",
+    "kind": "amenity=restaurant",
+    "metres": 272,
+    "east": 162,
+    "north": 218
+  },
+  {
+    "name": "Rahhams",
+    "kind": "amenity=restaurant",
+    "metres": 273,
+    "east": 201,
+    "north": 184
+  },
+  {
+    "name": "The Courtyard",
+    "kind": "amenity=events_venue",
+    "metres": 275,
+    "east": 159,
+    "north": 224
+  },
+  {
+    "name": "The Conservatory",
+    "kind": "amenity=events_venue",
+    "metres": 276,
+    "east": 164,
+    "north": 222
+  },
+  {
+    "name": "Wine In Progress",
+    "kind": "amenity=bar",
+    "metres": 279,
+    "east": 165,
+    "north": 225
+  },
+  {
+    "name": "K109",
+    "kind": "waterway=drain",
+    "metres": 280,
+    "east": 77,
+    "north": 269
+  },
+  {
+    "name": "Adyar Ananda Bhavan",
+    "kind": "amenity=restaurant",
+    "metres": 290,
+    "east": 176,
+    "north": -231
+  },
+  {
+    "name": "Union Bank of India",
+    "kind": "amenity=bank",
+    "metres": 308,
+    "east": 214,
+    "north": 222
+  },
+  {
+    "name": "Samsung smartcafe",
+    "kind": "amenity=cafe",
+    "metres": 315,
+    "east": 222,
+    "north": 224
+  },
+  {
+    "name": "Airavat Passengers Waiting Lounge",
+    "kind": "amenity=shelter",
+    "metres": 320,
+    "east": 132,
+    "north": -291
+  },
+  {
+    "name": "'A' Block",
+    "kind": "amenity=office",
+    "metres": 325,
+    "east": 184,
+    "north": -268
+  },
+  {
+    "name": "The Green Door Coffee House",
+    "kind": "amenity=cafe",
+    "metres": 337,
+    "east": 326,
+    "north": 87
+  },
+  {
+    "name": "Cambridge School",
+    "kind": "amenity=school",
+    "metres": 358,
+    "east": 241,
+    "north": 265
+  },
+  {
+    "name": "Sudhama Nagara",
+    "kind": "place=neighbourhood",
+    "metres": 373,
+    "east": -352,
+    "north": 123
+  },
+  {
+    "name": "Karnataka Bank",
+    "kind": "amenity=bank",
+    "metres": 381,
+    "east": 243,
+    "north": 294
+  },
+  {
+    "name": "Outreach School",
+    "kind": "amenity=school",
+    "metres": 399,
+    "east": 262,
+    "north": -301
+  },
+  {
+    "name": "Bada Makan",
+    "kind": "amenity=grave_yard",
+    "metres": 408,
+    "east": -318,
+    "north": -255
+  },
+  {
+    "name": "Parijatha",
+    "kind": "amenity=restaurant",
+    "metres": 412,
+    "east": 254,
+    "north": 325
+  },
+  {
+    "name": "Sea Pearl",
+    "kind": "amenity=restaurant",
+    "metres": 420,
+    "east": 258,
+    "north": 331
+  },
+  {
+    "name": "Bridge 9",
+    "kind": "man_made=bridge",
+    "metres": 420,
+    "east": 340,
+    "north": -246
+  },
+  {
+    "name": "Octave Hotel",
+    "kind": "tourism=hotel",
+    "metres": 440,
+    "east": 207,
+    "north": 388
+  },
+  {
+    "name": "Tiffany's",
+    "kind": "amenity=restaurant",
+    "metres": 442,
+    "east": 225,
+    "north": 380
+  },
+  {
+    "name": "Morning Glory LPS",
+    "kind": "amenity=school",
+    "metres": 466,
+    "east": 342,
+    "north": 316
+  },
+  {
+    "name": "HCG Cancer Hospital",
+    "kind": "amenity=hospital",
+    "metres": 467,
+    "east": 179,
+    "north": 431
+  },
+  {
+    "name": "HCG",
+    "kind": "amenity=hospital",
+    "metres": 475,
+    "east": 137,
+    "north": 455
+  },
+  {
+    "name": "Phoenix Hospital, Bengaluru Urban",
+    "kind": "amenity=hospital",
+    "metres": 486,
+    "east": -24,
+    "north": 485
+  },
+  {
+    "name": "EuroKids Shantinagar",
+    "kind": "amenity=school",
+    "metres": 494,
+    "east": 361,
+    "north": 337
+  },
+  {
+    "name": "i-fitness",
+    "kind": "leisure=sports_centre",
+    "metres": 509,
+    "east": 252,
+    "north": 442
+  },
+  {
+    "name": "Al Ameen Pre and Degree College",
+    "kind": "amenity=college",
+    "metres": 522,
+    "east": -351,
+    "north": -387
+  },
+  {
+    "name": "Shoonya - Centre for Art and Somatic Practices",
+    "kind": "amenity=arts_centre",
+    "metres": 524,
+    "east": -393,
+    "north": 347
+  },
+  {
+    "name": "Raja Ram Mohan Roy Extension",
+    "kind": "place=neighbourhood",
+    "metres": 531,
+    "east": 149,
+    "north": 510
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 534,
+    "east": 299,
+    "north": 442
+  },
+  {
+    "name": "Utsav",
+    "kind": "amenity=restaurant",
+    "metres": 539,
+    "east": 345,
+    "north": 414
+  },
+  {
+    "name": "Government Pharmacy College",
+    "kind": "amenity=college",
+    "metres": 542,
+    "east": -107,
+    "north": 531
+  },
+  {
+    "name": "Kengal Hanumanthaiah",
+    "kind": "historic=memorial",
+    "metres": 553,
+    "east": -95,
+    "north": -545
+  },
+  {
+    "name": "Dargah Hazrat Atulla Shah",
+    "kind": "amenity=place_of_worship",
+    "metres": 563,
+    "east": -436,
+    "north": -356
+  },
+  {
+    "name": "Al-Ameen Arts and Science College",
+    "kind": "amenity=college",
+    "metres": 565,
+    "east": -508,
+    "north": -248
+  },
+  {
+    "name": "Richmond Circle Flyover",
+    "kind": "bridge=yes",
+    "metres": 575,
+    "east": 296,
+    "north": 493
+  },
+  {
+    "name": "Lalbagh Road",
+    "kind": "bridge=yes",
+    "metres": 577,
+    "east": -492,
+    "north": 301
+  },
+  {
+    "name": "Akkithimmanahalli",
+    "kind": "place=neighbourhood",
+    "metres": 583,
+    "east": 440,
+    "north": 383
+  },
+  {
+    "name": "Poornima Regency",
+    "kind": "tourism=hotel",
+    "metres": 591,
+    "east": 340,
+    "north": -483
+  },
+  {
+    "name": "Vyshali Food Corner",
+    "kind": "amenity=restaurant",
+    "metres": 592,
+    "east": -286,
+    "north": 518
+  },
+  {
+    "name": "1Shanthiroad Studio/Gallery",
+    "kind": "amenity=arts_centre",
+    "metres": 593,
+    "east": 376,
+    "north": 458
+  },
+  {
+    "name": "Juice Junction",
+    "kind": "amenity=cafe",
+    "metres": 601,
+    "east": -415,
+    "north": 435
+  },
+  {
+    "name": "Hotel Nandeshwara Lunch Home",
+    "kind": "amenity=restaurant",
+    "metres": 602,
+    "east": -591,
+    "north": -113
+  },
+  {
+    "name": "Primecare Pharma",
+    "kind": "amenity=pharmacy",
+    "metres": 602,
+    "east": 327,
+    "north": -506
+  },
+  {
+    "name": "Al-Ameen Mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 604,
+    "east": -499,
+    "north": -341
+  },
+  {
+    "name": "St. Michael's Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 621,
+    "east": 619,
+    "north": -54
+  },
+  {
+    "name": "Huq Building",
+    "kind": "amenity=community_centre",
+    "metres": 629,
+    "east": -243,
+    "north": 580
+  },
+  {
+    "name": "Jain Centre for Management Studies",
+    "kind": "amenity=college",
+    "metres": 631,
+    "east": -456,
+    "north": 436
+  },
+  {
+    "name": "Pure Life Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 632,
+    "east": 291,
+    "north": 561
+  },
+  {
+    "name": "New Ambur Biriyani",
+    "kind": "amenity=restaurant",
+    "metres": 635,
+    "east": -612,
+    "north": -171
+  },
+  {
+    "name": "Indian Overseas Bank",
+    "kind": "amenity=bank",
+    "metres": 641,
+    "east": 335,
+    "north": 547
+  },
+  {
+    "name": "Yelamma Dasappa Canteen",
+    "kind": "amenity=fast_food",
+    "metres": 642,
+    "east": 493,
+    "north": 411
+  },
+  {
+    "name": "Kreeda Junction",
+    "kind": "tourism=artwork",
+    "metres": 643,
+    "east": 315,
+    "north": 561
+  },
+  {
+    "name": "HOPCOMS",
+    "kind": "amenity=marketplace",
+    "metres": 645,
+    "east": -7,
+    "north": -645
+  },
+  {
+    "name": "Sapthagiri Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 646,
+    "east": -635,
+    "north": -120
+  }
+]

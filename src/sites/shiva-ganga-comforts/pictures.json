@@ -1,0 +1,38 @@
+{
+  "hill": {
+    "title": "Sivaganga Hills Panorama",
+    "creator": "Sreejithk2000",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sivaganga_Hills_Panorama.jpg",
+    "width": 1600,
+    "height": 643
+  },
+  "mantapa": {
+    "title": "Shivagange Architecture 1",
+    "creator": "Manjeshpv",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shivagange_Architecture_1.JPG",
+    "width": 1600,
+    "height": 1063
+  },
+  "steps": {
+    "title": "Sivaganga hills - Steps 1",
+    "creator": "Sreejithk2000",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sivaganga_hills_-_Steps_1.jpg",
+    "width": 1280,
+    "height": 1946
+  },
+  "ganga": {
+    "title": "Shiva Bearing the Descent of the Ganges River, folio from a Hindi manuscript by the saint Narayan LACMA M.86.345.6",
+    "creator": "",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Shiva_Bearing_the_Descent_of_the_Ganges_River,_folio_from_a_Hindi_manuscript_by_the_saint_Narayan_LACMA_M.86.345.6.jpg",
+    "width": 1280,
+    "height": 1743
+  }
+}
