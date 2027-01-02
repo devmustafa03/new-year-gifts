@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Muniguda",
+    "kind": "railway=station",
+    "metres": 242,
+    "east": -223,
+    "north": 94
+  },
+  {
+    "name": "Muniguda (village)",
+    "kind": "place=village",
+    "metres": 388,
+    "east": 270,
+    "north": -278
+  },
+  {
+    "name": "Tikarpada",
+    "kind": "place=village",
+    "metres": 603,
+    "east": 455,
+    "north": -395
+  },
+  {
+    "name": "Niyamgiri range",
+    "kind": "natural=wood",
+    "metres": 16329,
+    "east": -10439,
+    "north": -12557
+  },
+  {
+    "name": "Sansartali",
+    "kind": "railway=station",
+    "metres": 10861,
+    "east": -1164,
+    "north": -10798
+  },
+  {
+    "name": "Doikallu",
+    "kind": "railway=station",
+    "metres": 12819,
+    "east": -632,
+    "north": 12803
+  },
+  {
+    "name": "Bissamcuttack",
+    "kind": "railway=station",
+    "metres": 15861,
+    "east": -3366,
+    "north": -15500
+  },
+  {
+    "name": "Lanjigarh",
+    "kind": "place=village",
+    "metres": 16196,
+    "east": -13278,
+    "north": 9274
+  },
+  {
+    "name": "Ambadala",
+    "kind": "railway=station",
+    "metres": 23537,
+    "east": -3529,
+    "north": 23271
+  },
+  {
+    "name": "Kotagarh WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 39796,
+    "east": 32248,
+    "north": 23320
+  },
+  {
+    "name": "Vamsadhara",
+    "kind": "waterway=river",
+    "metres": 67741,
+    "east": 26825,
+    "north": -62203
+  },
+  {
+    "name": "Nagavali",
+    "kind": "waterway=river",
+    "metres": 75183,
+    "east": 11189,
+    "north": -74346
+  }
+]

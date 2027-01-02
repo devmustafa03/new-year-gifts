@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Jarapada",
+    "kind": "railway=station",
+    "metres": 14688,
+    "east": -5212,
+    "north": -13732
+  },
+  {
+    "name": "Kerejanga",
+    "kind": "railway=station",
+    "metres": 17529,
+    "east": 4017,
+    "north": -17063
+  },
+  {
+    "name": "Boinda",
+    "kind": "railway=station",
+    "metres": 22019,
+    "east": -19698,
+    "north": -9841
+  },
+  {
+    "name": "Angul",
+    "kind": "railway=station",
+    "metres": 23745,
+    "east": 17079,
+    "north": -16497
+  },
+  {
+    "name": "Angul (town)",
+    "kind": "place=town",
+    "metres": 25184,
+    "east": 16590,
+    "north": -18947
+  },
+  {
+    "name": "Handapa",
+    "kind": "railway=station",
+    "metres": 27282,
+    "east": -26301,
+    "north": -7249
+  },
+  {
+    "name": "Talcher",
+    "kind": "railway=station",
+    "metres": 28600,
+    "east": 27313,
+    "north": -8484
+  },
+  {
+    "name": "Talcher (town)",
+    "kind": "place=town",
+    "metres": 29257,
+    "east": 28414,
+    "north": -6971
+  },
+  {
+    "name": "Brahmani",
+    "kind": "waterway=river",
+    "metres": 96156,
+    "east": 87318,
+    "north": 40268
+  }
+]

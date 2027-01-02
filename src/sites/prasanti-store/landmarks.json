@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Durgapuja Mandap, Ruchika Market ",
+    "kind": "historic=monument",
+    "metres": 44,
+    "east": -26,
+    "north": -36
+  },
+  {
+    "name": "Advanced Eye Care Hospital",
+    "kind": "amenity=hospital",
+    "metres": 124,
+    "east": -123,
+    "north": 18
+  },
+  {
+    "name": "Census Colony Park- North",
+    "kind": "tourism=theme_park",
+    "metres": 161,
+    "east": -159,
+    "north": 27
+  },
+  {
+    "name": "Census Colony Park- South",
+    "kind": "tourism=theme_park",
+    "metres": 202,
+    "east": -200,
+    "north": -30
+  },
+  {
+    "name": "Rajdhani College",
+    "kind": "amenity=college",
+    "metres": 287,
+    "east": 186,
+    "north": -219
+  },
+  {
+    "name": "Fireman statue",
+    "kind": "historic=memorial",
+    "metres": 299,
+    "east": 290,
+    "north": 71
+  },
+  {
+    "name": "Baramunda Fire Station",
+    "kind": "amenity=fire_station",
+    "metres": 353,
+    "east": 345,
+    "north": 75
+  },
+  {
+    "name": "Baramunda Duplex Park",
+    "kind": "leisure=park",
+    "metres": 360,
+    "east": -259,
+    "north": -250
+  },
+  {
+    "name": "Fire Station Square",
+    "kind": "place=neighbourhood",
+    "metres": 368,
+    "east": 334,
+    "north": 154
+  },
+  {
+    "name": "Baramunda Playground",
+    "kind": "leisure=pitch",
+    "metres": 407,
+    "east": 0,
+    "north": -407
+  },
+  {
+    "name": "Vivekananda Hospital",
+    "kind": "amenity=hospital",
+    "metres": 453,
+    "east": 441,
+    "north": 102
+  },
+  {
+    "name": "Baramunda",
+    "kind": "place=locality",
+    "metres": 591,
+    "east": -70,
+    "north": -587
+  },
+  {
+    "name": "Square Park",
+    "kind": "leisure=park",
+    "metres": 616,
+    "east": -41,
+    "north": 615
+  },
+  {
+    "name": "Apex Hospital and Maternity Centre",
+    "kind": "amenity=hospital",
+    "metres": 650,
+    "east": 274,
+    "north": -589
+  },
+  {
+    "name": "Triangular Park",
+    "kind": "leisure=park",
+    "metres": 652,
+    "east": -185,
+    "north": 625
+  },
+  {
+    "name": "Baramunda Bus Stand",
+    "kind": "amenity=bus_station",
+    "metres": 682,
+    "east": -388,
+    "north": -561
+  },
+  {
+    "name": "Flyover",
+    "kind": "bridge=yes",
+    "metres": 1243,
+    "east": 1113,
+    "north": 554
+  }
+]

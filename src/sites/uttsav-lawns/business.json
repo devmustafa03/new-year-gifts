@@ -1,0 +1,59 @@
+{
+  "osm": "node/13955330488",
+  "name": "Uttsav Lawns",
+  "country": "IN",
+  "kind": "amenity=events_venue",
+  "phone": "+91-7605911395",
+  "street": "Plot no - 229, Bainchua Rd, Hirapur",
+  "city": "Bhubaneswar",
+  "state": "Odisha",
+  "postcode": "752100",
+  "lat": 20.2302549,
+  "lon": 85.8713805,
+  "social": "https://www.instagram.com/uttsavlawns?igsh=MWVueHZoN2Z3eGsxeQ==",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ]
+  ]
+}

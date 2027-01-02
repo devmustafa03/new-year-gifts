@@ -1,0 +1,29 @@
+{
+  "hill-one": {
+    "title": "Niyamagiri hill 01",
+    "creator": "Pillai Sree Vidya",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Niyamagiri_hill_01.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "hill-two": {
+    "title": "Niyamagiri hill 02",
+    "creator": "Pillai Sree Vidya",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Niyamagiri_hill_02.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "hill-four": {
+    "title": "Niyamagiri hill 04",
+    "creator": "Pillai Sree Vidya",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Niyamagiri_hill_04.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

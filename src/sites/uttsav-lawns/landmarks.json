@@ -1,0 +1,520 @@
+[
+  {
+    "name": "Uttsav Lawns",
+    "kind": "amenity=events_venue",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Puri main canal",
+    "kind": "waterway=canal",
+    "metres": 2030,
+    "east": 1004,
+    "north": 1764
+  },
+  {
+    "name": "Puri main canal area",
+    "kind": "natural=water",
+    "metres": 2037,
+    "east": 1008,
+    "north": 1770
+  },
+  {
+    "name": "Sisupalgarh",
+    "kind": "place=suburb",
+    "metres": 1959,
+    "east": -1952,
+    "north": -160
+  },
+  {
+    "name": "Rajarani Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 3259,
+    "east": -2908,
+    "north": 1471
+  },
+  {
+    "name": "Mukteswar Temple",
+    "kind": "historic=temple",
+    "metres": 3509,
+    "east": -3225,
+    "north": 1384
+  },
+  {
+    "name": "Parsurameswara Temple",
+    "kind": "tourism=attraction",
+    "metres": 3665,
+    "east": -3372,
+    "north": 1436
+  },
+  {
+    "name": "Ananta Basudeva Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 3897,
+    "east": -3724,
+    "north": 1149
+  },
+  {
+    "name": "Hanuman Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 3922,
+    "east": -3756,
+    "north": 1130
+  },
+  {
+    "name": "BJB College",
+    "kind": "amenity=college",
+    "metres": 3947,
+    "east": -2996,
+    "north": 2569
+  },
+  {
+    "name": "Mahakala - Mahakali Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 3958,
+    "east": -3872,
+    "north": 820
+  },
+  {
+    "name": "Lord Lingaraj Temple",
+    "kind": "historic=archaeological_site",
+    "metres": 4039,
+    "east": -3937,
+    "north": 903
+  },
+  {
+    "name": "Chitrakarini Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 4071,
+    "east": -3945,
+    "north": 1004
+  },
+  {
+    "name": "Odisha State Museum",
+    "kind": "tourism=museum",
+    "metres": 4250,
+    "east": -3146,
+    "north": 2857
+  },
+  {
+    "name": "Bharati Matha",
+    "kind": "amenity=place_of_worship",
+    "metres": 4281,
+    "east": -4126,
+    "north": 1142
+  },
+  {
+    "name": "Yameswar Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 4311,
+    "east": -4162,
+    "north": 1123
+  },
+  {
+    "name": "Hotel Prangan by Mango",
+    "kind": "tourism=hotel",
+    "metres": 4574,
+    "east": -2574,
+    "north": 3781
+  },
+  {
+    "name": "Kapilesvara Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 4583,
+    "east": -4581,
+    "north": -132
+  },
+  {
+    "name": "Bhubaneswar",
+    "kind": "place=city",
+    "metres": 4723,
+    "east": -3335,
+    "north": 3344
+  },
+  {
+    "name": "Bhubaneswar (station)",
+    "kind": "railway=station",
+    "metres": 4998,
+    "east": -2906,
+    "north": 4066
+  },
+  {
+    "name": "Dhabaleswar Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 5329,
+    "east": -3252,
+    "north": -4222
+  },
+  {
+    "name": "Dhauli",
+    "kind": "place=village",
+    "metres": 5390,
+    "east": -2860,
+    "north": -4569
+  },
+  {
+    "name": "Lingaraj Temple Road",
+    "kind": "railway=halt",
+    "metres": 5770,
+    "east": -5745,
+    "north": 541
+  },
+  {
+    "name": "Indira Gandhi Park",
+    "kind": "leisure=park",
+    "metres": 5962,
+    "east": -4029,
+    "north": 4394
+  },
+  {
+    "name": "Kalabhoomi",
+    "kind": "tourism=museum",
+    "metres": 7032,
+    "east": -6661,
+    "north": 2255
+  },
+  {
+    "name": "Kala Bhoomi Odisha Crafts Museum",
+    "kind": "tourism=museum",
+    "metres": 7098,
+    "east": -6667,
+    "north": 2435
+  },
+  {
+    "name": "Rama Devi Womens College",
+    "kind": "amenity=college",
+    "metres": 7486,
+    "east": -3169,
+    "north": 6782
+  },
+  {
+    "name": "Kalinga Stadium",
+    "kind": "leisure=stadium",
+    "metres": 8114,
+    "east": -4963,
+    "north": 6419
+  },
+  {
+    "name": "Utkal University",
+    "kind": "amenity=university",
+    "metres": 8613,
+    "east": -2977,
+    "north": 8082
+  },
+  {
+    "name": "Tribal Museum",
+    "kind": "tourism=museum",
+    "metres": 8939,
+    "east": -6740,
+    "north": 5872
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 9595,
+    "east": -8935,
+    "north": 3498
+  },
+  {
+    "name": "Xavier Institute of Management",
+    "kind": "amenity=college",
+    "metres": 10270,
+    "east": -5422,
+    "north": 8722
+  },
+  {
+    "name": "Mancheswar",
+    "kind": "railway=station",
+    "metres": 10614,
+    "east": -2766,
+    "north": 10247
+  },
+  {
+    "name": "Regional College of Management",
+    "kind": "amenity=college",
+    "metres": 10679,
+    "east": -5553,
+    "north": 9122
+  },
+  {
+    "name": "Kalinga Hospital",
+    "kind": "amenity=hospital",
+    "metres": 10761,
+    "east": -5511,
+    "north": 9243
+  },
+  {
+    "name": "Ekamra Kanan",
+    "kind": "leisure=park",
+    "metres": 11024,
+    "east": -7426,
+    "north": 8147
+  },
+  {
+    "name": "Retang",
+    "kind": "railway=station",
+    "metres": 12029,
+    "east": -11542,
+    "north": -3388
+  },
+  {
+    "name": "IMS SUM Hospital",
+    "kind": "amenity=hospital",
+    "metres": 12165,
+    "east": -10625,
+    "north": 5925
+  },
+  {
+    "name": "Pipili",
+    "kind": "place=town",
+    "metres": 12793,
+    "east": -3618,
+    "north": -12271
+  },
+  {
+    "name": "KIIT Campus 6 (Main Campus)",
+    "kind": "amenity=university",
+    "metres": 14666,
+    "east": -5351,
+    "north": 13655
+  },
+  {
+    "name": "International Institute of Information Technology, Bhubaneswar",
+    "kind": "amenity=college",
+    "metres": 15113,
+    "east": -13318,
+    "north": 7144
+  },
+  {
+    "name": "Bhubaneswar New",
+    "kind": "railway=station",
+    "metres": 17251,
+    "east": -3753,
+    "north": 16838
+  },
+  {
+    "name": "Centurion University of Technology and Management",
+    "kind": "amenity=university",
+    "metres": 18265,
+    "east": -17208,
+    "north": -6124
+  },
+  {
+    "name": "Jatani",
+    "kind": "place=town",
+    "metres": 18956,
+    "east": -17354,
+    "north": -7627
+  },
+  {
+    "name": "Khurda Road Junction",
+    "kind": "railway=station",
+    "metres": 19139,
+    "east": -17104,
+    "north": -8587
+  },
+  {
+    "name": "Nandankanan Zoological Park",
+    "kind": "tourism=zoo",
+    "metres": 19595,
+    "east": -5946,
+    "north": 18671
+  },
+  {
+    "name": "Barang Junction",
+    "kind": "railway=station",
+    "metres": 19815,
+    "east": -4108,
+    "north": 19384
+  },
+  {
+    "name": "NISER Bhubaneswar",
+    "kind": "amenity=university",
+    "metres": 20519,
+    "east": -19579,
+    "north": -6139
+  },
+  {
+    "name": "Motari",
+    "kind": "railway=station",
+    "metres": 21550,
+    "east": -14860,
+    "north": -15607
+  },
+  {
+    "name": "Niali",
+    "kind": "place=village",
+    "metres": 22129,
+    "east": 19512,
+    "north": -10439
+  },
+  {
+    "name": "Gopalpur Balikuda",
+    "kind": "railway=halt",
+    "metres": 22559,
+    "east": 761,
+    "north": 22546
+  },
+  {
+    "name": "Indian Institute of Technology, Bhubaneswar",
+    "kind": "amenity=university",
+    "metres": 22936,
+    "east": -21027,
+    "north": -9160
+  },
+  {
+    "name": "Delang",
+    "kind": "railway=station",
+    "metres": 24015,
+    "east": -10892,
+    "north": -21403
+  },
+  {
+    "name": "Kandarpur",
+    "kind": "railway=station",
+    "metres": 24079,
+    "east": 15332,
+    "north": 18567
+  },
+  {
+    "name": "Kathajori",
+    "kind": "railway=halt",
+    "metres": 24645,
+    "east": 2602,
+    "north": 24507
+  },
+  {
+    "name": "Netaji Subhash Chandra Bose Setu",
+    "kind": "bridge=yes",
+    "metres": 25084,
+    "east": -2419,
+    "north": 24967
+  },
+  {
+    "name": "Jenapur Road",
+    "kind": "railway=station",
+    "metres": 25222,
+    "east": -8884,
+    "north": -23606
+  },
+  {
+    "name": "Ravenshaw University",
+    "kind": "amenity=university",
+    "metres": 26000,
+    "east": 2503,
+    "north": 25879
+  },
+  {
+    "name": "Ravenshaw Collegiate School",
+    "kind": "amenity=school",
+    "metres": 26006,
+    "east": -1222,
+    "north": 25977
+  },
+  {
+    "name": "Orissa High Court",
+    "kind": "amenity=courthouse",
+    "metres": 26141,
+    "east": -1326,
+    "north": 26107
+  },
+  {
+    "name": "Cuttack Junction",
+    "kind": "railway=station",
+    "metres": 26197,
+    "east": 3011,
+    "north": 26023
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 26233,
+    "east": 1582,
+    "north": 26185
+  },
+  {
+    "name": "Secondary Board High School, Cuttack",
+    "kind": "amenity=school",
+    "metres": 26485,
+    "east": 1600,
+    "north": 26437
+  },
+  {
+    "name": "Cuttack",
+    "kind": "place=city",
+    "metres": 26546,
+    "east": 817,
+    "north": 26533
+  },
+  {
+    "name": "Peary Mohan Academy",
+    "kind": "amenity=school",
+    "metres": 26739,
+    "east": -79,
+    "north": 26739
+  },
+  {
+    "name": "Srirama Chandra Bhanja Medical College and Hospital",
+    "kind": "amenity=hospital",
+    "metres": 27147,
+    "east": 2044,
+    "north": 27070
+  },
+  {
+    "name": "Naraja Marthapur",
+    "kind": "railway=station",
+    "metres": 27250,
+    "east": -9488,
+    "north": 25545
+  },
+  {
+    "name": "Birpurusottampur",
+    "kind": "railway=station",
+    "metres": 27501,
+    "east": -6794,
+    "north": -26649
+  },
+  {
+    "name": "Khordha",
+    "kind": "place=town",
+    "metres": 27650,
+    "east": -26899,
+    "north": -6399
+  },
+  {
+    "name": "Barabati Stadium",
+    "kind": "leisure=stadium",
+    "metres": 27895,
+    "east": -291,
+    "north": 27893
+  },
+  {
+    "name": "Kaipadar Road",
+    "kind": "railway=station",
+    "metres": 27973,
+    "east": -24225,
+    "north": -13987
+  },
+  {
+    "name": "Barabati Fort",
+    "kind": "historic=fort",
+    "metres": 28357,
+    "east": -702,
+    "north": 28348
+  },
+  {
+    "name": "National Law University",
+    "kind": "amenity=university",
+    "metres": 29780,
+    "east": -8332,
+    "north": 28591
+  },
+  {
+    "name": "Mahanadi",
+    "kind": "waterway=river",
+    "metres": 210452,
+    "east": -191233,
+    "north": 87863
+  }
+]

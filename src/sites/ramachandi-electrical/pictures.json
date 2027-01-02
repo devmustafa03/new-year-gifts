@@ -1,0 +1,29 @@
+{
+  "bulb": {
+    "title": "Light Bulb",
+    "creator": "Jeff Kubina",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Light_Bulb.jpg",
+    "width": 1600,
+    "height": 1057
+  },
+  "barrage": {
+    "title": "Samal Barrage,Talcher",
+    "creator": "Chainalsinu",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Samal_Barrage,Talcher.jpg",
+    "width": 1600,
+    "height": 900
+  },
+  "filament": {
+    "title": "Zarnikedit",
+    "creator": "Ignacy",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zarnikedit.PNG",
+    "width": 1280,
+    "height": 863
+  }
+}

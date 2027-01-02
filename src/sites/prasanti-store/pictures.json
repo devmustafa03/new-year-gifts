@@ -1,0 +1,29 @@
+{
+  "elephant": {
+    "title": "Dhauli ei02-61",
+    "creator": "G41rn8",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dhauli_ei02-61.jpg",
+    "width": 1600,
+    "height": 1199
+  },
+  "fridge": {
+    "title": "Seeger Refriderator - 1927 ad",
+    "creator": "Don O'Brien",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Seeger_Refriderator_-_1927_ad.jpg",
+    "width": 1280,
+    "height": 1877
+  },
+  "washer": {
+    "title": "The Saturday evening post (1920) (14804309363)",
+    "creator": "Unknown author",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Saturday_evening_post_(1920)_(14804309363).jpg",
+    "width": 1280,
+    "height": 1663
+  }
+}

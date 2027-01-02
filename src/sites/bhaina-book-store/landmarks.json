@@ -1,0 +1,149 @@
+[
+  {
+    "name": "Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 18,
+    "east": -11,
+    "north": 14
+  },
+  {
+    "name": "Bhisma Nasta Stall",
+    "kind": "amenity=fast_food",
+    "metres": 33,
+    "east": 14,
+    "north": 30
+  },
+  {
+    "name": "Dahi Bada Stall",
+    "kind": "amenity=fast_food",
+    "metres": 132,
+    "east": 104,
+    "north": -82
+  },
+  {
+    "name": "J.E.S Ladies Hostel",
+    "kind": "tourism=hostel",
+    "metres": 143,
+    "east": 141,
+    "north": 21
+  },
+  {
+    "name": "Selfie Point",
+    "kind": "amenity=fixme",
+    "metres": 152,
+    "east": 137,
+    "north": -66
+  },
+  {
+    "name": "J.E.S Garden",
+    "kind": "leisure=garden",
+    "metres": 180,
+    "east": 146,
+    "north": -106
+  },
+  {
+    "name": "Jharsuguda Govt. Engineering School",
+    "kind": "amenity=school",
+    "metres": 188,
+    "east": 162,
+    "north": -95
+  },
+  {
+    "name": "Mechanical Workshop",
+    "kind": "amenity=fixme",
+    "metres": 188,
+    "east": 182,
+    "north": 48
+  },
+  {
+    "name": "H.P Gas Godown",
+    "kind": "amenity=fixme",
+    "metres": 234,
+    "east": 190,
+    "north": 137
+  },
+  {
+    "name": "Osho Portal",
+    "kind": "amenity=internet_cafe",
+    "metres": 271,
+    "east": 158,
+    "north": -220
+  },
+  {
+    "name": "Ma Tarini Hotel",
+    "kind": "amenity=fast_food",
+    "metres": 284,
+    "east": 163,
+    "north": -233
+  },
+  {
+    "name": "Hanuman Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 289,
+    "east": 238,
+    "north": 164
+  },
+  {
+    "name": "Anuradha Borewell",
+    "kind": "amenity=fixme",
+    "metres": 301,
+    "east": 170,
+    "north": -249
+  },
+  {
+    "name": "Ma Samleswari Fast Food",
+    "kind": "amenity=fast_food",
+    "metres": 324,
+    "east": 274,
+    "north": 172
+  },
+  {
+    "name": "Devgiri Hall of Residence",
+    "kind": "tourism=hostel",
+    "metres": 338,
+    "east": 295,
+    "north": -164
+  },
+  {
+    "name": "J.E.S Playground",
+    "kind": "leisure=playground",
+    "metres": 366,
+    "east": 358,
+    "north": -74
+  },
+  {
+    "name": "Shree Pipes & Tiles",
+    "kind": "amenity=fixme",
+    "metres": 417,
+    "east": 314,
+    "north": 275
+  },
+  {
+    "name": "Mahendragiri Hall of Residence",
+    "kind": "tourism=hostel",
+    "metres": 492,
+    "east": 458,
+    "north": -180
+  },
+  {
+    "name": "Malayagiri Hall of Residence",
+    "kind": "tourism=hostel",
+    "metres": 532,
+    "east": 516,
+    "north": -129
+  },
+  {
+    "name": "Govt I.T.I Playground",
+    "kind": "leisure=playground",
+    "metres": 811,
+    "east": 710,
+    "north": -392
+  },
+  {
+    "name": "Jharsuguda R Yard",
+    "kind": "railway=technical_station",
+    "metres": 819,
+    "east": -318,
+    "north": 755
+  }
+]
