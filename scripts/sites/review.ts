@@ -129,7 +129,10 @@ try {
     const business = JSON.parse(
       await readFile(join("src/sites", slug, "business.json"), "utf8"),
     ) as Business;
-    const [words, page] = await Promise.all([wordsOf(slug), pageOf(slug, business, browser)]);
+    const [words, page] = await Promise.all([
+      wordsOf(slug),
+      pageOf(slug, business, browser).catch((error: unknown) => [(error as Error).message]),
+    ]);
     const problems = [...words, ...page];
     return [`${slug}: ${problems.length || "no"} problems`, ...problems].join("\n  ! ");
   });
