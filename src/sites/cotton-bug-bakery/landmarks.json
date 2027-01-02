@@ -1,0 +1,632 @@
+[
+  {
+    "name": "The Boll Weevil Cafe & Sweetery",
+    "kind": "amenity=restaurant",
+    "metres": 32,
+    "east": 4,
+    "north": 32
+  },
+  {
+    "name": "Beamie's at the River",
+    "kind": "amenity=restaurant",
+    "metres": 45,
+    "east": -23,
+    "north": -39
+  },
+  {
+    "name": "Quiznos",
+    "kind": "amenity=fast_food",
+    "metres": 64,
+    "east": -23,
+    "north": 60
+  },
+  {
+    "name": "Augusta Convention Center",
+    "kind": "amenity=conference_centre",
+    "metres": 109,
+    "east": -104,
+    "north": 32
+  },
+  {
+    "name": "Augusta Marriott at the Convention Center",
+    "kind": "tourism=hotel",
+    "metres": 121,
+    "east": -83,
+    "north": 88
+  },
+  {
+    "name": "Augusta Bootlegger's Bar & Grill",
+    "kind": "amenity=pub",
+    "metres": 134,
+    "east": 120,
+    "north": -59
+  },
+  {
+    "name": "Jessye Norman Amphitheatre",
+    "kind": "amenity=theatre",
+    "metres": 148,
+    "east": 27,
+    "north": 146
+  },
+  {
+    "name": "General James Oglethorpe",
+    "kind": "historic=memorial",
+    "metres": 162,
+    "east": 21,
+    "north": -161
+  },
+  {
+    "name": "Augusta Common Park",
+    "kind": "leisure=park",
+    "metres": 162,
+    "east": 20,
+    "north": -161
+  },
+  {
+    "name": "Japanese pocket garden",
+    "kind": "leisure=garden",
+    "metres": 181,
+    "east": -47,
+    "north": 175
+  },
+  {
+    "name": "Augustino's Italian Eatery and Prime Steaks",
+    "kind": "amenity=restaurant",
+    "metres": 190,
+    "east": -150,
+    "north": 117
+  },
+  {
+    "name": "The Spirit of Funk",
+    "kind": "tourism=artwork",
+    "metres": 193,
+    "east": -92,
+    "north": -170
+  },
+  {
+    "name": "Ready Player One",
+    "kind": "amenity=bar",
+    "metres": 200,
+    "east": -83,
+    "north": -182
+  },
+  {
+    "name": "The Mayham Tower",
+    "kind": "historic=memorial",
+    "metres": 201,
+    "east": 159,
+    "north": -123
+  },
+  {
+    "name": "Augusta Cotton Exchange Building",
+    "kind": "historic=heritage",
+    "metres": 204,
+    "east": 171,
+    "north": -112
+  },
+  {
+    "name": "Laziza Mediterranean Grill",
+    "kind": "amenity=restaurant",
+    "metres": 205,
+    "east": -117,
+    "north": -168
+  },
+  {
+    "name": "The Augusta Market",
+    "kind": "amenity=marketplace",
+    "metres": 206,
+    "east": 206,
+    "north": 13
+  },
+  {
+    "name": "LaFayette Visits Augusta",
+    "kind": "historic=memorial",
+    "metres": 207,
+    "east": -197,
+    "north": -63
+  },
+  {
+    "name": "The Loft",
+    "kind": "amenity=nightclub",
+    "metres": 224,
+    "east": -169,
+    "north": -147
+  },
+  {
+    "name": "James Brown Statue",
+    "kind": "tourism=artwork",
+    "metres": 242,
+    "east": -24,
+    "north": -241
+  },
+  {
+    "name": "James Brown Plaza",
+    "kind": "leisure=park",
+    "metres": 242,
+    "east": -23,
+    "north": -241
+  },
+  {
+    "name": "Lafayette Center",
+    "kind": "leisure=park",
+    "metres": 260,
+    "east": -248,
+    "north": -79
+  },
+  {
+    "name": "Emil's",
+    "kind": "amenity=restaurant",
+    "metres": 269,
+    "east": -145,
+    "north": -226
+  },
+  {
+    "name": "Broad Street Historic District",
+    "kind": "historic=district",
+    "metres": 271,
+    "east": -219,
+    "north": -159
+  },
+  {
+    "name": "Morris Museum of Art",
+    "kind": "tourism=museum",
+    "metres": 272,
+    "east": -206,
+    "north": 177
+  },
+  {
+    "name": "The Celebrated Revolutionary War Hero, Marquis de Lafayette Visited Augusta in March 1825.",
+    "kind": "historic=memorial",
+    "metres": 273,
+    "east": -247,
+    "north": -117
+  },
+  {
+    "name": "Mastro And Forever Young",
+    "kind": "tourism=artwork",
+    "metres": 276,
+    "east": 276,
+    "north": 4
+  },
+  {
+    "name": "Joe's Underground Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 277,
+    "east": 106,
+    "north": -256
+  },
+  {
+    "name": "Tiffany's Eatery",
+    "kind": "amenity=restaurant",
+    "metres": 282,
+    "east": -5,
+    "north": -282
+  },
+  {
+    "name": "Redemption Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 289,
+    "east": -208,
+    "north": -201
+  },
+  {
+    "name": "New Moon Cafe",
+    "kind": "amenity=cafe",
+    "metres": 298,
+    "east": -232,
+    "north": -187
+  },
+  {
+    "name": "Imperial Theatre",
+    "kind": "amenity=theatre",
+    "metres": 302,
+    "east": 161,
+    "north": -256
+  },
+  {
+    "name": "Richmond County Juvenile Court",
+    "kind": "amenity=courthouse",
+    "metres": 306,
+    "east": -292,
+    "north": -92
+  },
+  {
+    "name": "Savannah River at Jefferson Davis Bridge",
+    "kind": "man_made=monitoring_station",
+    "metres": 313,
+    "east": 262,
+    "north": 172
+  },
+  {
+    "name": "Nacho Mama's",
+    "kind": "amenity=fast_food",
+    "metres": 337,
+    "east": -293,
+    "north": -167
+  },
+  {
+    "name": "SRP Federal Credit Union",
+    "kind": "amenity=bank",
+    "metres": 341,
+    "east": -331,
+    "north": -80
+  },
+  {
+    "name": "Sugar Magnolias",
+    "kind": "amenity=events_venue",
+    "metres": 341,
+    "east": -337,
+    "north": 55
+  },
+  {
+    "name": "Royal Tea on Reynolds",
+    "kind": "amenity=cafe",
+    "metres": 353,
+    "east": -348,
+    "north": 60
+  },
+  {
+    "name": "Oraiste Agus Liath",
+    "kind": "tourism=artwork",
+    "metres": 354,
+    "east": 354,
+    "north": -11
+  },
+  {
+    "name": "Pho-Ramen’l",
+    "kind": "amenity=restaurant",
+    "metres": 355,
+    "east": -321,
+    "north": -151
+  },
+  {
+    "name": "Pineapple Ink Tavern",
+    "kind": "amenity=bar",
+    "metres": 375,
+    "east": -347,
+    "north": -141
+  },
+  {
+    "name": "Broad Axe Throwing Club",
+    "kind": "leisure=sports_centre",
+    "metres": 377,
+    "east": -372,
+    "north": -64
+  },
+  {
+    "name": "Tacocat",
+    "kind": "amenity=restaurant",
+    "metres": 387,
+    "east": -338,
+    "north": -188
+  },
+  {
+    "name": "Solé",
+    "kind": "amenity=restaurant",
+    "metres": 400,
+    "east": -396,
+    "north": -54
+  },
+  {
+    "name": "Lennox On 10th",
+    "kind": "amenity=restaurant",
+    "metres": 403,
+    "east": -363,
+    "north": -175
+  },
+  {
+    "name": "Lutheran Church of the Resurrection",
+    "kind": "amenity=place_of_worship",
+    "metres": 413,
+    "east": -112,
+    "north": -398
+  },
+  {
+    "name": "Soy Noodle House",
+    "kind": "amenity=restaurant",
+    "metres": 423,
+    "east": -406,
+    "north": -118
+  },
+  {
+    "name": "Miller",
+    "kind": "amenity=events_venue",
+    "metres": 423,
+    "east": 203,
+    "north": -371
+  },
+  {
+    "name": "Tank n Taps",
+    "kind": "amenity=bar",
+    "metres": 431,
+    "east": -377,
+    "north": -208
+  },
+  {
+    "name": "Metro Pub & Coffee House",
+    "kind": "amenity=pub",
+    "metres": 458,
+    "east": -446,
+    "north": -103
+  },
+  {
+    "name": "Security Federal Bank",
+    "kind": "amenity=bank",
+    "metres": 472,
+    "east": -471,
+    "north": -22
+  },
+  {
+    "name": "Hurrying Home",
+    "kind": "tourism=artwork",
+    "metres": 476,
+    "east": 467,
+    "north": -92
+  },
+  {
+    "name": "Augusta University Riverfront Campus",
+    "kind": "amenity=university",
+    "metres": 476,
+    "east": -422,
+    "north": 220
+  },
+  {
+    "name": "Jessye Norman School for the Arts",
+    "kind": "amenity=arts_centre",
+    "metres": 481,
+    "east": 33,
+    "north": -480
+  },
+  {
+    "name": "Mellow Mushroom",
+    "kind": "amenity=restaurant",
+    "metres": 485,
+    "east": -477,
+    "north": -89
+  },
+  {
+    "name": "Rise",
+    "kind": "tourism=artwork",
+    "metres": 496,
+    "east": 490,
+    "north": -75
+  },
+  {
+    "name": "Springfield Baptist Church Birthplace of Morehouse College",
+    "kind": "historic=memorial",
+    "metres": 496,
+    "east": -480,
+    "north": 126
+  },
+  {
+    "name": "Westobou",
+    "kind": "tourism=gallery",
+    "metres": 502,
+    "east": -502,
+    "north": -9
+  },
+  {
+    "name": "Saint Paul's Episcopal Church",
+    "kind": "historic=heritage",
+    "metres": 509,
+    "east": 466,
+    "north": -204
+  },
+  {
+    "name": "Springfield Baptist Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 509,
+    "east": -498,
+    "north": 103
+  },
+  {
+    "name": "Saint Paul's Church Cemetery & Burial Ground",
+    "kind": "amenity=grave_yard",
+    "metres": 513,
+    "east": 461,
+    "north": -225
+  },
+  {
+    "name": "Toaste",
+    "kind": "amenity=events_venue",
+    "metres": 516,
+    "east": -516,
+    "north": -4
+  },
+  {
+    "name": "Colonial Fort Augusta Stone",
+    "kind": "historic=memorial",
+    "metres": 527,
+    "east": 506,
+    "north": -149
+  },
+  {
+    "name": "Commander Coffee",
+    "kind": "amenity=cafe",
+    "metres": 533,
+    "east": -531,
+    "north": 50
+  },
+  {
+    "name": "Southern Bible Institute and Seminary",
+    "kind": "amenity=college",
+    "metres": 536,
+    "east": -60,
+    "north": -533
+  },
+  {
+    "name": "Firehouse",
+    "kind": "amenity=bar",
+    "metres": 538,
+    "east": -538,
+    "north": 3
+  },
+  {
+    "name": "Oglethorpe Park",
+    "kind": "leisure=playground",
+    "metres": 540,
+    "east": 530,
+    "north": -101
+  },
+  {
+    "name": "Knuckle Sandwiches",
+    "kind": "amenity=restaurant",
+    "metres": 543,
+    "east": -543,
+    "north": 5
+  },
+  {
+    "name": "Augusta-Richmond County Public Library",
+    "kind": "amenity=library",
+    "metres": 549,
+    "east": -217,
+    "north": -504
+  },
+  {
+    "name": "Ramada Augusta Downtown Hotel & Conference Center",
+    "kind": "tourism=hotel",
+    "metres": 550,
+    "east": 317,
+    "north": -449
+  },
+  {
+    "name": "Garden City Social",
+    "kind": "amenity=nightclub",
+    "metres": 559,
+    "east": -559,
+    "north": 13
+  },
+  {
+    "name": "El Paso Tacos & Tequila",
+    "kind": "amenity=restaurant",
+    "metres": 565,
+    "east": -564,
+    "north": 38
+  },
+  {
+    "name": "Book Bench- A Novel Idea",
+    "kind": "tourism=artwork",
+    "metres": 577,
+    "east": 554,
+    "north": -162
+  },
+  {
+    "name": "First Christian Church in Augusta",
+    "kind": "amenity=place_of_worship",
+    "metres": 578,
+    "east": 228,
+    "north": -531
+  },
+  {
+    "name": "Immaculate Conception Catholic School",
+    "kind": "amenity=school",
+    "metres": 578,
+    "east": -108,
+    "north": -568
+  },
+  {
+    "name": "Holy Trinity Greek Orthdox Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 579,
+    "east": -382,
+    "north": -435
+  },
+  {
+    "name": "Greene Street Presbyterian Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 585,
+    "east": -472,
+    "north": -346
+  },
+  {
+    "name": "Augusta Museum of History",
+    "kind": "tourism=museum",
+    "metres": 588,
+    "east": 495,
+    "north": -318
+  },
+  {
+    "name": "Saint John United Methodist Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 592,
+    "east": 5,
+    "north": -592
+  },
+  {
+    "name": "Augusta District",
+    "kind": "bridge=yes",
+    "metres": 600,
+    "east": 595,
+    "north": -80
+  },
+  {
+    "name": "Springfield Village Park",
+    "kind": "leisure=park",
+    "metres": 612,
+    "east": -596,
+    "north": 138
+  },
+  {
+    "name": "Riverside Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 612,
+    "east": 594,
+    "north": -146
+  },
+  {
+    "name": "Farmhaus",
+    "kind": "amenity=restaurant",
+    "metres": 627,
+    "east": -626,
+    "north": -35
+  },
+  {
+    "name": "And They Went Down Both into the Water",
+    "kind": "tourism=artwork",
+    "metres": 628,
+    "east": -611,
+    "north": 143
+  },
+  {
+    "name": "Luigi's",
+    "kind": "amenity=restaurant",
+    "metres": 630,
+    "east": 428,
+    "north": -462
+  },
+  {
+    "name": "Tower of Aspiration",
+    "kind": "tourism=artwork",
+    "metres": 633,
+    "east": -618,
+    "north": 136
+  },
+  {
+    "name": "Augusta Federal Justice Center",
+    "kind": "amenity=courthouse",
+    "metres": 654,
+    "east": -220,
+    "north": -616
+  },
+  {
+    "name": "Augusta Christian Service Center and the Bible Chapel",
+    "kind": "amenity=place_of_worship",
+    "metres": 662,
+    "east": 450,
+    "north": -486
+  },
+  {
+    "name": "Woodrow Wilson's Boyhood Home",
+    "kind": "tourism=museum",
+    "metres": 669,
+    "east": 106,
+    "north": -661
+  },
+  {
+    "name": "The Pizza Joint",
+    "kind": "amenity=restaurant",
+    "metres": 673,
+    "east": -668,
+    "north": 84
+  }
+]

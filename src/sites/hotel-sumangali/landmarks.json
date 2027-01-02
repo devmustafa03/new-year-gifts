@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Hotel Sumangali",
+    "kind": "tourism=hotel",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Unwind Hotels",
+    "kind": "tourism=hotel",
+    "metres": 18,
+    "east": 18,
+    "north": -2
+  },
+  {
+    "name": "Achutha Tourist Home",
+    "kind": "tourism=guest_house",
+    "metres": 22,
+    "east": -3,
+    "north": -22
+  },
+  {
+    "name": "Leo Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 23,
+    "east": -15,
+    "north": -17
+  },
+  {
+    "name": "Pappukutty",
+    "kind": "tourism=hotel",
+    "metres": 45,
+    "east": -45,
+    "north": 1
+  },
+  {
+    "name": "Coconut Grove",
+    "kind": "amenity=restaurant",
+    "metres": 45,
+    "east": 23,
+    "north": -39
+  },
+  {
+    "name": "Foreign exchange",
+    "kind": "amenity=bank",
+    "metres": 53,
+    "east": 4,
+    "north": 53
+  },
+  {
+    "name": "Hotel Surya",
+    "kind": "tourism=guest_house",
+    "metres": 59,
+    "east": 59,
+    "north": 4
+  },
+  {
+    "name": "Pranavam Yoga Shala",
+    "kind": "leisure=fitness_centre",
+    "metres": 68,
+    "east": 47,
+    "north": 49
+  },
+  {
+    "name": "Wilson tourist home",
+    "kind": "tourism=apartment",
+    "metres": 71,
+    "east": -49,
+    "north": 52
+  },
+  {
+    "name": "Lonely Planet",
+    "kind": "amenity=restaurant",
+    "metres": 73,
+    "east": 58,
+    "north": 44
+  },
+  {
+    "name": "Cocoland Panchakarma Centre",
+    "kind": "amenity=hospital",
+    "metres": 75,
+    "east": 35,
+    "north": 66
+  },
+  {
+    "name": "Jeevan Restaurant and Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 79,
+    "east": 49,
+    "north": -62
+  },
+  {
+    "name": "Cafe Spice Garden",
+    "kind": "amenity=restaurant",
+    "metres": 84,
+    "east": -82,
+    "north": 16
+  },
+  {
+    "name": "Coco Beach Resort and Spa",
+    "kind": "tourism=hotel",
+    "metres": 85,
+    "east": 36,
+    "north": 77
+  },
+  {
+    "name": "Kovalam Surf Club",
+    "kind": "leisure=sports_centre",
+    "metres": 94,
+    "east": -61,
+    "north": 72
+  },
+  {
+    "name": "Moon Valley Cottage",
+    "kind": "tourism=hotel",
+    "metres": 115,
+    "east": 53,
+    "north": 102
+  },
+  {
+    "name": "Vedanta wake up",
+    "kind": "tourism=hotel",
+    "metres": 129,
+    "east": 57,
+    "north": 116
+  },
+  {
+    "name": "Swiss Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 130,
+    "east": -122,
+    "north": 44
+  },
+  {
+    "name": "Janano restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 130,
+    "east": -94,
+    "north": 90
+  },
+  {
+    "name": "The Spice Village",
+    "kind": "amenity=restaurant",
+    "metres": 132,
+    "east": 125,
+    "north": 41
+  },
+  {
+    "name": "German Bakery",
+    "kind": "amenity=restaurant",
+    "metres": 134,
+    "east": 95,
+    "north": -95
+  },
+  {
+    "name": "Lighthouse Beach",
+    "kind": "natural=beach",
+    "metres": 135,
+    "east": -10,
+    "north": -135
+  },
+  {
+    "name": "Garzia",
+    "kind": "amenity=restaurant",
+    "metres": 139,
+    "east": -129,
+    "north": 53
+  },
+  {
+    "name": "The Beach Hotel",
+    "kind": "tourism=hotel",
+    "metres": 141,
+    "east": 102,
+    "north": -98
+  },
+  {
+    "name": "Thusara",
+    "kind": "tourism=hotel",
+    "metres": 142,
+    "east": -94,
+    "north": 106
+  },
+  {
+    "name": "Sandy Beach residence",
+    "kind": "tourism=hotel",
+    "metres": 145,
+    "east": 136,
+    "north": -50
+  },
+  {
+    "name": "Cosmic Leisure Resort",
+    "kind": "tourism=hotel",
+    "metres": 147,
+    "east": -92,
+    "north": 115
+  },
+  {
+    "name": "Kingfisher Sea Food",
+    "kind": "amenity=restaurant",
+    "metres": 155,
+    "east": -142,
+    "north": 61
+  },
+  {
+    "name": "Sunset Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 170,
+    "east": 121,
+    "north": -119
+  },
+  {
+    "name": "Volga Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 174,
+    "east": 123,
+    "north": -123
+  },
+  {
+    "name": "Linchu Ayurvedic Beach Resort",
+    "kind": "tourism=hotel",
+    "metres": 186,
+    "east": -31,
+    "north": 183
+  },
+  {
+    "name": "Annam pure Veg",
+    "kind": "amenity=restaurant",
+    "metres": 189,
+    "east": 134,
+    "north": -133
+  },
+  {
+    "name": "Kerala cafe and chill zone",
+    "kind": "amenity=fast_food",
+    "metres": 193,
+    "east": 168,
+    "north": -94
+  },
+  {
+    "name": "Swami Tourist Home",
+    "kind": "tourism=guest_house",
+    "metres": 193,
+    "east": -178,
+    "north": 74
+  },
+  {
+    "name": "Rock cafe",
+    "kind": "amenity=restaurant",
+    "metres": 195,
+    "east": -173,
+    "north": 91
+  },
+  {
+    "name": "Sea Shore Hotel and Restaurant",
+    "kind": "tourism=hotel",
+    "metres": 198,
+    "east": -171,
+    "north": 99
+  },
+  {
+    "name": "Golden Valley",
+    "kind": "tourism=hotel",
+    "metres": 203,
+    "east": 200,
+    "north": -32
+  },
+  {
+    "name": "Marina",
+    "kind": "tourism=guest_house",
+    "metres": 204,
+    "east": 161,
+    "north": -126
+  },
+  {
+    "name": "Malabar Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 205,
+    "east": 144,
+    "north": -146
+  },
+  {
+    "name": "SILENT VALLEY HOUSE",
+    "kind": "tourism=hotel",
+    "metres": 210,
+    "east": 181,
+    "north": 107
+  },
+  {
+    "name": "Suprabatham Veg.",
+    "kind": "amenity=restaurant",
+    "metres": 214,
+    "east": 206,
+    "north": -59
+  },
+  {
+    "name": "Santana Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 219,
+    "east": 153,
+    "north": -157
+  },
+  {
+    "name": "Sea View Palace",
+    "kind": "tourism=hotel",
+    "metres": 223,
+    "east": 206,
+    "north": -86
+  },
+  {
+    "name": "Ocean Restaurant",
+    "kind": "amenity=fast_food",
+    "metres": 224,
+    "east": 177,
+    "north": -138
+  },
+  {
+    "name": "Kovalam Poets Monument",
+    "kind": "historic=monument",
+    "metres": 225,
+    "east": 202,
+    "north": -98
+  },
+  {
+    "name": "Dr.Unni's Nest",
+    "kind": "tourism=hotel",
+    "metres": 225,
+    "east": 215,
+    "north": 67
+  },
+  {
+    "name": "Crab Club Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 227,
+    "east": 160,
+    "north": -161
+  },
+  {
+    "name": "Internet cafe and gifts",
+    "kind": "amenity=internet_cafe",
+    "metres": 230,
+    "east": 199,
+    "north": -116
+  },
+  {
+    "name": "Hotel Rohit",
+    "kind": "tourism=hotel",
+    "metres": 231,
+    "east": 229,
+    "north": -29
+  },
+  {
+    "name": "BANANA LEAF Kovalam Pure Vegetarian Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 232,
+    "east": 208,
+    "north": -102
+  },
+  {
+    "name": "Hotel Greenland",
+    "kind": "tourism=hotel",
+    "metres": 236,
+    "east": 233,
+    "north": -37
+  },
+  {
+    "name": "Homely made meals",
+    "kind": "amenity=restaurant",
+    "metres": 236,
+    "east": 180,
+    "north": -152
+  },
+  {
+    "name": "Art cafe Alan",
+    "kind": "amenity=cafe",
+    "metres": 237,
+    "east": 231,
+    "north": -52
+  },
+  {
+    "name": "Jasmine Palace",
+    "kind": "tourism=hotel",
+    "metres": 238,
+    "east": -34,
+    "north": 236
+  },
+  {
+    "name": "Sea Rock",
+    "kind": "tourism=hotel",
+    "metres": 244,
+    "east": -164,
+    "north": 181
+  },
+  {
+    "name": "Sunrise",
+    "kind": "tourism=hotel",
+    "metres": 251,
+    "east": 31,
+    "north": 249
+  },
+  {
+    "name": "Sreelaksmi Holiday Inn",
+    "kind": "tourism=hotel",
+    "metres": 253,
+    "east": 36,
+    "north": 250
+  },
+  {
+    "name": "Hotel Marine Palace",
+    "kind": "tourism=hotel",
+    "metres": 253,
+    "east": -111,
+    "north": 227
+  },
+  {
+    "name": "The Coffee Exchange",
+    "kind": "amenity=cafe",
+    "metres": 254,
+    "east": 218,
+    "north": -131
+  },
+  {
+    "name": "Paradesh Inn",
+    "kind": "tourism=guest_house",
+    "metres": 254,
+    "east": 230,
+    "north": 107
+  },
+  {
+    "name": "Patrick villa",
+    "kind": "tourism=hotel",
+    "metres": 256,
+    "east": 43,
+    "north": 252
+  },
+  {
+    "name": "Merry Land",
+    "kind": "amenity=hospital",
+    "metres": 257,
+    "east": 18,
+    "north": 256
+  },
+  {
+    "name": "Cheap Local Restaurant (Dosa, dhal",
+    "kind": "amenity=restaurant",
+    "metres": 257,
+    "east": 46,
+    "north": 253
+  },
+  {
+    "name": "Taxi & TukTuk",
+    "kind": "amenity=taxi",
+    "metres": 264,
+    "east": -164,
+    "north": 207
+  },
+  {
+    "name": "Treetop",
+    "kind": "tourism=guest_house",
+    "metres": 265,
+    "east": 246,
+    "north": 98
+  },
+  {
+    "name": "Oliva",
+    "kind": "amenity=hospital",
+    "metres": 267,
+    "east": 229,
+    "north": -137
+  },
+  {
+    "name": "Aavuthura Devi Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 268,
+    "east": 49,
+    "north": 263
+  },
+  {
+    "name": "Sandhya hotel",
+    "kind": "amenity=cafe",
+    "metres": 269,
+    "east": 91,
+    "north": 253
+  },
+  {
+    "name": "Dhanvantari",
+    "kind": "amenity=hospital",
+    "metres": 277,
+    "east": 73,
+    "north": 267
+  },
+  {
+    "name": "Speed boat service",
+    "kind": "tourism=yes",
+    "metres": 279,
+    "east": -202,
+    "north": 193
+  },
+  {
+    "name": "Smile Tea Shop & Meals",
+    "kind": "amenity=restaurant",
+    "metres": 284,
+    "east": 92,
+    "north": 269
+  },
+  {
+    "name": "La Pizzeria",
+    "kind": "amenity=restaurant",
+    "metres": 285,
+    "east": 192,
+    "north": -211
+  },
+  {
+    "name": "The Beatles",
+    "kind": "amenity=restaurant",
+    "metres": 312,
+    "east": 203,
+    "north": -237
+  },
+  {
+    "name": "Varsha Pure Vegetarian Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 319,
+    "east": 254,
+    "north": -193
+  },
+  {
+    "name": "Kudumbasree Janakeeya Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 331,
+    "east": 92,
+    "north": 318
+  },
+  {
+    "name": "Tandoor Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 334,
+    "east": 215,
+    "north": -256
+  },
+  {
+    "name": "Hotel Peacock",
+    "kind": "tourism=hotel",
+    "metres": 335,
+    "east": 312,
+    "north": -122
+  },
+  {
+    "name": "Blooms Beach Resort",
+    "kind": "tourism=hotel",
+    "metres": 337,
+    "east": 240,
+    "north": -236
+  },
+  {
+    "name": "Swagath Holiday Resort",
+    "kind": "tourism=hotel",
+    "metres": 343,
+    "east": -20,
+    "north": 342
+  },
+  {
+    "name": "Soupernika House",
+    "kind": "tourism=hostel",
+    "metres": 346,
+    "east": 345,
+    "north": -32
+  },
+  {
+    "name": "Abhi's Cafe",
+    "kind": "tourism=hotel",
+    "metres": 348,
+    "east": 110,
+    "north": 330
+  },
+  {
+    "name": "Hotel California",
+    "kind": "tourism=hotel",
+    "metres": 351,
+    "east": 292,
+    "north": -194
+  },
+  {
+    "name": "Apostolic Worship Centre",
+    "kind": "amenity=place_of_worship",
+    "metres": 353,
+    "east": 290,
+    "north": 202
+  },
+  {
+    "name": "Hill and Sea View",
+    "kind": "tourism=hotel",
+    "metres": 353,
+    "east": 179,
+    "north": 304
+  },
+  {
+    "name": "Ayur Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 353,
+    "east": 284,
+    "north": -209
+  },
+  {
+    "name": "Maharaju Palace",
+    "kind": "tourism=hotel",
+    "metres": 361,
+    "east": 264,
+    "north": -246
+  },
+  {
+    "name": "KeK",
+    "kind": "amenity=community_centre",
+    "metres": 366,
+    "east": 102,
+    "north": 351
+  },
+  {
+    "name": "Hawah Beach Resort",
+    "kind": "tourism=hotel",
+    "metres": 370,
+    "east": 370,
+    "north": -2
+  },
+  {
+    "name": "The King of Good Times",
+    "kind": "amenity=restaurant",
+    "metres": 376,
+    "east": -237,
+    "north": 292
+  }
+]

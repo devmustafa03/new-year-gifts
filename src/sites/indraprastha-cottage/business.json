@@ -1,0 +1,59 @@
+{
+  "osm": "node/5400354921",
+  "name": "Indraprastha Cottage",
+  "country": "IN",
+  "kind": "tourism=hotel",
+  "phone": "7266050000",
+  "street": "Hadimba Road",
+  "city": "Manali",
+  "state": "Himachal Pradesh",
+  "postcode": "175131",
+  "lat": 32.243896,
+  "lon": 77.1770096,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ]
+  ]
+}

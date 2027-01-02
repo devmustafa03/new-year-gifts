@@ -1,0 +1,471 @@
+[
+  {
+    "name": "Indraprastha Cottage",
+    "kind": "tourism=hotel",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Nasogi",
+    "kind": "place=hamlet",
+    "metres": 93,
+    "east": 46,
+    "north": -81
+  },
+  {
+    "name": "Dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 122,
+    "east": -33,
+    "north": 117
+  },
+  {
+    "name": "Afsana",
+    "kind": "tourism=hostel",
+    "metres": 132,
+    "east": -129,
+    "north": 28
+  },
+  {
+    "name": "Fresco",
+    "kind": "amenity=cafe",
+    "metres": 150,
+    "east": -41,
+    "north": 144
+  },
+  {
+    "name": "Dunghri",
+    "kind": "place=hamlet",
+    "metres": 163,
+    "east": 3,
+    "north": 163
+  },
+  {
+    "name": "Kanyal school",
+    "kind": "amenity=school",
+    "metres": 172,
+    "east": 35,
+    "north": -168
+  },
+  {
+    "name": "C6 Manali",
+    "kind": "tourism=hostel",
+    "metres": 178,
+    "east": -128,
+    "north": 123
+  },
+  {
+    "name": "Urban Monk",
+    "kind": "amenity=cafe",
+    "metres": 200,
+    "east": -133,
+    "north": -150
+  },
+  {
+    "name": "Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 213,
+    "east": -77,
+    "north": -199
+  },
+  {
+    "name": "Om Sativa Cafe",
+    "kind": "amenity=cafe",
+    "metres": 241,
+    "east": -239,
+    "north": -33
+  },
+  {
+    "name": "Hill top beauty",
+    "kind": "amenity=restaurant",
+    "metres": 252,
+    "east": 219,
+    "north": 125
+  },
+  {
+    "name": "Nomads Den",
+    "kind": "tourism=hostel",
+    "metres": 303,
+    "east": 303,
+    "north": 17
+  },
+  {
+    "name": "Delhi Public School",
+    "kind": "amenity=school",
+    "metres": 318,
+    "east": -21,
+    "north": 317
+  },
+  {
+    "name": "Manali viewpoint",
+    "kind": "tourism=viewpoint",
+    "metres": 347,
+    "east": -25,
+    "north": -346
+  },
+  {
+    "name": "Southern Souls",
+    "kind": "amenity=restaurant",
+    "metres": 403,
+    "east": 246,
+    "north": 319
+  },
+  {
+    "name": "Gatothkach Tree Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 429,
+    "east": 321,
+    "north": 285
+  },
+  {
+    "name": "Museum of Himachal Culture & Folk Arts",
+    "kind": "tourism=museum",
+    "metres": 433,
+    "east": 354,
+    "north": 250
+  },
+  {
+    "name": "Utopia Resort",
+    "kind": "tourism=hotel",
+    "metres": 442,
+    "east": 358,
+    "north": 260
+  },
+  {
+    "name": "Boulder",
+    "kind": "natural=rock",
+    "metres": 457,
+    "east": -414,
+    "north": 193
+  },
+  {
+    "name": "Big Boulder",
+    "kind": "natural=rock",
+    "metres": 458,
+    "east": -383,
+    "north": 252
+  },
+  {
+    "name": "Ferris wheel",
+    "kind": "tourism=caravan_site",
+    "metres": 461,
+    "east": 361,
+    "north": 286
+  },
+  {
+    "name": "Himalayan Resort",
+    "kind": "tourism=hotel",
+    "metres": 508,
+    "east": 486,
+    "north": 149
+  },
+  {
+    "name": "Hotel Grand View",
+    "kind": "tourism=hotel",
+    "metres": 512,
+    "east": 500,
+    "north": 111
+  },
+  {
+    "name": "Hadimba Cottages",
+    "kind": "tourism=hotel",
+    "metres": 536,
+    "east": 511,
+    "north": 162
+  },
+  {
+    "name": "Prashant",
+    "kind": "tourism=hotel",
+    "metres": 537,
+    "east": 484,
+    "north": 232
+  },
+  {
+    "name": "Mary’s cottage",
+    "kind": "tourism=hotel",
+    "metres": 547,
+    "east": 497,
+    "north": 229
+  },
+  {
+    "name": "Big boulder",
+    "kind": "natural=rock",
+    "metres": 550,
+    "east": -222,
+    "north": -503
+  },
+  {
+    "name": "Van Vihar",
+    "kind": "natural=wood",
+    "metres": 588,
+    "east": 307,
+    "north": 501
+  },
+  {
+    "name": "Lion King Rock",
+    "kind": "natural=rock",
+    "metres": 604,
+    "east": -603,
+    "north": 28
+  },
+  {
+    "name": "Dhungri Huts",
+    "kind": "tourism=hotel",
+    "metres": 607,
+    "east": 458,
+    "north": 399
+  },
+  {
+    "name": "Il Forno",
+    "kind": "amenity=restaurant",
+    "metres": 620,
+    "east": 566,
+    "north": 253
+  },
+  {
+    "name": "Hadimba Devi Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 622,
+    "east": 361,
+    "north": 506
+  },
+  {
+    "name": "Shingar Regency",
+    "kind": "tourism=hotel",
+    "metres": 664,
+    "east": 596,
+    "north": 292
+  },
+  {
+    "name": "Green Forest Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 708,
+    "east": 293,
+    "north": 645
+  },
+  {
+    "name": "Snow Valley Resort",
+    "kind": "tourism=hotel",
+    "metres": 709,
+    "east": 45,
+    "north": 708
+  },
+  {
+    "name": "Kunal",
+    "kind": "tourism=hotel",
+    "metres": 726,
+    "east": 296,
+    "north": 663
+  },
+  {
+    "name": "Broadways Inn",
+    "kind": "tourism=hotel",
+    "metres": 731,
+    "east": 615,
+    "north": 395
+  },
+  {
+    "name": "Ishaan Resorts",
+    "kind": "tourism=hotel",
+    "metres": 746,
+    "east": 673,
+    "north": 322
+  },
+  {
+    "name": "Hadimba Way",
+    "kind": "tourism=hotel",
+    "metres": 768,
+    "east": 322,
+    "north": 697
+  },
+  {
+    "name": "Chai Shop",
+    "kind": "amenity=cafe",
+    "metres": 770,
+    "east": 742,
+    "north": 207
+  },
+  {
+    "name": "Big tree",
+    "kind": "natural=tree",
+    "metres": 771,
+    "east": -542,
+    "north": -548
+  },
+  {
+    "name": "Spiritual Art Gallery",
+    "kind": "tourism=guest_house",
+    "metres": 773,
+    "east": 700,
+    "north": 328
+  },
+  {
+    "name": "Manali Model School",
+    "kind": "amenity=school",
+    "metres": 783,
+    "east": 730,
+    "north": 284
+  },
+  {
+    "name": "Hadimba Palace",
+    "kind": "tourism=hotel",
+    "metres": 783,
+    "east": 695,
+    "north": 360
+  },
+  {
+    "name": "Bhajogi",
+    "kind": "place=neighbourhood",
+    "metres": 784,
+    "east": 743,
+    "north": 250
+  },
+  {
+    "name": "Durga Devi Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 784,
+    "east": 689,
+    "north": 375
+  },
+  {
+    "name": "Stupa",
+    "kind": "amenity=place_of_worship",
+    "metres": 790,
+    "east": 477,
+    "north": -630
+  },
+  {
+    "name": "Devidyar",
+    "kind": "tourism=hotel",
+    "metres": 792,
+    "east": 317,
+    "north": 726
+  },
+  {
+    "name": "Sharma Cottage Bhajogi",
+    "kind": "tourism=hotel",
+    "metres": 792,
+    "east": 722,
+    "north": 326
+  },
+  {
+    "name": "Ankit Dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 804,
+    "east": 619,
+    "north": 513
+  },
+  {
+    "name": "Siyal",
+    "kind": "place=village",
+    "metres": 812,
+    "east": 794,
+    "north": -171
+  },
+  {
+    "name": "Jubilant Regency",
+    "kind": "tourism=hotel",
+    "metres": 813,
+    "east": 706,
+    "north": 403
+  },
+  {
+    "name": "Hotel Kalpna",
+    "kind": "tourism=hotel",
+    "metres": 841,
+    "east": 335,
+    "north": 771
+  },
+  {
+    "name": "Snowcrests Manor",
+    "kind": "tourism=hotel",
+    "metres": 852,
+    "east": -172,
+    "north": 834
+  },
+  {
+    "name": "Greenland",
+    "kind": "tourism=hotel",
+    "metres": 865,
+    "east": 845,
+    "north": 185
+  },
+  {
+    "name": "Surajtal",
+    "kind": "tourism=hotel",
+    "metres": 867,
+    "east": 845,
+    "north": 195
+  },
+  {
+    "name": "Kalingcha Homestay",
+    "kind": "tourism=hotel",
+    "metres": 867,
+    "east": -485,
+    "north": 719
+  },
+  {
+    "name": "Highland",
+    "kind": "tourism=hotel",
+    "metres": 869,
+    "east": 244,
+    "north": 834
+  },
+  {
+    "name": "Forest Rest House",
+    "kind": "tourism=hotel",
+    "metres": 873,
+    "east": 363,
+    "north": 794
+  },
+  {
+    "name": "Hotel Rajhans",
+    "kind": "tourism=hotel",
+    "metres": 873,
+    "east": 334,
+    "north": 807
+  },
+  {
+    "name": "Civil Hospital, Manali",
+    "kind": "amenity=hospital",
+    "metres": 873,
+    "east": 844,
+    "north": 222
+  },
+  {
+    "name": "Green View",
+    "kind": "tourism=hotel",
+    "metres": 881,
+    "east": 865,
+    "north": 167
+  },
+  {
+    "name": "Lovely little café",
+    "kind": "amenity=cafe",
+    "metres": 882,
+    "east": 665,
+    "north": 580
+  },
+  {
+    "name": "Treebo Tryst Hotel",
+    "kind": "tourism=hotel",
+    "metres": 895,
+    "east": 893,
+    "north": 58
+  },
+  {
+    "name": "Suraj dhaba",
+    "kind": "amenity=restaurant",
+    "metres": 898,
+    "east": 357,
+    "north": 824
+  },
+  {
+    "name": "Manalsu Nala",
+    "kind": "waterway=river",
+    "metres": 4465,
+    "east": -4445,
+    "north": 425
+  }
+]

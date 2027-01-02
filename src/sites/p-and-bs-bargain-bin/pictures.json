@@ -1,0 +1,56 @@
+{
+  "highway-map": {
+    "title": "United States System of Highways Adopted for Uniform Marking by the American Association of State Highway Officials",
+    "creator": "Published by: United States Geological Survey Authored by: Bureau of Public Roads, United States Department of Agriculture Highway numbering assignments by the American Association of State Highway Officials",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:United_States_System_of_Highways_Adopted_for_Uniform_Marking_by_the_American_Association_of_State_Highway_Officials.jpg",
+    "width": 1600,
+    "height": 1043
+  },
+  "fields": {
+    "title": "FIELDS, W.J. REPRESENTATIVE LCCN2016858772 (cropped)",
+    "creator": "Harris & Ewing, photographer",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:FIELDS,_W.J._REPRESENTATIVE_LCCN2016858772_(cropped).jpg",
+    "width": 1600,
+    "height": 2134
+  },
+  "stone-inn": {
+    "title": "Old Stone Inn",
+    "creator": "Lester Jones",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Stone_Inn.jpg",
+    "width": 1600,
+    "height": 1113
+  },
+  "route-66": {
+    "title": "Amboy (California, USA) -- 2012 -- 5704",
+    "creator": "Dietmar Rabich",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Amboy_(California,_USA)_--_2012_--_5704.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "olive-hill-depot": {
+    "title": "Olive Hill Depot",
+    "creator": "CoryClaxon",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Olive_Hill_Depot.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "morehead-depot": {
+    "title": "Morehead C&O passenger depot",
+    "creator": "Nyttend",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Morehead_C%26O_passenger_depot.jpg",
+    "width": 1600,
+    "height": 1064
+  }
+}

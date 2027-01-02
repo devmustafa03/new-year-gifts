@@ -1,0 +1,443 @@
+[
+  {
+    "name": "Lakeview Heights",
+    "kind": "place=village",
+    "metres": 893,
+    "east": -863,
+    "north": -231
+  },
+  {
+    "name": "Triplett Creek",
+    "kind": "waterway=river",
+    "metres": 1186,
+    "east": -367,
+    "north": 1128
+  },
+  {
+    "name": "Marathon Pipeline/Owensboro-Catlettsburg Line",
+    "kind": "man_made=pipeline",
+    "metres": 28443,
+    "east": 27322,
+    "north": 7906
+  },
+  {
+    "name": "Rowan County Courthouse",
+    "kind": "amenity=courthouse",
+    "metres": 5462,
+    "east": 4879,
+    "north": 2456
+  },
+  {
+    "name": "Morehead Cinemas",
+    "kind": "amenity=cinema",
+    "metres": 5722,
+    "east": 5232,
+    "north": 2318
+  },
+  {
+    "name": "Morehead",
+    "kind": "place=village",
+    "metres": 5726,
+    "east": 3696,
+    "north": 4374
+  },
+  {
+    "name": "Clearfield",
+    "kind": "place=hamlet",
+    "metres": 5829,
+    "east": 5752,
+    "north": 944
+  },
+  {
+    "name": "Kentucky Folk Art Center",
+    "kind": "amenity=arts_centre",
+    "metres": 6086,
+    "east": 5292,
+    "north": 3005
+  },
+  {
+    "name": "Morehead (town)",
+    "kind": "place=town",
+    "metres": 6384,
+    "east": 5411,
+    "north": 3387
+  },
+  {
+    "name": "Morehead State University",
+    "kind": "amenity=school",
+    "metres": 6513,
+    "east": 5363,
+    "north": 3696
+  },
+  {
+    "name": "Jayne Stadium",
+    "kind": "leisure=stadium",
+    "metres": 7404,
+    "east": 6046,
+    "north": 4273
+  },
+  {
+    "name": "Allen Field",
+    "kind": "leisure=stadium",
+    "metres": 7465,
+    "east": 6017,
+    "north": 4419
+  },
+  {
+    "name": "Sugarloaf Mountain",
+    "kind": "natural=peak",
+    "metres": 7972,
+    "east": -3100,
+    "north": 7345
+  },
+  {
+    "name": "Rodburn",
+    "kind": "place=hamlet",
+    "metres": 8854,
+    "east": 7332,
+    "north": 4964
+  },
+  {
+    "name": "Salt Lick",
+    "kind": "place=city",
+    "metres": 11264,
+    "east": -10601,
+    "north": -3808
+  },
+  {
+    "name": "Smile",
+    "kind": "place=hamlet",
+    "metres": 11587,
+    "east": 378,
+    "north": 11581
+  },
+  {
+    "name": "Tater Knob Fire Tower",
+    "kind": "historic=building",
+    "metres": 11742,
+    "east": -4211,
+    "north": -10961
+  },
+  {
+    "name": "Cave Run Lake",
+    "kind": "natural=water",
+    "metres": 13542,
+    "east": 3669,
+    "north": -13035
+  },
+  {
+    "name": "Polksville",
+    "kind": "place=hamlet",
+    "metres": 14070,
+    "east": -13969,
+    "north": -1684
+  },
+  {
+    "name": "Ringos Mill Covered Bridge",
+    "kind": "bridge=covered",
+    "metres": 16338,
+    "east": -10143,
+    "north": 12808
+  },
+  {
+    "name": "Triplett",
+    "kind": "place=hamlet",
+    "metres": 17786,
+    "east": 8597,
+    "north": 15570
+  },
+  {
+    "name": "Peasticks",
+    "kind": "place=hamlet",
+    "metres": 17886,
+    "east": -17884,
+    "north": 295
+  },
+  {
+    "name": "Hillsboro Covered Bridge",
+    "kind": "historic=yes",
+    "metres": 17896,
+    "east": -13895,
+    "north": 11278
+  },
+  {
+    "name": "Davis Branch",
+    "kind": "waterway=stream",
+    "metres": 18597,
+    "east": -13625,
+    "north": 12658
+  },
+  {
+    "name": "Scranton",
+    "kind": "place=hamlet",
+    "metres": 18657,
+    "east": -2370,
+    "north": -18506
+  },
+  {
+    "name": "Olympia",
+    "kind": "place=hamlet",
+    "metres": 18666,
+    "east": -17617,
+    "north": -6168
+  },
+  {
+    "name": "Waltz",
+    "kind": "place=hamlet",
+    "metres": 18697,
+    "east": 4414,
+    "north": 18168
+  },
+  {
+    "name": "Sudith",
+    "kind": "place=hamlet",
+    "metres": 19272,
+    "east": -12048,
+    "north": -15042
+  },
+  {
+    "name": "Plummers Landing",
+    "kind": "place=hamlet",
+    "metres": 19314,
+    "east": -5823,
+    "north": 18415
+  },
+  {
+    "name": "Elliottville",
+    "kind": "place=hamlet",
+    "metres": 19426,
+    "east": 19150,
+    "north": 3264
+  },
+  {
+    "name": "Blaze",
+    "kind": "place=hamlet",
+    "metres": 20377,
+    "east": 14141,
+    "north": -14671
+  },
+  {
+    "name": "Soldier",
+    "kind": "place=hamlet",
+    "metres": 20743,
+    "east": 17083,
+    "north": 11767
+  },
+  {
+    "name": "Hillsboro",
+    "kind": "place=hamlet",
+    "metres": 21197,
+    "east": -14383,
+    "north": 15570
+  },
+  {
+    "name": "Zag",
+    "kind": "place=hamlet",
+    "metres": 21759,
+    "east": 11345,
+    "north": -18567
+  },
+  {
+    "name": "Muses Mills",
+    "kind": "place=hamlet",
+    "metres": 22064,
+    "east": -2857,
+    "north": 21878
+  },
+  {
+    "name": "Kellacey",
+    "kind": "place=hamlet",
+    "metres": 23145,
+    "east": 9010,
+    "north": -21319
+  },
+  {
+    "name": "Owingsville",
+    "kind": "place=city",
+    "metres": 23347,
+    "east": -23280,
+    "north": -1763
+  },
+  {
+    "name": "Korea",
+    "kind": "place=hamlet",
+    "metres": 23588,
+    "east": 1399,
+    "north": -23546
+  },
+  {
+    "name": "Owingsville (town)",
+    "kind": "place=town",
+    "metres": 23619,
+    "east": -23599,
+    "north": -973
+  },
+  {
+    "name": "Sideway",
+    "kind": "place=hamlet",
+    "metres": 23778,
+    "east": 23527,
+    "north": 3449
+  },
+  {
+    "name": "Preston",
+    "kind": "place=hamlet",
+    "metres": 23878,
+    "east": -22650,
+    "north": -7559
+  },
+  {
+    "name": "Ryan",
+    "kind": "place=hamlet",
+    "metres": 24127,
+    "east": 1034,
+    "north": 24105
+  },
+  {
+    "name": "Lytten",
+    "kind": "place=hamlet",
+    "metres": 24555,
+    "east": 23941,
+    "north": -5456
+  },
+  {
+    "name": "Wrigley",
+    "kind": "place=hamlet",
+    "metres": 24658,
+    "east": 19539,
+    "north": -15042
+  },
+  {
+    "name": "Frenchburg",
+    "kind": "place=city",
+    "metres": 24760,
+    "east": -12003,
+    "north": -21656
+  },
+  {
+    "name": "Spanglin",
+    "kind": "place=hamlet",
+    "metres": 24987,
+    "east": 23017,
+    "north": -9724
+  },
+  {
+    "name": "Licking River",
+    "kind": "waterway=river",
+    "metres": 25111,
+    "east": -19032,
+    "north": 16381
+  },
+  {
+    "name": "Goddard",
+    "kind": "place=hamlet",
+    "metres": 25536,
+    "east": -10516,
+    "north": 23270
+  },
+  {
+    "name": "Goddard Bridge",
+    "kind": "historic=yes",
+    "metres": 25540,
+    "east": -10588,
+    "north": 23242
+  },
+  {
+    "name": "Twentysix",
+    "kind": "place=hamlet",
+    "metres": 26009,
+    "east": 11685,
+    "north": -23236
+  },
+  {
+    "name": "Ordinary",
+    "kind": "place=hamlet",
+    "metres": 26251,
+    "east": 26251,
+    "north": 141
+  },
+  {
+    "name": "Wellington",
+    "kind": "place=hamlet",
+    "metres": 26650,
+    "east": -1519,
+    "north": -26607
+  },
+  {
+    "name": "Denniston",
+    "kind": "place=hamlet",
+    "metres": 26725,
+    "east": -3805,
+    "north": -26453
+  },
+  {
+    "name": "Mariba",
+    "kind": "place=hamlet",
+    "metres": 27427,
+    "east": -7355,
+    "north": -26422
+  },
+  {
+    "name": "Redwine",
+    "kind": "place=hamlet",
+    "metres": 27916,
+    "east": 23357,
+    "north": -15289
+  },
+  {
+    "name": "Poplar Plains",
+    "kind": "place=hamlet",
+    "metres": 27942,
+    "east": -15745,
+    "north": 23084
+  },
+  {
+    "name": "Pomp",
+    "kind": "place=hamlet",
+    "metres": 28544,
+    "east": 18664,
+    "north": -21597
+  },
+  {
+    "name": "Hope",
+    "kind": "place=hamlet",
+    "metres": 28792,
+    "east": -24377,
+    "north": -15321
+  },
+  {
+    "name": "Little Sandy",
+    "kind": "place=hamlet",
+    "metres": 29236,
+    "east": 27369,
+    "north": -10280
+  },
+  {
+    "name": "Ezel",
+    "kind": "place=hamlet",
+    "metres": 29532,
+    "east": 4390,
+    "north": -29204
+  },
+  {
+    "name": "Bonny",
+    "kind": "place=hamlet",
+    "metres": 29693,
+    "east": 11636,
+    "north": -27318
+  },
+  {
+    "name": "Wallingford",
+    "kind": "place=hamlet",
+    "metres": 29835,
+    "east": -10298,
+    "north": 28001
+  },
+  {
+    "name": "Tygarts Creek",
+    "kind": "waterway=river",
+    "metres": 52631,
+    "east": 35290,
+    "north": 39047
+  }
+]

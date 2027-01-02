@@ -1,0 +1,56 @@
+{
+  "portrait": {
+    "title": "Portret van Bertrand-François Mahé de la Bourdonnais, RP-P-1910-5921",
+    "creator": "Rijksmuseum",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Portret_van_Bertrand-Fran%C3%A7ois_Mah%C3%A9_de_la_Bourdonnais,_RP-P-1910-5921.jpg",
+    "width": 1600,
+    "height": 2152
+  },
+  "saint-malo": {
+    "title": "Le Port De S.t Malo Vu devant S.t Servan en face de l'Éperon, 1776",
+    "creator": "Nicolas Ozanne",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_Port_De_S.t_Malo_Vu_devant_S.t_Servan_en_face_de_l%27%C3%89peron,_1776.jpg",
+    "width": 1600,
+    "height": 1207
+  },
+  "ships": {
+    "title": "Trois des vaisseaux de La Bourdonnais devant Madras en 1746",
+    "creator": "Monsieur Paradis",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Trois_des_vaisseaux_de_La_Bourdonnais_devant_Madras_en_1746.jpg",
+    "width": 1280,
+    "height": 545
+  },
+  "plan": {
+    "title": "Plattegrond van Puducherry Plan de Pondicheri, en 1741 Grondtekening van Pondichery in 1741 (titel op object), RP-P-1988-54",
+    "creator": "Rijksmuseum",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Plattegrond_van_Puducherry_Plan_de_Pondicheri,_en_1741_Grondtekening_van_Pondichery_in_1741_(titel_op_object),_RP-P-1988-54.jpg",
+    "width": 1600,
+    "height": 1893
+  },
+  "street": {
+    "title": "Pondicherry street views 2K22TNKAN (241)",
+    "creator": "Vinayaraj",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pondicherry_street_views_2K22TNKAN_(241).jpg",
+    "width": 1600,
+    "height": 2133
+  },
+  "seafront": {
+    "title": "Pondicherry (8748153338)",
+    "creator": "Aleksandr Zykov from Russia",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pondicherry_(8748153338).jpg",
+    "width": 960,
+    "height": 720
+  }
+}

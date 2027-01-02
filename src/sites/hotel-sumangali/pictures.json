@@ -1,0 +1,47 @@
+{
+  "lighthouse": {
+    "title": "Lighthouse at Kovalam Beach, Thiruvananthapuram",
+    "creator": "Amitbalani",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Lighthouse_at_Kovalam_Beach,_Thiruvananthapuram.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "tower": {
+    "title": "Vizhinjam Lighthouse 3",
+    "creator": "Rahulrnath001",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vizhinjam_Lighthouse_3.jpg",
+    "width": 1600,
+    "height": 2133
+  },
+  "palms": {
+    "title": "Kovalam Beach 2",
+    "creator": "Nandukrishna_t_ajith",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Kovalam_Beach_2.jpg",
+    "width": 1600,
+    "height": 1718
+  },
+  "bay": {
+    "title": "Kovalam 3",
+    "creator": "Shishirdasika",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kovalam_3.jpg",
+    "width": 1600,
+    "height": 1066
+  },
+  "evening": {
+    "title": "Kovalam Light house beach evening",
+    "creator": "Akhilan",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kovalam_Light_house_beach_evening.jpg",
+    "width": 1600,
+    "height": 1179
+  }
+}

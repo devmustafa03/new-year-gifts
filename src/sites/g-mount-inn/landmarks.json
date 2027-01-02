@@ -1,0 +1,632 @@
+[
+  {
+    "name": "G Mount Inn",
+    "kind": "tourism=hotel",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Cicily Cottages",
+    "kind": "tourism=hotel",
+    "metres": 35,
+    "east": 3,
+    "north": -35
+  },
+  {
+    "name": "7's TM Cottage",
+    "kind": "tourism=hotel",
+    "metres": 43,
+    "east": -12,
+    "north": 41
+  },
+  {
+    "name": "V.M.J. Dwellings",
+    "kind": "tourism=apartment",
+    "metres": 56,
+    "east": -49,
+    "north": 28
+  },
+  {
+    "name": "red star holiday",
+    "kind": "tourism=hotel",
+    "metres": 74,
+    "east": -69,
+    "north": 27
+  },
+  {
+    "name": "Swarnam Inn",
+    "kind": "tourism=hotel",
+    "metres": 82,
+    "east": -82,
+    "north": 7
+  },
+  {
+    "name": "Hotel New Saravana Bhavan",
+    "kind": "amenity=restaurant",
+    "metres": 115,
+    "east": -115,
+    "north": 0
+  },
+  {
+    "name": "Le Celestium",
+    "kind": "tourism=hotel",
+    "metres": 121,
+    "east": 118,
+    "north": -27
+  },
+  {
+    "name": "Munnar Castle",
+    "kind": "tourism=hotel",
+    "metres": 184,
+    "east": 184,
+    "north": 9
+  },
+  {
+    "name": "Purchit",
+    "kind": "amenity=restaurant",
+    "metres": 192,
+    "east": -192,
+    "north": -7
+  },
+  {
+    "name": "Gurubhavan Munnar",
+    "kind": "amenity=restaurant",
+    "metres": 222,
+    "east": -221,
+    "north": 22
+  },
+  {
+    "name": "Tea County",
+    "kind": "tourism=hotel",
+    "metres": 227,
+    "east": -199,
+    "north": -109
+  },
+  {
+    "name": "Tea Country",
+    "kind": "tourism=hotel",
+    "metres": 234,
+    "east": -204,
+    "north": -115
+  },
+  {
+    "name": "Rochas Restaurant Munnar",
+    "kind": "amenity=restaurant",
+    "metres": 249,
+    "east": -249,
+    "north": -5
+  },
+  {
+    "name": "Muscle Factory",
+    "kind": "leisure=fitness_centre",
+    "metres": 259,
+    "east": 258,
+    "north": -27
+  },
+  {
+    "name": "Barista Café",
+    "kind": "amenity=restaurant",
+    "metres": 286,
+    "east": -286,
+    "north": 9
+  },
+  {
+    "name": "The Elysium Garden",
+    "kind": "tourism=hotel",
+    "metres": 286,
+    "east": 261,
+    "north": -116
+  },
+  {
+    "name": "Sree Mahaveer pur Veg Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 289,
+    "east": -288,
+    "north": 27
+  },
+  {
+    "name": "M G Colony Bhagam Tank",
+    "kind": "natural=water",
+    "metres": 334,
+    "east": 8,
+    "north": 334
+  },
+  {
+    "name": "S&B Dreams House",
+    "kind": "tourism=hotel",
+    "metres": 364,
+    "east": -348,
+    "north": 107
+  },
+  {
+    "name": "Government Guest house Munnar",
+    "kind": "tourism=guest_house",
+    "metres": 385,
+    "east": -384,
+    "north": -25
+  },
+  {
+    "name": "M G Colony Bhagam Pond",
+    "kind": "natural=water",
+    "metres": 390,
+    "east": 303,
+    "north": 245
+  },
+  {
+    "name": "Landy Queen Rooms&Villa",
+    "kind": "tourism=guest_house",
+    "metres": 426,
+    "east": -424,
+    "north": 38
+  },
+  {
+    "name": "Ammukutty's Cottage",
+    "kind": "tourism=hotel",
+    "metres": 428,
+    "east": 378,
+    "north": 201
+  },
+  {
+    "name": "Munnar Enggineering college Bhagam Tank",
+    "kind": "natural=water",
+    "metres": 433,
+    "east": 3,
+    "north": 433
+  },
+  {
+    "name": "Shiva cottage",
+    "kind": "tourism=guest_house",
+    "metres": 437,
+    "east": -437,
+    "north": 18
+  },
+  {
+    "name": "St Mary's Retreat Center",
+    "kind": "leisure=resort",
+    "metres": 471,
+    "east": 275,
+    "north": -382
+  },
+  {
+    "name": "St mary`s Reterat center",
+    "kind": "leisure=resort",
+    "metres": 490,
+    "east": 270,
+    "north": -409
+  },
+  {
+    "name": "Police Station, Munnar",
+    "kind": "amenity=police",
+    "metres": 514,
+    "east": -348,
+    "north": -378
+  },
+  {
+    "name": "Cloud five",
+    "kind": "tourism=hotel",
+    "metres": 520,
+    "east": -513,
+    "north": 85
+  },
+  {
+    "name": "Soul Stay",
+    "kind": "tourism=hotel",
+    "metres": 525,
+    "east": -499,
+    "north": 164
+  },
+  {
+    "name": "Ekkanagar Bhagam Tank",
+    "kind": "natural=water",
+    "metres": 530,
+    "east": 487,
+    "north": 209
+  },
+  {
+    "name": "New Colony",
+    "kind": "place=neighbourhood",
+    "metres": 536,
+    "east": 532,
+    "north": 69
+  },
+  {
+    "name": "munnar post office",
+    "kind": "amenity=post_office",
+    "metres": 538,
+    "east": -380,
+    "north": -381
+  },
+  {
+    "name": "Colony Thod",
+    "kind": "waterway=stream",
+    "metres": 554,
+    "east": 553,
+    "north": -38
+  },
+  {
+    "name": "Eastend",
+    "kind": "amenity=restaurant",
+    "metres": 559,
+    "east": -558,
+    "north": -28
+  },
+  {
+    "name": "Isaac's Residency",
+    "kind": "tourism=hotel",
+    "metres": 572,
+    "east": -567,
+    "north": -78
+  },
+  {
+    "name": "Thirumeny Cultural Centre",
+    "kind": "amenity=theatre",
+    "metres": 586,
+    "east": -582,
+    "north": 67
+  },
+  {
+    "name": "St Mary's Orthodox Church Munnar",
+    "kind": "amenity=place_of_worship",
+    "metres": 592,
+    "east": 318,
+    "north": -499
+  },
+  {
+    "name": "College of Engineering Munnar",
+    "kind": "amenity=college",
+    "metres": 599,
+    "east": 109,
+    "north": 589
+  },
+  {
+    "name": "Jays Inn",
+    "kind": "tourism=hotel",
+    "metres": 628,
+    "east": -625,
+    "north": -62
+  },
+  {
+    "name": "Auto Stand",
+    "kind": "amenity=taxi",
+    "metres": 635,
+    "east": -633,
+    "north": -47
+  },
+  {
+    "name": "Jeep Stand",
+    "kind": "amenity=taxi",
+    "metres": 637,
+    "east": -636,
+    "north": -31
+  },
+  {
+    "name": "Library College of engineering Munnar",
+    "kind": "amenity=library",
+    "metres": 640,
+    "east": 109,
+    "north": 631
+  },
+  {
+    "name": "Mens Hostel Mess Hall",
+    "kind": "tourism=hostel",
+    "metres": 640,
+    "east": 506,
+    "north": 392
+  },
+  {
+    "name": "Munnar Local bus stand",
+    "kind": "amenity=bus_station",
+    "metres": 646,
+    "east": -632,
+    "north": -136
+  },
+  {
+    "name": "Arfa Tourist Home",
+    "kind": "tourism=hotel",
+    "metres": 648,
+    "east": -648,
+    "north": -8
+  },
+  {
+    "name": "Hazrath Hotel and Restaurant",
+    "kind": "tourism=hotel",
+    "metres": 649,
+    "east": -648,
+    "north": 36
+  },
+  {
+    "name": "Post office",
+    "kind": "amenity=post_office",
+    "metres": 651,
+    "east": -628,
+    "north": -173
+  },
+  {
+    "name": "Munnar Post Office Auto Stand",
+    "kind": "amenity=taxi",
+    "metres": 654,
+    "east": -637,
+    "north": -150
+  },
+  {
+    "name": "Munnar Post Office",
+    "kind": "amenity=post_office",
+    "metres": 656,
+    "east": -647,
+    "north": -106
+  },
+  {
+    "name": "College of Engineering, Munnar",
+    "kind": "amenity=college",
+    "metres": 659,
+    "east": 144,
+    "north": 643
+  },
+  {
+    "name": "Safa Lodge",
+    "kind": "tourism=hotel",
+    "metres": 664,
+    "east": -664,
+    "north": -15
+  },
+  {
+    "name": "Mens Hostel College of Engineering Munnar",
+    "kind": "tourism=hostel",
+    "metres": 664,
+    "east": 529,
+    "north": 402
+  },
+  {
+    "name": "Krishna Lodge",
+    "kind": "tourism=hotel",
+    "metres": 674,
+    "east": -674,
+    "north": -20
+  },
+  {
+    "name": "Munnar Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 677,
+    "east": -665,
+    "north": -127
+  },
+  {
+    "name": "Mens Hostel College of Engineering, Munnar",
+    "kind": "tourism=hostel",
+    "metres": 678,
+    "east": 539,
+    "north": 411
+  },
+  {
+    "name": "Tiffin Corner",
+    "kind": "amenity=fast_food",
+    "metres": 681,
+    "east": -670,
+    "north": -121
+  },
+  {
+    "name": "Hotel Munnar Certral",
+    "kind": "tourism=hotel",
+    "metres": 684,
+    "east": -680,
+    "north": -75
+  },
+  {
+    "name": "Munnar glass bridge",
+    "kind": "tourism=artwork",
+    "metres": 684,
+    "east": 540,
+    "north": -420
+  },
+  {
+    "name": "Gilgal",
+    "kind": "tourism=hotel",
+    "metres": 689,
+    "east": -678,
+    "north": -120
+  },
+  {
+    "name": "Munnar Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 689,
+    "east": -664,
+    "north": 185
+  },
+  {
+    "name": "Munnar Botanical Garden",
+    "kind": "leisure=garden",
+    "metres": 690,
+    "east": 537,
+    "north": -434
+  },
+  {
+    "name": "Churchill Bridge",
+    "kind": "bridge=yes",
+    "metres": 696,
+    "east": -695,
+    "north": -32
+  },
+  {
+    "name": "Shri Lakshmi Tiffin Corner",
+    "kind": "amenity=restaurant",
+    "metres": 698,
+    "east": -695,
+    "north": -65
+  },
+  {
+    "name": "Munnar Daily Vegetable Market",
+    "kind": "amenity=marketplace",
+    "metres": 699,
+    "east": -697,
+    "north": 57
+  },
+  {
+    "name": "Hotel Almaaeda",
+    "kind": "tourism=hotel",
+    "metres": 706,
+    "east": -702,
+    "north": -72
+  },
+  {
+    "name": "Hill Top",
+    "kind": "tourism=hotel",
+    "metres": 706,
+    "east": -703,
+    "north": -62
+  },
+  {
+    "name": "Chai Piyo",
+    "kind": "amenity=cafe",
+    "metres": 708,
+    "east": -664,
+    "north": -245
+  },
+  {
+    "name": "Boys hostel",
+    "kind": "tourism=hostel",
+    "metres": 709,
+    "east": 214,
+    "north": 676
+  },
+  {
+    "name": "Maxi cafe",
+    "kind": "amenity=cafe",
+    "metres": 710,
+    "east": 693,
+    "north": -155
+  },
+  {
+    "name": "Government College Munnar",
+    "kind": "amenity=college",
+    "metres": 715,
+    "east": 469,
+    "north": -540
+  },
+  {
+    "name": "Munnar Colony",
+    "kind": "place=neighbourhood",
+    "metres": 722,
+    "east": 715,
+    "north": 98
+  },
+  {
+    "name": "Rapsy Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 727,
+    "east": -725,
+    "north": 55
+  },
+  {
+    "name": "Olivia Communications",
+    "kind": "amenity=cafe",
+    "metres": 733,
+    "east": -733,
+    "north": -10
+  },
+  {
+    "name": "Munnar Bazaar",
+    "kind": "place=suburb",
+    "metres": 734,
+    "east": -725,
+    "north": -115
+  },
+  {
+    "name": "Munnar Medical Centre",
+    "kind": "amenity=hospital",
+    "metres": 736,
+    "east": 703,
+    "north": 218
+  },
+  {
+    "name": "Ladies Hostel College of engineering Munnar",
+    "kind": "tourism=hostel",
+    "metres": 738,
+    "east": 228,
+    "north": 702
+  },
+  {
+    "name": "GH road",
+    "kind": "man_made=surveillance",
+    "metres": 739,
+    "east": -734,
+    "north": 83
+  },
+  {
+    "name": "Munnar",
+    "kind": "place=town",
+    "metres": 754,
+    "east": -752,
+    "north": -61
+  },
+  {
+    "name": "Police Canteen",
+    "kind": "amenity=fast_food",
+    "metres": 756,
+    "east": -691,
+    "north": -307
+  },
+  {
+    "name": "Government Homeo Dispensary, Munnar",
+    "kind": "amenity=hospital",
+    "metres": 761,
+    "east": 701,
+    "north": 297
+  },
+  {
+    "name": "St. Thomas Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 764,
+    "east": 756,
+    "north": -111
+  },
+  {
+    "name": "Town Bus Stand",
+    "kind": "amenity=bus_station",
+    "metres": 765,
+    "east": -753,
+    "north": -137
+  },
+  {
+    "name": "Christ",
+    "kind": "tourism=artwork",
+    "metres": 767,
+    "east": -767,
+    "north": 15
+  },
+  {
+    "name": "Munnar Inn;KL-KEL-KMVD-50-AICS-06-272",
+    "kind": "tourism=hotel",
+    "metres": 768,
+    "east": -751,
+    "north": -161
+  },
+  {
+    "name": "Part of Mount Carmel Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 770,
+    "east": -770,
+    "north": -16
+  },
+  {
+    "name": "Letchmi Jeep and Taxi stand",
+    "kind": "amenity=taxi",
+    "metres": 774,
+    "east": -743,
+    "north": -216
+  },
+  {
+    "name": "Sree Mahaveer",
+    "kind": "amenity=restaurant",
+    "metres": 775,
+    "east": -773,
+    "north": -49
+  },
+  {
+    "name": "Taxi / Rickshaw stand",
+    "kind": "amenity=taxi",
+    "metres": 778,
+    "east": -771,
+    "north": -101
+  }
+]

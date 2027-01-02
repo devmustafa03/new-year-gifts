@@ -1,0 +1,47 @@
+{
+  "bales": {
+    "title": "A good crop - DPLA - 6d0ff0cc171b744106cc3d6d76912385",
+    "creator": "",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:A_good_crop_-_DPLA_-_6d0ff0cc171b744106cc3d6d76912385.jpg",
+    "width": 1600,
+    "height": 1016
+  },
+  "blossom": {
+    "title": "King cotton, Augusta, Ga. - DPLA - 6cd8d482c51c7a0a9d3ca0f060a7ba26",
+    "creator": "",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:King_cotton,_Augusta,_Ga._-_DPLA_-_6cd8d482c51c7a0a9d3ca0f060a7ba26.jpg",
+    "width": 1600,
+    "height": 998
+  },
+  "exchange": {
+    "title": "Augusta Cotton Exchange Building, May 2017",
+    "creator": "Thomson200",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Augusta_Cotton_Exchange_Building,_May_2017.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "boll": {
+    "title": "Cotton boll nearly ready for harvest",
+    "creator": "Michael Bass-Deschenes (Commons User Mike Bass-Deschênes )",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cotton_boll_nearly_ready_for_harvest.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "weevil": {
+    "title": "\"Beat the boll weevil...With a little more care at every step you- not the weevils- get the crop. Get a good cotton... - NARA - 512572",
+    "creator": "Unknown author Unknown author or not provided",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:%22Beat_the_boll_weevil...With_a_little_more_care_at_every_step_you-_not_the_weevils-_get_the_crop._Get_a_good_cotton..._-_NARA_-_512572.tif",
+    "width": 1075,
+    "height": 564
+  }
+}

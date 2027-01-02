@@ -1,0 +1,44 @@
+{
+  "osm": "node/13095185383",
+  "name": "Cotton Bug Bakery",
+  "country": "US",
+  "kind": "shop=bakery",
+  "phone": "+1-706-828-7470",
+  "street": "12 James Brown Boulevard",
+  "city": "Augusta",
+  "state": "GA",
+  "postcode": "30901",
+  "lat": 33.4777879,
+  "lon": -81.9662159,
+  "social": "https://www.facebook.com/p/Cotton-Bug-Bakery-61556549863898/",
+  "timeZone": "America/New_York",
+  "week": [
+    [],
+    [],
+    [
+      [
+        "08:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "19:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "19:00"
+      ]
+    ],
+    []
+  ]
+}

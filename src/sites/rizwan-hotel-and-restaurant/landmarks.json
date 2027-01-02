@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Rizwan Hotel & Restaurant",
+    "kind": "tourism=hotel",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Maya Guesthouse",
+    "kind": "tourism=hotel",
+    "metres": 31,
+    "east": -8,
+    "north": -30
+  },
+  {
+    "name": "Khliehriat",
+    "kind": "place=town",
+    "metres": 286,
+    "east": -231,
+    "north": 169
+  },
+  {
+    "name": "Lad Rymbai",
+    "kind": "place=town",
+    "metres": 4545,
+    "east": -4341,
+    "north": 1345
+  },
+  {
+    "name": "Jowai",
+    "kind": "place=town",
+    "metres": 19785,
+    "east": -17298,
+    "north": 9604
+  },
+  {
+    "name": "Narpuh WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 27771,
+    "east": 7876,
+    "north": -26631
+  }
+]
