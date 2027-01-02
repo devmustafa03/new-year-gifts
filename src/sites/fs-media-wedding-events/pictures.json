@@ -1,0 +1,65 @@
+{
+  "jasmine-buds": {
+    "title": "Jasmine buds",
+    "creator": "Ks.mini",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jasmine_buds.JPG",
+    "width": 1280,
+    "height": 960
+  },
+  "sadya": {
+    "title": "Sadya - An art",
+    "creator": "Sreerajsadanand",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sadya_-_An_art.jpeg",
+    "width": 1600,
+    "height": 1133
+  },
+  "town-station-board": {
+    "title": "Ernakulam Town Railway station 2024",
+    "creator": "Gannu03",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ernakulam_Town_Railway_station_2024.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "town-hall": {
+    "title": "Town hall 2",
+    "creator": "Josekuttypanackal",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Town_hall_2.jpg",
+    "width": 1600,
+    "height": 900
+  },
+  "metro": {
+    "title": "Beautiful Kochi Metro Train",
+    "creator": "Arisepeter",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beautiful_Kochi_Metro_Train.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "lamp-and-para": {
+    "title": "Nirapara and Nilavilakku",
+    "creator": "Vaikoovery",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nirapara_and_Nilavilakku.jpg",
+    "width": 1600,
+    "height": 1835
+  },
+  "lamp-lit": {
+    "title": "Nilavilakku",
+    "creator": "Vaikoovery",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nilavilakku.JPG",
+    "width": 1600,
+    "height": 1536
+  }
+}

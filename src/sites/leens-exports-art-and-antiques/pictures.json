@@ -1,0 +1,47 @@
+{
+  "clock-face": {
+    "title": "Jewishclock",
+    "creator": "Vinayak v nair",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jewishclock.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "clock-tower": {
+    "title": "Mattancherry - Pardesi Clocktower",
+    "creator": "Ingo Mehling",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mattancherry_-_Pardesi_Clocktower.jpg",
+    "width": 1600,
+    "height": 1154
+  },
+  "blue-door": {
+    "title": "India DSCF8395 (34593575275)",
+    "creator": "Eddy Milfort from Sydney, Australia",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:India_DSCF8395_(34593575275).jpg",
+    "width": 1600,
+    "height": 1066
+  },
+  "carved-gable": {
+    "title": "2025 - Jew Town (India) - 02",
+    "creator": "This picture has been taken by Oleg Yunakov ",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2025_-_Jew_Town_(India)_-_02.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "old-door": {
+    "title": "2025 - Jew Town (India) - 04",
+    "creator": "This picture has been taken by Oleg Yunakov ",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2025_-_Jew_Town_(India)_-_04.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "name": "KSFE, Maruthomkara Branch",
+    "kind": "amenity=bank",
+    "metres": 5,
+    "east": -5,
+    "north": 2
+  },
+  {
+    "name": "Kerala Grameen Bank, Maruthomkara Branch",
+    "kind": "amenity=bank",
+    "metres": 18,
+    "east": 4,
+    "north": -18
+  },
+  {
+    "name": "Post office",
+    "kind": "amenity=post_office",
+    "metres": 22,
+    "east": 16,
+    "north": 15
+  },
+  {
+    "name": "Maruthomkara Service Co-operative Bank",
+    "kind": "amenity=bank",
+    "metres": 55,
+    "east": 25,
+    "north": -49
+  },
+  {
+    "name": "St.Mary's High School Maruthonkara",
+    "kind": "amenity=school",
+    "metres": 65,
+    "east": 37,
+    "north": 54
+  },
+  {
+    "name": "Mullankunnu",
+    "kind": "place=village",
+    "metres": 98,
+    "east": 28,
+    "north": -94
+  },
+  {
+    "name": "St. Mary's Forane Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 122,
+    "east": -33,
+    "north": 117
+  },
+  {
+    "name": "St. Mary's Church hall",
+    "kind": "amenity=community_centre",
+    "metres": 148,
+    "east": -25,
+    "north": 146
+  },
+  {
+    "name": "Mullankunnu Thodu",
+    "kind": "waterway=stream",
+    "metres": 152,
+    "east": 46,
+    "north": -145
+  },
+  {
+    "name": "Library Mullankunnu",
+    "kind": "amenity=library",
+    "metres": 198,
+    "east": -130,
+    "north": 149
+  },
+  {
+    "name": "Akshaya Centre,Mullankunnu",
+    "kind": "amenity=internet_cafe",
+    "metres": 209,
+    "east": -104,
+    "north": 181
+  },
+  {
+    "name": "Mangalassery Apartments",
+    "kind": "tourism=motel",
+    "metres": 210,
+    "east": -104,
+    "north": 182
+  },
+  {
+    "name": "Talent Coolbar",
+    "kind": "amenity=ice_cream",
+    "metres": 215,
+    "east": -99,
+    "north": 191
+  },
+  {
+    "name": "St. Xaviour's Nursery School",
+    "kind": "amenity=kindergarten",
+    "metres": 250,
+    "east": 78,
+    "north": 237
+  },
+  {
+    "name": "St.Mary's Lower Primary School",
+    "kind": "amenity=school",
+    "metres": 312,
+    "east": 10,
+    "north": 312
+  },
+  {
+    "name": "Mullankunnu Bridge",
+    "kind": "bridge=yes",
+    "metres": 462,
+    "east": 208,
+    "north": -413
+  },
+  {
+    "name": "Toddy Shop",
+    "kind": "amenity=bar",
+    "metres": 571,
+    "east": 437,
+    "north": -367
+  },
+  {
+    "name": "Niduvaal puzha, Elippara",
+    "kind": "waterway=river",
+    "metres": 583,
+    "east": 583,
+    "north": -12
+  },
+  {
+    "name": "Vented weir across Naduvalpuzha",
+    "kind": "waterway=weir",
+    "metres": 606,
+    "east": 546,
+    "north": -262
+  },
+  {
+    "name": "Ambadathodu",
+    "kind": "waterway=stream",
+    "metres": 668,
+    "east": 468,
+    "north": -476
+  }
+]

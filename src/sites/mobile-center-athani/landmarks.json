@@ -1,0 +1,394 @@
+[
+  {
+    "name": "Athani",
+    "kind": "place=village",
+    "metres": 13,
+    "east": -1,
+    "north": 13
+  },
+  {
+    "name": "Jucy drinks shop ( soft drinks )",
+    "kind": "amenity=fast_food",
+    "metres": 18,
+    "east": 16,
+    "north": 8
+  },
+  {
+    "name": "Anjaly medicals",
+    "kind": "amenity=bank",
+    "metres": 30,
+    "east": 20,
+    "north": 23
+  },
+  {
+    "name": "Kachapilly shorts shop",
+    "kind": "leisure=sports_centre",
+    "metres": 31,
+    "east": -24,
+    "north": -19
+  },
+  {
+    "name": "KB Hospital",
+    "kind": "amenity=taxi",
+    "metres": 43,
+    "east": 25,
+    "north": 35
+  },
+  {
+    "name": "Kerala Bank, Athani Branch",
+    "kind": "amenity=bank",
+    "metres": 44,
+    "east": -42,
+    "north": -13
+  },
+  {
+    "name": "Veer Hanuman Kovil",
+    "kind": "amenity=place_of_worship",
+    "metres": 51,
+    "east": -48,
+    "north": 18
+  },
+  {
+    "name": "Athani Tourist Home",
+    "kind": "amenity=restaurant",
+    "metres": 52,
+    "east": 19,
+    "north": -48
+  },
+  {
+    "name": "taxi stand",
+    "kind": "amenity=taxi",
+    "metres": 61,
+    "east": 11,
+    "north": -60
+  },
+  {
+    "name": "Federal Bank",
+    "kind": "amenity=bank",
+    "metres": 62,
+    "east": -7,
+    "north": 62
+  },
+  {
+    "name": "Athani Post Office",
+    "kind": "amenity=post_office",
+    "metres": 68,
+    "east": 11,
+    "north": -67
+  },
+  {
+    "name": "Union Bank of India",
+    "kind": "amenity=bank",
+    "metres": 73,
+    "east": 66,
+    "north": 31
+  },
+  {
+    "name": "Burger Shack",
+    "kind": "amenity=restaurant",
+    "metres": 76,
+    "east": 68,
+    "north": -34
+  },
+  {
+    "name": "Diana Heights",
+    "kind": "tourism=hotel",
+    "metres": 78,
+    "east": -35,
+    "north": -70
+  },
+  {
+    "name": "India Post Athani Branch",
+    "kind": "amenity=post_office",
+    "metres": 90,
+    "east": 37,
+    "north": 82
+  },
+  {
+    "name": "Ozone Sky Lounge",
+    "kind": "amenity=bar",
+    "metres": 132,
+    "east": 26,
+    "north": -129
+  },
+  {
+    "name": "Hotel Airlink Castle",
+    "kind": "tourism=hotel",
+    "metres": 133,
+    "east": 38,
+    "north": -127
+  },
+  {
+    "name": "Kerala Judicial Academy",
+    "kind": "amenity=college",
+    "metres": 159,
+    "east": -159,
+    "north": 12
+  },
+  {
+    "name": "Amala Theater",
+    "kind": "amenity=theatre",
+    "metres": 176,
+    "east": 46,
+    "north": -170
+  },
+  {
+    "name": "Gyno Speciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 177,
+    "east": -134,
+    "north": -116
+  },
+  {
+    "name": "Amala Theatre",
+    "kind": "amenity=cinema",
+    "metres": 180,
+    "east": 54,
+    "north": -172
+  },
+  {
+    "name": "KL-KEL-KMVD-50-AICS-07-360",
+    "kind": "man_made=surveillance",
+    "metres": 194,
+    "east": -183,
+    "north": -63
+  },
+  {
+    "name": "Athani market",
+    "kind": "amenity=marketplace",
+    "metres": 203,
+    "east": 103,
+    "north": -175
+  },
+  {
+    "name": "South Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 223,
+    "east": 46,
+    "north": -218
+  },
+  {
+    "name": "Chapel",
+    "kind": "amenity=place_of_worship",
+    "metres": 265,
+    "east": 199,
+    "north": 175
+  },
+  {
+    "name": "Grand biriyani house",
+    "kind": "amenity=restaurant",
+    "metres": 269,
+    "east": -248,
+    "north": -103
+  },
+  {
+    "name": "Malabar History",
+    "kind": "amenity=restaurant",
+    "metres": 269,
+    "east": 60,
+    "north": -262
+  },
+  {
+    "name": "Vigneswara Oxygen Pvt Ltd (14.82MT)",
+    "kind": "man_made=works",
+    "metres": 277,
+    "east": -277,
+    "north": -4
+  },
+  {
+    "name": "Salkara",
+    "kind": "amenity=restaurant",
+    "metres": 326,
+    "east": 61,
+    "north": -320
+  },
+  {
+    "name": "AS Airport Inn",
+    "kind": "tourism=hotel",
+    "metres": 338,
+    "east": 77,
+    "north": -329
+  },
+  {
+    "name": "St. Francis Assissi Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 347,
+    "east": -12,
+    "north": -347
+  },
+  {
+    "name": "Government Lower Primary School Thurithissery",
+    "kind": "amenity=school",
+    "metres": 357,
+    "east": 259,
+    "north": 246
+  },
+  {
+    "name": "KB Hospital (hospital)",
+    "kind": "amenity=hospital",
+    "metres": 361,
+    "east": 187,
+    "north": 309
+  },
+  {
+    "name": "St Francis Assissi Upper Primary School Athani",
+    "kind": "amenity=school",
+    "metres": 367,
+    "east": -42,
+    "north": -365
+  },
+  {
+    "name": "Motel 7 Days",
+    "kind": "tourism=hotel",
+    "metres": 379,
+    "east": 175,
+    "north": -336
+  },
+  {
+    "name": "Malabar Restaurant Athani",
+    "kind": "amenity=restaurant",
+    "metres": 402,
+    "east": 65,
+    "north": -397
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 407,
+    "east": 48,
+    "north": -404
+  },
+  {
+    "name": "The Pentecostal Mission",
+    "kind": "amenity=place_of_worship",
+    "metres": 439,
+    "east": -329,
+    "north": -290
+  },
+  {
+    "name": "Airport Grande Cochin",
+    "kind": "tourism=hotel",
+    "metres": 514,
+    "east": 189,
+    "north": -478
+  },
+  {
+    "name": "Mar Athanasius Upper Primary School Thurithissery",
+    "kind": "amenity=school",
+    "metres": 571,
+    "east": 513,
+    "north": 251
+  },
+  {
+    "name": "Mar Athanasius Higher Secondary School Nedumbassery",
+    "kind": "amenity=school",
+    "metres": 599,
+    "east": 511,
+    "north": 313
+  },
+  {
+    "name": "Kerala Ayurveda Ltd",
+    "kind": "man_made=works",
+    "metres": 608,
+    "east": 14,
+    "north": -608
+  },
+  {
+    "name": "St Antony's Church,Athani",
+    "kind": "amenity=place_of_worship",
+    "metres": 617,
+    "east": 263,
+    "north": 558
+  },
+  {
+    "name": "Amar Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 641,
+    "east": 510,
+    "north": 388
+  },
+  {
+    "name": "Nedumbassery post office",
+    "kind": "amenity=post_office",
+    "metres": 663,
+    "east": -3,
+    "north": -663
+  },
+  {
+    "name": "Kuruppanayam Kulam",
+    "kind": "natural=water",
+    "metres": 677,
+    "east": -653,
+    "north": -179
+  },
+  {
+    "name": "VMG Auditorium",
+    "kind": "amenity=events_venue",
+    "metres": 723,
+    "east": 580,
+    "north": 431
+  },
+  {
+    "name": "Mor Behanam Jacobite Syrian Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 726,
+    "east": -213,
+    "north": 694
+  },
+  {
+    "name": "Manjaly Athani Road",
+    "kind": "bridge=yes",
+    "metres": 798,
+    "east": -741,
+    "north": -297
+  },
+  {
+    "name": "St.George Jacobite Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 801,
+    "east": 644,
+    "north": 477
+  },
+  {
+    "name": "Mukundapuram Ambala Kulam",
+    "kind": "natural=water",
+    "metres": 813,
+    "east": 800,
+    "north": 147
+  },
+  {
+    "name": "mukundapuram temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 844,
+    "east": 832,
+    "north": 139
+  },
+  {
+    "name": "Adaminte Chayakkada",
+    "kind": "amenity=restaurant",
+    "metres": 869,
+    "east": 724,
+    "north": 481
+  },
+  {
+    "name": "Kurunthalakkottu Chira",
+    "kind": "natural=water",
+    "metres": 885,
+    "east": 147,
+    "north": -873
+  },
+  {
+    "name": "Chillies",
+    "kind": "amenity=restaurant",
+    "metres": 889,
+    "east": 743,
+    "north": 488
+  },
+  {
+    "name": "Puthen Thodu",
+    "kind": "waterway=canal",
+    "metres": 1306,
+    "east": -1288,
+    "north": -215
+  }
+]

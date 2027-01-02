@@ -1,0 +1,59 @@
+{
+  "osm": "node/12587229001",
+  "name": "Mobile Center Athani",
+  "country": "IN",
+  "kind": "shop=mobile_phone",
+  "phone": "9961363889",
+  "street": "17/741 Salem - Kochi - Kanyakumari Highway",
+  "city": "Athani",
+  "state": "Kerala",
+  "postcode": "683585",
+  "lat": 10.1562318,
+  "lon": 76.3545014,
+  "social": "mobile_centre_athani",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "09:30",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "21:00"
+      ]
+    ]
+  ]
+}

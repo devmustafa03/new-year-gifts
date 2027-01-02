@@ -1,0 +1,59 @@
+{
+  "osm": "node/4628957796",
+  "name": "Hamza Textiles And Readymades",
+  "country": "IN",
+  "kind": "shop=clothes",
+  "phone": "+914942480230",
+  "street": "Calicut-Valanchery-Kuttipuram Highway",
+  "city": "Karumbil",
+  "state": "Kerala",
+  "postcode": "676508",
+  "lat": 11.0176986,
+  "lon": 75.9492738,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "09:30",
+        "20:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "20:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "20:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "20:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "20:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "20:30"
+      ]
+    ],
+    [
+      [
+        "09:30",
+        "20:30"
+      ]
+    ]
+  ]
+}

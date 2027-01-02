@@ -1,0 +1,268 @@
+[
+  {
+    "name": "Academy of Arts",
+    "kind": "amenity=arts_centre",
+    "metres": 11,
+    "east": -11,
+    "north": -2
+  },
+  {
+    "name": "Idaneram Food Spot",
+    "kind": "amenity=fast_food",
+    "metres": 129,
+    "east": 126,
+    "north": -27
+  },
+  {
+    "name": "Ramya Auditorium",
+    "kind": "amenity=theatre",
+    "metres": 138,
+    "east": -76,
+    "north": 115
+  },
+  {
+    "name": "Palarakkkulam",
+    "kind": "natural=water",
+    "metres": 140,
+    "east": -91,
+    "north": -107
+  },
+  {
+    "name": "Canal Bridge",
+    "kind": "bridge=yes",
+    "metres": 165,
+    "east": -162,
+    "north": -33
+  },
+  {
+    "name": "Punnamoodu- Palarakkulam Road",
+    "kind": "bridge=yes",
+    "metres": 177,
+    "east": -140,
+    "north": -108
+  },
+  {
+    "name": "Vedivechankovil Post Office",
+    "kind": "amenity=post_office",
+    "metres": 213,
+    "east": 195,
+    "north": -86
+  },
+  {
+    "name": "christian church",
+    "kind": "amenity=place_of_worship",
+    "metres": 243,
+    "east": -184,
+    "north": 158
+  },
+  {
+    "name": "church",
+    "kind": "amenity=place_of_worship",
+    "metres": 262,
+    "east": -197,
+    "north": 172
+  },
+  {
+    "name": "Pallichal Cooperative Bank",
+    "kind": "amenity=bank",
+    "metres": 302,
+    "east": 245,
+    "north": -177
+  },
+  {
+    "name": "Akshaya Centre, Vedivachankoil",
+    "kind": "amenity=internet_cafe",
+    "metres": 314,
+    "east": 66,
+    "north": -307
+  },
+  {
+    "name": "Aiswarya Food products",
+    "kind": "amenity=fixme",
+    "metres": 318,
+    "east": 240,
+    "north": -209
+  },
+  {
+    "name": "Ganapathi Kovil",
+    "kind": "amenity=place_of_worship",
+    "metres": 331,
+    "east": 109,
+    "north": -313
+  },
+  {
+    "name": "Sree Vinayaka Auditorium",
+    "kind": "amenity=events_venue",
+    "metres": 333,
+    "east": -50,
+    "north": -329
+  },
+  {
+    "name": "Sree Mutharamman Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 363,
+    "east": -59,
+    "north": -358
+  },
+  {
+    "name": "Nettrathala Sree Bhadra Bhaghavathy Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 366,
+    "east": 358,
+    "north": 77
+  },
+  {
+    "name": "E S I Dispensary Balaramapuram",
+    "kind": "amenity=hospital",
+    "metres": 428,
+    "east": 318,
+    "north": -287
+  },
+  {
+    "name": "Soorya Digital Studio",
+    "kind": "amenity=studio",
+    "metres": 436,
+    "east": 364,
+    "north": -240
+  },
+  {
+    "name": "Sree Sairam Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 437,
+    "east": -289,
+    "north": -328
+  },
+  {
+    "name": "Sreehari Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 439,
+    "east": -300,
+    "north": -320
+  },
+  {
+    "name": "Sreekrishna Thattuakda",
+    "kind": "amenity=restaurant",
+    "metres": 456,
+    "east": -358,
+    "north": -283
+  },
+  {
+    "name": "Punnamoodu Market",
+    "kind": "amenity=marketplace",
+    "metres": 464,
+    "east": -297,
+    "north": -357
+  },
+  {
+    "name": "Millenium Driving School",
+    "kind": "amenity=driving_school",
+    "metres": 471,
+    "east": -465,
+    "north": -74
+  },
+  {
+    "name": "vedivachan koil",
+    "kind": "amenity=place_of_worship",
+    "metres": 473,
+    "east": 391,
+    "north": -266
+  },
+  {
+    "name": "Paroorkuzhi Colony",
+    "kind": "place=neighbourhood",
+    "metres": 486,
+    "east": -357,
+    "north": 330
+  },
+  {
+    "name": "sree dharma shastha temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 527,
+    "east": 525,
+    "north": -43
+  },
+  {
+    "name": "Priya Hospital",
+    "kind": "amenity=hospital",
+    "metres": 540,
+    "east": -341,
+    "north": -419
+  },
+  {
+    "name": "Neyyattinkara Taluk Scheduled Caste Welfare Co-operative Society",
+    "kind": "amenity=bank",
+    "metres": 557,
+    "east": -448,
+    "north": 331
+  },
+  {
+    "name": "Shasthamkovil",
+    "kind": "amenity=place_of_worship",
+    "metres": 588,
+    "east": 547,
+    "north": 215
+  },
+  {
+    "name": "Seventh day adventist church",
+    "kind": "amenity=place_of_worship",
+    "metres": 606,
+    "east": -370,
+    "north": -480
+  },
+  {
+    "name": "Rajeev Gandhi Swimming Pool",
+    "kind": "leisure=swimming_pool",
+    "metres": 619,
+    "east": 428,
+    "north": -447
+  },
+  {
+    "name": "Erathukulam",
+    "kind": "natural=water",
+    "metres": 623,
+    "east": -101,
+    "north": -615
+  },
+  {
+    "name": "Saint Sebastiano Church Punnamoodu",
+    "kind": "amenity=place_of_worship",
+    "metres": 649,
+    "east": -394,
+    "north": -516
+  },
+  {
+    "name": "Saint Sebastiano Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 654,
+    "east": -400,
+    "north": -517
+  },
+  {
+    "name": "Al-Ahsan Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 756,
+    "east": -721,
+    "north": 228
+  },
+  {
+    "name": "GOVT S.V.L.P.S POONCODE",
+    "kind": "amenity=school",
+    "metres": 835,
+    "east": 625,
+    "north": -553
+  },
+  {
+    "name": "Government Model Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 927,
+    "east": -911,
+    "north": -174
+  },
+  {
+    "name": "Thiruvananthapuram - Nagercoil Junction",
+    "kind": "railway=rail",
+    "metres": 931,
+    "east": 572,
+    "north": 735
+  }
+]

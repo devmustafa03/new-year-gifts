@@ -1,0 +1,29 @@
+{
+  "sarus": {
+    "title": "Sarus Crane (7148529151)",
+    "creator": "Koshy Koshy from Faridabad, Haryana, India",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarus_Crane_(7148529151).jpg",
+    "width": 960,
+    "height": 640
+  },
+  "pond": {
+    "title": "Karyavattom Haimavathy Pond",
+    "creator": "Akhilan",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Karyavattom_Haimavathy_Pond.jpeg",
+    "width": 1600,
+    "height": 1200
+  },
+  "college": {
+    "title": "College of Engineering Trivandrum Main Building",
+    "creator": "Akhilan",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:College_of_Engineering_Trivandrum_Main_Building.jpeg",
+    "width": 1600,
+    "height": 1200
+  }
+}

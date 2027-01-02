@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Galley 'c' seven",
+    "kind": "tourism=artwork",
+    "metres": 66,
+    "east": -63,
+    "north": -19
+  },
+  {
+    "name": "Mocha Art Cafe",
+    "kind": "amenity=cafe",
+    "metres": 67,
+    "east": -60,
+    "north": -30
+  },
+  {
+    "name": "Mattanchery Ernakulam jetty",
+    "kind": "man_made=pier",
+    "metres": 67,
+    "east": 51,
+    "north": 44
+  },
+  {
+    "name": "Mattanchery",
+    "kind": "amenity=ferry_terminal",
+    "metres": 72,
+    "east": 56,
+    "north": 45
+  },
+  {
+    "name": "Synagogue Lane",
+    "kind": "tourism=attraction",
+    "metres": 75,
+    "east": -52,
+    "north": -54
+  },
+  {
+    "name": "The Postcard Mandalay Hall, Kochi",
+    "kind": "tourism=hotel",
+    "metres": 81,
+    "east": -80,
+    "north": -14
+  },
+  {
+    "name": "Ginger House museum",
+    "kind": "tourism=hotel",
+    "metres": 81,
+    "east": 32,
+    "north": -74
+  },
+  {
+    "name": "Mattancherry Paradesi Synagogue",
+    "kind": "historic=yes",
+    "metres": 99,
+    "east": -99,
+    "north": 6
+  },
+  {
+    "name": "Kochi Tourist Boating Centre",
+    "kind": "tourism=attraction",
+    "metres": 102,
+    "east": 35,
+    "north": 96
+  },
+  {
+    "name": "Café Crafters",
+    "kind": "amenity=cafe",
+    "metres": 105,
+    "east": 19,
+    "north": -103
+  },
+  {
+    "name": "Pazhayannur Maha Vishnu Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 105,
+    "east": -94,
+    "north": 46
+  },
+  {
+    "name": "Mattanchery tourist jetty",
+    "kind": "man_made=pier",
+    "metres": 105,
+    "east": 39,
+    "north": 98
+  },
+  {
+    "name": "Ginger House Museum Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 108,
+    "east": 77,
+    "north": -76
+  },
+  {
+    "name": "Sree Ganesha Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 126,
+    "east": -49,
+    "north": -116
+  },
+  {
+    "name": "Jew Town",
+    "kind": "place=neighbourhood",
+    "metres": 129,
+    "east": -10,
+    "north": -129
+  },
+  {
+    "name": "Dutch Palace",
+    "kind": "tourism=museum",
+    "metres": 135,
+    "east": -89,
+    "north": 101
+  },
+  {
+    "name": "Mattanchery water metro terminal",
+    "kind": "amenity=ferry_terminal",
+    "metres": 140,
+    "east": 17,
+    "north": 139
+  },
+  {
+    "name": "Mattancherry",
+    "kind": "amenity=bus_station",
+    "metres": 141,
+    "east": -35,
+    "north": 137
+  },
+  {
+    "name": "Caza Maria",
+    "kind": "tourism=hotel",
+    "metres": 157,
+    "east": -73,
+    "north": 139
+  },
+  {
+    "name": "Mattancherry Water Metro Station",
+    "kind": "amenity=ferry_terminal",
+    "metres": 163,
+    "east": 37,
+    "north": 159
+  },
+  {
+    "name": "Police Museum",
+    "kind": "tourism=museum",
+    "metres": 166,
+    "east": -23,
+    "north": -164
+  },
+  {
+    "name": "Temple Pond",
+    "kind": "natural=water",
+    "metres": 174,
+    "east": -155,
+    "north": 80
+  },
+  {
+    "name": "Mattancherry Dutch Palace Complex",
+    "kind": "historic=castle",
+    "metres": 175,
+    "east": -134,
+    "north": 112
+  },
+  {
+    "name": "Women and Children Hospital, Mattancherry",
+    "kind": "amenity=hospital",
+    "metres": 217,
+    "east": -28,
+    "north": 215
+  },
+  {
+    "name": "Cumbria The Lobby Lounge",
+    "kind": "amenity=cafe",
+    "metres": 222,
+    "east": -130,
+    "north": -180
+  },
+  {
+    "name": "Cafe 27",
+    "kind": "amenity=cafe",
+    "metres": 230,
+    "east": -2,
+    "north": -230
+  },
+  {
+    "name": "Pandaris Biriyani & Caterers",
+    "kind": "amenity=restaurant",
+    "metres": 234,
+    "east": -234,
+    "north": 13
+  },
+  {
+    "name": "Mattancherry Sub Jail",
+    "kind": "amenity=prison",
+    "metres": 258,
+    "east": -96,
+    "north": 239
+  },
+  {
+    "name": "Police Station, Mattanchery",
+    "kind": "amenity=police",
+    "metres": 263,
+    "east": -80,
+    "north": 251
+  },
+  {
+    "name": "Mattancherry Government Hospital",
+    "kind": "amenity=hospital",
+    "metres": 265,
+    "east": -41,
+    "north": 262
+  },
+  {
+    "name": "Mattancherry Post Office",
+    "kind": "amenity=post_office",
+    "metres": 276,
+    "east": -186,
+    "north": 204
+  },
+  {
+    "name": "Indo French contemporary art space",
+    "kind": "amenity=arts_centre",
+    "metres": 279,
+    "east": -5,
+    "north": -279
+  },
+  {
+    "name": "St. Jacob Chapel",
+    "kind": "amenity=place_of_worship",
+    "metres": 296,
+    "east": -82,
+    "north": -284
+  },
+  {
+    "name": "Fire and Rescue Station, Mattancherry",
+    "kind": "amenity=fire_station",
+    "metres": 317,
+    "east": -275,
+    "north": 158
+  },
+  {
+    "name": "Chakkamadam",
+    "kind": "place=neighbourhood",
+    "metres": 319,
+    "east": -124,
+    "north": -294
+  },
+  {
+    "name": "Corporation Bank",
+    "kind": "amenity=bank",
+    "metres": 344,
+    "east": -244,
+    "north": 242
+  },
+  {
+    "name": "Thekkemadom Dharma Sastha Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 346,
+    "east": -346,
+    "north": 18
+  },
+  {
+    "name": "Orange Fitness Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 349,
+    "east": -316,
+    "north": -147
+  },
+  {
+    "name": "Chakkamadam Bus Stop",
+    "kind": "amenity=bus_station",
+    "metres": 359,
+    "east": -342,
+    "north": -110
+  },
+  {
+    "name": "Tea Kochi",
+    "kind": "amenity=cafe",
+    "metres": 366,
+    "east": -147,
+    "north": 335
+  },
+  {
+    "name": "Art Gallery",
+    "kind": "tourism=artwork",
+    "metres": 367,
+    "east": -138,
+    "north": 340
+  },
+  {
+    "name": "Bank of Baroda",
+    "kind": "amenity=bank",
+    "metres": 423,
+    "east": -421,
+    "north": 36
+  },
+  {
+    "name": "Anitha's Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 423,
+    "east": -92,
+    "north": 413
+  },
+  {
+    "name": "Ssnkm Sharada Mandir Mattanchery Primary School",
+    "kind": "amenity=school",
+    "metres": 430,
+    "east": -428,
+    "north": -45
+  },
+  {
+    "name": "Atharva",
+    "kind": "amenity=restaurant",
+    "metres": 443,
+    "east": -442,
+    "north": 34
+  },
+  {
+    "name": "Vijaya Lakshmi Bhavan",
+    "kind": "amenity=restaurant",
+    "metres": 457,
+    "east": -455,
+    "north": 45
+  },
+  {
+    "name": "SUI House B&B",
+    "kind": "tourism=guest_house",
+    "metres": 486,
+    "east": -288,
+    "north": -391
+  },
+  {
+    "name": "Our Lady of Life's Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 490,
+    "east": -235,
+    "north": 430
+  },
+  {
+    "name": "Sri Cochin Bala Mandir",
+    "kind": "amenity=school",
+    "metres": 496,
+    "east": -496,
+    "north": -15
+  },
+  {
+    "name": "Cherlai Post office",
+    "kind": "amenity=post_office",
+    "metres": 512,
+    "east": -510,
+    "north": -41
+  },
+  {
+    "name": "dutch manor",
+    "kind": "tourism=hotel",
+    "metres": 530,
+    "east": -526,
+    "north": -62
+  },
+  {
+    "name": "Sree Navanita Krishna Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 538,
+    "east": -538,
+    "north": -3
+  },
+  {
+    "name": "SRBS Gujarathi College",
+    "kind": "amenity=college",
+    "metres": 545,
+    "east": -457,
+    "north": 297
+  },
+  {
+    "name": "Puthus Tea Shop",
+    "kind": "amenity=restaurant",
+    "metres": 558,
+    "east": -533,
+    "north": 166
+  },
+  {
+    "name": "Sree Yadav Bhel Puri",
+    "kind": "amenity=fast_food",
+    "metres": 559,
+    "east": -523,
+    "north": 197
+  },
+  {
+    "name": "Shri Gujarathi Vidyalaya High School, Mattancherry",
+    "kind": "amenity=school",
+    "metres": 559,
+    "east": -553,
+    "north": 83
+  },
+  {
+    "name": "Sree Vitobha Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 562,
+    "east": -540,
+    "north": -157
+  },
+  {
+    "name": "Sree Gujarathi School",
+    "kind": "amenity=school",
+    "metres": 577,
+    "east": -499,
+    "north": 290
+  },
+  {
+    "name": "Dudu's Sumathi Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 578,
+    "east": -536,
+    "north": 216
+  },
+  {
+    "name": "OED gallery",
+    "kind": "tourism=gallery",
+    "metres": 585,
+    "east": -244,
+    "north": 532
+  },
+  {
+    "name": "Suresh Art Gallery",
+    "kind": "tourism=gallery",
+    "metres": 586,
+    "east": -194,
+    "north": 553
+  },
+  {
+    "name": "Shantilal Sweet store",
+    "kind": "amenity=restaurant",
+    "metres": 602,
+    "east": -545,
+    "north": 255
+  },
+  {
+    "name": "Sri Krishna Café",
+    "kind": "amenity=restaurant",
+    "metres": 608,
+    "east": -606,
+    "north": 48
+  },
+  {
+    "name": "Forlay Society",
+    "kind": "tourism=gallery",
+    "metres": 609,
+    "east": -293,
+    "north": 534
+  },
+  {
+    "name": "Indian chamber of commerce & industry",
+    "kind": "historic=building",
+    "metres": 626,
+    "east": -451,
+    "north": 434
+  },
+  {
+    "name": "Allahabad Bank",
+    "kind": "amenity=bank",
+    "metres": 628,
+    "east": -626,
+    "north": 49
+  },
+  {
+    "name": "Gujarathi Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 637,
+    "east": -539,
+    "north": 340
+  },
+  {
+    "name": "Bhagavathi Cafe",
+    "kind": "amenity=cafe",
+    "metres": 653,
+    "east": -651,
+    "north": -53
+  },
+  {
+    "name": "Kaplandi Mukku",
+    "kind": "place=neighbourhood",
+    "metres": 662,
+    "east": -290,
+    "north": -595
+  },
+  {
+    "name": "Balaji Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 677,
+    "east": -561,
+    "north": 379
+  },
+  {
+    "name": "Cochin Coperative Medical Shop",
+    "kind": "amenity=pharmacy",
+    "metres": 681,
+    "east": -680,
+    "north": 32
+  },
+  {
+    "name": "Urban Primary Health Centre, Mangattumukku",
+    "kind": "amenity=hospital",
+    "metres": 715,
+    "east": -593,
+    "north": -399
+  },
+  {
+    "name": "Hanuman Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 721,
+    "east": -703,
+    "north": 162
+  },
+  {
+    "name": "Jawaharlal Nehru Mattancherry Town Hall",
+    "kind": "amenity=townhall",
+    "metres": 722,
+    "east": -721,
+    "north": -45
+  },
+  {
+    "name": "Sree Gujarathi Mahajan playground",
+    "kind": "leisure=garden",
+    "metres": 722,
+    "east": -595,
+    "north": 409
+  },
+  {
+    "name": "Yashoda's Library",
+    "kind": "amenity=library",
+    "metres": 728,
+    "east": -728,
+    "north": 24
+  },
+  {
+    "name": "Mamasurkka Kulam",
+    "kind": "natural=water",
+    "metres": 739,
+    "east": -200,
+    "north": -711
+  },
+  {
+    "name": "Pandit Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 742,
+    "east": -721,
+    "north": 174
+  },
+  {
+    "name": "Akshaya",
+    "kind": "amenity=internet_cafe",
+    "metres": 756,
+    "east": -276,
+    "north": -704
+  },
+  {
+    "name": "Sri Ram Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 764,
+    "east": -645,
+    "north": 410
+  },
+  {
+    "name": "Palliyarakavu Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 765,
+    "east": -765,
+    "north": 7
+  },
+  {
+    "name": "Sridi Sai Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 770,
+    "east": -746,
+    "north": 189
+  },
+  {
+    "name": "Puthiya Palli Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 778,
+    "east": -425,
+    "north": 652
+  },
+  {
+    "name": "Dharmanath Desar Jain Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 780,
+    "east": -634,
+    "north": 454
+  },
+  {
+    "name": "Arafa Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 790,
+    "east": -789,
+    "north": 37
+  },
+  {
+    "name": "Willingdon Island Water Metro Station",
+    "kind": "amenity=ferry_terminal",
+    "metres": 829,
+    "east": 307,
+    "north": 770
+  },
+  {
+    "name": "Aaisa Bai Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 830,
+    "east": -513,
+    "north": 652
+  },
+  {
+    "name": "Terminal Boat Jetty",
+    "kind": "man_made=pier",
+    "metres": 838,
+    "east": 292,
+    "north": 786
+  },
+  {
+    "name": "Kayees Biryani, Mattancherry",
+    "kind": "amenity=restaurant",
+    "metres": 846,
+    "east": -604,
+    "north": 593
+  },
+  {
+    "name": "B for Biryani Kochi.",
+    "kind": "amenity=restaurant",
+    "metres": 853,
+    "east": -605,
+    "north": 602
+  }
+]

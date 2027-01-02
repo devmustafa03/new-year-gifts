@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Akshaya",
+    "kind": "amenity=internet_cafe",
+    "metres": 38,
+    "east": -23,
+    "north": 30
+  },
+  {
+    "name": "Kerala Gramin Bank",
+    "kind": "amenity=bank",
+    "metres": 50,
+    "east": -28,
+    "north": 41
+  },
+  {
+    "name": "Calicut-Valanchery-Kuttipuram Highway",
+    "kind": "bridge=yes",
+    "metres": 67,
+    "east": 6,
+    "north": -67
+  },
+  {
+    "name": "Venniyour",
+    "kind": "place=village",
+    "metres": 74,
+    "east": -54,
+    "north": -51
+  },
+  {
+    "name": "Parappan Square Auditorium",
+    "kind": "amenity=conference_centre",
+    "metres": 212,
+    "east": -158,
+    "north": 142
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 223,
+    "east": 103,
+    "north": -198
+  },
+  {
+    "name": "Al Warda Women's College",
+    "kind": "amenity=college",
+    "metres": 225,
+    "east": -108,
+    "north": -197
+  },
+  {
+    "name": "Juma Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 227,
+    "east": 30,
+    "north": -225
+  },
+  {
+    "name": "TKH Convention Center",
+    "kind": "amenity=events_venue",
+    "metres": 298,
+    "east": -90,
+    "north": 284
+  },
+  {
+    "name": "GM Upper Primary School Venniyur",
+    "kind": "amenity=school",
+    "metres": 565,
+    "east": 486,
+    "north": -289
+  },
+  {
+    "name": "modern hospital",
+    "kind": "amenity=hospital",
+    "metres": 723,
+    "east": 428,
+    "north": -583
+  },
+  {
+    "name": "AM Lower Primary School Perumpuzha",
+    "kind": "amenity=school",
+    "metres": 764,
+    "east": 477,
+    "north": 597
+  },
+  {
+    "name": "primary health  sub center",
+    "kind": "amenity=hospital",
+    "metres": 814,
+    "east": 373,
+    "north": -724
+  },
+  {
+    "name": "PMSA  Lower Primary School Kachadi, Malappuram",
+    "kind": "amenity=school",
+    "metres": 863,
+    "east": -43,
+    "north": 862
+  },
+  {
+    "name": "Agathi Kulam",
+    "kind": "natural=water",
+    "metres": 887,
+    "east": -223,
+    "north": -858
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Kasims Sarbath",
+    "kind": "amenity=cafe",
+    "metres": 25,
+    "east": -24,
+    "north": -8
+  },
+  {
+    "name": "Jith Fast Food",
+    "kind": "amenity=restaurant",
+    "metres": 39,
+    "east": 21,
+    "north": 33
+  },
+  {
+    "name": "Porotta Kada",
+    "kind": "amenity=restaurant",
+    "metres": 50,
+    "east": 32,
+    "north": 38
+  },
+  {
+    "name": "Candle Light",
+    "kind": "amenity=cafe",
+    "metres": 56,
+    "east": -32,
+    "north": -46
+  },
+  {
+    "name": "La Jawab",
+    "kind": "tourism=hotel",
+    "metres": 71,
+    "east": -21,
+    "north": -68
+  },
+  {
+    "name": "HangOuts",
+    "kind": "amenity=food_court",
+    "metres": 83,
+    "east": -10,
+    "north": -82
+  },
+  {
+    "name": "Angels Beth Ladies Hostel",
+    "kind": "tourism=hostel",
+    "metres": 85,
+    "east": 42,
+    "north": -74
+  },
+  {
+    "name": "Aiswarya Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 92,
+    "east": 70,
+    "north": 59
+  },
+  {
+    "name": "Indian Institute Of Science And Research Girls Hostel",
+    "kind": "tourism=hostel",
+    "metres": 93,
+    "east": -92,
+    "north": 15
+  },
+  {
+    "name": "Aishwarya Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 94,
+    "east": 71,
+    "north": 61
+  },
+  {
+    "name": "Hotel Appa",
+    "kind": "amenity=restaurant",
+    "metres": 102,
+    "east": 67,
+    "north": 77
+  },
+  {
+    "name": "Idilikkada",
+    "kind": "tourism=hotel",
+    "metres": 102,
+    "east": 63,
+    "north": 80
+  },
+  {
+    "name": "Chilanka",
+    "kind": "amenity=dancing_school",
+    "metres": 112,
+    "east": 85,
+    "north": 73
+  },
+  {
+    "name": "Vanitha Mithram",
+    "kind": "tourism=hostel",
+    "metres": 118,
+    "east": -117,
+    "north": -11
+  },
+  {
+    "name": "Mess",
+    "kind": "amenity=restaurant",
+    "metres": 145,
+    "east": -28,
+    "north": -142
+  },
+  {
+    "name": "Lords Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 153,
+    "east": -137,
+    "north": -69
+  },
+  {
+    "name": "Luv Cut Let",
+    "kind": "amenity=fast_food",
+    "metres": 163,
+    "east": -143,
+    "north": -79
+  },
+  {
+    "name": "Rave",
+    "kind": "amenity=fast_food",
+    "metres": 164,
+    "east": -144,
+    "north": -78
+  },
+  {
+    "name": "Puliyoorkodu Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 177,
+    "east": 65,
+    "north": -165
+  },
+  {
+    "name": "temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 178,
+    "east": 69,
+    "north": -164
+  },
+  {
+    "name": "Sreekrishna temple kulam",
+    "kind": "natural=water",
+    "metres": 181,
+    "east": 122,
+    "north": -134
+  },
+  {
+    "name": "Julian Villa Boys Hostel",
+    "kind": "tourism=hostel",
+    "metres": 188,
+    "east": -188,
+    "north": 12
+  },
+  {
+    "name": "Flavours Takeaway",
+    "kind": "amenity=restaurant",
+    "metres": 201,
+    "east": -169,
+    "north": -108
+  },
+  {
+    "name": "pathaayam",
+    "kind": "tourism=hostel",
+    "metres": 235,
+    "east": -214,
+    "north": -96
+  },
+  {
+    "name": "Pancharakkadu",
+    "kind": "natural=wood",
+    "metres": 241,
+    "east": -161,
+    "north": -180
+  },
+  {
+    "name": "Ideal Hostel",
+    "kind": "tourism=hostel",
+    "metres": 242,
+    "east": -209,
+    "north": -122
+  },
+  {
+    "name": "Heat Engine Lab",
+    "kind": "amenity=workshop",
+    "metres": 245,
+    "east": -1,
+    "north": -245
+  },
+  {
+    "name": "Careebia Hostel",
+    "kind": "tourism=hostel",
+    "metres": 252,
+    "east": -229,
+    "north": -106
+  },
+  {
+    "name": "Amrita Bake Shop",
+    "kind": "amenity=cafe",
+    "metres": 257,
+    "east": -211,
+    "north": -147
+  },
+  {
+    "name": "Midhila",
+    "kind": "tourism=hostel",
+    "metres": 260,
+    "east": -9,
+    "north": 260
+  },
+  {
+    "name": "sunshine hostel",
+    "kind": "tourism=hostel",
+    "metres": 260,
+    "east": 173,
+    "north": 194
+  },
+  {
+    "name": "CETAA Hall",
+    "kind": "amenity=events_venue",
+    "metres": 262,
+    "east": -109,
+    "north": -238
+  },
+  {
+    "name": "Wiring Workshop",
+    "kind": "amenity=workshop",
+    "metres": 266,
+    "east": 34,
+    "north": -264
+  },
+  {
+    "name": "Thazhvaram Hostel",
+    "kind": "tourism=hostel",
+    "metres": 270,
+    "east": 29,
+    "north": 268
+  },
+  {
+    "name": "Treasury",
+    "kind": "amenity=bank",
+    "metres": 274,
+    "east": -81,
+    "north": -262
+  },
+  {
+    "name": "Amritha Bake shop",
+    "kind": "amenity=cafe",
+    "metres": 274,
+    "east": -224,
+    "north": -157
+  },
+  {
+    "name": "The Cafe BItes Bay",
+    "kind": "amenity=cafe",
+    "metres": 274,
+    "east": -229,
+    "north": -151
+  },
+  {
+    "name": "cafe temptations",
+    "kind": "amenity=cafe",
+    "metres": 284,
+    "east": -232,
+    "north": -163
+  },
+  {
+    "name": "Dakota hostal",
+    "kind": "tourism=hostel",
+    "metres": 284,
+    "east": -249,
+    "north": -137
+  },
+  {
+    "name": "Technical High School",
+    "kind": "amenity=school",
+    "metres": 285,
+    "east": 277,
+    "north": 65
+  },
+  {
+    "name": "BBG Café",
+    "kind": "amenity=cafe",
+    "metres": 287,
+    "east": -2,
+    "north": -287
+  },
+  {
+    "name": "OHM's Villa",
+    "kind": "amenity=cafe",
+    "metres": 290,
+    "east": -8,
+    "north": -290
+  },
+  {
+    "name": "Nandanam HOR 5",
+    "kind": "tourism=hostel",
+    "metres": 296,
+    "east": 230,
+    "north": 187
+  },
+  {
+    "name": "Mohabath",
+    "kind": "tourism=hotel",
+    "metres": 296,
+    "east": -244,
+    "north": -168
+  },
+  {
+    "name": "Dept of Electrical Engineering machines lab",
+    "kind": "amenity=college",
+    "metres": 300,
+    "east": 10,
+    "north": -300
+  },
+  {
+    "name": "High Voltage Lab",
+    "kind": "amenity=workshop",
+    "metres": 303,
+    "east": 52,
+    "north": -299
+  },
+  {
+    "name": "Auto Rikshaw",
+    "kind": "amenity=taxi",
+    "metres": 315,
+    "east": -252,
+    "north": -189
+  },
+  {
+    "name": "Measurements Lab",
+    "kind": "amenity=workshop",
+    "metres": 316,
+    "east": -32,
+    "north": -314
+  },
+  {
+    "name": "DURBAR BOYS HOSTEL (2)",
+    "kind": "tourism=hostel",
+    "metres": 320,
+    "east": 104,
+    "north": -303
+  },
+  {
+    "name": "Tihar hostel",
+    "kind": "tourism=hostel",
+    "metres": 322,
+    "east": 166,
+    "north": -276
+  },
+  {
+    "name": "AL Jazzera",
+    "kind": "tourism=hostel",
+    "metres": 330,
+    "east": -282,
+    "north": -172
+  },
+  {
+    "name": "BBG",
+    "kind": "amenity=cafe",
+    "metres": 331,
+    "east": -273,
+    "north": -187
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 338,
+    "east": -287,
+    "north": -178
+  },
+  {
+    "name": "Dharavii",
+    "kind": "tourism=hostel",
+    "metres": 341,
+    "east": -310,
+    "north": 141
+  },
+  {
+    "name": "Thalassery",
+    "kind": "tourism=hotel",
+    "metres": 349,
+    "east": -288,
+    "north": -198
+  },
+  {
+    "name": "Thalaserry",
+    "kind": "tourism=hotel",
+    "metres": 349,
+    "east": -288,
+    "north": -198
+  },
+  {
+    "name": "Central Technical Library",
+    "kind": "amenity=library",
+    "metres": 353,
+    "east": -122,
+    "north": -331
+  },
+  {
+    "name": "Hydraulic Machines Lab",
+    "kind": "amenity=workshop",
+    "metres": 353,
+    "east": -73,
+    "north": -345
+  },
+  {
+    "name": "CET canteen",
+    "kind": "amenity=restaurant",
+    "metres": 369,
+    "east": -57,
+    "north": -365
+  },
+  {
+    "name": "Fluid Workshop",
+    "kind": "amenity=workshop",
+    "metres": 383,
+    "east": -95,
+    "north": -371
+  },
+  {
+    "name": "CGPU Hall",
+    "kind": "amenity=events_venue",
+    "metres": 391,
+    "east": -213,
+    "north": -328
+  },
+  {
+    "name": "Primary Health Centre Ulloor",
+    "kind": "amenity=hospital",
+    "metres": 393,
+    "east": 11,
+    "north": -393
+  },
+  {
+    "name": "Hydraulics Workshop",
+    "kind": "amenity=workshop",
+    "metres": 408,
+    "east": -127,
+    "north": -388
+  },
+  {
+    "name": "Cafe Polytechnic",
+    "kind": "amenity=cafe",
+    "metres": 412,
+    "east": 40,
+    "north": 410
+  },
+  {
+    "name": "Amrutha Hostel",
+    "kind": "tourism=hostel",
+    "metres": 415,
+    "east": 159,
+    "north": -383
+  },
+  {
+    "name": "Power Electronics Lab",
+    "kind": "amenity=research_institute",
+    "metres": 426,
+    "east": -242,
+    "north": -350
+  },
+  {
+    "name": "Desi Cuppa",
+    "kind": "amenity=cafe",
+    "metres": 426,
+    "east": 328,
+    "north": 272
+  },
+  {
+    "name": "Electromagnetics Lab",
+    "kind": "amenity=research_institute",
+    "metres": 429,
+    "east": -246,
+    "north": -352
+  },
+  {
+    "name": "India Post",
+    "kind": "amenity=post_office",
+    "metres": 430,
+    "east": -349,
+    "north": -252
+  },
+  {
+    "name": "Auto Stand",
+    "kind": "amenity=taxi",
+    "metres": 431,
+    "east": 352,
+    "north": 249
+  },
+  {
+    "name": "Badam",
+    "kind": "natural=tree",
+    "metres": 432,
+    "east": -356,
+    "north": -245
+  },
+  {
+    "name": "MSN",
+    "kind": "tourism=hotel",
+    "metres": 433,
+    "east": -371,
+    "north": -223
+  },
+  {
+    "name": "Lecture Hall S1/S2 (EC)",
+    "kind": "amenity=classroom",
+    "metres": 438,
+    "east": -253,
+    "north": -357
+  },
+  {
+    "name": "Department of Industrial Engineering",
+    "kind": "amenity=college",
+    "metres": 440,
+    "east": -112,
+    "north": -426
+  },
+  {
+    "name": "Seminar Hall",
+    "kind": "amenity=auditorium",
+    "metres": 441,
+    "east": -233,
+    "north": -375
+  },
+  {
+    "name": "Communication & Linear Integrated Circuits Lab",
+    "kind": "amenity=research_institute",
+    "metres": 442,
+    "east": -235,
+    "north": -374
+  },
+  {
+    "name": "Chai Time",
+    "kind": "amenity=cafe",
+    "metres": 444,
+    "east": -39,
+    "north": 442
+  },
+  {
+    "name": "Advanced Research Lab on Information Systems Security",
+    "kind": "amenity=research_institute",
+    "metres": 445,
+    "east": -230,
+    "north": -381
+  },
+  {
+    "name": "Well",
+    "kind": "man_made=water_well",
+    "metres": 446,
+    "east": -366,
+    "north": -254
+  },
+  {
+    "name": "Computer Vision Lab",
+    "kind": "amenity=research_institute",
+    "metres": 446,
+    "east": -260,
+    "north": -362
+  },
+  {
+    "name": "Global Fitness Arena",
+    "kind": "leisure=fitness_centre",
+    "metres": 447,
+    "east": 382,
+    "north": 232
+  },
+  {
+    "name": "Advanced Process Control Laboratory",
+    "kind": "amenity=research_institute",
+    "metres": 447,
+    "east": -246,
+    "north": -373
+  },
+  {
+    "name": "Gaffoor Ka Dosth",
+    "kind": "tourism=hotel",
+    "metres": 448,
+    "east": 372,
+    "north": 250
+  },
+  {
+    "name": "Lecture Hall S1/S2 (AEI)",
+    "kind": "amenity=classroom",
+    "metres": 449,
+    "east": -263,
+    "north": -364
+  },
+  {
+    "name": "Analog Circuits Lab",
+    "kind": "amenity=research_institute",
+    "metres": 451,
+    "east": -262,
+    "north": -367
+  },
+  {
+    "name": "ECE Project Lab",
+    "kind": "amenity=research_institute",
+    "metres": 452,
+    "east": -227,
+    "north": -391
+  },
+  {
+    "name": "Power Electronics Research Laboratory (PERL)",
+    "kind": "amenity=research_institute",
+    "metres": 455,
+    "east": -229,
+    "north": -393
+  },
+  {
+    "name": "Instrumentation & Measurements Lab",
+    "kind": "amenity=research_institute",
+    "metres": 455,
+    "east": -266,
+    "north": -369
+  },
+  {
+    "name": "Lecture Hall",
+    "kind": "amenity=classroom",
+    "metres": 456,
+    "east": -269,
+    "north": -368
+  },
+  {
+    "name": "St. Christopher Parish Hall",
+    "kind": "amenity=community_centre",
+    "metres": 456,
+    "east": 192,
+    "north": 414
+  }
+]

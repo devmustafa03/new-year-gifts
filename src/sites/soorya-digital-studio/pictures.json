@@ -1,0 +1,38 @@
+{
+  "seaweed-print": {
+    "title": "Anna Atkins Cystoseira granulata",
+    "creator": "Anna Atkins",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Anna_Atkins_Cystoseira_granulata.jpg",
+    "width": 1280,
+    "height": 1704
+  },
+  "junction": {
+    "title": "Vedivachan kovil Jn",
+    "creator": "Manukrishnan80",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vedivachan_kovil_Jn.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "fern-print": {
+    "title": "Anna Atkins - Pteris aquilina - Google Art Project",
+    "creator": "Anna Atkins",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Anna_Atkins_-_Pteris_aquilina_-_Google_Art_Project.jpg",
+    "width": 1280,
+    "height": 1739
+  },
+  "tower": {
+    "title": "Padmanabhaswamy Temple Gopuram, eastern view",
+    "creator": "Aravind Sivaraj",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Padmanabhaswamy_Temple_Gopuram,_eastern_view.JPG",
+    "width": 1600,
+    "height": 1200
+  }
+}

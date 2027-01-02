@@ -1,0 +1,59 @@
+{
+  "osm": "node/13389622648",
+  "name": "Ossum Glow Family Salon",
+  "country": "IN",
+  "kind": "shop=beauty",
+  "phone": "+91-9746-594259",
+  "street": "Seaport Airport Road",
+  "city": "Kochi",
+  "state": "Kerala",
+  "postcode": "682037",
+  "lat": 10.0024609,
+  "lon": 76.349125,
+  "social": "https://www.facebook.com/ossumfamilysalonandspa",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "21:00"
+      ]
+    ]
+  ]
+}

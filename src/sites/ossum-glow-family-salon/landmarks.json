@@ -1,0 +1,583 @@
+[
+  {
+    "name": "Sarha Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 14,
+    "east": 7,
+    "north": -12
+  },
+  {
+    "name": "Tiffin Box",
+    "kind": "amenity=restaurant",
+    "metres": 15,
+    "east": 12,
+    "north": -9
+  },
+  {
+    "name": "K4 Kattan",
+    "kind": "amenity=cafe",
+    "metres": 17,
+    "east": 9,
+    "north": -14
+  },
+  {
+    "name": "Aster Pharmacy Chittethukara",
+    "kind": "amenity=pharmacy",
+    "metres": 23,
+    "east": 14,
+    "north": -18
+  },
+  {
+    "name": "Pizza Hut",
+    "kind": "amenity=restaurant",
+    "metres": 35,
+    "east": 23,
+    "north": -26
+  },
+  {
+    "name": "B Fit 4",
+    "kind": "leisure=fitness_centre",
+    "metres": 38,
+    "east": -29,
+    "north": 24
+  },
+  {
+    "name": "Uzar Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 76,
+    "east": 49,
+    "north": -58
+  },
+  {
+    "name": "Ziya Bakery & Coolbar",
+    "kind": "amenity=cafe",
+    "metres": 83,
+    "east": -66,
+    "north": 50
+  },
+  {
+    "name": "Baycholin Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 85,
+    "east": 54,
+    "north": -66
+  },
+  {
+    "name": "SNS Motor Driving School",
+    "kind": "amenity=driving_school",
+    "metres": 105,
+    "east": -82,
+    "north": 65
+  },
+  {
+    "name": "Grand Motor Driving School",
+    "kind": "amenity=driving_school",
+    "metres": 109,
+    "east": 66,
+    "north": -87
+  },
+  {
+    "name": "Pharmamed Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 110,
+    "east": -86,
+    "north": 69
+  },
+  {
+    "name": "SM Rawther Biriyani",
+    "kind": "amenity=restaurant",
+    "metres": 115,
+    "east": -90,
+    "north": 72
+  },
+  {
+    "name": "Best Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 136,
+    "east": 74,
+    "north": -114
+  },
+  {
+    "name": "DTDC",
+    "kind": "amenity=post_office",
+    "metres": 182,
+    "east": 93,
+    "north": -157
+  },
+  {
+    "name": "CSI Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 211,
+    "east": 88,
+    "north": 192
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 224,
+    "east": 55,
+    "north": -217
+  },
+  {
+    "name": "Malabar Cafe",
+    "kind": "amenity=cafe",
+    "metres": 230,
+    "east": 117,
+    "north": -198
+  },
+  {
+    "name": "Wok Fire",
+    "kind": "amenity=restaurant",
+    "metres": 251,
+    "east": 118,
+    "north": -221
+  },
+  {
+    "name": "Paul's Creamery",
+    "kind": "amenity=ice_cream",
+    "metres": 272,
+    "east": -253,
+    "north": 100
+  },
+  {
+    "name": "H&H PREMIUM FITNESS CENTRE",
+    "kind": "leisure=fitness_centre",
+    "metres": 280,
+    "east": 39,
+    "north": -277
+  },
+  {
+    "name": "Freedom Food Factory",
+    "kind": "amenity=fast_food",
+    "metres": 314,
+    "east": -249,
+    "north": 191
+  },
+  {
+    "name": "Barbeque Nation",
+    "kind": "amenity=restaurant",
+    "metres": 314,
+    "east": 32,
+    "north": -312
+  },
+  {
+    "name": "Mumbai Chai",
+    "kind": "amenity=cafe",
+    "metres": 330,
+    "east": 125,
+    "north": -305
+  },
+  {
+    "name": "Coral Reef Kakkanad",
+    "kind": "tourism=hotel",
+    "metres": 334,
+    "east": 135,
+    "north": -306
+  },
+  {
+    "name": "Karbala Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 344,
+    "east": 130,
+    "north": -318
+  },
+  {
+    "name": "Ernakulam District Jail",
+    "kind": "amenity=prison",
+    "metres": 347,
+    "east": -221,
+    "north": 267
+  },
+  {
+    "name": "Green Garden mens hostel",
+    "kind": "tourism=hostel",
+    "metres": 377,
+    "east": -335,
+    "north": -173
+  },
+  {
+    "name": "Borstal school",
+    "kind": "amenity=prison",
+    "metres": 386,
+    "east": -254,
+    "north": 290
+  },
+  {
+    "name": "Vimala residency",
+    "kind": "tourism=motel",
+    "metres": 407,
+    "east": -351,
+    "north": -207
+  },
+  {
+    "name": "Norganaa Pharmacy",
+    "kind": "amenity=pharmacy",
+    "metres": 418,
+    "east": -311,
+    "north": -280
+  },
+  {
+    "name": "XO Pack Private Limited",
+    "kind": "man_made=works",
+    "metres": 430,
+    "east": -372,
+    "north": 215
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 452,
+    "east": -338,
+    "north": 300
+  },
+  {
+    "name": "Grand Gents Hostel and Homely food",
+    "kind": "tourism=hostel",
+    "metres": 454,
+    "east": -392,
+    "north": -230
+  },
+  {
+    "name": "Unimoni - Wizzmoni Financial Services Pvt. Ltd. Kakkanad",
+    "kind": "amenity=bureau_de_change",
+    "metres": 461,
+    "east": -341,
+    "north": 310
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 470,
+    "east": -350,
+    "north": 313
+  },
+  {
+    "name": "intellikids international prep-school",
+    "kind": "amenity=school",
+    "metres": 475,
+    "east": -425,
+    "north": -212
+  },
+  {
+    "name": "Filtrowin Industries",
+    "kind": "man_made=works",
+    "metres": 477,
+    "east": -402,
+    "north": 256
+  },
+  {
+    "name": "Hotel Alfiya",
+    "kind": "amenity=restaurant",
+    "metres": 501,
+    "east": 203,
+    "north": -458
+  },
+  {
+    "name": "SCA Hall",
+    "kind": "amenity=events_venue",
+    "metres": 507,
+    "east": -497,
+    "north": -99
+  },
+  {
+    "name": "Bilal Homely Food",
+    "kind": "amenity=restaurant",
+    "metres": 509,
+    "east": 189,
+    "north": -473
+  },
+  {
+    "name": "Bhavans adarsha vidyalaya",
+    "kind": "amenity=school",
+    "metres": 515,
+    "east": -272,
+    "north": -437
+  },
+  {
+    "name": "Poori shop veg hotel",
+    "kind": "amenity=restaurant",
+    "metres": 525,
+    "east": -378,
+    "north": 365
+  },
+  {
+    "name": "Maria Sadan Ladies Hostel",
+    "kind": "tourism=hostel",
+    "metres": 535,
+    "east": 156,
+    "north": -512
+  },
+  {
+    "name": "Ayyappa Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 537,
+    "east": -420,
+    "north": -334
+  },
+  {
+    "name": "Dhanlakshmi bank",
+    "kind": "amenity=bank",
+    "metres": 602,
+    "east": -408,
+    "north": 443
+  },
+  {
+    "name": "Kochi Metro Rail Phase II",
+    "kind": "bridge=viaduct",
+    "metres": 626,
+    "east": 626,
+    "north": 9
+  },
+  {
+    "name": "sarangi",
+    "kind": "amenity=music_school",
+    "metres": 638,
+    "east": -503,
+    "north": -393
+  },
+  {
+    "name": "Bhavana college of commerce",
+    "kind": "amenity=college",
+    "metres": 641,
+    "east": -388,
+    "north": -510
+  },
+  {
+    "name": "PETR",
+    "kind": "amenity=vending_machine",
+    "metres": 649,
+    "east": -441,
+    "north": 476
+  },
+  {
+    "name": "Tonico Cafe",
+    "kind": "amenity=cafe",
+    "metres": 651,
+    "east": -413,
+    "north": 503
+  },
+  {
+    "name": "Chai Time",
+    "kind": "amenity=fast_food",
+    "metres": 669,
+    "east": 314,
+    "north": -591
+  },
+  {
+    "name": "Loaded Kakkanad",
+    "kind": "amenity=fast_food",
+    "metres": 670,
+    "east": 317,
+    "north": -590
+  },
+  {
+    "name": "Bhavans College of Arts",
+    "kind": "amenity=college",
+    "metres": 670,
+    "east": -415,
+    "north": -526
+  },
+  {
+    "name": "Happy Rolls",
+    "kind": "amenity=ice_cream",
+    "metres": 671,
+    "east": 322,
+    "north": -589
+  },
+  {
+    "name": "Ambience Food Court",
+    "kind": "amenity=food_court",
+    "metres": 680,
+    "east": 323,
+    "north": -598
+  },
+  {
+    "name": "Amma Vilasam",
+    "kind": "amenity=restaurant",
+    "metres": 682,
+    "east": 327,
+    "north": -598
+  },
+  {
+    "name": "Hattrick Indoor Sports - Cricket Nets",
+    "kind": "leisure=pitch",
+    "metres": 687,
+    "east": 346,
+    "north": -594
+  },
+  {
+    "name": "Arabian Palace Infopark",
+    "kind": "amenity=restaurant",
+    "metres": 692,
+    "east": 328,
+    "north": -609
+  },
+  {
+    "name": "SFC PLUS",
+    "kind": "amenity=fast_food",
+    "metres": 706,
+    "east": 286,
+    "north": -646
+  },
+  {
+    "name": "The Taapioca Chicks - Kakkanad",
+    "kind": "amenity=restaurant",
+    "metres": 711,
+    "east": 274,
+    "north": -656
+  },
+  {
+    "name": "Behrouz Biriyani",
+    "kind": "amenity=restaurant",
+    "metres": 712,
+    "east": 285,
+    "north": -652
+  },
+  {
+    "name": "Red FM Kochi",
+    "kind": "amenity=studio",
+    "metres": 786,
+    "east": 309,
+    "north": -723
+  },
+  {
+    "name": "Magic Frames Cinemas, Kakkanad",
+    "kind": "amenity=cinema",
+    "metres": 789,
+    "east": 621,
+    "north": 487
+  },
+  {
+    "name": "Chatanamachira Bhadrakali Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 790,
+    "east": -398,
+    "north": -682
+  },
+  {
+    "name": "Healthy Diet",
+    "kind": "amenity=restaurant",
+    "metres": 797,
+    "east": 797,
+    "north": 1
+  },
+  {
+    "name": "Chittethukara Auto Stand",
+    "kind": "amenity=taxi",
+    "metres": 798,
+    "east": 269,
+    "north": -751
+  },
+  {
+    "name": "Cafe D Arabia",
+    "kind": "tourism=hotel",
+    "metres": 801,
+    "east": -531,
+    "north": 600
+  },
+  {
+    "name": "Pauls rent house",
+    "kind": "tourism=guest_house",
+    "metres": 805,
+    "east": -406,
+    "north": 695
+  },
+  {
+    "name": "vacco stones",
+    "kind": "natural=stone",
+    "metres": 815,
+    "east": -379,
+    "north": -721
+  },
+  {
+    "name": "Kakkanad",
+    "kind": "amenity=post_office",
+    "metres": 832,
+    "east": -550,
+    "north": 624
+  },
+  {
+    "name": "Biriyani Souq",
+    "kind": "amenity=restaurant",
+    "metres": 832,
+    "east": 357,
+    "north": -751
+  },
+  {
+    "name": "Orka Puli Madhooth Hut",
+    "kind": "amenity=restaurant",
+    "metres": 832,
+    "east": 392,
+    "north": -734
+  },
+  {
+    "name": "Hotel Sona Homely Food",
+    "kind": "amenity=restaurant",
+    "metres": 848,
+    "east": 402,
+    "north": -747
+  },
+  {
+    "name": "Nilampathinjamugal",
+    "kind": "place=neighbourhood",
+    "metres": 852,
+    "east": 603,
+    "north": 602
+  },
+  {
+    "name": "Mashvi Kuzhimandhi",
+    "kind": "amenity=restaurant",
+    "metres": 859,
+    "east": 423,
+    "north": -748
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 860,
+    "east": -547,
+    "north": 664
+  },
+  {
+    "name": "Hotel Malabar Plaza",
+    "kind": "amenity=restaurant",
+    "metres": 870,
+    "east": 251,
+    "north": -833
+  },
+  {
+    "name": "Karthikavilasam Bhakshanashala",
+    "kind": "amenity=restaurant",
+    "metres": 872,
+    "east": 412,
+    "north": -768
+  },
+  {
+    "name": "Neram Cafe",
+    "kind": "amenity=restaurant",
+    "metres": 879,
+    "east": 436,
+    "north": -763
+  },
+  {
+    "name": "Urban Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 879,
+    "east": 247,
+    "north": -844
+  },
+  {
+    "name": "Taquitos Mexican Grill",
+    "kind": "amenity=restaurant",
+    "metres": 895,
+    "east": 250,
+    "north": -859
+  },
+  {
+    "name": "Happiness Lounge",
+    "kind": "amenity=ice_cream",
+    "metres": 900,
+    "east": 252,
+    "north": -864
+  }
+]

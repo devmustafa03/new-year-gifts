@@ -1,0 +1,38 @@
+{
+  "kavaru": {
+    "title": "Kavaru (bioluminescence) at Kumbalangi",
+    "creator": "Solowomanwalks",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kavaru_(bioluminescence)_at_Kumbalangi.jpg",
+    "width": 1600,
+    "height": 2844
+  },
+  "sea-sparkle": {
+    "title": "Noctiluca scintillans",
+    "creator": "Hans Hillewaert",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Noctiluca_scintillans.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "nets": {
+    "title": "Sun set and china net - Flickr - k r ranjith",
+    "creator": "ranjith k r from kochin, india",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sun_set_and_china_net_-_Flickr_-_k_r_ranjith.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "island": {
+    "title": "Kumbalangi",
+    "creator": "Aruna",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kumbalangi.JPG",
+    "width": 960,
+    "height": 720
+  }
+}

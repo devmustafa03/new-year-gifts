@@ -1,0 +1,47 @@
+{
+  "stadium": {
+    "title": "ThalasseryStadium",
+    "creator": "Shijaz at English Wikipedia",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:ThalasseryStadium.JPG",
+    "width": 1600,
+    "height": 1063
+  },
+  "cake": {
+    "title": "Christmas cake, Boxing Day 2008",
+    "creator": "SMC ( talk )",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Christmas_cake,_Boxing_Day_2008.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "juggler": {
+    "title": "Mexican Juggler at an Indian Circus",
+    "creator": "RioRiyoRio",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mexican_Juggler_at_an_Indian_Circus.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "bus-stand": {
+    "title": "Thalassery bus stand",
+    "creator": "Aswanthep",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thalassery_bus_stand.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "pier": {
+    "title": "Thalasserry twel2k21 (35)",
+    "creator": "Vinayaraj",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thalasserry_twel2k21_(35).jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

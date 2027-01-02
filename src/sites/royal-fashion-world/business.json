@@ -1,0 +1,59 @@
+{
+  "osm": "node/4273202896",
+  "name": "Royal Fashion World Madathiparambu Cherpulassey",
+  "country": "IN",
+  "kind": "shop=department_store",
+  "phone": "+91-9947036829",
+  "street": "Cherpulassery-Pattambi-Koppam Road",
+  "city": "Cherpulassery",
+  "state": "Kerala",
+  "postcode": "679335",
+  "lat": 10.8752462,
+  "lon": 76.3014495,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "09:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "09:00",
+        "22:00"
+      ]
+    ]
+  ]
+}

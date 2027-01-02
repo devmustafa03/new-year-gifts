@@ -1,0 +1,29 @@
+{
+  "porter-statue": {
+    "title": "Athani",
+    "creator": "ഡോ. അജയ് ബി.",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Athani.jpg",
+    "width": 1600,
+    "height": 2144
+  },
+  "venmani-stone": {
+    "title": "ChumaduThangi",
+    "creator": "Noblevmy at Malayalam Wikipedia",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ChumaduThangi.JPG",
+    "width": 960,
+    "height": 637
+  },
+  "airport": {
+    "title": "Kochi international airport, Nedumbassery",
+    "creator": "Sidheeq",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kochi_international_airport,_Nedumbassery.jpg",
+    "width": 1600,
+    "height": 960
+  }
+}

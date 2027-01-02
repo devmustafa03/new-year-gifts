@@ -1,0 +1,632 @@
+[
+  {
+    "name": "New Bus Stand Taxi Stand",
+    "kind": "amenity=taxi",
+    "metres": 57,
+    "east": -47,
+    "north": 32
+  },
+  {
+    "name": "New bus stand taxi stand",
+    "kind": "amenity=taxi",
+    "metres": 63,
+    "east": -52,
+    "north": 35
+  },
+  {
+    "name": "KL-KEL-KMVD-50-PVDS-13-616",
+    "kind": "man_made=surveillance",
+    "metres": 63,
+    "east": 61,
+    "north": -16
+  },
+  {
+    "name": "New bus stand Thalassery - 2",
+    "kind": "man_made=surveillance",
+    "metres": 63,
+    "east": 61,
+    "north": -16
+  },
+  {
+    "name": "Santhosh Hospital",
+    "kind": "amenity=hospital",
+    "metres": 64,
+    "east": -57,
+    "north": 30
+  },
+  {
+    "name": "Akshaya Centre, New Busstand Thalassery",
+    "kind": "amenity=internet_cafe",
+    "metres": 68,
+    "east": -53,
+    "north": 42
+  },
+  {
+    "name": "Thalassery",
+    "kind": "amenity=bus_station",
+    "metres": 80,
+    "east": 63,
+    "north": -49
+  },
+  {
+    "name": "RELENT CYBER COLLEGE",
+    "kind": "amenity=college",
+    "metres": 96,
+    "east": -38,
+    "north": -88
+  },
+  {
+    "name": "KL-KEL-KMVD-50-PVDS-13-615",
+    "kind": "man_made=surveillance",
+    "metres": 130,
+    "east": 82,
+    "north": -101
+  },
+  {
+    "name": "New bus stand Thalassery - 1",
+    "kind": "man_made=surveillance",
+    "metres": 130,
+    "east": 82,
+    "north": -101
+  },
+  {
+    "name": "Veg Market",
+    "kind": "amenity=marketplace",
+    "metres": 136,
+    "east": 136,
+    "north": 1
+  },
+  {
+    "name": "Thalassery - Coorg Highway",
+    "kind": "bridge=yes",
+    "metres": 140,
+    "east": -25,
+    "north": 138
+  },
+  {
+    "name": "vadikkal palli",
+    "kind": "amenity=place_of_worship",
+    "metres": 145,
+    "east": -136,
+    "north": 49
+  },
+  {
+    "name": "kulfi",
+    "kind": "amenity=ice_cream",
+    "metres": 171,
+    "east": 96,
+    "north": -141
+  },
+  {
+    "name": "Shemi Hospital",
+    "kind": "amenity=hospital",
+    "metres": 178,
+    "east": -72,
+    "north": -163
+  },
+  {
+    "name": "Sangamam Residency",
+    "kind": "tourism=hotel",
+    "metres": 204,
+    "east": -145,
+    "north": 143
+  },
+  {
+    "name": "RaRaavis",
+    "kind": "amenity=restaurant",
+    "metres": 207,
+    "east": 136,
+    "north": -156
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 216,
+    "east": -13,
+    "north": -216
+  },
+  {
+    "name": "regency",
+    "kind": "amenity=restaurant",
+    "metres": 217,
+    "east": 116,
+    "north": -183
+  },
+  {
+    "name": "UCO Bank",
+    "kind": "amenity=bank",
+    "metres": 226,
+    "east": -174,
+    "north": -144
+  },
+  {
+    "name": "Naranagapuram Palli",
+    "kind": "amenity=place_of_worship",
+    "metres": 227,
+    "east": 139,
+    "north": -179
+  },
+  {
+    "name": "Union Bank of India",
+    "kind": "amenity=bank",
+    "metres": 273,
+    "east": 100,
+    "north": -254
+  },
+  {
+    "name": "Hassan's Park View Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 275,
+    "east": -221,
+    "north": 163
+  },
+  {
+    "name": "Hotel Kailas",
+    "kind": "amenity=restaurant",
+    "metres": 276,
+    "east": -176,
+    "north": -213
+  },
+  {
+    "name": "Catholic Syrian Bank Thalassery Branch",
+    "kind": "amenity=bank",
+    "metres": 323,
+    "east": 76,
+    "north": -314
+  },
+  {
+    "name": "De casa",
+    "kind": "amenity=cafe",
+    "metres": 335,
+    "east": 70,
+    "north": -328
+  },
+  {
+    "name": "Chitravani Theatre",
+    "kind": "amenity=cinema",
+    "metres": 355,
+    "east": -355,
+    "north": -17
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 361,
+    "east": 117,
+    "north": -342
+  },
+  {
+    "name": "Railway Foot Over Bridge",
+    "kind": "bridge=yes",
+    "metres": 361,
+    "east": -105,
+    "north": 345
+  },
+  {
+    "name": "Mujahid Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 365,
+    "east": 46,
+    "north": -362
+  },
+  {
+    "name": "paal ice",
+    "kind": "amenity=ice_cream",
+    "metres": 374,
+    "east": -322,
+    "north": -190
+  },
+  {
+    "name": "paris",
+    "kind": "tourism=hotel",
+    "metres": 384,
+    "east": -256,
+    "north": -286
+  },
+  {
+    "name": "Durga Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 388,
+    "east": -99,
+    "north": -375
+  },
+  {
+    "name": "Kanji Kamakshi Kovil",
+    "kind": "amenity=place_of_worship",
+    "metres": 388,
+    "east": -10,
+    "north": -388
+  },
+  {
+    "name": "Thalassery - Kodiyeri Road",
+    "kind": "bridge=yes",
+    "metres": 401,
+    "east": 331,
+    "north": -226
+  },
+  {
+    "name": "e",
+    "kind": "amenity=restaurant",
+    "metres": 410,
+    "east": 357,
+    "north": 201
+  },
+  {
+    "name": "Keerthi Hospital",
+    "kind": "amenity=hospital",
+    "metres": 415,
+    "east": -411,
+    "north": -54
+  },
+  {
+    "name": "Federal Bank",
+    "kind": "amenity=bank",
+    "metres": 433,
+    "east": -313,
+    "north": -299
+  },
+  {
+    "name": "y",
+    "kind": "amenity=restaurant",
+    "metres": 438,
+    "east": 380,
+    "north": 217
+  },
+  {
+    "name": "Thalassery (station)",
+    "kind": "railway=station",
+    "metres": 456,
+    "east": -182,
+    "north": 418
+  },
+  {
+    "name": "Odathil Mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 456,
+    "east": -426,
+    "north": -163
+  },
+  {
+    "name": "Liberty cine complex",
+    "kind": "amenity=cinema",
+    "metres": 458,
+    "east": 158,
+    "north": -430
+  },
+  {
+    "name": "Sree Trikkay Siva Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 460,
+    "east": 244,
+    "north": -390
+  },
+  {
+    "name": "Thalassery Railway Platform 2",
+    "kind": "railway=platform",
+    "metres": 461,
+    "east": -153,
+    "north": 435
+  },
+  {
+    "name": "Thalassery Railway Platform 1",
+    "kind": "railway=platform",
+    "metres": 463,
+    "east": -176,
+    "north": 428
+  },
+  {
+    "name": "Railway Station Taxi Stand",
+    "kind": "amenity=taxi",
+    "metres": 472,
+    "east": -222,
+    "north": 417
+  },
+  {
+    "name": "Sree Lakshmi Narasimha Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 481,
+    "east": -198,
+    "north": -438
+  },
+  {
+    "name": "Hanuman Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 482,
+    "east": -198,
+    "north": -440
+  },
+  {
+    "name": "d",
+    "kind": "amenity=restaurant",
+    "metres": 488,
+    "east": 434,
+    "north": 224
+  },
+  {
+    "name": "chelleth",
+    "kind": "amenity=restaurant",
+    "metres": 488,
+    "east": 419,
+    "north": 250
+  },
+  {
+    "name": "u",
+    "kind": "amenity=restaurant",
+    "metres": 491,
+    "east": 419,
+    "north": 256
+  },
+  {
+    "name": "Shemy Hopsital",
+    "kind": "amenity=hospital",
+    "metres": 493,
+    "east": -13,
+    "north": -493
+  },
+  {
+    "name": "Indian Coffee House",
+    "kind": "amenity=restaurant",
+    "metres": 505,
+    "east": -486,
+    "north": -138
+  },
+  {
+    "name": "Punjab National Bank",
+    "kind": "amenity=bank",
+    "metres": 507,
+    "east": -429,
+    "north": -271
+  },
+  {
+    "name": "Paris Presidency",
+    "kind": "tourism=hotel",
+    "metres": 509,
+    "east": -426,
+    "north": -278
+  },
+  {
+    "name": "Sree Rama Devi Mandiram",
+    "kind": "amenity=community_centre",
+    "metres": 513,
+    "east": -251,
+    "north": -447
+  },
+  {
+    "name": "h",
+    "kind": "amenity=restaurant",
+    "metres": 514,
+    "east": 464,
+    "north": 222
+  },
+  {
+    "name": "Lotus",
+    "kind": "amenity=conference_centre",
+    "metres": 528,
+    "east": -23,
+    "north": 527
+  },
+  {
+    "name": "Thalssery Town Hall",
+    "kind": "amenity=townhall",
+    "metres": 543,
+    "east": 500,
+    "north": 211
+  },
+  {
+    "name": "Dharul Salaam Yatheem Khana Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 547,
+    "east": 212,
+    "north": -504
+  },
+  {
+    "name": "Hotel Paris",
+    "kind": "amenity=restaurant",
+    "metres": 549,
+    "east": -457,
+    "north": -304
+  },
+  {
+    "name": "Thalassery Mission Hospital",
+    "kind": "amenity=hospital",
+    "metres": 553,
+    "east": -355,
+    "north": 424
+  },
+  {
+    "name": "Carnival Cinema",
+    "kind": "amenity=cinema",
+    "metres": 567,
+    "east": 147,
+    "north": -548
+  },
+  {
+    "name": "Ali Haji Mosque",
+    "kind": "amenity=place_of_worship",
+    "metres": 586,
+    "east": -266,
+    "north": -522
+  },
+  {
+    "name": "indian coffee house",
+    "kind": "amenity=restaurant",
+    "metres": 613,
+    "east": -561,
+    "north": -246
+  },
+  {
+    "name": "Seema",
+    "kind": "amenity=fast_food",
+    "metres": 616,
+    "east": -611,
+    "north": -81
+  },
+  {
+    "name": "q",
+    "kind": "amenity=hospital",
+    "metres": 623,
+    "east": 542,
+    "north": 307
+  },
+  {
+    "name": "Government Girls High School Thalassery",
+    "kind": "amenity=school",
+    "metres": 625,
+    "east": -619,
+    "north": 84
+  },
+  {
+    "name": "Govt. girl high school",
+    "kind": "amenity=school",
+    "metres": 626,
+    "east": -620,
+    "north": 87
+  },
+  {
+    "name": "apj abdul kalam statue",
+    "kind": "tourism=artwork",
+    "metres": 631,
+    "east": -573,
+    "north": -264
+  },
+  {
+    "name": "Thalassery traffic Police Station",
+    "kind": "amenity=police",
+    "metres": 634,
+    "east": -579,
+    "north": -258
+  },
+  {
+    "name": "Thalassery Town police Station",
+    "kind": "amenity=police",
+    "metres": 635,
+    "east": -579,
+    "north": -260
+  },
+  {
+    "name": "Thayilangadi Juma Majid",
+    "kind": "amenity=place_of_worship",
+    "metres": 640,
+    "east": -435,
+    "north": -469
+  },
+  {
+    "name": "BEMP higher secondary school",
+    "kind": "amenity=school",
+    "metres": 651,
+    "east": -647,
+    "north": -69
+  },
+  {
+    "name": "Akshaya Centre, Old Busstand",
+    "kind": "amenity=internet_cafe",
+    "metres": 654,
+    "east": -639,
+    "north": -139
+  },
+  {
+    "name": "BEMP Higher Secondary School, Thalassery",
+    "kind": "amenity=school",
+    "metres": 670,
+    "east": -665,
+    "north": -85
+  },
+  {
+    "name": "CSI Christ Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 679,
+    "east": -678,
+    "north": 33
+  },
+  {
+    "name": "M E S Bava Residential Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 685,
+    "east": 51,
+    "north": 683
+  },
+  {
+    "name": "Head post office",
+    "kind": "amenity=post_office",
+    "metres": 705,
+    "east": -703,
+    "north": -50
+  },
+  {
+    "name": "Kanthilot Juma Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 730,
+    "east": 471,
+    "north": -558
+  },
+  {
+    "name": "Govt. Brennen High school",
+    "kind": "amenity=school",
+    "metres": 732,
+    "east": -727,
+    "north": 82
+  },
+  {
+    "name": "Government Brennen Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 734,
+    "east": -727,
+    "north": 101
+  },
+  {
+    "name": "Mattambram Pally",
+    "kind": "amenity=place_of_worship",
+    "metres": 748,
+    "east": -72,
+    "north": -745
+  },
+  {
+    "name": "The Apostocee Carntel Sacred Heart Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 752,
+    "east": -747,
+    "north": -83
+  },
+  {
+    "name": "Fire and Rescue Station, Thalassery",
+    "kind": "amenity=fire_station",
+    "metres": 773,
+    "east": -742,
+    "north": -218
+  },
+  {
+    "name": "rice",
+    "kind": "amenity=restaurant",
+    "metres": 786,
+    "east": 673,
+    "north": 406
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 791,
+    "east": -790,
+    "north": 33
+  },
+  {
+    "name": "Thalassery railway station ferry",
+    "kind": "amenity=ferry_terminal",
+    "metres": 795,
+    "east": -128,
+    "north": 785
+  },
+  {
+    "name": "Thalassery Kadal paalam",
+    "kind": "man_made=bridge",
+    "metres": 807,
+    "east": -550,
+    "north": -591
+  },
+  {
+    "name": "Karuna Hospital",
+    "kind": "amenity=hospital",
+    "metres": 810,
+    "east": 667,
+    "north": 460
+  }
+]
