@@ -1,0 +1,59 @@
+{
+  "osm": "node/4332811189",
+  "name": "Naveed sounds and electrical works",
+  "country": "IN",
+  "kind": "shop=electronics",
+  "phone": "9849071877",
+  "street": "St. Peter school road",
+  "city": "Hanamkonda",
+  "state": "Telangana",
+  "postcode": "506001",
+  "lat": 18.0030678,
+  "lon": 79.5491064,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ],
+    [
+      [
+        "00:00",
+        "24:00"
+      ]
+    ]
+  ]
+}

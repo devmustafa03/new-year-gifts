@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Government Hospital, Bhudoli",
+    "kind": "amenity=hospital",
+    "metres": 338,
+    "east": 75,
+    "north": 330
+  },
+  {
+    "name": "Bhoodoli",
+    "kind": "place=village",
+    "metres": 470,
+    "east": -470,
+    "north": 16
+  },
+  {
+    "name": "Neem Ka Thana",
+    "kind": "place=town",
+    "metres": 5247,
+    "east": 1304,
+    "north": 5082
+  },
+  {
+    "name": "Bhagega",
+    "kind": "railway=station",
+    "metres": 5250,
+    "east": -5041,
+    "north": -1467
+  },
+  {
+    "name": "Nim Ka Thana",
+    "kind": "railway=station",
+    "metres": 5802,
+    "east": 701,
+    "north": 5759
+  },
+  {
+    "name": "Maonda",
+    "kind": "railway=station",
+    "metres": 14168,
+    "east": 5310,
+    "north": 13135
+  },
+  {
+    "name": "Dohan river",
+    "kind": "waterway=river",
+    "metres": 14652,
+    "east": 4695,
+    "north": 13879
+  },
+  {
+    "name": "Kanwat",
+    "kind": "railway=station",
+    "metres": 14915,
+    "east": -9498,
+    "north": -11500
+  },
+  {
+    "name": "Jhilo",
+    "kind": "railway=station",
+    "metres": 20815,
+    "east": 11129,
+    "north": 17590
+  },
+  {
+    "name": "Khachera",
+    "kind": "railway=station",
+    "metres": 21618,
+    "east": -12197,
+    "north": -17849
+  },
+  {
+    "name": "Dabla",
+    "kind": "railway=station",
+    "metres": 27958,
+    "east": 17150,
+    "north": 22080
+  },
+  {
+    "name": "Khandela",
+    "kind": "place=town",
+    "metres": 28316,
+    "east": -26674,
+    "north": -9502
+  },
+  {
+    "name": "Udaipurwati",
+    "kind": "place=town",
+    "metres": 29700,
+    "east": -29354,
+    "north": 4523
+  }
+]

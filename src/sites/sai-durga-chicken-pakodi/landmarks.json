@@ -1,0 +1,205 @@
+[
+  {
+    "name": "sai durga chicken pakodi",
+    "kind": "amenity=fast_food",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Hanuman Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 74,
+    "east": 68,
+    "north": -29
+  },
+  {
+    "name": "Hanuman temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 76,
+    "east": 68,
+    "north": -35
+  },
+  {
+    "name": "Sunray Hospital",
+    "kind": "amenity=hospital",
+    "metres": 83,
+    "east": 30,
+    "north": -77
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 140,
+    "east": 87,
+    "north": -110
+  },
+  {
+    "name": "Nizampet",
+    "kind": "place=suburb",
+    "metres": 147,
+    "east": 7,
+    "north": -147
+  },
+  {
+    "name": "Bachpan School",
+    "kind": "amenity=language_school",
+    "metres": 288,
+    "east": -260,
+    "north": -125
+  },
+  {
+    "name": "Sree Towers",
+    "kind": "tourism=apartment",
+    "metres": 291,
+    "east": -98,
+    "north": 274
+  },
+  {
+    "name": "NIzampet community Hall",
+    "kind": "amenity=community_centre",
+    "metres": 339,
+    "east": -225,
+    "north": 253
+  },
+  {
+    "name": "Ramalayam",
+    "kind": "amenity=place_of_worship",
+    "metres": 364,
+    "east": -261,
+    "north": 254
+  },
+  {
+    "name": "Medha International School",
+    "kind": "leisure=playground",
+    "metres": 369,
+    "east": -229,
+    "north": -289
+  },
+  {
+    "name": "Nizampetpark",
+    "kind": "leisure=park",
+    "metres": 384,
+    "east": -365,
+    "north": -119
+  },
+  {
+    "name": "SubCentre Nizampet",
+    "kind": "amenity=health_post",
+    "metres": 459,
+    "east": -310,
+    "north": 338
+  },
+  {
+    "name": "Nizampet Cheruvu",
+    "kind": "natural=water",
+    "metres": 479,
+    "east": -232,
+    "north": 419
+  },
+  {
+    "name": "Achari Kunta Lake",
+    "kind": "natural=water",
+    "metres": 568,
+    "east": -543,
+    "north": 166
+  },
+  {
+    "name": "Domino's",
+    "kind": "amenity=fast_food",
+    "metres": 659,
+    "east": 313,
+    "north": -580
+  },
+  {
+    "name": "Sri Krishna's Villa",
+    "kind": "amenity=school",
+    "metres": 675,
+    "east": 377,
+    "north": -560
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 685,
+    "east": 289,
+    "north": -621
+  },
+  {
+    "name": "crayons play school",
+    "kind": "amenity=school",
+    "metres": 709,
+    "east": 605,
+    "north": -370
+  },
+  {
+    "name": "IndusInd Bank",
+    "kind": "amenity=bank",
+    "metres": 720,
+    "east": 328,
+    "north": -641
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 775,
+    "east": 305,
+    "north": -712
+  },
+  {
+    "name": "Madhuranagar Lake",
+    "kind": "natural=water",
+    "metres": 780,
+    "east": 743,
+    "north": 236
+  },
+  {
+    "name": "Vignan School of Education",
+    "kind": "amenity=school",
+    "metres": 781,
+    "east": -776,
+    "north": 92
+  },
+  {
+    "name": "Setwinabad",
+    "kind": "place=neighbourhood",
+    "metres": 833,
+    "east": -53,
+    "north": -831
+  },
+  {
+    "name": "Rajadhani Residential School",
+    "kind": "amenity=school",
+    "metres": 840,
+    "east": 576,
+    "north": 611
+  },
+  {
+    "name": "Srinivasa Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 875,
+    "east": 875,
+    "north": 21
+  },
+  {
+    "name": "SVR Towers-Srinivas Nagar Colony-Nizampet",
+    "kind": "tourism=apartment",
+    "metres": 892,
+    "east": 851,
+    "north": 267
+  },
+  {
+    "name": "Nizam Talab",
+    "kind": "natural=water",
+    "metres": 974,
+    "east": 272,
+    "north": 935
+  },
+  {
+    "name": "Krishnaja Hills",
+    "kind": "natural=hill",
+    "metres": 1752,
+    "east": -1686,
+    "north": 475
+  }
+]

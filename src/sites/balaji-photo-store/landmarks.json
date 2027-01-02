@@ -1,0 +1,632 @@
+[
+  {
+    "name": "anil",
+    "kind": "amenity=bar",
+    "metres": 41,
+    "east": -30,
+    "north": -28
+  },
+  {
+    "name": "Indira Gandhi statue",
+    "kind": "historic=monument",
+    "metres": 59,
+    "east": 26,
+    "north": -53
+  },
+  {
+    "name": "Things",
+    "kind": "amenity=cafe",
+    "metres": 59,
+    "east": -57,
+    "north": -16
+  },
+  {
+    "name": "Shadikhana",
+    "kind": "amenity=public_building",
+    "metres": 63,
+    "east": -6,
+    "north": -63
+  },
+  {
+    "name": "urdu",
+    "kind": "amenity=library",
+    "metres": 63,
+    "east": 3,
+    "north": -63
+  },
+  {
+    "name": "IDBI Bank",
+    "kind": "amenity=bank",
+    "metres": 72,
+    "east": 56,
+    "north": 45
+  },
+  {
+    "name": "Rajiv citizen Services (E-Seva)",
+    "kind": "amenity=public_building",
+    "metres": 76,
+    "east": 68,
+    "north": -35
+  },
+  {
+    "name": "Bommana Center",
+    "kind": "place=locality",
+    "metres": 76,
+    "east": -76,
+    "north": 6
+  },
+  {
+    "name": "Hi If",
+    "kind": "amenity=college",
+    "metres": 76,
+    "east": -37,
+    "north": 66
+  },
+  {
+    "name": "Saree Shop",
+    "kind": "amenity=fixme",
+    "metres": 77,
+    "east": -76,
+    "north": -13
+  },
+  {
+    "name": "Ayaan",
+    "kind": "amenity=fast_food",
+    "metres": 84,
+    "east": -67,
+    "north": 51
+  },
+  {
+    "name": "Khammam Muncipality",
+    "kind": "tourism=attraction",
+    "metres": 97,
+    "east": 77,
+    "north": -59
+  },
+  {
+    "name": "Pola's",
+    "kind": "amenity=fast_food",
+    "metres": 108,
+    "east": -106,
+    "north": 22
+  },
+  {
+    "name": "Durga",
+    "kind": "amenity=bar",
+    "metres": 109,
+    "east": 69,
+    "north": 84
+  },
+  {
+    "name": "Appolo",
+    "kind": "amenity=pharmacy",
+    "metres": 123,
+    "east": -55,
+    "north": 110
+  },
+  {
+    "name": "Hi",
+    "kind": "amenity=cafe",
+    "metres": 127,
+    "east": -95,
+    "north": 84
+  },
+  {
+    "name": "Municipal Community hall",
+    "kind": "amenity=health_post",
+    "metres": 136,
+    "east": -19,
+    "north": -135
+  },
+  {
+    "name": "Athidi Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 139,
+    "east": -131,
+    "north": 46
+  },
+  {
+    "name": "Kanaka Durga",
+    "kind": "amenity=bar",
+    "metres": 150,
+    "east": -105,
+    "north": 107
+  },
+  {
+    "name": "TSRTC City Bus Station , Khammam",
+    "kind": "amenity=bus_station",
+    "metres": 159,
+    "east": 10,
+    "north": 159
+  },
+  {
+    "name": "Sindhu",
+    "kind": "tourism=hotel",
+    "metres": 171,
+    "east": -44,
+    "north": 165
+  },
+  {
+    "name": "Nkk",
+    "kind": "amenity=cafe",
+    "metres": 174,
+    "east": -152,
+    "north": 84
+  },
+  {
+    "name": "Namo",
+    "kind": "amenity=restaurant",
+    "metres": 180,
+    "east": -135,
+    "north": 119
+  },
+  {
+    "name": "Sreenivasa Theatre",
+    "kind": "amenity=cinema",
+    "metres": 196,
+    "east": -194,
+    "north": 31
+  },
+  {
+    "name": "Vaishnavi",
+    "kind": "leisure=sports_centre",
+    "metres": 198,
+    "east": -103,
+    "north": 169
+  },
+  {
+    "name": "KHIMS Hospitals",
+    "kind": "amenity=hospital",
+    "metres": 207,
+    "east": 204,
+    "north": 34
+  },
+  {
+    "name": "Divya",
+    "kind": "amenity=diagnostic_center",
+    "metres": 222,
+    "east": 78,
+    "north": 208
+  },
+  {
+    "name": "Kinnera Hospital",
+    "kind": "amenity=hospital",
+    "metres": 224,
+    "east": 124,
+    "north": 187
+  },
+  {
+    "name": "Govt. Girls High School",
+    "kind": "amenity=school",
+    "metres": 224,
+    "east": -216,
+    "north": -58
+  },
+  {
+    "name": "Krishna",
+    "kind": "tourism=hotel",
+    "metres": 224,
+    "east": -39,
+    "north": 221
+  },
+  {
+    "name": "Spandana Heart Care Centre",
+    "kind": "amenity=hospital",
+    "metres": 231,
+    "east": 139,
+    "north": 185
+  },
+  {
+    "name": "City Lodge",
+    "kind": "tourism=hotel",
+    "metres": 240,
+    "east": -236,
+    "north": 43
+  },
+  {
+    "name": "sri anand vihar",
+    "kind": "amenity=restaurant",
+    "metres": 242,
+    "east": -242,
+    "north": -2
+  },
+  {
+    "name": "Anand Vihar",
+    "kind": "amenity=fast_food",
+    "metres": 243,
+    "east": -243,
+    "north": -8
+  },
+  {
+    "name": "Kamala",
+    "kind": "amenity=pharmacy",
+    "metres": 244,
+    "east": -42,
+    "north": 240
+  },
+  {
+    "name": "Medinova",
+    "kind": "amenity=hospital",
+    "metres": 244,
+    "east": 193,
+    "north": 149
+  },
+  {
+    "name": "Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 244,
+    "east": 241,
+    "north": 36
+  },
+  {
+    "name": "1 Town",
+    "kind": "amenity=police",
+    "metres": 245,
+    "east": -241,
+    "north": -46
+  },
+  {
+    "name": "Sri Sai ENT Center",
+    "kind": "amenity=hospital",
+    "metres": 252,
+    "east": 213,
+    "north": 135
+  },
+  {
+    "name": "Cytring Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 253,
+    "east": -77,
+    "north": 241
+  },
+  {
+    "name": "Women's Police Station",
+    "kind": "amenity=police",
+    "metres": 254,
+    "east": -243,
+    "north": -75
+  },
+  {
+    "name": "Hotel Joy",
+    "kind": "amenity=restaurant",
+    "metres": 254,
+    "east": 226,
+    "north": 116
+  },
+  {
+    "name": "Jama masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 259,
+    "east": -195,
+    "north": -171
+  },
+  {
+    "name": "china Narsaia ayurvedic",
+    "kind": "amenity=pharmacy",
+    "metres": 259,
+    "east": -155,
+    "north": -208
+  },
+  {
+    "name": "church",
+    "kind": "amenity=place_of_worship",
+    "metres": 264,
+    "east": 248,
+    "north": 90
+  },
+  {
+    "name": "New Yamway",
+    "kind": "amenity=fast_food",
+    "metres": 271,
+    "east": -269,
+    "north": -36
+  },
+  {
+    "name": "Lumbini Hospital",
+    "kind": "amenity=hospital",
+    "metres": 271,
+    "east": -249,
+    "north": 107
+  },
+  {
+    "name": "Traffic police",
+    "kind": "amenity=police",
+    "metres": 272,
+    "east": 92,
+    "north": 256
+  },
+  {
+    "name": "Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 274,
+    "east": 258,
+    "north": 92
+  },
+  {
+    "name": "TTD kalyanamandapam",
+    "kind": "amenity=community_centre",
+    "metres": 283,
+    "east": 29,
+    "north": 282
+  },
+  {
+    "name": "Shivani hospital,Nizampet",
+    "kind": "amenity=hospital",
+    "metres": 288,
+    "east": -242,
+    "north": 157
+  },
+  {
+    "name": "Sri bhavya hospital",
+    "kind": "amenity=hospital",
+    "metres": 289,
+    "east": -70,
+    "north": 280
+  },
+  {
+    "name": "vasikar medical distributions",
+    "kind": "amenity=hospital",
+    "metres": 294,
+    "east": -54,
+    "north": 289
+  },
+  {
+    "name": "Allahabad Bank",
+    "kind": "amenity=bank",
+    "metres": 295,
+    "east": 241,
+    "north": 170
+  },
+  {
+    "name": "Mohanrao Hospital",
+    "kind": "amenity=hospital",
+    "metres": 296,
+    "east": -233,
+    "north": 182
+  },
+  {
+    "name": "Auto Stand",
+    "kind": "amenity=taxi",
+    "metres": 299,
+    "east": -299,
+    "north": -4
+  },
+  {
+    "name": "Kurapati Childrens Hospital",
+    "kind": "amenity=hospital",
+    "metres": 301,
+    "east": 260,
+    "north": 152
+  },
+  {
+    "name": "Hotel Sridhar",
+    "kind": "amenity=restaurant",
+    "metres": 301,
+    "east": -64,
+    "north": 294
+  },
+  {
+    "name": "Adv",
+    "kind": "leisure=sports_centre",
+    "metres": 302,
+    "east": -214,
+    "north": 213
+  },
+  {
+    "name": "VIKAS Degree College",
+    "kind": "amenity=college",
+    "metres": 303,
+    "east": -282,
+    "north": 110
+  },
+  {
+    "name": "Elite english",
+    "kind": "amenity=school",
+    "metres": 305,
+    "east": 143,
+    "north": -269
+  },
+  {
+    "name": "Kaveri Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 311,
+    "east": 293,
+    "north": 105
+  },
+  {
+    "name": "Jabilli Mother and Child Hospital",
+    "kind": "amenity=hospital",
+    "metres": 311,
+    "east": 311,
+    "north": -5
+  },
+  {
+    "name": "Kaman Bazaar",
+    "kind": "amenity=marketplace",
+    "metres": 314,
+    "east": -188,
+    "north": -251
+  },
+  {
+    "name": "Vinoda theatre",
+    "kind": "amenity=theatre",
+    "metres": 314,
+    "east": -184,
+    "north": 255
+  },
+  {
+    "name": "Den",
+    "kind": "amenity=cafe",
+    "metres": 314,
+    "east": -215,
+    "north": 229
+  },
+  {
+    "name": "Meghana",
+    "kind": "amenity=hospital",
+    "metres": 318,
+    "east": 301,
+    "north": 102
+  },
+  {
+    "name": "Sri Sivani",
+    "kind": "amenity=hospital",
+    "metres": 320,
+    "east": -113,
+    "north": 299
+  },
+  {
+    "name": "Khammam",
+    "kind": "railway=station",
+    "metres": 321,
+    "east": -319,
+    "north": -40
+  },
+  {
+    "name": "Murali",
+    "kind": "amenity=pharmacy",
+    "metres": 327,
+    "east": -148,
+    "north": 292
+  },
+  {
+    "name": "Parcel Office",
+    "kind": "amenity=post_office",
+    "metres": 328,
+    "east": -328,
+    "north": 4
+  },
+  {
+    "name": "Cure Emergency Hospital",
+    "kind": "amenity=hospital",
+    "metres": 329,
+    "east": 203,
+    "north": 259
+  },
+  {
+    "name": "Matrix Internet",
+    "kind": "amenity=cafe",
+    "metres": 331,
+    "east": -87,
+    "north": 319
+  },
+  {
+    "name": "chilled water",
+    "kind": "amenity=drinking_water",
+    "metres": 332,
+    "east": -313,
+    "north": -110
+  },
+  {
+    "name": "Sriram Kidney Centre",
+    "kind": "amenity=hospital",
+    "metres": 335,
+    "east": 228,
+    "north": 246
+  },
+  {
+    "name": "Prameela Hospitals",
+    "kind": "amenity=hospital",
+    "metres": 337,
+    "east": 315,
+    "north": 121
+  },
+  {
+    "name": "Shiva Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 339,
+    "east": 297,
+    "north": 164
+  },
+  {
+    "name": "Platform 1",
+    "kind": "railway=platform",
+    "metres": 341,
+    "east": -341,
+    "north": 0
+  },
+  {
+    "name": "Samaikhya",
+    "kind": "amenity=hospital",
+    "metres": 342,
+    "east": 153,
+    "north": 306
+  },
+  {
+    "name": "Apollo",
+    "kind": "amenity=hospital",
+    "metres": 344,
+    "east": 332,
+    "north": 91
+  },
+  {
+    "name": "Ananya Hospital",
+    "kind": "amenity=hospital",
+    "metres": 345,
+    "east": 195,
+    "north": 285
+  },
+  {
+    "name": "Railway Police station",
+    "kind": "amenity=police",
+    "metres": 350,
+    "east": -348,
+    "north": 41
+  },
+  {
+    "name": "Ricob Bazar Govt. High School",
+    "kind": "amenity=school",
+    "metres": 351,
+    "east": -13,
+    "north": 351
+  },
+  {
+    "name": "Srujan Ortho & Accident Care Hospital",
+    "kind": "amenity=hospital",
+    "metres": 351,
+    "east": 237,
+    "north": 259
+  },
+  {
+    "name": "Thulisya Dental Hospital",
+    "kind": "amenity=hospital",
+    "metres": 351,
+    "east": 337,
+    "north": 98
+  },
+  {
+    "name": "Khammam Heart Hospital",
+    "kind": "amenity=hospital",
+    "metres": 354,
+    "east": -172,
+    "north": 309
+  },
+  {
+    "name": "Dolphin Diagnostic Services",
+    "kind": "amenity=hospital",
+    "metres": 354,
+    "east": 309,
+    "north": 173
+  },
+  {
+    "name": "Softy Zone",
+    "kind": "amenity=fast_food",
+    "metres": 356,
+    "east": 347,
+    "north": 78
+  },
+  {
+    "name": "Fish Market",
+    "kind": "amenity=marketplace",
+    "metres": 356,
+    "east": 356,
+    "north": -9
+  },
+  {
+    "name": "Shiva",
+    "kind": "amenity=restaurant",
+    "metres": 357,
+    "east": 348,
+    "north": 80
+  }
+]

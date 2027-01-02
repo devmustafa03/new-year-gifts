@@ -1,0 +1,47 @@
+{
+  "kombu-factory": {
+    "title": "FMIB 41737 Views at an Osaka Kombu Factory - Dyed Kelp drying on poles- shredded kombu drying on mats and ready for baling",
+    "creator": "Hugh McCormick Smith",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:FMIB_41737_Views_at_an_Osaka_Kombu_Factory_-_Dyed_Kelp_drying_on_poles-_shredded_kombu_drying_on_mats_and_ready_for_baling.jpeg",
+    "width": 960,
+    "height": 720
+  },
+  "pepper": {
+    "title": "Indian pepper",
+    "creator": "Parvathisri",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Indian_pepper.jpg",
+    "width": 1600,
+    "height": 900
+  },
+  "tandoor": {
+    "title": "Tamdyr6",
+    "creator": "Bayram A",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tamdyr6.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "courtyard": {
+    "title": "Karaikkudi-Chettinad Mansion in MM Street-WUS04543",
+    "creator": "Rainer Halama",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Karaikkudi-Chettinad_Mansion_in_MM_Street-WUS04543.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "thousand-windows": {
+    "title": "Karaikkudi-Thousand Window House-WUS04570",
+    "creator": "Rainer Halama",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Karaikkudi-Thousand_Window_House-WUS04570.jpg",
+    "width": 1600,
+    "height": 1067
+  }
+}

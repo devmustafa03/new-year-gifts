@@ -1,0 +1,38 @@
+{
+  "station-monet": {
+    "title": "Claude Monet - Arrival of the Normandy Train, Gare Saint-Lazare - Google Art Project",
+    "creator": "Claude Monet",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Arrival_of_the_Normandy_Train,_Gare_Saint-Lazare_-_Google_Art_Project.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "swatches": {
+    "title": "Viridian(Pigment Green 18) (Left) And Phthalocyanine Green(Pigment Green 7) (Right) Gouache",
+    "creator": "Josh814",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Viridian(Pigment_Green_18)_(Left)_And_Phthalocyanine_Green(Pigment_Green_7)_(Right)_Gouache.jpg",
+    "width": 1600,
+    "height": 867
+  },
+  "jackfruit-split": {
+    "title": "Jack fruit split a",
+    "creator": "Øyvind Holmstad",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jack_fruit_split_a.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "jackfruit-tree": {
+    "title": "Jackfruit tree with fruit",
+    "creator": "Suyash Dwivedi",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jackfruit_tree_with_fruit.jpg",
+    "width": 1600,
+    "height": 1067
+  }
+}

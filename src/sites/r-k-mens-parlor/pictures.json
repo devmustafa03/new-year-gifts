@@ -1,0 +1,29 @@
+{
+  "razor": {
+    "title": "Wacker Rasiermesser auf Streichriemen",
+    "creator": "Frank Schulenburg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wacker_Rasiermesser_auf_Streichriemen.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "haveli": {
+    "title": "1100 Khidkiyon Ki Haveli",
+    "creator": "Sharvarism",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:1100_Khidkiyon_Ki_Haveli.jpg",
+    "width": 1600,
+    "height": 1067
+  },
+  "sunset": {
+    "title": "Sunset in Churu, Rajasthan",
+    "creator": "Sumit Sarswat",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sunset_in_Churu,_Rajasthan.jpg",
+    "width": 1600,
+    "height": 1200
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "painted-houses": {
+    "title": "Shekhawati painted houses",
+    "creator": "Ahron de Leeuw",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shekhawati_painted_houses.jpg",
+    "width": 1280,
+    "height": 870
+  },
+  "indigo": {
+    "title": "Indigofera tinctoria-2-papanasam-tirunelveli-India",
+    "creator": "Yercaud-elango",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Indigofera_tinctoria-2-papanasam-tirunelveli-India.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "painted-arches": {
+    "title": "India Mandawa haveli 09 ni",
+    "creator": "Nicolás Pérez",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:India_Mandawa_haveli_09_ni.JPG",
+    "width": 1600,
+    "height": 1200
+  },
+  "painted-riders": {
+    "title": "India Mandawa haveli 11 ni",
+    "creator": "Nicolás Pérez",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:India_Mandawa_haveli_11_ni.JPG",
+    "width": 1600,
+    "height": 2133
+  },
+  "bangles": {
+    "title": "Vibrant green bangles",
+    "creator": "Pradhan Venugopal",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vibrant_green_bangles.jpg",
+    "width": 1600,
+    "height": 1060
+  }
+}

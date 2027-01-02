@@ -1,0 +1,345 @@
+[
+  {
+    "name": "Grand Ma Bakery",
+    "kind": "amenity=cafe",
+    "metres": 230,
+    "east": 150,
+    "north": -175
+  },
+  {
+    "name": "Banjara Hills",
+    "kind": "place=suburb",
+    "metres": 314,
+    "east": 301,
+    "north": -88
+  },
+  {
+    "name": "Asha Hospital",
+    "kind": "amenity=hospital",
+    "metres": 398,
+    "east": -270,
+    "north": 292
+  },
+  {
+    "name": "NEPHROPLUS KIDNEY CARE HOSPITALS",
+    "kind": "amenity=hospital",
+    "metres": 432,
+    "east": -340,
+    "north": -266
+  },
+  {
+    "name": "Banjara Hills Police Station",
+    "kind": "amenity=police",
+    "metres": 452,
+    "east": -141,
+    "north": 429
+  },
+  {
+    "name": "Green Valley",
+    "kind": "place=neighbourhood",
+    "metres": 461,
+    "east": 264,
+    "north": 378
+  },
+  {
+    "name": "Terrasen Cafe",
+    "kind": "amenity=cafe",
+    "metres": 479,
+    "east": 427,
+    "north": 217
+  },
+  {
+    "name": "Telangana Tea Stall",
+    "kind": "amenity=cafe",
+    "metres": 514,
+    "east": 508,
+    "north": 78
+  },
+  {
+    "name": "Conçu",
+    "kind": "amenity=cafe",
+    "metres": 538,
+    "east": -323,
+    "north": 430
+  },
+  {
+    "name": "Times Hospital",
+    "kind": "amenity=hospital",
+    "metres": 541,
+    "east": 491,
+    "north": 226
+  },
+  {
+    "name": "Vimal Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 560,
+    "east": 560,
+    "north": 5
+  },
+  {
+    "name": "Hibacci - Asian Fusion Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 606,
+    "east": 601,
+    "north": 75
+  },
+  {
+    "name": "Radisson Blu Plaza Hotel",
+    "kind": "tourism=hotel",
+    "metres": 614,
+    "east": 457,
+    "north": 410
+  },
+  {
+    "name": "Cafe Nandini",
+    "kind": "amenity=restaurant",
+    "metres": 625,
+    "east": -606,
+    "north": -151
+  },
+  {
+    "name": "Rock Castle",
+    "kind": "amenity=restaurant",
+    "metres": 629,
+    "east": 568,
+    "north": 271
+  },
+  {
+    "name": "Home Studio",
+    "kind": "amenity=marketplace",
+    "metres": 637,
+    "east": -524,
+    "north": 362
+  },
+  {
+    "name": "Meridian School",
+    "kind": "amenity=school",
+    "metres": 669,
+    "east": 658,
+    "north": 121
+  },
+  {
+    "name": "Sri. NTR & Smt. Basavatarakam Statue",
+    "kind": "historic=monument",
+    "metres": 675,
+    "east": -654,
+    "north": -168
+  },
+  {
+    "name": "Nandi Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 678,
+    "east": -606,
+    "north": 304
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 684,
+    "east": 683,
+    "north": 40
+  },
+  {
+    "name": "Nandi Nagar bus stand",
+    "kind": "amenity=bus_station",
+    "metres": 684,
+    "east": -662,
+    "north": 171
+  },
+  {
+    "name": "Bank of India",
+    "kind": "amenity=bank",
+    "metres": 686,
+    "east": 684,
+    "north": 52
+  },
+  {
+    "name": "Geetasudha Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 696,
+    "east": -685,
+    "north": -123
+  },
+  {
+    "name": "Gauri Shankar Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 703,
+    "east": 517,
+    "north": -477
+  },
+  {
+    "name": "Basavatarakam Indo American Cancer Institute And Research Centre",
+    "kind": "amenity=hospital",
+    "metres": 706,
+    "east": -693,
+    "north": -134
+  },
+  {
+    "name": "Basavatarakam Indo American Cancer Hospital & Research Institute",
+    "kind": "amenity=hospital",
+    "metres": 722,
+    "east": -710,
+    "north": -132
+  },
+  {
+    "name": "Kalakriti art Gallery",
+    "kind": "tourism=museum",
+    "metres": 728,
+    "east": 674,
+    "north": -274
+  },
+  {
+    "name": "Nomad's Nest",
+    "kind": "tourism=hostel",
+    "metres": 732,
+    "east": -315,
+    "north": -661
+  },
+  {
+    "name": "Delhi School of Excellence banjara Hills",
+    "kind": "amenity=school",
+    "metres": 735,
+    "east": 676,
+    "north": 289
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 739,
+    "east": -123,
+    "north": -729
+  },
+  {
+    "name": "Sarvat Bari Park",
+    "kind": "leisure=park",
+    "metres": 747,
+    "east": 633,
+    "north": -396
+  },
+  {
+    "name": "JRD Tata Statue",
+    "kind": "historic=monument",
+    "metres": 751,
+    "east": -738,
+    "north": -138
+  },
+  {
+    "name": "Casa Luxurio",
+    "kind": "tourism=hotel",
+    "metres": 753,
+    "east": 713,
+    "north": 242
+  },
+  {
+    "name": "Roast CCx",
+    "kind": "amenity=cafe",
+    "metres": 755,
+    "east": -510,
+    "north": 557
+  },
+  {
+    "name": "MedPlus",
+    "kind": "amenity=pharmacy",
+    "metres": 775,
+    "east": -659,
+    "north": 408
+  },
+  {
+    "name": "Telangana Study Circle",
+    "kind": "amenity=education",
+    "metres": 787,
+    "east": -782,
+    "north": 91
+  },
+  {
+    "name": "Roastery",
+    "kind": "amenity=cafe",
+    "metres": 789,
+    "east": -586,
+    "north": 528
+  },
+  {
+    "name": "Bhavani Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 797,
+    "east": -574,
+    "north": -553
+  },
+  {
+    "name": "THE BIRTHPLACE",
+    "kind": "amenity=hospital",
+    "metres": 803,
+    "east": -422,
+    "north": 683
+  },
+  {
+    "name": "Gaffar Khan Colony",
+    "kind": "place=neighbourhood",
+    "metres": 826,
+    "east": 738,
+    "north": -370
+  },
+  {
+    "name": "Cafe Mocha",
+    "kind": "amenity=restaurant",
+    "metres": 830,
+    "east": 830,
+    "north": 11
+  },
+  {
+    "name": "Basil",
+    "kind": "amenity=restaurant",
+    "metres": 837,
+    "east": -169,
+    "north": 820
+  },
+  {
+    "name": "Maternal Health and Research Trust",
+    "kind": "amenity=hospital",
+    "metres": 839,
+    "east": -569,
+    "north": 617
+  },
+  {
+    "name": "Mangar Basthi (Basthi Dawakhana)",
+    "kind": "amenity=health_post",
+    "metres": 846,
+    "east": -16,
+    "north": 846
+  },
+  {
+    "name": "Frangipani",
+    "kind": "natural=tree",
+    "metres": 871,
+    "east": 117,
+    "north": -863
+  },
+  {
+    "name": "Hyderabad House",
+    "kind": "amenity=restaurant",
+    "metres": 873,
+    "east": 127,
+    "north": 864
+  },
+  {
+    "name": "Ministers Colony",
+    "kind": "place=neighbourhood",
+    "metres": 889,
+    "east": 325,
+    "north": -828
+  },
+  {
+    "name": "Rainbow Children’s Hospital",
+    "kind": "amenity=hospital",
+    "metres": 943,
+    "east": -546,
+    "north": 769
+  },
+  {
+    "name": "Kasu Brahmananda Reddy National Park",
+    "kind": "tourism=attraction",
+    "metres": 1812,
+    "east": -1802,
+    "north": 188
+  }
+]

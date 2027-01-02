@@ -1,0 +1,54 @@
+{
+  "osm": "node/4170915221",
+  "name": "Sree Kamakshi Silk House",
+  "country": "IN",
+  "kind": "shop=clothes",
+  "phone": "9840856807",
+  "street": "30/60 West Kalmandapam Rd",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "postcode": "600013",
+  "lat": 13.115508,
+  "lon": 80.2899881,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "10:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "22:00"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "22:00"
+      ]
+    ]
+  ]
+}

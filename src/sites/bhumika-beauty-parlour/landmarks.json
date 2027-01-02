@@ -1,0 +1,191 @@
+[
+  {
+    "name": "AFC Chicken Centre",
+    "kind": "amenity=fast_food",
+    "metres": 77,
+    "east": 23,
+    "north": 74
+  },
+  {
+    "name": "Life Line Hospital and Research Center, Sikar",
+    "kind": "amenity=hospital",
+    "metres": 99,
+    "east": 55,
+    "north": 82
+  },
+  {
+    "name": "गोपीनाथ जी का मंदिर",
+    "kind": "amenity=place_of_worship",
+    "metres": 278,
+    "east": -75,
+    "north": -268
+  },
+  {
+    "name": "सुभाश चौक",
+    "kind": "amenity=fountain",
+    "metres": 279,
+    "east": -52,
+    "north": -274
+  },
+  {
+    "name": "Shifa Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 347,
+    "east": -253,
+    "north": 238
+  },
+  {
+    "name": "स्टेट बेैंक ओफ इंडिया",
+    "kind": "amenity=bank",
+    "metres": 365,
+    "east": 226,
+    "north": -287
+  },
+  {
+    "name": "Padmawati Maternity and Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 588,
+    "east": 588,
+    "north": 5
+  },
+  {
+    "name": "Ghanta Ghar",
+    "kind": "amenity=clock",
+    "metres": 594,
+    "east": 15,
+    "north": -594
+  },
+  {
+    "name": "Islamia PG college",
+    "kind": "amenity=college",
+    "metres": 597,
+    "east": 404,
+    "north": 440
+  },
+  {
+    "name": "Chaandpol Gate",
+    "kind": "historic=city_gate",
+    "metres": 616,
+    "east": -173,
+    "north": -591
+  },
+  {
+    "name": "Sikar",
+    "kind": "place=city",
+    "metres": 632,
+    "east": 112,
+    "north": -622
+  },
+  {
+    "name": "Bindal Hospital",
+    "kind": "amenity=hospital",
+    "metres": 690,
+    "east": 690,
+    "north": -22
+  },
+  {
+    "name": "Dr. K.M. Memorial Jain Heart & General Hospital Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 691,
+    "east": 676,
+    "north": -141
+  },
+  {
+    "name": "Shree K.M. Memorial Jain Heart & General Hospital",
+    "kind": "amenity=hospital",
+    "metres": 692,
+    "east": 677,
+    "north": -144
+  },
+  {
+    "name": "Poonam Misthan Bhandaar",
+    "kind": "amenity=restaurant",
+    "metres": 716,
+    "east": -699,
+    "north": -155
+  },
+  {
+    "name": "Charak Kayakalp Hospital",
+    "kind": "amenity=hospital",
+    "metres": 742,
+    "east": 742,
+    "north": 0
+  },
+  {
+    "name": "Bindal Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 759,
+    "east": 759,
+    "north": -16
+  },
+  {
+    "name": "Goyal ENT Hospital",
+    "kind": "amenity=hospital",
+    "metres": 761,
+    "east": 761,
+    "north": 1
+  },
+  {
+    "name": "Jawahar Ji Pandya Ki Dukan",
+    "kind": "amenity=restaurant",
+    "metres": 762,
+    "east": 710,
+    "north": -277
+  },
+  {
+    "name": "Paharia Tower",
+    "kind": "amenity=marketplace",
+    "metres": 763,
+    "east": 709,
+    "north": -282
+  },
+  {
+    "name": "Sheetla Chouk",
+    "kind": "leisure=park",
+    "metres": 764,
+    "east": 188,
+    "north": -741
+  },
+  {
+    "name": "Apple Hospital and Test Tube Baby Centre",
+    "kind": "amenity=hospital",
+    "metres": 826,
+    "east": 681,
+    "north": -468
+  },
+  {
+    "name": "Om Hospital",
+    "kind": "amenity=hospital",
+    "metres": 839,
+    "east": 829,
+    "north": 128
+  },
+  {
+    "name": "Shivji Ka Mandir",
+    "kind": "amenity=place_of_worship",
+    "metres": 855,
+    "east": -759,
+    "north": -393
+  },
+  {
+    "name": "Jhunjhaar Ji Maharaj",
+    "kind": "amenity=place_of_worship",
+    "metres": 883,
+    "east": -579,
+    "north": -667
+  },
+  {
+    "name": "Jeevan Jyoti Hospital, Sikar",
+    "kind": "amenity=hospital",
+    "metres": 896,
+    "east": 679,
+    "north": 585
+  },
+  {
+    "name": "Masjid-E-Suleimaniya",
+    "kind": "amenity=place_of_worship",
+    "metres": 898,
+    "east": -197,
+    "north": -876
+  }
+]

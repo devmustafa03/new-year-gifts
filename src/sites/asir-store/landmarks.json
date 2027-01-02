@@ -1,0 +1,499 @@
+[
+  {
+    "name": "Luke Hospital",
+    "kind": "amenity=hospital",
+    "metres": 533,
+    "east": -475,
+    "north": 241
+  },
+  {
+    "name": "Sengulam",
+    "kind": "railway=station",
+    "metres": 3897,
+    "east": -3678,
+    "north": 1288
+  },
+  {
+    "name": "Sri Gothaparameshwar Sri Sivagami Ambal Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 11554,
+    "east": -4441,
+    "north": 10666
+  },
+  {
+    "name": "Melapalayam",
+    "kind": "place=suburb",
+    "metres": 11762,
+    "east": -46,
+    "north": 11762
+  },
+  {
+    "name": "Arulmigu Venkatachalapati temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 11894,
+    "east": -5467,
+    "north": 10563
+  },
+  {
+    "name": "Koonthankulam-Kadankulam WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 12311,
+    "east": 4894,
+    "north": -11296
+  },
+  {
+    "name": "Palayankottai",
+    "kind": "railway=station",
+    "metres": 12970,
+    "east": 2236,
+    "north": 12776
+  },
+  {
+    "name": "Nanguneri",
+    "kind": "railway=station",
+    "metres": 13109,
+    "east": -5850,
+    "north": -11731
+  },
+  {
+    "name": "Nanguneri (town)",
+    "kind": "place=town",
+    "metres": 13345,
+    "east": -6241,
+    "north": -11796
+  },
+  {
+    "name": "Tirunelveli Government Medical College and Hospital",
+    "kind": "amenity=college",
+    "metres": 13954,
+    "east": 4281,
+    "north": 13281
+  },
+  {
+    "name": "Palayamkottai",
+    "kind": "place=suburb",
+    "metres": 14063,
+    "east": 2285,
+    "north": 13876
+  },
+  {
+    "name": "Seydunganallur",
+    "kind": "railway=station",
+    "metres": 14090,
+    "east": 11894,
+    "north": 7554
+  },
+  {
+    "name": "Thathankulam",
+    "kind": "railway=station",
+    "metres": 14262,
+    "east": 13730,
+    "north": 3858
+  },
+  {
+    "name": "Tirunelveli Town",
+    "kind": "railway=station",
+    "metres": 14275,
+    "east": -3249,
+    "north": 13900
+  },
+  {
+    "name": "Tirunelveli Junction",
+    "kind": "railway=station",
+    "metres": 15166,
+    "east": -884,
+    "north": 15140
+  },
+  {
+    "name": "Tirunelveli",
+    "kind": "place=city",
+    "metres": 15371,
+    "east": -673,
+    "north": 15356
+  },
+  {
+    "name": "Pettai",
+    "kind": "railway=station",
+    "metres": 15403,
+    "east": -6898,
+    "north": 13772
+  },
+  {
+    "name": "Arulmigu Kanakasabapati Sundarambikai Sametha Sundareswarar Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 16657,
+    "east": -13214,
+    "north": 10141
+  },
+  {
+    "name": "Karisoozhntha Nangai Amman Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 16666,
+    "east": -13041,
+    "north": 10377
+  },
+  {
+    "name": "Sri Gnanambikai Sametha Sri Kalahastheeswarar Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 16733,
+    "east": -12901,
+    "north": 10657
+  },
+  {
+    "name": "Thachanallur",
+    "kind": "place=suburb",
+    "metres": 16958,
+    "east": -1520,
+    "north": 16890
+  },
+  {
+    "name": "Sri Venkatasalapati Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 16994,
+    "east": -13198,
+    "north": 10705
+  },
+  {
+    "name": "Adichanallur Archaeological Site",
+    "kind": "historic=archaeological_site",
+    "metres": 17049,
+    "east": 16698,
+    "north": 3442
+  },
+  {
+    "name": "Arulmigu Sivakamithayar Udanurai Kailasanathar Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 18066,
+    "east": -13962,
+    "north": 11465
+  },
+  {
+    "name": "Cheranmahadevi",
+    "kind": "place=town",
+    "metres": 19275,
+    "east": -16678,
+    "north": 9662
+  },
+  {
+    "name": "Aurulmigu Avudayammal Udanurai Ammanathar Swami Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 19379,
+    "east": -15486,
+    "north": 11650
+  },
+  {
+    "name": "Cheranmahadevi (station)",
+    "kind": "railway=station",
+    "metres": 19427,
+    "east": -17023,
+    "north": 9361
+  },
+  {
+    "name": "Kalakkad",
+    "kind": "place=village",
+    "metres": 19726,
+    "east": -17475,
+    "north": -9152
+  },
+  {
+    "name": "Manonmaniam Sundaranar University",
+    "kind": "amenity=university",
+    "metres": 20140,
+    "east": -7189,
+    "north": 18813
+  },
+  {
+    "name": "Dalapatisamudram",
+    "kind": "railway=station",
+    "metres": 20192,
+    "east": -8598,
+    "north": -18270
+  },
+  {
+    "name": "Sathya Vageeswarar Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 20260,
+    "east": -18248,
+    "north": -8802
+  },
+  {
+    "name": "Sri Appan Venkatasalapati Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 20286,
+    "east": -16741,
+    "north": 11457
+  },
+  {
+    "name": "Srivaikuntam",
+    "kind": "railway=station",
+    "metres": 21079,
+    "east": 20855,
+    "north": 3063
+  },
+  {
+    "name": "Talaiyuthu",
+    "kind": "railway=station",
+    "metres": 21098,
+    "east": 1526,
+    "north": 21043
+  },
+  {
+    "name": "Thalaiyuthu",
+    "kind": "place=town",
+    "metres": 21478,
+    "east": 868,
+    "north": 21460
+  },
+  {
+    "name": "Sri Vaikundam Perumal Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 21642,
+    "east": 21269,
+    "north": 4000
+  },
+  {
+    "name": "Srivaikuntam (town)",
+    "kind": "place=town",
+    "metres": 21842,
+    "east": 21466,
+    "north": 4035
+  },
+  {
+    "name": "Thamirabharani",
+    "kind": "waterway=river",
+    "metres": 23410,
+    "east": -18963,
+    "north": 13727
+  },
+  {
+    "name": "Arulmigu Kailasanathar Udanurai Ariyanayaki Ambal temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 23491,
+    "east": -18891,
+    "north": 13962
+  },
+  {
+    "name": "INS Kattabomman",
+    "kind": "man_made=mast",
+    "metres": 23524,
+    "east": 4017,
+    "north": -23178
+  },
+  {
+    "name": "Veeravanallur",
+    "kind": "place=town",
+    "metres": 23810,
+    "east": -21375,
+    "north": 10490
+  },
+  {
+    "name": "Arulmigu Maragathambigai Annai Udanurai Bhuminathar Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 24002,
+    "east": -21001,
+    "north": 11622
+  },
+  {
+    "name": "Thirukkurungudi",
+    "kind": "place=village",
+    "metres": 24252,
+    "east": -16587,
+    "north": -17693
+  },
+  {
+    "name": "Sri Vaishnava Nambi Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 24301,
+    "east": -16629,
+    "north": -17720
+  },
+  {
+    "name": "Alwar Tirunagari",
+    "kind": "railway=station",
+    "metres": 24927,
+    "east": 24917,
+    "north": 707
+  },
+  {
+    "name": "Alwarthirunagari",
+    "kind": "place=village",
+    "metres": 25080,
+    "east": 25046,
+    "north": 1296
+  },
+  {
+    "name": "kizhavaneri",
+    "kind": "place=village",
+    "metres": 25561,
+    "east": -8180,
+    "north": -24217
+  },
+  {
+    "name": "Valiyoor",
+    "kind": "place=town",
+    "metres": 26289,
+    "east": -11828,
+    "north": -23478
+  },
+  {
+    "name": "Gangaikondan spotted Deer WLS",
+    "kind": "leisure=nature_reserve",
+    "metres": 26295,
+    "east": 5540,
+    "north": 25705
+  },
+  {
+    "name": "Ittamozhi",
+    "kind": "place=village",
+    "metres": 26673,
+    "east": 14671,
+    "north": -22276
+  },
+  {
+    "name": "Valliyur",
+    "kind": "railway=station",
+    "metres": 26782,
+    "east": -11236,
+    "north": -24311
+  },
+  {
+    "name": "Mukoodal",
+    "kind": "place=town",
+    "metres": 26821,
+    "east": -21216,
+    "north": 16408
+  },
+  {
+    "name": "Gangaikondan",
+    "kind": "railway=station",
+    "metres": 27088,
+    "east": 7472,
+    "north": 26037
+  },
+  {
+    "name": "Sathankulam",
+    "kind": "place=town",
+    "metres": 27649,
+    "east": 21904,
+    "north": -16872
+  },
+  {
+    "name": "Thiruppudaimaruthur",
+    "kind": "place=village",
+    "metres": 28047,
+    "east": -23882,
+    "north": 14707
+  },
+  {
+    "name": "Arulmigu Aramvalartha Nayagi Udanurai Kulasekaramudayar Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 28107,
+    "east": -26498,
+    "north": 9372
+  },
+  {
+    "name": "Aruldarum Gomati Ambal Udanurai Arulmiku Narumpoonathaswamy Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 28304,
+    "east": -24127,
+    "north": 14798
+  },
+  {
+    "name": "Arulmigu Maragathambikai Sametha Moondreeswarar temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 28364,
+    "east": -24574,
+    "north": 14164
+  },
+  {
+    "name": "Nazareth",
+    "kind": "place=town",
+    "metres": 28404,
+    "east": 28131,
+    "north": -3929
+  },
+  {
+    "name": "Sri Adimoola Gajendra Varathar temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 28553,
+    "east": -24962,
+    "north": 13862
+  },
+  {
+    "name": "Nazareth (station)",
+    "kind": "railway=station",
+    "metres": 28763,
+    "east": 28558,
+    "north": -3432
+  },
+  {
+    "name": "Chittar River",
+    "kind": "waterway=river",
+    "metres": 28965,
+    "east": -6808,
+    "north": 28154
+  },
+  {
+    "name": "Arulmigu Vadivaambigai Ambal Udanurai Manendhiappar Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 29046,
+    "east": -27067,
+    "north": 10537
+  },
+  {
+    "name": "Arulmigu Sivakami Ambal Sametha Sri Bagazhikoothar temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 29209,
+    "east": -27392,
+    "north": 10142
+  },
+  {
+    "name": "Kallidaikurichi",
+    "kind": "railway=station",
+    "metres": 29254,
+    "east": -27656,
+    "north": 9537
+  },
+  {
+    "name": "Kallidaikurichchi",
+    "kind": "place=town",
+    "metres": 29495,
+    "east": -27807,
+    "north": 9835
+  },
+  {
+    "name": "Manur",
+    "kind": "place=village",
+    "metres": 29713,
+    "east": -7021,
+    "north": 28872
+  },
+  {
+    "name": "Thenthiruperai",
+    "kind": "place=village",
+    "metres": 29828,
+    "east": 29815,
+    "north": 875
+  },
+  {
+    "name": "Manimuthar River",
+    "kind": "waterway=stream",
+    "metres": 30342,
+    "east": -27522,
+    "north": -12774
+  },
+  {
+    "name": "Manimuthar River (river)",
+    "kind": "waterway=river",
+    "metres": 30682,
+    "east": -30666,
+    "north": -1006
+  },
+  {
+    "name": "Kalakkad Mundanthurai Tiger Reserve",
+    "kind": "leisure=nature_reserve",
+    "metres": 38632,
+    "east": -38536,
+    "north": 2722
+  }
+]

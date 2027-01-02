@@ -1,0 +1,261 @@
+[
+  {
+    "name": "Arlumigu Kamatchi Amman Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 213,
+    "east": -153,
+    "north": -148
+  },
+  {
+    "name": "Angala Parameshwari Koil Kulam",
+    "kind": "natural=water",
+    "metres": 218,
+    "east": 190,
+    "north": -106
+  },
+  {
+    "name": "Nagamani Hospitals Private Limited",
+    "kind": "amenity=hospital",
+    "metres": 221,
+    "east": -61,
+    "north": 212
+  },
+  {
+    "name": "Adyar Ananda Bhavan",
+    "kind": "amenity=restaurant",
+    "metres": 249,
+    "east": -154,
+    "north": -196
+  },
+  {
+    "name": "Sri Kumaran Multi Speciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 258,
+    "east": 257,
+    "north": -24
+  },
+  {
+    "name": "C.S.I. Rainy Multi Speciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 289,
+    "east": 110,
+    "north": 267
+  },
+  {
+    "name": "CSI Rainy Multi Speciality Hospital",
+    "kind": "amenity=blood_bank",
+    "metres": 290,
+    "east": 77,
+    "north": 280
+  },
+  {
+    "name": "Grace Garden",
+    "kind": "place=neighbourhood",
+    "metres": 329,
+    "east": 161,
+    "north": 287
+  },
+  {
+    "name": "Old Washermanpet",
+    "kind": "place=neighbourhood",
+    "metres": 366,
+    "east": -66,
+    "north": -360
+  },
+  {
+    "name": "A.V. Hospital, Chennai",
+    "kind": "amenity=hospital",
+    "metres": 425,
+    "east": -387,
+    "north": 175
+  },
+  {
+    "name": "Royapuram",
+    "kind": "place=suburb",
+    "metres": 449,
+    "east": 438,
+    "north": -99
+  },
+  {
+    "name": "Subha Hospital",
+    "kind": "amenity=hospital",
+    "metres": 526,
+    "east": 256,
+    "north": -459
+  },
+  {
+    "name": "Sir Theagaraya College",
+    "kind": "railway=stop",
+    "metres": 568,
+    "east": -567,
+    "north": 28
+  },
+  {
+    "name": "Bhagwan Mahaveer Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 588,
+    "east": 188,
+    "north": -557
+  },
+  {
+    "name": "St Annes HSS",
+    "kind": "amenity=school",
+    "metres": 612,
+    "east": 246,
+    "north": -560
+  },
+  {
+    "name": "Chennai Corporation Hospital",
+    "kind": "amenity=hospital",
+    "metres": 615,
+    "east": -600,
+    "north": -135
+  },
+  {
+    "name": "C.S.I. World Redeemer's Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 635,
+    "east": 610,
+    "north": -176
+  },
+  {
+    "name": "Nichani Health Centre",
+    "kind": "amenity=hospital",
+    "metres": 645,
+    "east": 438,
+    "north": -474
+  },
+  {
+    "name": "Kevins Anglo-Indian High School",
+    "kind": "amenity=school",
+    "metres": 647,
+    "east": 486,
+    "north": -427
+  },
+  {
+    "name": "Diabetes Research Centre and M.V.Hospital For Diabetes",
+    "kind": "amenity=hospital",
+    "metres": 691,
+    "east": 566,
+    "north": -397
+  },
+  {
+    "name": "Government Unani Hospital",
+    "kind": "amenity=hospital",
+    "metres": 694,
+    "east": 630,
+    "north": -290
+  },
+  {
+    "name": "Rasi Hospital",
+    "kind": "amenity=hospital",
+    "metres": 706,
+    "east": -452,
+    "north": 542
+  },
+  {
+    "name": "M V Hospital For Diabetes Pvt Ltd",
+    "kind": "amenity=hospital",
+    "metres": 722,
+    "east": 618,
+    "north": -373
+  },
+  {
+    "name": "Government RSRM Lying-In Hospital",
+    "kind": "amenity=hospital",
+    "metres": 730,
+    "east": -138,
+    "north": -717
+  },
+  {
+    "name": "C.S.I. Northwick Girls' Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 739,
+    "east": 691,
+    "north": 263
+  },
+  {
+    "name": "New Logos Telugu Lutheran Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 744,
+    "east": -518,
+    "north": 534
+  },
+  {
+    "name": "TEJAS PARTY HALL",
+    "kind": "amenity=events_venue",
+    "metres": 748,
+    "east": -748,
+    "north": 20
+  },
+  {
+    "name": "Government RSRM Hospital",
+    "kind": "amenity=blood_bank",
+    "metres": 754,
+    "east": -101,
+    "north": -747
+  },
+  {
+    "name": "Nithya Amirtham - Washermenpet",
+    "kind": "amenity=restaurant",
+    "metres": 779,
+    "east": -779,
+    "north": -9
+  },
+  {
+    "name": "Royapuram Brahma Theertham",
+    "kind": "amenity=community_centre",
+    "metres": 793,
+    "east": 223,
+    "north": -761
+  },
+  {
+    "name": "St. Theresa's Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 840,
+    "east": 647,
+    "north": 535
+  },
+  {
+    "name": "MN Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 870,
+    "east": -269,
+    "north": 827
+  },
+  {
+    "name": "Arignar Anna Park, Royapuram",
+    "kind": "leisure=park",
+    "metres": 890,
+    "east": -151,
+    "north": -877
+  },
+  {
+    "name": "St Peters HSS",
+    "kind": "amenity=school",
+    "metres": 892,
+    "east": 567,
+    "north": -688
+  },
+  {
+    "name": "M N Eye Hospital Private Limited, Tondiarpet",
+    "kind": "amenity=hospital",
+    "metres": 896,
+    "east": -253,
+    "north": 860
+  },
+  {
+    "name": "St Peters Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 951,
+    "east": 512,
+    "north": -801
+  },
+  {
+    "name": "Chennai Metro Line 1",
+    "kind": "railway=subway",
+    "metres": 1320,
+    "east": -719,
+    "north": -1107
+  }
+]

@@ -1,0 +1,443 @@
+[
+  {
+    "name": "Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 5,
+    "east": 3,
+    "north": 4
+  },
+  {
+    "name": "St. Peter's State Public School",
+    "kind": "amenity=school",
+    "metres": 54,
+    "east": 15,
+    "north": 52
+  },
+  {
+    "name": "St. Peter's Central/State Public School",
+    "kind": "amenity=school",
+    "metres": 96,
+    "east": 82,
+    "north": 49
+  },
+  {
+    "name": "St. Peter's Central High School",
+    "kind": "amenity=school",
+    "metres": 154,
+    "east": 151,
+    "north": 32
+  },
+  {
+    "name": "Abahaya Anjaneeya Swamy Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 201,
+    "east": -190,
+    "north": 66
+  },
+  {
+    "name": "Sri Matha Hotel",
+    "kind": "tourism=hotel",
+    "metres": 248,
+    "east": 92,
+    "north": 230
+  },
+  {
+    "name": "Fika Cafe",
+    "kind": "amenity=cafe",
+    "metres": 330,
+    "east": 259,
+    "north": -205
+  },
+  {
+    "name": "Ashoka Colony",
+    "kind": "place=neighbourhood",
+    "metres": 405,
+    "east": -276,
+    "north": 297
+  },
+  {
+    "name": "himabindu medical store",
+    "kind": "amenity=pharmacy",
+    "metres": 417,
+    "east": 318,
+    "north": 270
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 437,
+    "east": 334,
+    "north": 282
+  },
+  {
+    "name": "Nakkala Gutta",
+    "kind": "place=suburb",
+    "metres": 441,
+    "east": 441,
+    "north": 4
+  },
+  {
+    "name": "Surya Hospital",
+    "kind": "amenity=hospital",
+    "metres": 528,
+    "east": -527,
+    "north": 28
+  },
+  {
+    "name": "Bhavani Matha Aalayam",
+    "kind": "amenity=place_of_worship",
+    "metres": 538,
+    "east": -536,
+    "north": -43
+  },
+  {
+    "name": "Vigneswara Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 581,
+    "east": -433,
+    "north": -387
+  },
+  {
+    "name": "Venkateshwarla Swamy Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 618,
+    "east": 175,
+    "north": -593
+  },
+  {
+    "name": "New Court Building",
+    "kind": "amenity=courthouse",
+    "metres": 627,
+    "east": 301,
+    "north": -550
+  },
+  {
+    "name": "Gokul Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 658,
+    "east": 240,
+    "north": 613
+  },
+  {
+    "name": "District Court Warangal",
+    "kind": "amenity=courthouse",
+    "metres": 670,
+    "east": 295,
+    "north": -602
+  },
+  {
+    "name": "JMJ High School",
+    "kind": "amenity=school",
+    "metres": 675,
+    "east": 581,
+    "north": -344
+  },
+  {
+    "name": "sri krishna childrens hospital",
+    "kind": "amenity=hospital",
+    "metres": 676,
+    "east": 587,
+    "north": 336
+  },
+  {
+    "name": "Vedadri hospitals",
+    "kind": "amenity=hospital",
+    "metres": 680,
+    "east": -489,
+    "north": -473
+  },
+  {
+    "name": "Senior Civil Judges Court Complex",
+    "kind": "amenity=courthouse",
+    "metres": 697,
+    "east": 232,
+    "north": -657
+  },
+  {
+    "name": "Vignan High School",
+    "kind": "amenity=school",
+    "metres": 708,
+    "east": 514,
+    "north": -487
+  },
+  {
+    "name": "Civil Court",
+    "kind": "amenity=courthouse",
+    "metres": 708,
+    "east": 249,
+    "north": -663
+  },
+  {
+    "name": "nandana gardens",
+    "kind": "leisure=park",
+    "metres": 710,
+    "east": 640,
+    "north": -307
+  },
+  {
+    "name": "G.R. Hospital",
+    "kind": "amenity=hospital",
+    "metres": 716,
+    "east": 574,
+    "north": -428
+  },
+  {
+    "name": "Masjid-e-Khurd",
+    "kind": "amenity=place_of_worship",
+    "metres": 721,
+    "east": 90,
+    "north": -715
+  },
+  {
+    "name": "Sharifian Masjid",
+    "kind": "amenity=place_of_worship",
+    "metres": 723,
+    "east": -299,
+    "north": -658
+  },
+  {
+    "name": "S.R. Coaching Centre(Druva Campus",
+    "kind": "amenity=college",
+    "metres": 732,
+    "east": 560,
+    "north": -472
+  },
+  {
+    "name": "surabhi food court",
+    "kind": "amenity=restaurant",
+    "metres": 744,
+    "east": 593,
+    "north": -450
+  },
+  {
+    "name": "Ladies Hostel",
+    "kind": "tourism=hostel",
+    "metres": 746,
+    "east": -357,
+    "north": -655
+  },
+  {
+    "name": "Kids Care Hospital",
+    "kind": "amenity=hospital",
+    "metres": 747,
+    "east": 589,
+    "north": -459
+  },
+  {
+    "name": "surabi",
+    "kind": "amenity=restaurant",
+    "metres": 751,
+    "east": 563,
+    "north": -497
+  },
+  {
+    "name": "Bank of India",
+    "kind": "amenity=bank",
+    "metres": 759,
+    "east": 490,
+    "north": -579
+  },
+  {
+    "name": "Sri Sai Nursing Home",
+    "kind": "amenity=hospital",
+    "metres": 768,
+    "east": -233,
+    "north": -732
+  },
+  {
+    "name": "Life Line Hospitals",
+    "kind": "amenity=hospital",
+    "metres": 769,
+    "east": 676,
+    "north": 366
+  },
+  {
+    "name": "Suprabha Hotel",
+    "kind": "tourism=hotel",
+    "metres": 775,
+    "east": 704,
+    "north": -324
+  },
+  {
+    "name": "Kalyani hospital",
+    "kind": "amenity=hospital",
+    "metres": 776,
+    "east": 699,
+    "north": 338
+  },
+  {
+    "name": "The Cafe .iin",
+    "kind": "amenity=cafe",
+    "metres": 783,
+    "east": 691,
+    "north": -369
+  },
+  {
+    "name": "KFC - Hanamkonda",
+    "kind": "amenity=fast_food",
+    "metres": 794,
+    "east": 190,
+    "north": -771
+  },
+  {
+    "name": "KFC",
+    "kind": "amenity=fast_food",
+    "metres": 799,
+    "east": 192,
+    "north": -776
+  },
+  {
+    "name": "Cream Stone",
+    "kind": "amenity=ice_cream",
+    "metres": 807,
+    "east": 600,
+    "north": -540
+  },
+  {
+    "name": "Bheesma Fish Mart",
+    "kind": "amenity=restaurant",
+    "metres": 807,
+    "east": -335,
+    "north": -734
+  },
+  {
+    "name": "Haritha hotel",
+    "kind": "tourism=hotel",
+    "metres": 814,
+    "east": 652,
+    "north": -487
+  },
+  {
+    "name": "Rajiv Park",
+    "kind": "leisure=park",
+    "metres": 817,
+    "east": -668,
+    "north": -470
+  },
+  {
+    "name": "Ashwini Hospital - Hanamkonda",
+    "kind": "amenity=hospital",
+    "metres": 820,
+    "east": 812,
+    "north": 116
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "kind": "amenity=bank",
+    "metres": 851,
+    "east": 13,
+    "north": -851
+  },
+  {
+    "name": "Reshma Bakery",
+    "kind": "amenity=fast_food",
+    "metres": 854,
+    "east": -90,
+    "north": -849
+  },
+  {
+    "name": "State bank of india",
+    "kind": "amenity=bank",
+    "metres": 854,
+    "east": 600,
+    "north": -608
+  },
+  {
+    "name": "Papadam’s Blue",
+    "kind": "amenity=restaurant",
+    "metres": 855,
+    "east": 855,
+    "north": 12
+  },
+  {
+    "name": "Andhra Bank",
+    "kind": "amenity=bank",
+    "metres": 864,
+    "east": 856,
+    "north": 117
+  },
+  {
+    "name": "Aparna ENT Hospital",
+    "kind": "amenity=hospital",
+    "metres": 868,
+    "east": -160,
+    "north": -853
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 871,
+    "east": 637,
+    "north": -594
+  },
+  {
+    "name": "Prithvi Hospital",
+    "kind": "amenity=hospital",
+    "metres": 872,
+    "east": 134,
+    "north": -862
+  },
+  {
+    "name": "hanuman temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 884,
+    "east": 708,
+    "north": -529
+  },
+  {
+    "name": "Sri Venkateswara Swamy Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 885,
+    "east": -633,
+    "north": -619
+  },
+  {
+    "name": "Raman High School",
+    "kind": "amenity=school",
+    "metres": 890,
+    "east": -211,
+    "north": -865
+  },
+  {
+    "name": "Rohini Super Speciality Hospital",
+    "kind": "amenity=hospital",
+    "metres": 918,
+    "east": -305,
+    "north": -866
+  },
+  {
+    "name": "grevyard",
+    "kind": "amenity=grave_yard",
+    "metres": 932,
+    "east": 628,
+    "north": -688
+  },
+  {
+    "name": "Vikas Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 1061,
+    "east": -676,
+    "north": 818
+  },
+  {
+    "name": "Police Head Quarters",
+    "kind": "amenity=police",
+    "metres": 1088,
+    "east": 909,
+    "north": 597
+  },
+  {
+    "name": "Srinagar Colony",
+    "kind": "place=neighbourhood",
+    "metres": 1094,
+    "east": -839,
+    "north": 702
+  },
+  {
+    "name": "Vidya Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 1263,
+    "east": -372,
+    "north": 1207
+  }
+]

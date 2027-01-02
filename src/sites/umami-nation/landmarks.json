@@ -1,0 +1,604 @@
+[
+  {
+    "name": "Tandoori Tribes",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "Sri Balaji Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 58,
+    "east": 56,
+    "north": -16
+  },
+  {
+    "name": "Multicare Hospital",
+    "kind": "amenity=hospital",
+    "metres": 95,
+    "east": -81,
+    "north": -49
+  },
+  {
+    "name": "Annai homestay",
+    "kind": "tourism=chalet",
+    "metres": 161,
+    "east": -140,
+    "north": -79
+  },
+  {
+    "name": "Saravana Bhavan",
+    "kind": "amenity=fast_food",
+    "metres": 220,
+    "east": -220,
+    "north": -7
+  },
+  {
+    "name": "Tasmac",
+    "kind": "amenity=bar",
+    "metres": 261,
+    "east": -239,
+    "north": 105
+  },
+  {
+    "name": "Union bank of India",
+    "kind": "amenity=bank",
+    "metres": 276,
+    "east": -236,
+    "north": 143
+  },
+  {
+    "name": "Hotel sadhguru grand",
+    "kind": "tourism=motel",
+    "metres": 307,
+    "east": -228,
+    "north": 205
+  },
+  {
+    "name": "காரைக்குடி",
+    "kind": "amenity=bus_station",
+    "metres": 307,
+    "east": -304,
+    "north": 44
+  },
+  {
+    "name": "Police Help Line",
+    "kind": "amenity=police",
+    "metres": 308,
+    "east": -308,
+    "north": -4
+  },
+  {
+    "name": "Nachiappa Apartments",
+    "kind": "tourism=apartment",
+    "metres": 321,
+    "east": -249,
+    "north": 202
+  },
+  {
+    "name": "IndusInd Bank",
+    "kind": "amenity=bank",
+    "metres": 322,
+    "east": 317,
+    "north": -59
+  },
+  {
+    "name": "Hotel Silver Spoon",
+    "kind": "amenity=restaurant",
+    "metres": 328,
+    "east": -310,
+    "north": 107
+  },
+  {
+    "name": "Silver Star",
+    "kind": "amenity=events_venue",
+    "metres": 335,
+    "east": -318,
+    "north": 106
+  },
+  {
+    "name": "Karaikudi Municipal Park",
+    "kind": "leisure=park",
+    "metres": 351,
+    "east": -345,
+    "north": -63
+  },
+  {
+    "name": "Hotal Aryaas",
+    "kind": "amenity=restaurant",
+    "metres": 375,
+    "east": -371,
+    "north": 57
+  },
+  {
+    "name": "Subramaniapuram Park",
+    "kind": "leisure=park",
+    "metres": 380,
+    "east": 365,
+    "north": -106
+  },
+  {
+    "name": "Sridhar Eye Hospital",
+    "kind": "amenity=hospital",
+    "metres": 388,
+    "east": -53,
+    "north": -384
+  },
+  {
+    "name": "Hotel Jagan",
+    "kind": "tourism=motel",
+    "metres": 397,
+    "east": -372,
+    "north": 140
+  },
+  {
+    "name": "SMS Lodge",
+    "kind": "tourism=hotel",
+    "metres": 418,
+    "east": -394,
+    "north": 140
+  },
+  {
+    "name": "Pasumpon Muthuramalinga Statue",
+    "kind": "tourism=artwork",
+    "metres": 434,
+    "east": -434,
+    "north": -5
+  },
+  {
+    "name": "Jedaiah Steve Hospital",
+    "kind": "amenity=hospital",
+    "metres": 443,
+    "east": 79,
+    "north": 436
+  },
+  {
+    "name": "Madurai famous jigarthanda",
+    "kind": "amenity=fast_food",
+    "metres": 453,
+    "east": -418,
+    "north": 175
+  },
+  {
+    "name": "Manoharan Hospital",
+    "kind": "amenity=hospital",
+    "metres": 456,
+    "east": -401,
+    "north": -218
+  },
+  {
+    "name": "Karpom Karpipom",
+    "kind": "amenity=kindergarten",
+    "metres": 461,
+    "east": -206,
+    "north": -412
+  },
+  {
+    "name": "Sri Sai Complex",
+    "kind": "tourism=apartment",
+    "metres": 468,
+    "east": 451,
+    "north": -125
+  },
+  {
+    "name": "Burma Food",
+    "kind": "amenity=fast_food",
+    "metres": 471,
+    "east": -422,
+    "north": 210
+  },
+  {
+    "name": "Om Herbals",
+    "kind": "amenity=hospital",
+    "metres": 472,
+    "east": -383,
+    "north": 275
+  },
+  {
+    "name": "Chettinad Nonveg Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 475,
+    "east": -454,
+    "north": 140
+  },
+  {
+    "name": "Kannadasan Mani Mandabam",
+    "kind": "amenity=conference_centre",
+    "metres": 485,
+    "east": -483,
+    "north": 43
+  },
+  {
+    "name": "Jainika Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 488,
+    "east": -457,
+    "north": 170
+  },
+  {
+    "name": "Ponni's Mess",
+    "kind": "amenity=restaurant",
+    "metres": 495,
+    "east": 494,
+    "north": -29
+  },
+  {
+    "name": "Amaravathi Hall",
+    "kind": "amenity=townhall",
+    "metres": 497,
+    "east": -441,
+    "north": -229
+  },
+  {
+    "name": "Karaikudi Kitchen",
+    "kind": "amenity=restaurant",
+    "metres": 500,
+    "east": -403,
+    "north": 296
+  },
+  {
+    "name": "RJR Herbal Hospital",
+    "kind": "amenity=hospital",
+    "metres": 503,
+    "east": -316,
+    "north": 391
+  },
+  {
+    "name": "Karaikudi",
+    "kind": "place=city",
+    "metres": 517,
+    "east": -514,
+    "north": -54
+  },
+  {
+    "name": "Thambiran Maternity & Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 525,
+    "east": -485,
+    "north": 200
+  },
+  {
+    "name": "J.S. hospital",
+    "kind": "amenity=hospital",
+    "metres": 535,
+    "east": 62,
+    "north": 531
+  },
+  {
+    "name": "Soodamanipuram",
+    "kind": "place=suburb",
+    "metres": 537,
+    "east": 233,
+    "north": -484
+  },
+  {
+    "name": "TKS Hospital",
+    "kind": "amenity=hospital",
+    "metres": 538,
+    "east": -531,
+    "north": -86
+  },
+  {
+    "name": "LT Lodge",
+    "kind": "tourism=hotel",
+    "metres": 564,
+    "east": -564,
+    "north": 10
+  },
+  {
+    "name": "Women Police Station",
+    "kind": "amenity=police",
+    "metres": 579,
+    "east": -527,
+    "north": 241
+  },
+  {
+    "name": "New Court",
+    "kind": "amenity=courthouse",
+    "metres": 597,
+    "east": -455,
+    "north": 387
+  },
+  {
+    "name": "Amma Unavagam",
+    "kind": "amenity=restaurant",
+    "metres": 599,
+    "east": -432,
+    "north": 415
+  },
+  {
+    "name": "North Police Station",
+    "kind": "amenity=police",
+    "metres": 601,
+    "east": -551,
+    "north": 240
+  },
+  {
+    "name": "Karaikudi Municipal Soodamanipuram Park 3",
+    "kind": "leisure=park",
+    "metres": 610,
+    "east": 460,
+    "north": -401
+  },
+  {
+    "name": "Maharaja Party Hall",
+    "kind": "amenity=events_venue",
+    "metres": 617,
+    "east": 58,
+    "north": 614
+  },
+  {
+    "name": "National Institute of Hotel Management and Catering Technology",
+    "kind": "amenity=college",
+    "metres": 624,
+    "east": 56,
+    "north": 621
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 632,
+    "east": -22,
+    "north": 632
+  },
+  {
+    "name": "Chellappa Medical",
+    "kind": "amenity=pharmacy",
+    "metres": 642,
+    "east": 640,
+    "north": -50
+  },
+  {
+    "name": "Karaikudi Head Post Office",
+    "kind": "amenity=post_office",
+    "metres": 655,
+    "east": -524,
+    "north": 393
+  },
+  {
+    "name": "TASMAC",
+    "kind": "amenity=bar",
+    "metres": 656,
+    "east": -485,
+    "north": -441
+  },
+  {
+    "name": "Juice 700",
+    "kind": "amenity=restaurant",
+    "metres": 662,
+    "east": -662,
+    "north": -10
+  },
+  {
+    "name": "Alagappa Model Hr Sec School",
+    "kind": "amenity=school",
+    "metres": 665,
+    "east": 447,
+    "north": 492
+  },
+  {
+    "name": "KMC Hospital",
+    "kind": "amenity=hospital",
+    "metres": 667,
+    "east": -489,
+    "north": -454
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 678,
+    "east": -545,
+    "north": 403
+  },
+  {
+    "name": "Mumbai Kulfi",
+    "kind": "amenity=ice_cream",
+    "metres": 679,
+    "east": 276,
+    "north": 620
+  },
+  {
+    "name": "Srinivas Children Hospital",
+    "kind": "amenity=hospital",
+    "metres": 693,
+    "east": -690,
+    "north": -68
+  },
+  {
+    "name": "Indian Overseas Bank",
+    "kind": "amenity=bank",
+    "metres": 701,
+    "east": -292,
+    "north": 637
+  },
+  {
+    "name": "Karaikudi Badminton Club",
+    "kind": "leisure=pitch",
+    "metres": 713,
+    "east": 646,
+    "north": -301
+  },
+  {
+    "name": "Vasan Eye Care Hospital",
+    "kind": "amenity=hospital",
+    "metres": 715,
+    "east": -305,
+    "north": 647
+  },
+  {
+    "name": "ibaco",
+    "kind": "amenity=ice_cream",
+    "metres": 719,
+    "east": -719,
+    "north": 12
+  },
+  {
+    "name": "Aarya bhavan",
+    "kind": "amenity=restaurant",
+    "metres": 741,
+    "east": -406,
+    "north": 620
+  },
+  {
+    "name": "Rajiv Gandhi Statue",
+    "kind": "tourism=artwork",
+    "metres": 751,
+    "east": -429,
+    "north": 617
+  },
+  {
+    "name": "IDBI Bank",
+    "kind": "amenity=bank",
+    "metres": 763,
+    "east": -280,
+    "north": 710
+  },
+  {
+    "name": "South Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 766,
+    "east": -332,
+    "north": 690
+  },
+  {
+    "name": "Brinthavan Residency",
+    "kind": "tourism=hotel",
+    "metres": 770,
+    "east": -76,
+    "north": -766
+  },
+  {
+    "name": "Sahaya Matha Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 771,
+    "east": -639,
+    "north": 431
+  },
+  {
+    "name": "State bank of India",
+    "kind": "amenity=bank",
+    "metres": 773,
+    "east": -429,
+    "north": 643
+  },
+  {
+    "name": "Raj Childerns Hospital",
+    "kind": "amenity=hospital",
+    "metres": 779,
+    "east": -549,
+    "north": 552
+  },
+  {
+    "name": "Karaikudi Municipal Soodamanipuram Park 1",
+    "kind": "leisure=park",
+    "metres": 780,
+    "east": 454,
+    "north": -634
+  },
+  {
+    "name": "Sarawathi Mahal",
+    "kind": "amenity=events_venue",
+    "metres": 789,
+    "east": -789,
+    "north": -23
+  },
+  {
+    "name": "Fitness Club",
+    "kind": "leisure=fitness_centre",
+    "metres": 790,
+    "east": -445,
+    "north": -653
+  },
+  {
+    "name": "Shri Visaalakshi Women's Hostel",
+    "kind": "tourism=hostel",
+    "metres": 799,
+    "east": -328,
+    "north": 729
+  },
+  {
+    "name": "PLP Palace",
+    "kind": "amenity=events_venue",
+    "metres": 806,
+    "east": -259,
+    "north": -763
+  },
+  {
+    "name": "Vallal Dr. Alagappar Museum",
+    "kind": "tourism=museum",
+    "metres": 822,
+    "east": 532,
+    "north": 627
+  },
+  {
+    "name": "L.C.T.L Palaniappa Chettiar Memorial Auditorium",
+    "kind": "amenity=conference_centre",
+    "metres": 831,
+    "east": 650,
+    "north": 518
+  },
+  {
+    "name": "Apurva Marriage Hall",
+    "kind": "amenity=events_venue",
+    "metres": 834,
+    "east": 30,
+    "north": -833
+  },
+  {
+    "name": "Murugu Tea Stall",
+    "kind": "amenity=cafe",
+    "metres": 840,
+    "east": -840,
+    "north": 10
+  },
+  {
+    "name": "Royal Mess",
+    "kind": "amenity=restaurant",
+    "metres": 852,
+    "east": -445,
+    "north": -727
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 857,
+    "east": -440,
+    "north": 736
+  },
+  {
+    "name": "Alagappa University College of Education",
+    "kind": "amenity=college",
+    "metres": 860,
+    "east": 477,
+    "north": 716
+  },
+  {
+    "name": "Nachiappa's royal apartments",
+    "kind": "tourism=apartment",
+    "metres": 867,
+    "east": -627,
+    "north": 599
+  },
+  {
+    "name": "SD Residency",
+    "kind": "tourism=hotel",
+    "metres": 873,
+    "east": 29,
+    "north": -873
+  },
+  {
+    "name": "Subramaniyapuram",
+    "kind": "place=neighbourhood",
+    "metres": 893,
+    "east": -300,
+    "north": 841
+  },
+  {
+    "name": "Alagappa University",
+    "kind": "amenity=university",
+    "metres": 1434,
+    "east": 1330,
+    "north": 535
+  }
+]

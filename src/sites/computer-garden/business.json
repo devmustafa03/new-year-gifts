@@ -1,0 +1,59 @@
+{
+  "osm": "node/13729830301",
+  "name": "Computer Garden",
+  "country": "IN",
+  "kind": "shop=computer",
+  "phone": "",
+  "street": "29B4 SPACOMPLEX Alexander Press Road",
+  "city": "Nagercoil",
+  "state": "Tamil Nadu",
+  "postcode": "629001",
+  "lat": 8.1829364,
+  "lon": 77.4315043,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [
+      [
+        "10:00",
+        "20:30"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:30"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:30"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:30"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:30"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:30"
+      ]
+    ],
+    [
+      [
+        "10:00",
+        "20:30"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Marwari Sahayak Samiti Hospital",
+    "kind": "amenity=hospital",
+    "metres": 310,
+    "east": -298,
+    "north": -86
+  },
+  {
+    "name": "Ratangarh",
+    "kind": "place=town",
+    "metres": 429,
+    "east": -42,
+    "north": -427
+  },
+  {
+    "name": "Govt. Hospital, Ratangarh",
+    "kind": "amenity=hospital",
+    "metres": 854,
+    "east": -168,
+    "north": -837
+  },
+  {
+    "name": "Ratangarh General Hospital Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 855,
+    "east": -165,
+    "north": -839
+  },
+  {
+    "name": "Ratangarh Junction",
+    "kind": "railway=station",
+    "metres": 1095,
+    "east": -13,
+    "north": -1095
+  },
+  {
+    "name": "Payli",
+    "kind": "railway=station",
+    "metres": 6301,
+    "east": -5967,
+    "north": -2023
+  },
+  {
+    "name": "Golsar",
+    "kind": "railway=halt",
+    "metres": 11330,
+    "east": -7660,
+    "north": 8348
+  },
+  {
+    "name": "Rajaldesar",
+    "kind": "railway=station",
+    "metres": 15274,
+    "east": -14419,
+    "north": -5038
+  },
+  {
+    "name": "Molisar",
+    "kind": "railway=station",
+    "metres": 15750,
+    "east": 13931,
+    "north": 7348
+  },
+  {
+    "name": "Rajaldesar (town)",
+    "kind": "place=town",
+    "metres": 15871,
+    "east": -14846,
+    "north": -5611
+  },
+  {
+    "name": "Melusar",
+    "kind": "railway=halt",
+    "metres": 17081,
+    "east": -8855,
+    "north": 14607
+  },
+  {
+    "name": "Parhihara",
+    "kind": "railway=station",
+    "metres": 19005,
+    "east": -7368,
+    "north": -17519
+  },
+  {
+    "name": "Shri Makrinath Nagar",
+    "kind": "railway=halt",
+    "metres": 20731,
+    "east": 18026,
+    "north": 10240
+  },
+  {
+    "name": "Juharpura",
+    "kind": "railway=station",
+    "metres": 24877,
+    "east": 21195,
+    "north": 13024
+  },
+  {
+    "name": "Parsneu",
+    "kind": "railway=station",
+    "metres": 25472,
+    "east": -25075,
+    "north": -4482
+  }
+]

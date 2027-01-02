@@ -1,0 +1,54 @@
+{
+  "osm": "node/14026115201",
+  "name": "Asir Store",
+  "country": "IN",
+  "kind": "shop=hardware",
+  "phone": "",
+  "street": "Main road, Maruthakulam",
+  "city": "Moontradaippu",
+  "state": "Tamil Nadu",
+  "postcode": "627151",
+  "lat": 8.5952232,
+  "lon": 77.7163718,
+  "social": "",
+  "timeZone": "Asia/Kolkata",
+  "week": [
+    [],
+    [
+      [
+        "08:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "18:00"
+      ]
+    ],
+    [
+      [
+        "08:00",
+        "18:00"
+      ]
+    ]
+  ]
+}

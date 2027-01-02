@@ -1,0 +1,611 @@
+[
+  {
+    "name": "The Viridian Plate",
+    "kind": "amenity=restaurant",
+    "metres": 0,
+    "east": 0,
+    "north": 0
+  },
+  {
+    "name": "MM Hostel",
+    "kind": "tourism=hostel",
+    "metres": 86,
+    "east": -82,
+    "north": -27
+  },
+  {
+    "name": "Panuval Book Shop",
+    "kind": "amenity=library",
+    "metres": 116,
+    "east": -68,
+    "north": -94
+  },
+  {
+    "name": "Bismi Biryani",
+    "kind": "amenity=fast_food",
+    "metres": 129,
+    "east": 71,
+    "north": -108
+  },
+  {
+    "name": "Auto Stand",
+    "kind": "amenity=taxi",
+    "metres": 134,
+    "east": -116,
+    "north": -67
+  },
+  {
+    "name": "Government Playground",
+    "kind": "leisure=park",
+    "metres": 144,
+    "east": 73,
+    "north": 124
+  },
+  {
+    "name": "Five star",
+    "kind": "amenity=restaurant",
+    "metres": 152,
+    "east": 79,
+    "north": -130
+  },
+  {
+    "name": "Hot Chips",
+    "kind": "amenity=restaurant",
+    "metres": 169,
+    "east": -167,
+    "north": -29
+  },
+  {
+    "name": "Shakti Guest House",
+    "kind": "tourism=guest_house",
+    "metres": 178,
+    "east": -171,
+    "north": -49
+  },
+  {
+    "name": "Saardar ji Kulfi",
+    "kind": "amenity=restaurant",
+    "metres": 181,
+    "east": -172,
+    "north": -56
+  },
+  {
+    "name": "S2 Theyagaraja",
+    "kind": "amenity=cinema",
+    "metres": 187,
+    "east": -130,
+    "north": 135
+  },
+  {
+    "name": "Bait Al Mandi",
+    "kind": "amenity=restaurant",
+    "metres": 188,
+    "east": -153,
+    "north": 109
+  },
+  {
+    "name": "J6 Police Station",
+    "kind": "amenity=police",
+    "metres": 202,
+    "east": -179,
+    "north": -94
+  },
+  {
+    "name": "Akasaka",
+    "kind": "amenity=restaurant",
+    "metres": 207,
+    "east": -206,
+    "north": -15
+  },
+  {
+    "name": "Hotel City Gate",
+    "kind": "tourism=hotel",
+    "metres": 211,
+    "east": -205,
+    "north": -52
+  },
+  {
+    "name": "Indian Overseas Bank",
+    "kind": "amenity=bank",
+    "metres": 212,
+    "east": -212,
+    "north": 5
+  },
+  {
+    "name": "Gold's Gym",
+    "kind": "leisure=fitness_centre",
+    "metres": 223,
+    "east": -140,
+    "north": 173
+  },
+  {
+    "name": "Unlock",
+    "kind": "amenity=bar",
+    "metres": 234,
+    "east": 106,
+    "north": 209
+  },
+  {
+    "name": "lovely",
+    "kind": "amenity=cafe",
+    "metres": 238,
+    "east": -222,
+    "north": -86
+  },
+  {
+    "name": "Keys Kattima",
+    "kind": "tourism=hotel",
+    "metres": 242,
+    "east": 107,
+    "north": 217
+  },
+  {
+    "name": "Thiruvanmiyur MTC Terminus",
+    "kind": "amenity=bus_station",
+    "metres": 250,
+    "east": 190,
+    "north": -163
+  },
+  {
+    "name": "Ashwini Hospital",
+    "kind": "amenity=hospital",
+    "metres": 270,
+    "east": 258,
+    "north": 80
+  },
+  {
+    "name": "Aavin Shop",
+    "kind": "amenity=ice_cream",
+    "metres": 289,
+    "east": 39,
+    "north": -286
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 309,
+    "east": -145,
+    "north": 273
+  },
+  {
+    "name": "அருள்மிகு வான்மீகி முனிவர் திருக்கோயில்",
+    "kind": "amenity=place_of_worship",
+    "metres": 314,
+    "east": 232,
+    "north": -212
+  },
+  {
+    "name": "Full time branch library, Tiruvanmiyur",
+    "kind": "amenity=library",
+    "metres": 335,
+    "east": 234,
+    "north": -240
+  },
+  {
+    "name": "Sri Sankara Vidyashram HSS",
+    "kind": "amenity=school",
+    "metres": 341,
+    "east": -59,
+    "north": -336
+  },
+  {
+    "name": "Starlight Hospitals Pvt Ltd",
+    "kind": "amenity=hospital",
+    "metres": 348,
+    "east": 280,
+    "north": -206
+  },
+  {
+    "name": "SMK Hospital",
+    "kind": "amenity=hospital",
+    "metres": 354,
+    "east": 283,
+    "north": -213
+  },
+  {
+    "name": "Corporation School",
+    "kind": "amenity=school",
+    "metres": 354,
+    "east": -305,
+    "north": 180
+  },
+  {
+    "name": "Hotel Bharani (Veg)",
+    "kind": "amenity=restaurant",
+    "metres": 373,
+    "east": -155,
+    "north": 339
+  },
+  {
+    "name": "corporation hospital",
+    "kind": "amenity=hospital",
+    "metres": 402,
+    "east": -26,
+    "north": -401
+  },
+  {
+    "name": "Dosa the Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 407,
+    "east": 346,
+    "north": -215
+  },
+  {
+    "name": "Kamaraj Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 440,
+    "east": -295,
+    "north": -326
+  },
+  {
+    "name": "Sriram Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 441,
+    "east": 329,
+    "north": 294
+  },
+  {
+    "name": "Annapoorna Veg Hotel",
+    "kind": "amenity=restaurant",
+    "metres": 446,
+    "east": 353,
+    "north": -272
+  },
+  {
+    "name": "Indian Bank",
+    "kind": "amenity=bank",
+    "metres": 455,
+    "east": 358,
+    "north": -281
+  },
+  {
+    "name": "Marudeeswarar Temple",
+    "kind": "historic=monument",
+    "metres": 460,
+    "east": 256,
+    "north": -382
+  },
+  {
+    "name": "Thyagaraja Kalyana Mandapam",
+    "kind": "amenity=events_venue",
+    "metres": 476,
+    "east": 164,
+    "north": -447
+  },
+  {
+    "name": "Kamraj nagar",
+    "kind": "place=locality",
+    "metres": 487,
+    "east": -32,
+    "north": -486
+  },
+  {
+    "name": "Yes Bank",
+    "kind": "amenity=bank",
+    "metres": 511,
+    "east": -192,
+    "north": 474
+  },
+  {
+    "name": "Marundeeshwara Temple Tank",
+    "kind": "natural=water",
+    "metres": 516,
+    "east": 417,
+    "north": -304
+  },
+  {
+    "name": "Sri Annalaxmi Sweets and Snacks",
+    "kind": "amenity=fast_food",
+    "metres": 525,
+    "east": 470,
+    "north": -234
+  },
+  {
+    "name": "Kalakshetra Foundation",
+    "kind": "amenity=arts_centre",
+    "metres": 527,
+    "east": 526,
+    "north": 31
+  },
+  {
+    "name": "temple pond",
+    "kind": "natural=water",
+    "metres": 528,
+    "east": 332,
+    "north": -411
+  },
+  {
+    "name": "Tt Ranganathan Clinical Research Foundation",
+    "kind": "amenity=hospital",
+    "metres": 532,
+    "east": -279,
+    "north": 453
+  },
+  {
+    "name": "IMPCOPS Traditional Hospital",
+    "kind": "amenity=hospital",
+    "metres": 533,
+    "east": -33,
+    "north": 532
+  },
+  {
+    "name": "Native Tiffins",
+    "kind": "amenity=restaurant",
+    "metres": 535,
+    "east": 476,
+    "north": -245
+  },
+  {
+    "name": "Corporation Hospital",
+    "kind": "amenity=hospital",
+    "metres": 558,
+    "east": 426,
+    "north": 360
+  },
+  {
+    "name": "Sharadha Hall",
+    "kind": "amenity=events_venue",
+    "metres": 577,
+    "east": -93,
+    "north": -569
+  },
+  {
+    "name": "friends snacks",
+    "kind": "amenity=restaurant",
+    "metres": 608,
+    "east": 441,
+    "north": -419
+  },
+  {
+    "name": "West Avenue Road",
+    "kind": "bridge=yes",
+    "metres": 611,
+    "east": -609,
+    "north": -45
+  },
+  {
+    "name": "Mahatma Gandhi",
+    "kind": "tourism=artwork",
+    "metres": 625,
+    "east": 439,
+    "north": 445
+  },
+  {
+    "name": "Thiruvanmiyur Post Office",
+    "kind": "amenity=post_office",
+    "metres": 627,
+    "east": -278,
+    "north": -562
+  },
+  {
+    "name": "Tidel Park Link Road",
+    "kind": "bridge=yes",
+    "metres": 647,
+    "east": -639,
+    "north": -102
+  },
+  {
+    "name": "Uma Sankaran Siddha Hospital",
+    "kind": "amenity=hospital",
+    "metres": 648,
+    "east": 528,
+    "north": 375
+  },
+  {
+    "name": "Tiruvanmiyur",
+    "kind": "railway=stop",
+    "metres": 654,
+    "east": -651,
+    "north": 59
+  },
+  {
+    "name": "Buckingham Canal Green",
+    "kind": "leisure=park",
+    "metres": 654,
+    "east": -560,
+    "north": -337
+  },
+  {
+    "name": "Pamban Sitthar Samadhi",
+    "kind": "amenity=place_of_worship",
+    "metres": 655,
+    "east": 622,
+    "north": 204
+  },
+  {
+    "name": "Radhakrishnan Nagar",
+    "kind": "place=locality",
+    "metres": 694,
+    "east": 153,
+    "north": 677
+  },
+  {
+    "name": "Miracle AG Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 748,
+    "east": 198,
+    "north": 721
+  },
+  {
+    "name": "Dr Swaminathan Iyer Library",
+    "kind": "amenity=library",
+    "metres": 761,
+    "east": 691,
+    "north": 320
+  },
+  {
+    "name": "Sacred Heart College",
+    "kind": "amenity=college",
+    "metres": 763,
+    "east": -233,
+    "north": -727
+  },
+  {
+    "name": "Thirumudi Vinayagar Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 784,
+    "east": 158,
+    "north": -768
+  },
+  {
+    "name": "Thiruvanmiyur",
+    "kind": "place=suburb",
+    "metres": 789,
+    "east": 742,
+    "north": -268
+  },
+  {
+    "name": "National Institute of Fashion Technology - NIFT Chennai",
+    "kind": "amenity=college",
+    "metres": 790,
+    "east": -659,
+    "north": -436
+  },
+  {
+    "name": "Lattice Bridge",
+    "kind": "bridge=yes",
+    "metres": 798,
+    "east": -392,
+    "north": -695
+  },
+  {
+    "name": "Lakshmi Maternity Hospital",
+    "kind": "amenity=hospital",
+    "metres": 805,
+    "east": -514,
+    "north": 620
+  },
+  {
+    "name": "MRTS",
+    "kind": "bridge=yes",
+    "metres": 816,
+    "east": -728,
+    "north": 368
+  },
+  {
+    "name": "Besant Theosophical High School",
+    "kind": "amenity=school",
+    "metres": 819,
+    "east": 738,
+    "north": 356
+  },
+  {
+    "name": "Thiruvanmiyur Corporation School",
+    "kind": "amenity=school",
+    "metres": 847,
+    "east": 382,
+    "north": -756
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 851,
+    "east": -195,
+    "north": 828
+  },
+  {
+    "name": "Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 855,
+    "east": -631,
+    "north": 577
+  },
+  {
+    "name": "Taj Wellington Mews",
+    "kind": "tourism=hotel",
+    "metres": 858,
+    "east": -808,
+    "north": 289
+  },
+  {
+    "name": "National Institute of Technical Teachers' Training and Research",
+    "kind": "amenity=college",
+    "metres": 859,
+    "east": -857,
+    "north": -65
+  },
+  {
+    "name": "Sri Ramachandra Convention Centre",
+    "kind": "amenity=conference_centre",
+    "metres": 879,
+    "east": 10,
+    "north": -879
+  },
+  {
+    "name": "Jayam Polyclinc",
+    "kind": "amenity=hospital",
+    "metres": 893,
+    "east": 299,
+    "north": 841
+  },
+  {
+    "name": "Spastic Society of india",
+    "kind": "amenity=school",
+    "metres": 893,
+    "east": -823,
+    "north": -346
+  },
+  {
+    "name": "Kalakshetra School of Fine Arts",
+    "kind": "amenity=college",
+    "metres": 897,
+    "east": 892,
+    "north": -99
+  },
+  {
+    "name": "Elango Nagar",
+    "kind": "place=locality",
+    "metres": 1655,
+    "east": -552,
+    "north": -1560
+  },
+  {
+    "name": "Line 3: Madhavaram → SIPCOT (u/c)",
+    "kind": "railway=construction",
+    "metres": 8698,
+    "east": -508,
+    "north": 8683
+  },
+  {
+    "name": "Line 3: SIPCOT → Madhavaram (u/c)",
+    "kind": "railway=construction",
+    "metres": 8700,
+    "east": -513,
+    "north": 8685
+  },
+  {
+    "name": "Line 3: Madhavaram → SIPCOT (u/c) (viaduct)",
+    "kind": "bridge=viaduct",
+    "metres": 9892,
+    "east": -2319,
+    "north": -9616
+  },
+  {
+    "name": "Line 3: SIPCOT → Madhavaram (u/c) (viaduct)",
+    "kind": "bridge=viaduct",
+    "metres": 9896,
+    "east": -2325,
+    "north": -9619
+  },
+  {
+    "name": "Buckingham Kaalvaai",
+    "kind": "waterway=canal",
+    "metres": 45706,
+    "east": -17338,
+    "north": -42290
+  },
+  {
+    "name": "Buckingham Canal",
+    "kind": "waterway=canal",
+    "metres": 106484,
+    "east": -12940,
+    "north": 105695
+  },
+  {
+    "name": "Kommamuru Canal",
+    "kind": "waterway=canal",
+    "metres": 224498,
+    "east": 84035,
+    "north": 208177
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Canaan",
+    "kind": "tourism=hotel",
+    "metres": 67,
+    "east": -39,
+    "north": -55
+  },
+  {
+    "name": "Tower Junction",
+    "kind": "place=locality",
+    "metres": 101,
+    "east": 4,
+    "north": 101
+  },
+  {
+    "name": "Clock Tower",
+    "kind": "tourism=attraction",
+    "metres": 113,
+    "east": 10,
+    "north": 113
+  },
+  {
+    "name": "Nagercoil",
+    "kind": "place=city",
+    "metres": 117,
+    "east": 4,
+    "north": 117
+  },
+  {
+    "name": "Canara Bank",
+    "kind": "amenity=bank",
+    "metres": 127,
+    "east": -71,
+    "north": 105
+  },
+  {
+    "name": "Hotel Prabhu",
+    "kind": "amenity=restaurant",
+    "metres": 127,
+    "east": 84,
+    "north": 95
+  },
+  {
+    "name": "Maharaja Bar",
+    "kind": "amenity=pub",
+    "metres": 132,
+    "east": -124,
+    "north": -46
+  },
+  {
+    "name": "Lakshmi Hospital",
+    "kind": "amenity=hospital",
+    "metres": 142,
+    "east": -27,
+    "north": 139
+  },
+  {
+    "name": "Arun Icecream",
+    "kind": "amenity=ice_cream",
+    "metres": 149,
+    "east": 7,
+    "north": 149
+  },
+  {
+    "name": "Assisi Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 153,
+    "east": -17,
+    "north": -152
+  },
+  {
+    "name": "St. Francis Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 190,
+    "east": -36,
+    "north": -187
+  },
+  {
+    "name": "Town Park",
+    "kind": "leisure=park",
+    "metres": 191,
+    "east": 127,
+    "north": -143
+  },
+  {
+    "name": "District Court",
+    "kind": "amenity=courthouse",
+    "metres": 207,
+    "east": -165,
+    "north": -125
+  },
+  {
+    "name": "Central Bank",
+    "kind": "amenity=bank",
+    "metres": 215,
+    "east": 14,
+    "north": -215
+  },
+  {
+    "name": "Dr. Jayaharan Memorial Hospital",
+    "kind": "amenity=hospital",
+    "metres": 240,
+    "east": -240,
+    "north": -9
+  },
+  {
+    "name": "Arya Bhavan",
+    "kind": "amenity=restaurant",
+    "metres": 244,
+    "east": -228,
+    "north": -87
+  },
+  {
+    "name": "Principal District and Sessions Court - Nagercoil Court",
+    "kind": "amenity=courthouse",
+    "metres": 258,
+    "east": -166,
+    "north": -197
+  },
+  {
+    "name": "Hotel Ganga Tamilnadu",
+    "kind": "tourism=hotel",
+    "metres": 301,
+    "east": -286,
+    "north": -94
+  },
+  {
+    "name": "KDCCB",
+    "kind": "amenity=bank",
+    "metres": 321,
+    "east": 273,
+    "north": -168
+  },
+  {
+    "name": "Sukumar Lodge",
+    "kind": "tourism=guest_house",
+    "metres": 322,
+    "east": -58,
+    "north": 317
+  },
+  {
+    "name": "Anna Town Bus Stand",
+    "kind": "amenity=bus_station",
+    "metres": 332,
+    "east": 306,
+    "north": -130
+  },
+  {
+    "name": "State Bank of India",
+    "kind": "amenity=bank",
+    "metres": 343,
+    "east": -81,
+    "north": 333
+  },
+  {
+    "name": "Philipspuram pastorate church",
+    "kind": "amenity=place_of_worship",
+    "metres": 348,
+    "east": 265,
+    "north": -225
+  },
+  {
+    "name": "S.L.B. Girls Government High School",
+    "kind": "amenity=school",
+    "metres": 363,
+    "east": -97,
+    "north": -350
+  },
+  {
+    "name": "WCC",
+    "kind": "amenity=place_of_worship",
+    "metres": 386,
+    "east": -367,
+    "north": 120
+  },
+  {
+    "name": "Home Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 392,
+    "east": -369,
+    "north": 131
+  },
+  {
+    "name": "Nagercoil Municipal Corporation Office",
+    "kind": "amenity=townhall",
+    "metres": 398,
+    "east": -211,
+    "north": 337
+  },
+  {
+    "name": "Aananthi Hospital",
+    "kind": "amenity=hospital",
+    "metres": 399,
+    "east": 337,
+    "north": 213
+  },
+  {
+    "name": "Meenakshipuram",
+    "kind": "place=suburb",
+    "metres": 401,
+    "east": 398,
+    "north": 46
+  },
+  {
+    "name": "S.L.B Government Higher Secondary School",
+    "kind": "amenity=school",
+    "metres": 402,
+    "east": -314,
+    "north": -251
+  },
+  {
+    "name": "Umar Hospital",
+    "kind": "amenity=hospital",
+    "metres": 415,
+    "east": 23,
+    "north": 414
+  },
+  {
+    "name": "Nagercoil HPO",
+    "kind": "amenity=post_office",
+    "metres": 418,
+    "east": -5,
+    "north": 418
+  },
+  {
+    "name": "Udupi Sri Krishna Bhavan",
+    "kind": "tourism=hotel",
+    "metres": 421,
+    "east": -88,
+    "north": 412
+  },
+  {
+    "name": "Joseph Sahayam Hospital",
+    "kind": "amenity=hospital",
+    "metres": 428,
+    "east": 184,
+    "north": -386
+  },
+  {
+    "name": "Arultharum Devi Sri Muttharamman Thirukoyil",
+    "kind": "amenity=place_of_worship",
+    "metres": 433,
+    "east": -139,
+    "north": -410
+  },
+  {
+    "name": "Joseph Daisy Hospital",
+    "kind": "amenity=hospital",
+    "metres": 436,
+    "east": 175,
+    "north": -399
+  },
+  {
+    "name": "SETC",
+    "kind": "amenity=bus_station",
+    "metres": 446,
+    "east": 439,
+    "north": -77
+  },
+  {
+    "name": "Beemas",
+    "kind": "amenity=restaurant",
+    "metres": 448,
+    "east": -95,
+    "north": 438
+  },
+  {
+    "name": "Vasantham Hospital",
+    "kind": "amenity=hospital",
+    "metres": 472,
+    "east": -249,
+    "north": 401
+  },
+  {
+    "name": "Joyra Medicals",
+    "kind": "amenity=pharmacy",
+    "metres": 483,
+    "east": -463,
+    "north": -137
+  },
+  {
+    "name": "Dhanlaxmi Bank",
+    "kind": "amenity=bank",
+    "metres": 484,
+    "east": 212,
+    "north": 435
+  },
+  {
+    "name": "HDFC Bank",
+    "kind": "amenity=bank",
+    "metres": 491,
+    "east": 238,
+    "north": 430
+  },
+  {
+    "name": "Womens Christian College",
+    "kind": "amenity=college",
+    "metres": 492,
+    "east": -409,
+    "north": 274
+  },
+  {
+    "name": "Ganesapuram Fish Market",
+    "kind": "amenity=marketplace",
+    "metres": 497,
+    "east": 213,
+    "north": -449
+  },
+  {
+    "name": "I.E.L.C. Bethel Lutheran Church",
+    "kind": "amenity=place_of_worship",
+    "metres": 510,
+    "east": 273,
+    "north": -431
+  },
+  {
+    "name": "Nagaraja Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 514,
+    "east": 192,
+    "north": 477
+  },
+  {
+    "name": "Royal Blood Bank (Run by Royal Medical Trust)",
+    "kind": "amenity=blood_bank",
+    "metres": 552,
+    "east": -55,
+    "north": -549
+  },
+  {
+    "name": "St. Joseph's Convent Primary School",
+    "kind": "amenity=school",
+    "metres": 564,
+    "east": 400,
+    "north": -398
+  },
+  {
+    "name": "Ramamurthy Hospital",
+    "kind": "amenity=hospital",
+    "metres": 564,
+    "east": -35,
+    "north": -563
+  },
+  {
+    "name": "Chandriga Hospital",
+    "kind": "amenity=hospital",
+    "metres": 580,
+    "east": -559,
+    "north": -156
+  },
+  {
+    "name": "Royal Lodge",
+    "kind": "tourism=hotel",
+    "metres": 591,
+    "east": -12,
+    "north": -591
+  },
+  {
+    "name": "Balasundaram - Shyamala Hospital",
+    "kind": "amenity=hospital",
+    "metres": 598,
+    "east": 416,
+    "north": 429
+  },
+  {
+    "name": "Thangam Hospital, Kanniyakumari",
+    "kind": "amenity=hospital",
+    "metres": 615,
+    "east": 92,
+    "north": -608
+  },
+  {
+    "name": "Anna Stadium",
+    "kind": "leisure=playground",
+    "metres": 619,
+    "east": 48,
+    "north": 617
+  },
+  {
+    "name": "Indian Overseas Bank",
+    "kind": "amenity=bank",
+    "metres": 628,
+    "east": 533,
+    "north": -332
+  },
+  {
+    "name": "Axis Bank",
+    "kind": "amenity=bank",
+    "metres": 634,
+    "east": -606,
+    "north": -186
+  },
+  {
+    "name": "Balaji Clinic (eye)",
+    "kind": "amenity=hospital",
+    "metres": 646,
+    "east": 24,
+    "north": -646
+  },
+  {
+    "name": "Sree Lakshman Mahal",
+    "kind": "amenity=community_centre",
+    "metres": 662,
+    "east": -445,
+    "north": -490
+  },
+  {
+    "name": "DVD Matric. Hr. Sec. School",
+    "kind": "amenity=school",
+    "metres": 665,
+    "east": 296,
+    "north": -596
+  },
+  {
+    "name": "Ezhilarasu Children and Specialities Hospital",
+    "kind": "amenity=hospital",
+    "metres": 672,
+    "east": 607,
+    "north": -288
+  },
+  {
+    "name": "Chidambara Nagar",
+    "kind": "place=neighbourhood",
+    "metres": 688,
+    "east": 163,
+    "north": -668
+  },
+  {
+    "name": "Duthie Higher Secondary School For Girls",
+    "kind": "amenity=school",
+    "metres": 691,
+    "east": -621,
+    "north": -302
+  },
+  {
+    "name": "Kottar Government Hospital",
+    "kind": "amenity=hospital",
+    "metres": 737,
+    "east": 523,
+    "north": -519
+  },
+  {
+    "name": "Lakshmi Narayana Perumal temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 745,
+    "east": 723,
+    "north": -178
+  },
+  {
+    "name": "Dr. Anto Ent Head and Neck Hospital",
+    "kind": "amenity=hospital",
+    "metres": 749,
+    "east": -491,
+    "north": 565
+  },
+  {
+    "name": "PD Pillai Mandapam",
+    "kind": "amenity=community_centre",
+    "metres": 754,
+    "east": -387,
+    "north": -647
+  },
+  {
+    "name": "Aaditya Hospital",
+    "kind": "amenity=hospital",
+    "metres": 765,
+    "east": 2,
+    "north": -765
+  },
+  {
+    "name": "Bethesda Hospital",
+    "kind": "amenity=hospital",
+    "metres": 771,
+    "east": -484,
+    "north": 600
+  },
+  {
+    "name": "CSI Nursing College",
+    "kind": "amenity=college",
+    "metres": 795,
+    "east": -381,
+    "north": 698
+  },
+  {
+    "name": "ICICI Bank",
+    "kind": "amenity=bank",
+    "metres": 798,
+    "east": 582,
+    "north": -546
+  },
+  {
+    "name": "Hotel kumari Saravana Bavan",
+    "kind": "amenity=restaurant",
+    "metres": 806,
+    "east": -209,
+    "north": 778
+  },
+  {
+    "name": "Vettali Amman Temple",
+    "kind": "amenity=place_of_worship",
+    "metres": 808,
+    "east": -517,
+    "north": -621
+  },
+  {
+    "name": "Red Safron",
+    "kind": "amenity=restaurant",
+    "metres": 812,
+    "east": -449,
+    "north": -677
+  },
+  {
+    "name": "The Professional Couriers",
+    "kind": "amenity=post_office",
+    "metres": 822,
+    "east": -566,
+    "north": -596
+  },
+  {
+    "name": "Rotary Community Centre",
+    "kind": "amenity=community_centre",
+    "metres": 822,
+    "east": -700,
+    "north": -430
+  },
+  {
+    "name": "ISKCON",
+    "kind": "amenity=place_of_worship",
+    "metres": 834,
+    "east": -205,
+    "north": -808
+  },
+  {
+    "name": "Pioneer Muthu Mahal",
+    "kind": "amenity=community_centre",
+    "metres": 835,
+    "east": 564,
+    "north": -616
+  },
+  {
+    "name": "King's chic",
+    "kind": "amenity=restaurant",
+    "metres": 838,
+    "east": -367,
+    "north": -753
+  },
+  {
+    "name": "Azad",
+    "kind": "tourism=hotel",
+    "metres": 840,
+    "east": -515,
+    "north": -664
+  },
+  {
+    "name": "Dr. Gopalapillai Jawahar Hospital",
+    "kind": "amenity=hospital",
+    "metres": 842,
+    "east": -457,
+    "north": -707
+  },
+  {
+    "name": "Sankaralingam Hospital",
+    "kind": "amenity=hospital",
+    "metres": 843,
+    "east": -13,
+    "north": -843
+  },
+  {
+    "name": "Kanya Blood Bank",
+    "kind": "amenity=blood_bank",
+    "metres": 845,
+    "east": -180,
+    "north": -826
+  },
+  {
+    "name": "Fine Dine",
+    "kind": "amenity=restaurant",
+    "metres": 847,
+    "east": -595,
+    "north": -603
+  },
+  {
+    "name": "Mahalekshmi Hospital",
+    "kind": "amenity=hospital",
+    "metres": 852,
+    "east": -689,
+    "north": -502
+  },
+  {
+    "name": "Be Well Hospital",
+    "kind": "amenity=hospital",
+    "metres": 853,
+    "east": -430,
+    "north": -737
+  },
+  {
+    "name": "Moguls",
+    "kind": "amenity=restaurant",
+    "metres": 860,
+    "east": -688,
+    "north": -516
+  },
+  {
+    "name": "Akshaya",
+    "kind": "amenity=restaurant",
+    "metres": 866,
+    "east": -260,
+    "north": -826
+  },
+  {
+    "name": "Brindavan Restaurant",
+    "kind": "amenity=restaurant",
+    "metres": 884,
+    "east": 255,
+    "north": 846
+  },
+  {
+    "name": "Arulmigu Azhagamman Sameda Sundreshwarar Thirukovil",
+    "kind": "amenity=place_of_worship",
+    "metres": 888,
+    "east": 885,
+    "north": -76
+  },
+  {
+    "name": "நாகர்கோவில் வடசேரி பேருந்து நிலையம்",
+    "kind": "amenity=bus_station",
+    "metres": 916,
+    "east": -154,
+    "north": 903
+  }
+]
